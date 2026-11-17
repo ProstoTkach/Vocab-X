@@ -1,0 +1,53 @@
+# C3 block list of the task generator (docs/LLM_TASKS_PLAN.md, "Criteria"): a task whose sentence
+# or options use one of these is rejected. One word or phrase a line; a single word also matches
+# its forms ("kills" for "kill"). Lower case; "#" starts a comment.
+
+# Violence and weapons
+kill
+murder
+suicide
+gun
+shoot
+bomb
+terrorist
+weapon
+blood
+rape
+torture
+
+# Drugs, alcohol, gambling
+drug
+cocaine
+heroin
+marijuana
+drunk
+vodka
+beer
+cigarette
+casino
+gamble
+
+# Sex and the body
+sex
+sexy
+naked
+porn
+
+# Insults and swear words
+stupid
+idiot
+hate
+damn
+hell
+shit
+fuck
+bitch
+bastard
+
+# Politics, religion, war
+war
+army
+president
+church
+god
+religion

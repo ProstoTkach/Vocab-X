@@ -1,0 +1,48 @@
+{
+  "$comment": "Models and limits of the task generator (docs/LLM_TASKS_PLAN.md, 'Providers'). Not secrets: keys live in .env.local. Copy RPM/RPD/TPM/TPD from each console; the console wins. Thresholds (K, Q_min, δ) are in packages/core/src/config/tasks.ts.",
+  "roles": {
+    "generator": {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash",
+      "temperature": 0.8,
+      "maxTokens": 4096,
+      "extra": { "thinkingConfig": { "thinkingLevel": "low" } }
+    },
+    "judge": {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "temperature": 0,
+      "maxTokens": 4096,
+      "extra": {}
+    },
+    "solver": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "temperature": 0,
+      "maxTokens": 1024,
+      "extra": { "reasoning_effort": "low", "include_reasoning": false }
+    }
+  },
+  "limits": {
+    "gemini:gemini-3.5-flash": {
+      "rpm": 10,
+      "rpd": 1500,
+      "tpm": 1000000,
+      "resetTz": "America/Los_Angeles"
+    },
+    "gemini:gemini-3.5-flash-lite": {
+      "rpm": 15,
+      "rpd": 1500,
+      "tpm": 1000000,
+      "resetTz": "America/Los_Angeles"
+    },
+    "groq:openai/gpt-oss-120b": { "rpm": 30, "rpd": 1000, "tpm": 8000, "tpd": 200000 },
+    "groq:openai/gpt-oss-20b": { "rpm": 30, "rpd": 1000, "tpm": 8000, "tpd": 200000 },
+    "groq:qwen/qwen3.8-27b": { "rpm": 30, "rpd": 1000, "tpm": 8000, "tpd": 200000 },
+    "openrouter:*": { "rpm": 20, "rpd": 50 }
+  },
+  "batch": { "generator": 5, "judge": 10, "solver": 10 },
+  "variants": 3,
+  "solverRuns": 2,
+  "retry": { "max": 6, "baseDelayMs": 5000 }
+}

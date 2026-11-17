@@ -80,6 +80,28 @@ not re-read this session (confirm during the owner's legal review, session 5).
   (CC BY-SA 3.0) and source URLs. Credit as for Wiktionary.
 - **Missing today:** no credit; the licence and source fields of the answer are dropped.
 
+### 2.5 Language models of the task generator (`tools/task-gen`, offline) — checked 2026-11-17
+
+The app calls no model; the script writes the gap tasks once and they ship as JSON in
+`packages/content/src/tasks/` (the learner sees them from T4 on). Only public word data is sent
+(lemma, part of speech, Ukrainian translation, CEFR level, the task's sentence), never anything
+about a learner. Checked by a web search of the providers' pages on 2026-11-17; the live pages win.
+
+- **Gemini API, free tier** (generator, judge): "Unpaid Services" in the Gemini API Additional
+  Terms. Google uses the prompts and the answers to provide and improve its products, and human
+  reviewers may read them; do not send personal data (we do not). The EEA/UK/Swiss exception
+  (paid-tier data terms on the free tier) does not apply to an owner outside those countries.
+  The 2024 text says Google does not claim ownership of generated content and may generate the
+  same for others; the newer versions found say the user is responsible for the use of generated
+  content. Follow the Generative AI Prohibited Use Policy (the tasks are neutral school sentences).
+- **Groq** (solver, `openai/gpt-oss-120b`): Groq's "Your data" page says inference data is not
+  retained by default. The solver's answer (one letter) is not shipped, only used as a check. The
+  gpt-oss weights are Apache 2.0; read the licence of a Qwen model before making it the solver.
+- **OpenRouter** (reserve, not used yet): each free model has its own provider terms, some of
+  which log prompts; read them before switching a role to it.
+- No attribution is required by either provider; a line "tasks written with Gemini and checked
+  with gpt-oss" in Credits is optional (session 6 list).
+
 ## 3. Services without content shown to the learner
 
 | Service                                | Terms that matter                                                                                         | Status                                                                                                      |
@@ -153,3 +175,4 @@ and Credits give.
 | `User-Agent` with the site address for Wikimedia                                                         | assistant | session 10 or 13          |
 | `CACHE_MS` 15 days (and `s-maxage`, browser cache), approved                                             | assistant | session 8 with 1.6        |
 | Vercel Hobby = non-commercial                                                                            | owner     | before any paid feature   |
+| Read the live Gemini API terms (ownership of generated content) and Groq's services agreement (outputs)  | owner     | before T3 commits a pool  |

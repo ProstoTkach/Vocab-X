@@ -14,7 +14,7 @@ screenshots, work log, manual checks, handoff); the rows of "Sessions" below rep
 
 ## Progress and handoff
 
-Next: **T2**. Done: T0 (this document; providers, keys in `tools/task-gen/.env.local`, limits, owner decisions 1–4, 2026-11-17); T1 (`packages/core/src/tasks/` + `config/tasks.ts`, 2026-11-17).
+Next: **T3**. Done: T0 (this document; providers, keys in `tools/task-gen/.env.local`, limits, owner decisions 1–4, 2026-11-17); T1 (`packages/core/src/tasks/` + `config/tasks.ts`, 2026-11-17); T2 (`tools/task-gen`, design in "T2 design", 2026-11-17).
 
 Handoff: as in `docs/PRELAUNCH_PLAN.md` ("Handoff rule"): work log entry headed `T<n>`, manual
 checks, then the model and a ready prompt for the next row. Update the two lines above.
@@ -190,6 +190,50 @@ Opus medium if a model switch mid-session is awkward.
 | Generator | lemma, pos, translation, CEFR, length bound, feedback of last attempt | JSON `{sentence, answer, distractors, pos, translation}` per lemma      | free tier, family A                                  |
 | Solver    | sentence with gap + 4 shuffled options + "several / none fit"         | the letter, nothing else (≈ 15 tokens)                                  | free tier, **family B** (ablation in T6: family A)   |
 | Judge     | sentence, answer, distractors                                         | per distractor fits yes/no, synonym flag, grammar 0–1, level ok, unsafe | family A or C, a different prompt from the generator |
+
+## T2 design (Opus, 2026-11-17)
+
+Script `tools/task-gen` (`pnpm tasks:generate`); thresholds stay in core `TASK_PARAMS`, models,
+limits and batch sizes in `tools/task-gen/config.json`.
+
+- **Unit of work: a slot** = (lemma, variant v = 1 … V, V = 3). Lemmas: built-in English words
+  whose card level is `--level`, by lemma, those with fewer than V tasks in the pool, first
+  `--limit`. Variant rounds run one after another; inside a round, waves of attempts 1 … K. The
+  generator gets the lemma's accepted sentences and deck examples as "write a different one".
+- **Order inside a wave, cheapest first**: generator (5 slots a call) → local C1, C2, C3 list,
+  C5a, C6 rank/translation → a task whose Q cannot reach Q_min even with C7 = 1 stops here →
+  judge (10 tasks a call) → solver, Ns = 2 runs (10 tasks a call) only for tasks the judge
+  passed (Groq tokens are the bottleneck) → `accept`.
+- **Blind judge** (no key): sentence + the 4 options shuffled as A–D + the level. Per option:
+  `fits`, `pos`, `same` (letters of options with nearly the same meaning); plus `grammar` 0–1,
+  `levelOk`, `unsafe`. Derived: C4 needs the answer to fit and no distractor to fit; a distractor
+  counts for C6 when its rank is close, it shares no deck translation with the answer, the judge
+  does not put it in the answer's `same` and its `pos` is the card's; C7 = `grammar`. `levelOk`
+  is logged only (C5a decides the level).
+- **Solver**: options A–D shuffled per run + E "more than one fits / none fits"; tasks shuffled
+  across lemmas, numbered 1 … n, no lemma, no key; replies `n: L` lines. C4 fails when a run's
+  letter is not the answer's.
+- **Feedback codes** (the generator gets them as sentences from `prompts/feedback.json`):
+  `structure`, `lemmaMismatch`, `posMismatch`, the C2 codes, `blocked`, `unsafe`, `answerUnfit`,
+  `distractorFits`, `solverWrong`, `lowQuality` (+ which of C5a, C6, C7 was low).
+- **Resume cache**: key = sha256 of (provider, model, params, prompts); value = the parsed result
+  and the usage, never the raw text; only parsed answers are cached. Shuffles are seeded by
+  (level, lemma, variant, attempt, run), so a rerun builds the same prompts and replays the cache.
+- **Limiter**: per model, RPM and TPM over a sliding minute, RPD and TPD counted per day (Gemini's
+  day ends at midnight Pacific) in `cache/usage.json`. A 429 waits for its retry delay (≤ 5
+  times); a daily quota (counter or a 429 that names the day) writes the pool and stops with
+  exit code 3: rerun the same command the next day.
+- **Log** `log/<date>-<level>-<run>.jsonl`, lines `run`, `call` (role, model, items, tokens,
+  latency, cached, rate-limit headers when given), `attempt` (slot, task, failed, scores, the
+  judge's and the solver's parsed verdicts, a call's tokens split evenly over its items),
+  `fallback`, `summary`. `log/` and `cache/` are ignored by git.
+- **Pool**: accepted tasks merged by id into `packages/content/src/tasks/en/<cefr>.json` (checked
+  with `gapTaskSchema`, formatted with Prettier) after every wave. `--provider mock` (offline,
+  deterministic, for tests) writes to `tools/task-gen/out/` unless `--out` is given. `--dry-run`
+  calls nothing and writes nothing: it prints the slots, the calls of the first wave, an estimate
+  of their tokens (characters / 4) and the quota left today.
+- **`meta`**: the model ids of the config, or the `modelVersion` Gemini reports (an alias such as
+  `gemini-3.5-flash` may answer as another version).
 
 ## Owner decisions
 

@@ -212,3 +212,14 @@
 ## Сессия T1 — задания от LLM: формулы и проверки в ядре (2026-11-17, коммит 119bf94)
 
 Проверять руками нечего: изменилось только ядро (`packages/core/src/tasks/`), приложение не трогали, всё покрыто unit-тестами.
+
+## Сессия T2 — задания от LLM: скрипт генерации (2026-11-17, коммит —)
+
+Перед проверкой: `pnpm install`; ключи `GEMINI_API_KEY` и `GROQ_API_KEY` в `tools/task-gen/.env.local` (уже есть).
+
+- [ ] `pnpm tasks:generate --level B1 --limit 3 --dry-run` → три леммы, «first wave 1 generator calls», остаток квот на сегодня по трём моделям; ничего не записано.
+- [ ] `pnpm tasks:generate --level B1 --limit 5 --provider mock` → «accepted … of 15 slots», файл `tools/task-gen/out/B1.json`; пул в `packages/content/src/tasks/` не появился.
+- [ ] Живой прогон в отдельную папку: `pnpm tasks:generate --level A2 --limit 5 --variants 1 --out tools/task-gen/out/live` → 5 заданий в `tools/task-gen/out/live/A2.json`; прочитать предложения и варианты: ответ однозначен, дистракторы не подходят, перевод на украинский верный.
+- [ ] Повторить ту же команду, удалив `tools/task-gen/out/live` → те же задания, в выводе «0 calls (+N cached)» у всех трёх ролей.
+- [ ] Открыть последний файл в `tools/task-gen/log/` → строки `attempt` содержат задание, проваленные критерии, оценки, вердикт судьи и выбор решателя; ни ключей, ни сырого текста ответа модели нет.
+- [ ] `git status` → не видно ни `tools/task-gen/.env.local`, ни `log/`, `cache/`, `out/`.

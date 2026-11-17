@@ -1,0 +1,23 @@
+{
+  "$comment": "What the generator is told about each failed criterion of its previous attempt (docs/LLM_TASKS_PLAN.md, 'T2 design').",
+  "structure": "The reply for this item was missing or did not have the required JSON fields.",
+  "lemmaMismatch": "The task was written for another word: use the given lemma.",
+  "posMismatch": "The part of speech was not the given one: use the word as the given part of speech.",
+  "gapCount": "The sentence must contain exactly one gap written as three underscores.",
+  "answerNotWord": "The answer was not a form of the target word.",
+  "wordInSentence": "The target word (or a form of it) also appeared outside the gap, which gives the answer away.",
+  "distractorRepeat": "Two options were the same: the answer and the three distractors must all differ.",
+  "distractorIsWord": "A distractor was a form of the target word.",
+  "blocked": "The task used a word that is not allowed in a learning app.",
+  "unsafe": "The sentence was judged unsuitable for teenagers: choose a neutral everyday situation.",
+  "answerUnfit": "A reviewer found that the answer does not fit the gap naturally: make the sentence call for the target word.",
+  "distractorFits": "A reviewer found that a distractor also fits the gap: give more context, or choose distractors that clearly do not fit.",
+  "solverWrong": "A test taker did not pick the answer: the context did not point to the target word clearly enough, or a distractor also fits.",
+  "duplicate": "The task repeated an existing one: write a new sentence.",
+  "judgeError": "The previous task could not be checked: write the task again.",
+  "solverError": "The previous task could not be checked: write the task again.",
+  "lowQuality": "The task was correct but weak:",
+  "low.c5a": "the sentence used words above the level or had the wrong length;",
+  "low.c6": "the distractors were synonyms, of another part of speech, or much rarer or more common than the answer;",
+  "low.c7": "the sentence was awkward or ungrammatical;"
+}

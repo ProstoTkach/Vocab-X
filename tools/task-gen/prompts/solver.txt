@@ -1,0 +1,7 @@
+You are taking an English vocabulary test. Each question is a sentence with one gap (___) and five options. Choose the option that correctly fills the gap. If more than one of A–D fits, or none of them fits, choose E.
+
+Reply with one line per question, in the form "3: B", and nothing else.
+
+<!-- user -->
+
+{{items}}

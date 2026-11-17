@@ -23,7 +23,8 @@
     "screenshots": "pnpm --filter @vocabx/web e2e --project screenshots",
     "metrics": "pnpm --filter @vocabx/web metrics",
     "reading:validate": "jiti tools/reading-validate/src/cli.ts",
-    "lexicon:build": "jiti tools/reading-validate/src/lexicon-cli.ts"
+    "lexicon:build": "jiti tools/reading-validate/src/lexicon-cli.ts",
+    "tasks:generate": "jiti tools/task-gen/src/cli.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

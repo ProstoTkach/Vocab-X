@@ -16,3 +16,7 @@ next-env.d.ts
 /apps/web/public/
 .tmp-*/
 /apps/web/metrics-out/
+# tools/task-gen: attempt logs, the resume cache with the day's usage, the mock run's pool
+/tools/task-gen/log/
+/tools/task-gen/cache/
+/tools/task-gen/out/

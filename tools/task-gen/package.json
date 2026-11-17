@@ -1,0 +1,16 @@
+{
+  "name": "@vocabx/task-gen",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes the gap tasks of the built-in English words with language models and checks them (docs/LLM_TASKS_PLAN.md).",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@vocabx/content": "workspace:*",
+    "@vocabx/core": "workspace:*",
+    "prettier": "^3.9.10",
+    "zod": "^4.6.7"
+  }
+}
