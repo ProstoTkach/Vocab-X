@@ -1,0 +1,598 @@
+{
+  "id": "text:en-b2-the-feelings-chart",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 8,
+  "format": "story",
+  "title": "The Feelings Chart",
+  "titleI18n": {
+    "uk": "Таблиця почуттів"
+  },
+  "summaryI18n": {
+    "uk": "Рорі вішає на холодильник таблицю почуттів, щоб доньки легше звикли до нового міста. Доньки звикають швидко — і починають пересувати його магніт.",
+    "en": "Rory puts a feelings chart on the fridge to help his daughters settle into a new town. They settle in fast, and then they start moving his magnet."
+  },
+  "topics": ["emotions", "home"],
+  "keywords": ["chart", "magnet", "fridge", "daughter", "feeling", "school", "neighbour"],
+  "deckId": "builtin:en-topic-emotions",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "The chart came from a website that promised \"emotional confidence for the whole family\" and cost more than Rory wanted to admit.",
+          "translations": {
+            "uk": "Таблицю замовили на сайті, який обіцяв «емоційну впевненість для всієї родини», і коштувала вона більше, ніж Рорі хотілося б визнати."
+          }
+        },
+        {
+          "text": "It was a white metal board, the size of a tea tray, with sixteen cartoon faces printed on it in four neat rows.",
+          "translations": {
+            "uk": "Це була біла металева дошка завбільшки з тацю для чаю, на якій чотирма рівними рядами були надруковані шістнадцять мультяшних облич."
+          }
+        },
+        {
+          "text": "Under each face was a word: angry, proud, nervous, lonely, excited, bored, jealous, grateful, embarrassed, upset, relaxed, scared, surprised, calm, disappointed, shy.",
+          "translations": {
+            "uk": "Під кожним обличчям стояло слово: сердитий, гордий, знервований, самотній, схвильований, знуджений, заздрісний, вдячний, присоромлений, засмучений, розслаблений, наляканий, здивований, спокійний, розчарований, сором'язливий."
+          }
+        },
+        {
+          "text": "It came with three round magnets, one for each member of the family.",
+          "translations": {
+            "uk": "До неї додавалися три круглі магніти — по одному на кожного члена родини."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Rory had bought it because of the move.",
+          "translations": {
+            "uk": "Рорі купив її через переїзд."
+          }
+        },
+        {
+          "text": "Six weeks earlier he had taken a new job and brought his daughters two hundred miles to a town where they knew nobody.",
+          "translations": {
+            "uk": "Шість тижнів тому він погодився на нову роботу й перевіз доньок за двісті миль, у місто, де вони нікого не знали."
+          }
+        },
+        {
+          "text": "Then the school had sent home a leaflet about \"helping children name their feelings during change\".",
+          "translations": {
+            "uk": "А потім школа передала додому листівку про те, як «допомогти дітям називати свої почуття в період змін»."
+          }
+        },
+        {
+          "text": "He was a careful father, the kind who reads leaflets.",
+          "translations": {
+            "uk": "Він був сумлінним батьком із тих, що читають листівки."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He fixed the chart to the fridge on Sunday evening and explained the rules at dinner.",
+          "translations": {
+            "uk": "У неділю ввечері він прикріпив таблицю до холодильника й за вечерею пояснив правила."
+          }
+        },
+        {
+          "text": "Every morning, each of them would put their magnet on the face that matched how they felt.",
+          "translations": {
+            "uk": "Щоранку кожен ставитиме свій магніт на обличчя, яке відповідає його настрою."
+          }
+        },
+        {
+          "text": "Nobody had to explain, and nobody would be told off.",
+          "translations": {
+            "uk": "Ніхто не мусить нічого пояснювати, і нікого не сваритимуть."
+          }
+        },
+        {
+          "text": "It was simply a way of letting each other know.",
+          "translations": {
+            "uk": "Це просто спосіб повідомити одне одному."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Sadie, who was eight and took everything seriously, studied the chart for a long time.",
+          "translations": {
+            "uk": "Сейді, якій було вісім і яка до всього ставилася серйозно, довго роздивлялася таблицю."
+          }
+        },
+        {
+          "text": "Suki, who was six and took nothing seriously, pointed out that there was no happy face.",
+          "translations": {
+            "uk": "Сукі, якій було шість і яка не ставилася серйозно ні до чого, помітила, що там немає щасливого обличчя."
+          }
+        },
+        {
+          "text": "Rory looked, and she was right.",
+          "translations": {
+            "uk": "Рорі подивився — і вона мала рацію."
+          }
+        },
+        {
+          "text": "There was \"relaxed\", and there was \"grateful\", and there was a face called \"excited\" with its eyes nearly falling out, but nobody on the chart was simply happy.",
+          "translations": {
+            "uk": "Було «розслаблений», було «вдячний», було обличчя на ім'я «схвильований», у якого мало не вилазили очі, але просто щасливим на таблиці не був ніхто."
+          }
+        },
+        {
+          "text": "\"Maybe that's the point,\" he said, although he had no idea what the point was.",
+          "translations": {
+            "uk": "— Може, у цьому й сенс, — сказав він, хоча гадки не мав, у чому той сенс."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "To his surprise, the chart worked.",
+          "translations": {
+            "uk": "На його подив, таблиця спрацювала."
+          }
+        },
+        {
+          "text": "On Monday Sadie put her magnet on \"nervous\", and on the way to school she told him why.",
+          "translations": {
+            "uk": "У понеділок Сейді поставила магніт на «знервована» і дорогою до школи розповіла чому."
+          }
+        },
+        {
+          "text": "There was a spelling test, and a girl called Romy who laughed at the way she said \"water\".",
+          "translations": {
+            "uk": "Була перевірна з правопису, а ще дівчинка на ім'я Ромі, яка сміялася з того, як Сейді вимовляє «water»."
+          }
+        },
+        {
+          "text": "On Tuesday Suki chose \"jealous\", because her best friend from their old town had sent a photo of a new puppy.",
+          "translations": {
+            "uk": "У вівторок Сукі вибрала «заздрісна», бо найкраща подруга зі старого міста надіслала фото нового цуценяти."
+          }
+        },
+        {
+          "text": "On Wednesday they were both \"excited\" about a school trip to a farm, and on Thursday they were both \"disappointed\", because it rained and the trip was cancelled.",
+          "translations": {
+            "uk": "У середу обидві були «схвильовані» через шкільну екскурсію на ферму, а в четвер обидві — «розчаровані», бо пішов дощ і екскурсію скасували."
+          }
+        },
+        {
+          "text": "Rory had not had such clear information about his daughters' lives since they had learned to talk.",
+          "translations": {
+            "uk": "Такої ясної інформації про життя доньок Рорі не мав відтоді, як вони навчилися говорити."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "His own magnet lived on \"calm\".",
+          "translations": {
+            "uk": "Його власний магніт жив на «спокійний»."
+          }
+        },
+        {
+          "text": "He put it there on Monday, and again on Tuesday, Wednesday and Thursday.",
+          "translations": {
+            "uk": "Він поставив його туди в понеділок і знову — у вівторок, середу й четвер."
+          }
+        },
+        {
+          "text": "He was the parent, and somebody in the house had to be calm.",
+          "translations": {
+            "uk": "Він був батьком, а хтось у домі мусив бути спокійним."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Friday morning he came down to make breakfast and found that his magnet had moved.",
+          "translations": {
+            "uk": "У п'ятницю вранці він спустився готувати сніданок і побачив, що його магніт пересунули."
+          }
+        },
+        {
+          "text": "It was now on \"lonely\".",
+          "translations": {
+            "uk": "Тепер він стояв на «самотній»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He looked at the two girls, who were eating cereal with great concentration.",
+          "translations": {
+            "uk": "Він глянув на дівчат, які дуже зосереджено їли пластівці."
+          }
+        },
+        {
+          "text": "\"Who moved my magnet?\"",
+          "translations": {
+            "uk": "— Хто пересунув мій магніт?"
+          }
+        },
+        {
+          "text": "\"You're not allowed to ask,\" said Sadie, without looking up.",
+          "translations": {
+            "uk": "— Тобі не можна питати, — сказала Сейді, не підводячи очей."
+          }
+        },
+        {
+          "text": "\"Nobody has to explain.",
+          "translations": {
+            "uk": "— Ніхто не мусить пояснювати."
+          }
+        },
+        {
+          "text": "You said.\"",
+          "translations": {
+            "uk": "Ти сам казав."
+          }
+        },
+        {
+          "text": "He moved the magnet back to \"calm\".",
+          "translations": {
+            "uk": "Він пересунув магніт назад на «спокійний»."
+          }
+        },
+        {
+          "text": "When he came home from work, it was on \"lonely\" again.",
+          "translations": {
+            "uk": "Коли він повернувся з роботи, магніт знову стояв на «самотній»."
+          }
+        },
+        {
+          "text": "Next to it, held up by a magnet from the takeaway menu, was a drawing of a stick man standing on his own at the school gate.",
+          "translations": {
+            "uk": "А поруч, притиснутий магнітом із меню доставки, висів малюнок: чоловічок-паличка сам-один біля шкільної брами."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He was embarrassed, mostly because the drawing was accurate.",
+          "translations": {
+            "uk": "Йому стало ніяково, головним чином тому, що малюнок був точним."
+          }
+        },
+        {
+          "text": "Every morning, at the gate, the other parents stood in little groups and talked about football and swimming lessons and whose turn it was to drive.",
+          "translations": {
+            "uk": "Щоранку біля брами інші батьки стояли купками й говорили про футбол, уроки плавання й про те, чия черга везти дітей."
+          }
+        },
+        {
+          "text": "And every morning Rory stood slightly apart, checking emails he had already read.",
+          "translations": {
+            "uk": "А Рорі щоранку стояв трохи осторонь і перевіряв листи, які вже прочитав."
+          }
+        },
+        {
+          "text": "He had not noticed that he did it.",
+          "translations": {
+            "uk": "Він не помічав, що так робить."
+          }
+        },
+        {
+          "text": "His daughters, apparently, had noticed everything.",
+          "translations": {
+            "uk": "А доньки, як виявилося, помічали все."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"I'm not lonely,\" he told them at dinner.",
+          "translations": {
+            "uk": "— Я не самотній, — сказав він їм за вечерею."
+          }
+        },
+        {
+          "text": "\"I'm busy.",
+          "translations": {
+            "uk": "— Я зайнятий."
+          }
+        },
+        {
+          "text": "It's different.\"",
+          "translations": {
+            "uk": "Це різні речі."
+          }
+        },
+        {
+          "text": "Suki considered this with her mouth full of pasta.",
+          "translations": {
+            "uk": "Сукі обміркувала це з повним ротом макаронів."
+          }
+        },
+        {
+          "text": "\"Is busy on the chart?\"",
+          "translations": {
+            "uk": "— А «зайнятий» є в таблиці?"
+          }
+        },
+        {
+          "text": "It was not.",
+          "translations": {
+            "uk": "Не було."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Over the weekend the magnet travelled.",
+          "translations": {
+            "uk": "За вихідні магніт помандрував."
+          }
+        },
+        {
+          "text": "On Saturday it spent the morning on \"shy\".",
+          "translations": {
+            "uk": "У суботу зранку він побув на «сором'язливий»."
+          }
+        },
+        {
+          "text": "On Sunday it was on \"scared\", which Rory thought was unfair.",
+          "translations": {
+            "uk": "У неділю — на «наляканий», і Рорі вважав це несправедливим."
+          }
+        },
+        {
+          "text": "Then he realised that the girls had seen him hide behind the cereal boxes in the supermarket to avoid a woman from the school office.",
+          "translations": {
+            "uk": "А тоді збагнув, що дівчата бачили, як він ховався за коробками з пластівцями в супермаркеті, щоб не зустрітися з жінкою зі шкільної канцелярії."
+          }
+        },
+        {
+          "text": "He decided to stop arguing with the fridge.",
+          "translations": {
+            "uk": "Він вирішив більше не сперечатися з холодильником."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Monday afternoon, when he arrived at the gate, a tall man in a cycling jacket was waiting for him.",
+          "translations": {
+            "uk": "У понеділок по обіді, коли він підійшов до брами, на нього чекав високий чоловік у велосипедній куртці."
+          }
+        },
+        {
+          "text": "He was holding a folded piece of paper and looked as uncomfortable as Rory felt.",
+          "translations": {
+            "uk": "Він тримав складений аркуш паперу й мав такий самий незручний вигляд, як почувався Рорі."
+          }
+        },
+        {
+          "text": "\"Are you Sadie and Suki's dad?",
+          "translations": {
+            "uk": "— Ви тато Сейді й Сукі?"
+          }
+        },
+        {
+          "text": "I'm Stefan.",
+          "translations": {
+            "uk": "Я Стефан."
+          }
+        },
+        {
+          "text": "My son is in Sadie's class.\"",
+          "translations": {
+            "uk": "Мій син у класі із Сейді."
+          }
+        },
+        {
+          "text": "He held out the paper.",
+          "translations": {
+            "uk": "Він простягнув аркуш."
+          }
+        },
+        {
+          "text": "\"This was in his book bag.\"",
+          "translations": {
+            "uk": "— Це було в його шкільній сумці."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It was written in Sadie's best handwriting, with the spelling of someone who had recently been tested.",
+          "translations": {
+            "uk": "Це було написано найкращим почерком Сейді, з правописом людини, яку нещодавно перевіряли."
+          }
+        },
+        {
+          "text": "\"Dear Parent of Seth.",
+          "translations": {
+            "uk": "«Шановний батьку Сета."
+          }
+        },
+        {
+          "text": "Our dad is new and lonely and shy.",
+          "translations": {
+            "uk": "Наш тато новий, самотній і сором'язливий."
+          }
+        },
+        {
+          "text": "He is good at pancakes and fixing bikes.",
+          "translations": {
+            "uk": "Він уміє пекти млинці й лагодити велосипеди."
+          }
+        },
+        {
+          "text": "He does not know anybody.",
+          "translations": {
+            "uk": "Він нікого не знає."
+          }
+        },
+        {
+          "text": "Please talk to him.",
+          "translations": {
+            "uk": "Будь ласка, поговоріть із ним."
+          }
+        },
+        {
+          "text": "From Sadie (and Suki).\"",
+          "translations": {
+            "uk": "Від Сейді (і Сукі)»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Rory felt his face go the colour of a fire engine.",
+          "translations": {
+            "uk": "Рорі відчув, як його обличчя стає кольору пожежної машини."
+          }
+        },
+        {
+          "text": "He opened his mouth to apologise, but Stefan was already laughing, not unkindly, in the way of a man who has been rescued from his own awkwardness.",
+          "translations": {
+            "uk": "Він розтулив рота, щоб перепросити, але Стефан уже сміявся — не зле, а як людина, яку врятували від власної ніяковості."
+          }
+        },
+        {
+          "text": "\"To be honest,\" Stefan said, \"we moved here in January, and I still talk to nobody.",
+          "translations": {
+            "uk": "— Чесно кажучи, — сказав Стефан, — ми переїхали сюди в січні, і я досі ні з ким не розмовляю."
+          }
+        },
+        {
+          "text": "My wife says I'm the only man in town who hides from the lollipop lady.",
+          "translations": {
+            "uk": "Дружина каже, що я єдиний чоловік у місті, який ховається від регулювальниці біля школи."
+          }
+        },
+        {
+          "text": "And Seth's bike has had a flat tyre since March.\"",
+          "translations": {
+            "uk": "А в Сетовому велосипеді спущене колесо ще з березня."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They stood at the gate and talked until the children came out, about bikes, about the move, about the mysterious rules of the school car park.",
+          "translations": {
+            "uk": "Вони стояли біля брами й говорили, аж поки не вийшли діти, — про велосипеди, про переїзд, про загадкові правила шкільної стоянки."
+          }
+        },
+        {
+          "text": "On Saturday Stefan and Seth came round for pancakes.",
+          "translations": {
+            "uk": "У суботу Стефан з Сетом прийшли на млинці."
+          }
+        },
+        {
+          "text": "Rory fixed the flat tyre in the garden while the children ran in circles.",
+          "translations": {
+            "uk": "Рорі лагодив спущене колесо в саду, поки діти бігали колами."
+          }
+        },
+        {
+          "text": "Stefan stood next to him, holding the tools in the wrong order and telling terrible jokes.",
+          "translations": {
+            "uk": "Стефан стояв поруч, подавав інструменти не в тому порядку й розповідав жахливі жарти."
+          }
+        },
+        {
+          "text": "It was the best afternoon Rory had had since the move.",
+          "translations": {
+            "uk": "Це був найкращий день, відколи вони переїхали."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "That evening, after the girls were asleep, he stood in front of the fridge for a long time.",
+          "translations": {
+            "uk": "Того вечора, коли дівчата заснули, він довго стояв перед холодильником."
+          }
+        },
+        {
+          "text": "His magnet was still on \"lonely\", where they had left it, which no longer seemed accurate.",
+          "translations": {
+            "uk": "Його магніт досі стояв на «самотній», де його залишили доньки, і це вже не здавалося правдою."
+          }
+        },
+        {
+          "text": "\"Grateful\" was closer.",
+          "translations": {
+            "uk": "«Вдячний» було ближче."
+          }
+        },
+        {
+          "text": "\"Embarrassed\" was also, honestly, still true.",
+          "translations": {
+            "uk": "«Присоромлений», чесно кажучи, теж іще було правдою."
+          }
+        },
+        {
+          "text": "But neither of them was quite right.",
+          "translations": {
+            "uk": "Але жодне з них не пасувало до кінця."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "In the morning, Sadie and Suki came down to find a yellow sticky note on the fridge, just below the bottom row of faces.",
+          "translations": {
+            "uk": "Уранці Сейді й Сукі спустилися й побачили на холодильнику жовтий стикер, просто під нижнім рядом облич."
+          }
+        },
+        {
+          "text": "On it, in black pen, was a seventeenth face with a very wide smile, and under it, in their father's handwriting, a single word.",
+          "translations": {
+            "uk": "На ньому чорною ручкою було намальоване сімнадцяте обличчя з дуже широкою усмішкою, а під ним, батьковим почерком, одне слово."
+          }
+        },
+        {
+          "text": "His magnet was on it.",
+          "translations": {
+            "uk": "На ньому стояв його магніт."
+          }
+        },
+        {
+          "text": "Suki read the word out loud, slowly, and then moved her own magnet next to his.",
+          "translations": {
+            "uk": "Сукі повільно прочитала слово вголос, а тоді пересунула свій магніт поруч із його."
+          }
+        }
+      ]
+    }
+  ]
+}

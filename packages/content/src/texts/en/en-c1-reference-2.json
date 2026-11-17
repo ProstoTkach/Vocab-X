@@ -1,0 +1,224 @@
+{
+  "id": "text:en-c1-reference-2",
+  "lang": "en",
+  "cefr": "C1",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Reference: Thursdays at the Launderette",
+  "titleI18n": {
+    "uk": "Рекомендація: четверги в пральні"
+  },
+  "summaryI18n": {
+    "uk": "Таємнича авторка рекомендацій приймає відвідувачів між пральними машинами — і не всі листи визнає своїми.",
+    "en": "The mysterious author of the references receives visitors between the washing machines, and she does not recognise every letter as hers."
+  },
+  "topics": ["career", "education"],
+  "keywords": ["reference", "teacher", "student", "laundry", "forgery", "course"],
+  "series": {
+    "id": "series:en-c1-reference",
+    "episode": 2,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "On Thursday Yara took an early lunch and went looking for the person whose handwritten references had praised three of her candidates in exactly the same words.",
+          "translations": {
+            "uk": "У четвер Яра раніше пішла на обід і вирушила шукати людину, чиї рукописні рекомендації хвалили трьох її кандидатів однаковими словами."
+          }
+        },
+        {
+          "text": "The address belonged to a launderette squeezed between a key-cutter and a shop selling phone cases, and it smelled of hot cotton and lavender.",
+          "translations": {
+            "uk": "За адресою виявилася пральня, затиснута між майстернею, де робили ключі, і крамничкою чохлів для телефонів; пахло там гарячою бавовною й лавандою."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At a folding table by the window sat a small woman of about eighty in a tweed jacket several sizes too large.",
+          "translations": {
+            "uk": "За розкладним столиком біля вікна сиділа невисока жінка років вісімдесяти в твідовому піджаку на кілька розмірів більшому, ніж треба."
+          }
+        },
+        {
+          "text": "In front of her lay a fountain pen, a stack of cream paper and a queue of three people holding bags of washing they had clearly no intention of washing.",
+          "translations": {
+            "uk": "Перед нею лежали авторучка, стос кремового паперу, а поруч стояла черга з трьох людей із торбами білизни, яку вони, вочевидь, і не збиралися прати."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"You must be the recruiter,\" the woman said without looking up.",
+          "translations": {
+            "uk": "— Ви, мабуть, та рекрутерка, — сказала жінка, не підводячи очей."
+          }
+        },
+        {
+          "text": "\"Yiannis said you sounded suspicious on the phone, and I'm afraid he's rarely wrong about voices.\"",
+          "translations": {
+            "uk": "— Янніс казав, що по телефону ви здавалися підозріливою, а щодо голосів він, на жаль, рідко помиляється."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Winifred Vance, it emerged over a cup of tea from the machine, had taught evening classes at the adult college on this street for thirty-one years.",
+          "translations": {
+            "uk": "За чашкою чаю з автомата з'ясувалося, що Вініфред Венс тридцять один рік викладала на вечірніх курсах у коледжі для дорослих на цій самій вулиці."
+          }
+        },
+        {
+          "text": "Her students had been cleaners, carers, former prisoners and people who had simply fallen out of education at fifteen and never found the way back in.",
+          "translations": {
+            "uk": "Її студентами були прибиральники, доглядальниці, колишні в'язні й люди, які просто випали з освіти в п'ятнадцять і так і не знайшли дороги назад."
+          }
+        },
+        {
+          "text": "When the college closed and the building was converted into luxury flats, she had moved her office to the nearest place with heating, chairs and a reliable supply of former pupils.",
+          "translations": {
+            "uk": "Коли коледж закрили, а будівлю переробили на елітні квартири, вона перенесла свій кабінет у найближче місце, де було опалення, стільці й надійний потік колишніх учнів."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"They come to me when they apply for jobs,\" she said.",
+          "translations": {
+            "uk": "— Вони приходять до мене, коли шукають роботу, — сказала вона."
+          }
+        },
+        {
+          "text": "\"Nobody else will vouch for a fifty-year-old with a gap in his CV, so I do.\"",
+          "translations": {
+            "uk": "— Ніхто інший не поручиться за п'ятдесятирічного чоловіка з прогалиною в резюме, тож це роблю я."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"But you've never employed them,\" Yara said, as gently as the objection allowed.",
+          "translations": {
+            "uk": "— Але ж ви ніколи не були їхнім роботодавцем, — сказала Яра так м'яко, як тільки дозволяло заперечення."
+          }
+        },
+        {
+          "text": "\"You can't really judge their work.\"",
+          "translations": {
+            "uk": "— Ви не можете по-справжньому оцінити їхню роботу."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Winifred regarded her with the patience of someone who had heard every excuse a tired adult could invent.",
+          "translations": {
+            "uk": "Вініфред глянула на неї з терпінням людини, яка чула всі відмовки, що їх здатен вигадати втомлений дорослий."
+          }
+        },
+        {
+          "text": "\"I've watched them do the hardest thing a grown-up can do, which is to become a beginner again in front of strangers.\"",
+          "translations": {
+            "uk": "— Я бачила, як вони роблять найважче, що може зробити доросла людина: знову стають початківцями на очах у незнайомців."
+          }
+        },
+        {
+          "text": "\"And I only write for the ones who finished the course. That's my one rule, and I've never broken it.\"",
+          "translations": {
+            "uk": "— І пишу я тільки тим, хто закінчив курс. Це моє єдине правило, і я жодного разу його не порушила."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Yara found, slightly to her irritation, that she believed her.",
+          "translations": {
+            "uk": "Яра, на свою легку досаду, зрозуміла, що вірить їй."
+          }
+        },
+        {
+          "text": "She took out the three letters and laid them on the table between a box of washing powder and a lost sock.",
+          "translations": {
+            "uk": "Вона дістала три листи й поклала їх на стіл між коробкою прального порошку й чиєюсь загубленою шкарпеткою."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Winifred put on her glasses and examined them one by one.",
+          "translations": {
+            "uk": "Вініфред надягла окуляри й почала роздивлятися їх по одному."
+          }
+        },
+        {
+          "text": "\"Mr Varga, yes, a lovely man who argues with every comma.\"",
+          "translations": {
+            "uk": "— Пан Варга, так, чудовий чоловік, сперечається з кожною комою."
+          }
+        },
+        {
+          "text": "\"Wanda, yes, she ran a fruit stall and could add up faster than the till.\"",
+          "translations": {
+            "uk": "— Ванда, так, вона торгувала фруктами й рахувала швидше за касовий апарат."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She picked up the third letter, the one for the young woman who had taught herself accounting from library books, and her face changed.",
+          "translations": {
+            "uk": "Вона взяла третій лист — той, що стосувався молодої жінки, яка вивчила бухгалтерію за бібліотечними книжками, — і її обличчя змінилося."
+          }
+        },
+        {
+          "text": "For a long moment the only sound was a washing machine thumping into its final spin.",
+          "translations": {
+            "uk": "Довгу мить чутно було тільки, як пральна машина гупає, переходячи на останній віджим."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"Yasmin,\" she read aloud, and took off her glasses.",
+          "translations": {
+            "uk": "— Ясмін, — прочитала вона вголос і зняла окуляри."
+          }
+        },
+        {
+          "text": "\"It's a very good letter. It's my paper, my phrases, very nearly my handwriting.\"",
+          "translations": {
+            "uk": "— Дуже добрий лист. Мій папір, мої фрази, майже мій почерк."
+          }
+        },
+        {
+          "text": "\"But I have never met this girl in my life.\"",
+          "translations": {
+            "uk": "— Але цю дівчину я жодного разу в житті не бачила."
+          }
+        }
+      ]
+    }
+  ]
+}

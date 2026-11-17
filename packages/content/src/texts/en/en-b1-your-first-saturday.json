@@ -1,0 +1,236 @@
+{
+  "id": "text:en-b1-your-first-saturday",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 3,
+  "format": "howto",
+  "title": "Your First Saturday at the Pharmacy",
+  "titleI18n": {
+    "uk": "Твоя перша субота в аптеці"
+  },
+  "summaryI18n": {
+    "uk": "Зелений халат, бейдж із чужим ім'ям і тисяча коробочок. Як пережити перший робочий день в аптеці.",
+    "en": "A green jacket, a badge with the wrong name and a thousand little boxes. How to survive your first day at a pharmacy."
+  },
+  "topics": ["health", "work"],
+  "keywords": ["pharmacy", "pharmacist", "customer", "shelf", "prescription", "badge", "job"],
+  "deckId": "builtin:en-topic-health",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Arrive at half past eight, ten minutes early.",
+          "translations": {
+            "uk": "Приходь о пів на дев'яту, на десять хвилин раніше."
+          }
+        },
+        {
+          "text": "Kamala, the pharmacist, will give you a green jacket and a badge.",
+          "translations": {
+            "uk": "Фармацевтка Камала дасть тобі зелений халат і бейдж."
+          }
+        },
+        {
+          "text": "The badge will say “Kevin”.",
+          "translations": {
+            "uk": "На бейджі буде написано «Кевін»."
+          }
+        },
+        {
+          "text": "Your name is Kira, but say thank you and put it on.",
+          "translations": {
+            "uk": "Тебе звати Кіра, але подякуй і почепи його."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Learn the shelves before the doors open.",
+          "translations": {
+            "uk": "Вивчи полиці, поки не відчинилися двері."
+          }
+        },
+        {
+          "text": "Cough is on the left, headache is in the middle, and allergy is next to the sun cream.",
+          "translations": {
+            "uk": "Від кашлю — ліворуч, від головного болю — посередині, а від алергії — поруч із сонцезахисним кремом."
+          }
+        },
+        {
+          "text": "By lunchtime, you will know where everything is.",
+          "translations": {
+            "uk": "До обіду ти знатимеш, де що лежить."
+          }
+        },
+        {
+          "text": "By Monday, you will forget it all again.",
+          "translations": {
+            "uk": "До понеділка все знову забудеш."
+          }
+        },
+        {
+          "text": "Do not eat the sweets on the counter, because they are for the children and Kamala counts them.",
+          "translations": {
+            "uk": "Не їж цукерок на прилавку, бо вони для дітей і Камала їх рахує."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Never give advice yourself.",
+          "translations": {
+            "uk": "Ніколи не давай порад сама."
+          }
+        },
+        {
+          "text": "When a customer starts describing their symptoms, listen, nod and call Kamala.",
+          "translations": {
+            "uk": "Коли покупець починає описувати свої симптоми, вислухай, кивни й поклич Камалу."
+          }
+        },
+        {
+          "text": "Do this even when you are sure you know the answer.",
+          "translations": {
+            "uk": "Роби так навіть тоді, коли певна, що знаєш відповідь."
+          }
+        },
+        {
+          "text": "Kamala calls every customer a patient, and she listens to every one of them as if they were the only one.",
+          "translations": {
+            "uk": "Камала називає кожного покупця пацієнтом і вислуховує кожного так, ніби він єдиний."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "When someone brings a prescription, check the name and the address twice.",
+          "translations": {
+            "uk": "Коли хтось приносить рецепт, двічі перевір ім'я та адресу."
+          }
+        },
+        {
+          "text": "Do not try to read the doctor's handwriting.",
+          "translations": {
+            "uk": "Не намагайся розібрати почерк лікаря."
+          }
+        },
+        {
+          "text": "Nobody can, except Kamala.",
+          "translations": {
+            "uk": "Ніхто не може, крім Камали."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Try to have lunch at one o'clock.",
+          "translations": {
+            "uk": "Спробуй пообідати о першій."
+          }
+        },
+        {
+          "text": "A customer with a long question will always arrive at the exact moment you open your sandwich.",
+          "translations": {
+            "uk": "Покупець із довгим запитанням неодмінно з'явиться саме тієї миті, коли ти розгорнеш бутерброд."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Be ready for strange questions.",
+          "translations": {
+            "uk": "Будь готова до дивних запитань."
+          }
+        },
+        {
+          "text": "At eleven, a man will ask whether his dog can have an allergy to his new girlfriend.",
+          "translations": {
+            "uk": "Об одинадцятій чоловік спитає, чи може в його собаки бути алергія на його нову дівчину."
+          }
+        },
+        {
+          "text": "Keep a straight face and call Kamala.",
+          "translations": {
+            "uk": "Зберігай серйозне обличчя й поклич Камалу."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At four o'clock, a small boy will come in with a football injury on his knee and a very brave face.",
+          "translations": {
+            "uk": "О четвертій зайде маленький хлопчик із футбольною травмою на коліні й дуже хоробрим обличчям."
+          }
+        },
+        {
+          "text": "Kamala will let you put the plaster on.",
+          "translations": {
+            "uk": "Камала дозволить тобі наліпити пластир."
+          }
+        },
+        {
+          "text": "He will say thank you to Kevin.",
+          "translations": {
+            "uk": "Він скаже «дякую» Кевіну."
+          }
+        },
+        {
+          "text": "It will be the best moment of your day.",
+          "translations": {
+            "uk": "Це буде найкраща мить твого дня."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At six, lock the door.",
+          "translations": {
+            "uk": "О шостій замкни двері."
+          }
+        },
+        {
+          "text": "Your feet will be painful, and you will be exhausted in a way you have never been before.",
+          "translations": {
+            "uk": "Ноги в тебе болітимуть, і ти будеш виснажена так, як іще ніколи не була."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "When you get home, your dad will say he has a headache and ask what he should take.",
+          "translations": {
+            "uk": "Коли прийдеш додому, тато скаже, що в нього болить голова, і спитає, що йому випити."
+          }
+        },
+        {
+          "text": "Smile, take off your badge and give him the only answer you have learned today.",
+          "translations": {
+            "uk": "Усміхнися, зніми бейдж і дай йому єдину відповідь, якої ти сьогодні навчилася."
+          }
+        },
+        {
+          "text": "“Ask a pharmacist.”",
+          "translations": {
+            "uk": "«Спитай у фармацевта»."
+          }
+        }
+      ]
+    }
+  ]
+}

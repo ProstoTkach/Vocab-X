@@ -1,0 +1,582 @@
+{
+  "id": "text:en-b2-bed-four",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 8,
+  "format": "story",
+  "title": "Bed Four",
+  "titleI18n": {
+    "uk": "Ліжко номер чотири"
+  },
+  "summaryI18n": {
+    "uk": "Сорок років Розалінд возила за кордон чужих дітей. Тепер, у сімдесят один, вона вперше їде сама — і з'ясовує, що забронювала не той готель.",
+    "en": "For forty years Rosalind took other people's children abroad. Now, at seventy-one, she is travelling alone for the first time, and she has booked the wrong kind of hotel."
+  },
+  "topics": ["travel", "emotions"],
+  "keywords": ["hostel", "reservation", "passport", "trip", "whistle", "sister", "guide"],
+  "deckId": "builtin:en-topic-travel",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "For forty years Rosalind had organised other people's journeys.",
+          "translations": {
+            "uk": "Сорок років Розалінд організовувала чужі подорожі."
+          }
+        },
+        {
+          "text": "As the secretary of a large secondary school, she had booked every coach, filled in every form and counted every child on every trip abroad.",
+          "translations": {
+            "uk": "Як секретарка великої середньої школи, вона замовляла кожен автобус, заповнювала кожну форму й перераховувала кожну дитину в кожній поїздці за кордон."
+          }
+        },
+        {
+          "text": "She had never once gone on one herself.",
+          "translations": {
+            "uk": "Сама вона не їздила жодного разу."
+          }
+        },
+        {
+          "text": "Somebody had to stay behind and answer the phone.",
+          "translations": {
+            "uk": "Хтось мав лишатися на місці й відповідати на дзвінки."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Now she was seventy-one, retired, and determined to prove something to her sister.",
+          "translations": {
+            "uk": "Тепер їй був сімдесят один, вона була на пенсії й твердо вирішила дещо довести своїй сестрі."
+          }
+        },
+        {
+          "text": "\"You won't last three days on your own,\" Sheila had said, watching her pack.",
+          "translations": {
+            "uk": "— Ти й трьох днів сама не протримаєшся, — сказала Шейла, дивлячись, як вона пакується."
+          }
+        },
+        {
+          "text": "\"And why are you taking that?\"",
+          "translations": {
+            "uk": "— І навіщо ти береш оце?"
+          }
+        },
+        {
+          "text": "That was the silver whistle Rosalind had worn round her neck on forty years of school trips.",
+          "translations": {
+            "uk": "Ішлося про срібний свисток, який Розалінд носила на шиї сорок років шкільних поїздок."
+          }
+        },
+        {
+          "text": "She had put it in the side pocket of her suitcase without thinking, the way other people pack a toothbrush.",
+          "translations": {
+            "uk": "Вона поклала його в бічну кишеню валізи не замислюючись — так, як інші пакують зубну щітку."
+          }
+        },
+        {
+          "text": "\"Habit,\" she said, and zipped the pocket shut.",
+          "translations": {
+            "uk": "— Звичка, — сказала вона й застебнула кишеню."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The flight was easy.",
+          "translations": {
+            "uk": "Переліт був легким."
+          }
+        },
+        {
+          "text": "Passport control was easy.",
+          "translations": {
+            "uk": "Паспортний контроль — теж."
+          }
+        },
+        {
+          "text": "Even the forty-minute delay at the baggage belt did not worry her.",
+          "translations": {
+            "uk": "Навіть сорокахвилинна затримка біля багажної стрічки її не стривожила."
+          }
+        },
+        {
+          "text": "She had once spent a whole night in a ferry port with fifty-two thirteen-year-olds, and nothing would ever frighten her again.",
+          "translations": {
+            "uk": "Колись вона провела цілу ніч у поромному порту з п'ятдесятьма двома тринадцятирічними, і відтоді її ніщо не лякало."
+          }
+        },
+        {
+          "text": "She changed some money into the local currency and found the right bus.",
+          "translations": {
+            "uk": "Вона обміняла трохи грошей на місцеву валюту й знайшла потрібний автобус."
+          }
+        },
+        {
+          "text": "Just before dark she reached her destination, a narrow yellow building in the old part of the city.",
+          "translations": {
+            "uk": "Ще до темряви вона дісталася місця призначення — вузького жовтого будинку в старій частині міста."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The website had called it \"a friendly, sociable place to stay\".",
+          "translations": {
+            "uk": "На сайті його називали «привітним, товариським місцем для проживання»."
+          }
+        },
+        {
+          "text": "Rosalind had imagined a small family hotel with flowers on the tables.",
+          "translations": {
+            "uk": "Розалінд уявляла маленький сімейний готель із квітами на столах."
+          }
+        },
+        {
+          "text": "The young man at the desk had a ring in his eyebrow and the kindest smile she had ever seen.",
+          "translations": {
+            "uk": "У хлопця на рецепції було кільце в брові й найдобріша усмішка, яку вона будь-коли бачила."
+          }
+        },
+        {
+          "text": "He looked at her reservation, looked at her, and looked at the reservation again.",
+          "translations": {
+            "uk": "Він подивився на її бронювання, на неї, і знову на бронювання."
+          }
+        },
+        {
+          "text": "\"You're in room twelve,\" he said carefully.",
+          "translations": {
+            "uk": "— Ви в дванадцятій кімнаті, — обережно сказав він."
+          }
+        },
+        {
+          "text": "\"Bed four.\"",
+          "translations": {
+            "uk": "— Ліжко номер чотири."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It was a hostel.",
+          "translations": {
+            "uk": "Це був хостел."
+          }
+        },
+        {
+          "text": "Room twelve had three bunk beds, six lockers, one window and a strong smell of other people's socks.",
+          "translations": {
+            "uk": "У дванадцятій кімнаті стояли три двоярусні ліжка, шість шафок, одне вікно, і сильно пахло чужими шкарпетками."
+          }
+        },
+        {
+          "text": "Bed four was a top bunk.",
+          "translations": {
+            "uk": "Ліжко номер чотири було на другому ярусі."
+          }
+        },
+        {
+          "text": "On the bed below it, a girl with green hair was crying quietly into a pillow.",
+          "translations": {
+            "uk": "На ліжку під ним дівчина із зеленим волоссям тихо плакала в подушку."
+          }
+        },
+        {
+          "text": "On the bed opposite, a tall young man was emptying his rucksack onto the floor, item by item, with growing panic.",
+          "translations": {
+            "uk": "На ліжку навпроти високий хлопець викладав на підлогу вміст наплічника, річ за річчю, дедалі більше панікуючи."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Rosalind's first thought was to find a hotel.",
+          "translations": {
+            "uk": "Перше, що спало Розалінд на думку, — знайти готель."
+          }
+        },
+        {
+          "text": "She could already hear Sheila laughing.",
+          "translations": {
+            "uk": "Вона вже чула, як сміється Шейла."
+          }
+        },
+        {
+          "text": "She sat down on her suitcase, took out her phone and began to search.",
+          "translations": {
+            "uk": "Вона сіла на валізу, дістала телефон і почала шукати."
+          }
+        },
+        {
+          "text": "That was when the young man said a word she had not heard since a school trip in 1998.",
+          "translations": {
+            "uk": "І саме тоді хлопець сказав слово, якого вона не чула від шкільної поїздки дев'яносто восьмого року."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"Passport?\" she asked, without looking up.",
+          "translations": {
+            "uk": "— Паспорт? — спитала вона, не підводячи очей."
+          }
+        },
+        {
+          "text": "\"I had it at the station,\" he said.",
+          "translations": {
+            "uk": "— На вокзалі він у мене був, — сказав він."
+          }
+        },
+        {
+          "text": "\"I'm sure I had it at the station.\"",
+          "translations": {
+            "uk": "— Я певен, що на вокзалі він у мене був."
+          }
+        },
+        {
+          "text": "His name was Santi, he was nineteen, and his flight home left in two days.",
+          "translations": {
+            "uk": "Його звали Санті, йому було дев'ятнадцять, і його рейс додому вилітав за два дні."
+          }
+        },
+        {
+          "text": "Rosalind put her phone away.",
+          "translations": {
+            "uk": "Розалінд сховала телефон."
+          }
+        },
+        {
+          "text": "\"Sit down,\" she said, in the voice that had once stopped a fight between two Year Nine boys on a ski slope.",
+          "translations": {
+            "uk": "— Сідай, — сказала вона тим голосом, яким колись зупинила бійку двох дев'ятикласників на гірськолижному схилі."
+          }
+        },
+        {
+          "text": "\"Now.",
+          "translations": {
+            "uk": "— Отже."
+          }
+        },
+        {
+          "text": "Where exactly did you last see it?\"",
+          "translations": {
+            "uk": "Де саме ти бачив його востаннє?"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It took them forty minutes.",
+          "translations": {
+            "uk": "Це забрало в них сорок хвилин."
+          }
+        },
+        {
+          "text": "She made him walk through his whole day, step by step.",
+          "translations": {
+            "uk": "Вона змусила його пройти весь свій день крок за кроком."
+          }
+        },
+        {
+          "text": "When he got to the part where he had bought a sandwich at the station café, she asked what he had done with the paper bag.",
+          "translations": {
+            "uk": "Коли він дійшов до того, як купив бутерброд у вокзальному кафе, вона спитала, що він зробив із паперовим пакетом."
+          }
+        },
+        {
+          "text": "He had put it in his jacket.",
+          "translations": {
+            "uk": "Він поклав його в куртку."
+          }
+        },
+        {
+          "text": "The passport was in the bag, under half a sandwich.",
+          "translations": {
+            "uk": "Паспорт лежав у пакеті, під половиною бутерброда."
+          }
+        },
+        {
+          "text": "Santi hugged her so hard that her glasses fell off.",
+          "translations": {
+            "uk": "Санті обійняв її так міцно, що в неї злетіли окуляри."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The girl with green hair had stopped crying to watch.",
+          "translations": {
+            "uk": "Дівчина із зеленим волоссям перестала плакати й дивилася."
+          }
+        },
+        {
+          "text": "Her name was Rania, and her problem was different.",
+          "translations": {
+            "uk": "Її звали Ранія, і в неї була інша проблема."
+          }
+        },
+        {
+          "text": "She had saved for a year to come here and see the city, and now that she was here, she was too frightened to go out alone.",
+          "translations": {
+            "uk": "Вона рік збирала гроші, щоб приїхати сюди й побачити місто, а тепер, опинившись тут, боялася виходити сама."
+          }
+        },
+        {
+          "text": "Everyone else in the hostel seemed to know exactly what they were doing.",
+          "translations": {
+            "uk": "Усі інші в хостелі, здавалося, точно знали, що роблять."
+          }
+        },
+        {
+          "text": "\"Everyone else in the hostel,\" said Rosalind, \"is nineteen and pretending.\"",
+          "translations": {
+            "uk": "— Усім іншим у хостелі, — сказала Розалінд, — по дев'ятнадцять, і вони вдають."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She did not find a hotel that night.",
+          "translations": {
+            "uk": "Того вечора вона так і не знайшла готелю."
+          }
+        },
+        {
+          "text": "She climbed up to bed four, which was harder than it looked, and lay awake listening to a man in bed six snore in a language she did not recognise.",
+          "translations": {
+            "uk": "Вона залізла на ліжко номер чотири, що виявилося складніше, ніж здавалося, і лежала без сну, слухаючи, як чоловік на шостому ліжку хропе якоюсь незнайомою мовою."
+          }
+        },
+        {
+          "text": "She was surprised to find that she was smiling.",
+          "translations": {
+            "uk": "Вона з подивом помітила, що всміхається."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "In the morning she went down to breakfast and found that the news had travelled.",
+          "translations": {
+            "uk": "Уранці вона спустилася на сніданок і виявила, що новина розлетілася."
+          }
+        },
+        {
+          "text": "A boy from room nine had lost his bank card.",
+          "translations": {
+            "uk": "Хлопець із дев'ятої кімнати загубив банківську картку."
+          }
+        },
+        {
+          "text": "Two girls from room three wanted to visit the castle but could not understand the bus timetable.",
+          "translations": {
+            "uk": "Дві дівчини з третьої кімнати хотіли поїхати до замку, але не могли розібратися в розкладі автобусів."
+          }
+        },
+        {
+          "text": "Somebody needed a plaster, and somebody else needed to know whether you could drink the water.",
+          "translations": {
+            "uk": "Комусь був потрібен пластир, а хтось хотів знати, чи можна пити воду з-під крана."
+          }
+        },
+        {
+          "text": "They all looked at Rosalind with the same expression, the one she had seen on the faces of children on the first morning of every trip she had ever organised.",
+          "translations": {
+            "uk": "Усі дивилися на Розалінд з однаковим виразом — тим самим, який вона бачила на обличчях дітей першого ранку кожної поїздки, яку будь-коли організовувала."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "By ten o'clock she had solved the bank card, the timetable and the plaster.",
+          "translations": {
+            "uk": "До десятої вона розв'язала питання з карткою, розкладом і пластирем."
+          }
+        },
+        {
+          "text": "By eleven she was standing outside the yellow building with eleven young people from six countries, holding a paper map, because she did not trust the phones.",
+          "translations": {
+            "uk": "До одинадцятої вона стояла біля жовтого будинку з одинадцятьма молодими людьми із шести країн і тримала паперову карту, бо не довіряла телефонам."
+          }
+        },
+        {
+          "text": "She had never been a tour guide, but she had read every guidebook in the city library before she came, and she knew where everything was.",
+          "translations": {
+            "uk": "Екскурсоводом вона ніколи не була, але перед поїздкою прочитала всі путівники в міській бібліотеці й знала, де що є."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The city was steep and loud and beautiful, and her group was hopeless.",
+          "translations": {
+            "uk": "Місто було крутим, гамірним і прекрасним, а її група — безнадійною."
+          }
+        },
+        {
+          "text": "They stopped to photograph every cat.",
+          "translations": {
+            "uk": "Вони зупинялися сфотографувати кожного кота."
+          }
+        },
+        {
+          "text": "They disappeared into souvenir shops and came out with fridge magnets nobody needed.",
+          "translations": {
+            "uk": "Вони зникали в сувенірних крамницях і виходили з магнітиками на холодильник, які нікому не були потрібні."
+          }
+        },
+        {
+          "text": "At the top of the hill, in a crowded square full of tourists, she counted them and got nine.",
+          "translations": {
+            "uk": "На вершині пагорба, на людній площі, повній туристів, вона перерахувала їх і нарахувала дев'ятьох."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She did not hesitate.",
+          "translations": {
+            "uk": "Вона не вагалася."
+          }
+        },
+        {
+          "text": "She unzipped the side pocket of her bag and put the silver whistle to her lips.",
+          "translations": {
+            "uk": "Вона розстебнула бічну кишеню сумки й піднесла до губ срібний свисток."
+          }
+        },
+        {
+          "text": "Then she blew it, two short and one long, the way she had done for forty years.",
+          "translations": {
+            "uk": "А тоді свиснула — два коротких і один довгий, як робила сорок років."
+          }
+        },
+        {
+          "text": "Half the square turned round.",
+          "translations": {
+            "uk": "Пів площі обернулося."
+          }
+        },
+        {
+          "text": "The two missing boys came running out of an ice-cream shop, looking guilty, and the rest of the group burst into applause.",
+          "translations": {
+            "uk": "Двоє хлопців, яких бракувало, вибігли з кав'ярні-морозивні з винуватим виглядом, а решта групи вибухнула оплесками."
+          }
+        },
+        {
+          "text": "Rania laughed so much that she had to sit down on the steps of a fountain.",
+          "translations": {
+            "uk": "Ранія сміялася так, що мусила сісти на сходи біля фонтану."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "That evening, Sheila rang.",
+          "translations": {
+            "uk": "Того вечора подзвонила Шейла."
+          }
+        },
+        {
+          "text": "\"Well?\" she said.",
+          "translations": {
+            "uk": "— Ну? — спитала вона."
+          }
+        },
+        {
+          "text": "\"Are you lonely yet?",
+          "translations": {
+            "uk": "— Уже сумуєш на самоті?"
+          }
+        },
+        {
+          "text": "Have you found a proper hotel?\"",
+          "translations": {
+            "uk": "Знайшла нормальний готель?"
+          }
+        },
+        {
+          "text": "Rosalind was sitting on the roof terrace of the hostel with a plate of bread and cheese.",
+          "translations": {
+            "uk": "Розалінд сиділа на даховій терасі хостелу з тарілкою хліба й сиру."
+          }
+        },
+        {
+          "text": "She was teaching Santi and Rania a card game that she had confiscated from a pupil in 1987.",
+          "translations": {
+            "uk": "Вона вчила Санті й Ранію картярської гри, яку колись, у вісімдесят сьомому, конфіскувала в учня."
+          }
+        },
+        {
+          "text": "Below them, the lights of the city were coming on one by one.",
+          "translations": {
+            "uk": "Унизу один за одним загоралися вогні міста."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"I've cancelled the hotel,\" she said.",
+          "translations": {
+            "uk": "— Я скасувала готель, — сказала вона."
+          }
+        },
+        {
+          "text": "\"I've booked four more nights in bed four.\"",
+          "translations": {
+            "uk": "— Я забронювала ще чотири ночі на ліжку номер чотири."
+          }
+        },
+        {
+          "text": "\"Rosalind, you're seventy-one.\"",
+          "translations": {
+            "uk": "— Розалінд, тобі сімдесят один."
+          }
+        },
+        {
+          "text": "\"I know,\" said Rosalind, and blew the whistle once, very softly, because Santi was cheating.",
+          "translations": {
+            "uk": "— Я знаю, — сказала Розалінд і тихенько свиснула один раз, бо Санті шахраював."
+          }
+        },
+        {
+          "text": "\"Isn't it wonderful?\"",
+          "translations": {
+            "uk": "— Хіба це не чудово?"
+          }
+        }
+      ]
+    }
+  ]
+}

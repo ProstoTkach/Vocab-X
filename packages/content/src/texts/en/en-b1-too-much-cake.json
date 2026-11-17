@@ -1,0 +1,105 @@
+{
+  "id": "text:en-b1-too-much-cake",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 1,
+  "format": "story",
+  "title": "Too Much Cake",
+  "titleI18n": {
+    "uk": "Забагато торта"
+  },
+  "summaryI18n": {
+    "uk": "Маленьке кафе Курта ледве зводить кінці з кінцями, а тепер іще й отримало відгук з однією зіркою.",
+    "en": "Kurt's little café is barely getting by, and now it has a one-star review."
+  },
+  "topics": ["food", "money"],
+  "keywords": ["café", "review", "star", "cake", "window", "queue"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Kurt's café had six tables, and most mornings five of them were empty.",
+          "translations": {
+            "uk": "У кафе Курта було шість столиків, і більшість ранків п'ять із них стояли порожні."
+          }
+        },
+        {
+          "text": "Then, on a wet Tuesday, his daughter showed him a review on her phone.",
+          "translations": {
+            "uk": "А тоді, дощового вівторка, донька показала йому відгук у телефоні."
+          }
+        },
+        {
+          "text": "“One star,” it said. “Too much cake. The pieces are enormous. I could not finish mine.”",
+          "translations": {
+            "uk": "«Одна зірка, — було там написано. — Забагато торта. Шматки величезні. Я не змогла доїсти свій»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Kurt sat down.",
+          "translations": {
+            "uk": "Курт сів."
+          }
+        },
+        {
+          "text": "He had cut those pieces himself, the way his mother had always cut them.",
+          "translations": {
+            "uk": "Він сам різав ці шматки — так, як завжди різала його мати."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "His daughter did not seem worried.",
+          "translations": {
+            "uk": "Донька не здавалася стривоженою."
+          }
+        },
+        {
+          "text": "She printed the review in big letters and stuck it in the window.",
+          "translations": {
+            "uk": "Вона роздрукувала відгук великими літерами й приліпила на вітрину."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "By Saturday, there was a queue outside.",
+          "translations": {
+            "uk": "До суботи надворі вже стояла черга."
+          }
+        },
+        {
+          "text": "“One piece of the too-much cake, please,” people said, and took photos of their plates.",
+          "translations": {
+            "uk": "«Один шматок отого \"забагато торта\", будь ласка», — казали люди й фотографували свої тарілки."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The next week, the café got another review.",
+          "translations": {
+            "uk": "Наступного тижня кафе отримало ще один відгук."
+          }
+        },
+        {
+          "text": "“One star,” it said. “Not enough cake. I finished it.”",
+          "translations": {
+            "uk": "«Одна зірка, — було там написано. — Замало торта. Я доїв»."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "id": "text:en-a1-black-shirt",
+  "lang": "en",
+  "cefr": "A1",
+  "minutes": 3,
+  "format": "dialogue",
+  "title": "The Man in the Black Shirt",
+  "titleI18n": {
+    "uk": "Чоловік у чорній сорочці"
+  },
+  "summaryI18n": {
+    "uk": "Ґрета голодна, а в ресторані повно людей. На щастя, до неї підходить чоловік у чорній сорочці.",
+    "en": "Greta is hungry, and the restaurant is busy. Luckily, a man in a black shirt comes to her table."
+  },
+  "topics": ["food"],
+  "keywords": ["restaurant", "menu", "waiter", "dessert", "vegetarian", "mistake"],
+  "deckId": "builtin:en-topic-food",
+  "paragraphs": [
+    {
+      "speaker": "Greta",
+      "sentences": [
+        {
+          "text": "Excuse me!",
+          "translations": {
+            "uk": "Перепрошую!"
+          }
+        },
+        {
+          "text": "Can I see the menu, please?",
+          "translations": {
+            "uk": "Можна меню, будь ласка?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Hugo",
+      "sentences": [
+        {
+          "text": "The menu?",
+          "translations": {
+            "uk": "Меню?"
+          }
+        },
+        {
+          "text": "Oh, yes.",
+          "translations": {
+            "uk": "А, так."
+          }
+        },
+        {
+          "text": "Here you are.",
+          "translations": {
+            "uk": "Ось, будь ласка."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Greta",
+      "sentences": [
+        {
+          "text": "Thank you.",
+          "translations": {
+            "uk": "Дякую."
+          }
+        },
+        {
+          "text": "Is the fish soup spicy?",
+          "translations": {
+            "uk": "Рибний суп гострий?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Hugo",
+      "sentences": [
+        {
+          "text": "One moment.",
+          "translations": {
+            "uk": "Хвилинку."
+          }
+        },
+        {
+          "text": "It says “hot” here.",
+          "translations": {
+            "uk": "Тут написано «пекучий»."
+          }
+        },
+        {
+          "text": "So yes, I think so.",
+          "translations": {
+            "uk": "Тож так, гадаю."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Greta",
+      "sentences": [
+        {
+          "text": "I don't like hot food.",
+          "translations": {
+            "uk": "Я не люблю гостре."
+          }
+        },
+        {
+          "text": "What about the vegetable rice?",
+          "translations": {
+            "uk": "А рис з овочами?"
+          }
+        },
+        {
+          "text": "Is it good?",
+          "translations": {
+            "uk": "Він смачний?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Hugo",
+      "sentences": [
+        {
+          "text": "That man near the window is eating it.",
+          "translations": {
+            "uk": "Он той чоловік біля вікна його їсть."
+          }
+        },
+        {
+          "text": "He looks happy.",
+          "translations": {
+            "uk": "Вигляд у нього задоволений."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Greta",
+      "sentences": [
+        {
+          "text": "Ha! Okay.",
+          "translations": {
+            "uk": "Ха! Гаразд."
+          }
+        },
+        {
+          "text": "But I'm vegetarian.",
+          "translations": {
+            "uk": "Але я вегетаріанка."
+          }
+        },
+        {
+          "text": "Is there any meat in it?",
+          "translations": {
+            "uk": "У ньому немає м'яса?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Hugo",
+      "sentences": [
+        {
+          "text": "Let me read.",
+          "translations": {
+            "uk": "Зараз прочитаю."
+          }
+        },
+        {
+          "text": "Rice, carrots, eggs…",
+          "translations": {
+            "uk": "Рис, морква, яйця…"
+          }
+        },
+        {
+          "text": "No, there is no meat.",
+          "translations": {
+            "uk": "Ні, м'яса немає."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Greta",
+      "sentences": [
+        {
+          "text": "Great.",
+          "translations": {
+            "uk": "Чудово."
+          }
+        },
+        {
+          "text": "The vegetable rice, please.",
+          "translations": {
+            "uk": "Рис з овочами, будь ласка."
+          }
+        },
+        {
+          "text": "And what is there for dessert?",
+          "translations": {
+            "uk": "А що є на десерт?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Hugo",
+      "sentences": [
+        {
+          "text": "There is chocolate cake and apple cake.",
+          "translations": {
+            "uk": "Є шоколадний торт і яблучний пиріг."
+          }
+        },
+        {
+          "text": "The apple cake is very sweet.",
+          "translations": {
+            "uk": "Яблучний дуже солодкий."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Greta",
+      "sentences": [
+        {
+          "text": "Is it nice?",
+          "translations": {
+            "uk": "А смачний?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Hugo",
+      "sentences": [
+        {
+          "text": "I don't know.",
+          "translations": {
+            "uk": "Не знаю."
+          }
+        },
+        {
+          "text": "I'm here every Friday, but I always have the chocolate cake.",
+          "translations": {
+            "uk": "Я тут щоп'ятниці, але завжди беру шоколадний."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Greta",
+      "sentences": [
+        {
+          "text": "Every Friday?",
+          "translations": {
+            "uk": "Щоп'ятниці?"
+          }
+        },
+        {
+          "text": "So you work here on Fridays?",
+          "translations": {
+            "uk": "Тобто ви працюєте тут по п'ятницях?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Hugo",
+      "sentences": [
+        {
+          "text": "Work?",
+          "translations": {
+            "uk": "Працюю?"
+          }
+        },
+        {
+          "text": "No, I don't work here.",
+          "translations": {
+            "uk": "Ні, я тут не працюю."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Greta",
+      "sentences": [
+        {
+          "text": "What?",
+          "translations": {
+            "uk": "Що?"
+          }
+        },
+        {
+          "text": "But you have a black shirt, like the waiters!",
+          "translations": {
+            "uk": "Але ж на вас чорна сорочка, як в офіціантів!"
+          }
+        },
+        {
+          "text": "And I don't have a knife or a fork!",
+          "translations": {
+            "uk": "А в мене ні ножа, ні виделки!"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Hugo",
+      "sentences": [
+        {
+          "text": "Sorry!",
+          "translations": {
+            "uk": "Вибачте!"
+          }
+        },
+        {
+          "text": "It's my favourite shirt.",
+          "translations": {
+            "uk": "Це моя улюблена сорочка."
+          }
+        },
+        {
+          "text": "You look very hungry, and the waiter is very busy.",
+          "translations": {
+            "uk": "У вас дуже голодний вигляд, а офіціант геть не встигає."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Greta",
+      "sentences": [
+        {
+          "text": "So you're hungry too?",
+          "translations": {
+            "uk": "То ви теж голодний?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Hugo",
+      "sentences": [
+        {
+          "text": "Yes.",
+          "translations": {
+            "uk": "Так."
+          }
+        },
+        {
+          "text": "I'm waiting for my meal.",
+          "translations": {
+            "uk": "Чекаю на свою страву."
+          }
+        },
+        {
+          "text": "It's forty minutes now.",
+          "translations": {
+            "uk": "Уже сорок хвилин."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Greta",
+      "sentences": [
+        {
+          "text": "Forty minutes!",
+          "translations": {
+            "uk": "Сорок хвилин!"
+          }
+        },
+        {
+          "text": "Then sit down, please.",
+          "translations": {
+            "uk": "Тоді сідайте, будь ласка."
+          }
+        },
+        {
+          "text": "We can be hungry together.",
+          "translations": {
+            "uk": "Голодуватимемо разом."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Hugo",
+      "sentences": [
+        {
+          "text": "Thank you.",
+          "translations": {
+            "uk": "Дякую."
+          }
+        },
+        {
+          "text": "And I can tell you all about the chocolate cake.",
+          "translations": {
+            "uk": "І я можу розповісти вам усе про шоколадний торт."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -50,6 +50,8 @@ export async function duplicateDeck(
 ): Promise<Deck> {
   const {
     builtinId: _builtin,
+    // A copy of the words of a text is an ordinary deck.
+    textId: _text,
     skippedIds: _skipped,
     // A copy of the learned words is an ordinary deck.
     learned: _learned,
@@ -86,6 +88,8 @@ export interface WordInput {
   pos?: PartOfSpeech;
   examples?: Example[];
   variants?: string[];
+  /** Where the word comes from; "manual" when left out. */
+  source?: Word['source'];
 }
 
 function cleanList(list: readonly string[] | undefined): string[] {
@@ -120,7 +124,7 @@ export async function addWord(
     id: `${deck.lang}:u:${ctx.newId()}`,
     lang: deck.lang,
     ...buildWordFields(input),
-    source: 'manual',
+    source: input.source ?? 'manual',
     createdAt: ctx.now,
     updatedAt: ctx.now,
   };
@@ -488,6 +492,71 @@ export async function ensurePersonalDeck(
   };
   await repos.decks.save(deck);
   return deck;
+}
+
+/**
+ * The "words of this text" deck: one per library text, made when the first word is added.
+ * Words come from the text with `source: 'public_deck'`; the deck keeps the text's id.
+ */
+export async function ensureTextDeck(
+  repos: DeckRepos,
+  text: { id: string; title: string; lang: LangCode; cefr?: Deck['cefr'] },
+  ctx: Ctx,
+): Promise<Deck> {
+  const existing = (await repos.decks.list({ lang: text.lang, includeArchived: true })).find(
+    (d) => d.origin === 'own' && d.textId === text.id,
+  );
+  if (existing)
+    return existing.archived ? updateDeck(repos, existing, { archived: false }, ctx.now) : existing;
+  const deck: Deck = {
+    id: ctx.newId(),
+    title: text.title,
+    ...(text.cefr ? { cefr: text.cefr } : {}),
+    lang: text.lang,
+    wordIds: [],
+    origin: 'own',
+    textId: text.id,
+    archived: false,
+    createdAt: ctx.now,
+    updatedAt: ctx.now,
+  };
+  await repos.decks.save(deck);
+  return deck;
+}
+
+/** The learner's deck of a text, if there is one. */
+export const textDeckOf = (own: readonly Deck[], textId: string): Deck | undefined =>
+  own.find((d) => d.origin === 'own' && d.textId === textId);
+
+const tsvField = (s: string) => s.replace(/[\t\r\n]+/g, ' ').trim();
+
+/**
+ * The deck as tab-separated text, one word a line in study order: word, translations in the
+ * given language (joined with "; "), first example sentence, its translation. Tabs and line
+ * breaks inside a field become spaces, so the file opens as it is in a spreadsheet or Anki.
+ */
+export function deckToTsv(
+  deck: Pick<Deck, 'wordIds'>,
+  words: ReadonlyMap<Id, Word>,
+  nativeLang: LangCode,
+): string {
+  return deck.wordIds
+    .flatMap((id) => {
+      const w = words.get(id);
+      if (!w) return [];
+      const ex = w.examples[0];
+      return [
+        [
+          w.term,
+          (w.translations[nativeLang] ?? []).join('; '),
+          ex?.text ?? '',
+          ex?.translations?.[nativeLang] ?? '',
+        ]
+          .map(tsvField)
+          .join('\t'),
+      ];
+    })
+    .join('\n');
 }
 
 export interface WordReviewStats {

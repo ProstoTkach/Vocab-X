@@ -1,0 +1,521 @@
+{
+  "id": "text:en-b2-through-the-wall",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 8,
+  "format": "story",
+  "title": "Through the Wall",
+  "titleI18n": {
+    "uk": "Крізь стіну"
+  },
+  "summaryI18n": {
+    "uk": "Нова сусідка Реймонда щовечора грає на трубі — погано, голосно й за тонкою стіною. Записки під дверима не допомагають. Тоді він іде до неї сам.",
+    "en": "Raymond's new neighbour plays the trumpet every evening, badly, loudly and on the other side of a very thin wall. Notes under the door do not help, so he goes round himself."
+  },
+  "topics": ["home", "emotions"],
+  "keywords": ["neighbour", "wall", "trumpet", "noise", "note", "tune", "birthday"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "The houses on Raymond's side of the street had been built in pairs, and the builders had saved money on the walls.",
+          "translations": {
+            "uk": "Будинки на Реймондовому боці вулиці збудували парами, і будівельники зекономили на стінах."
+          }
+        },
+        {
+          "text": "For thirty years this had not mattered, because the other half of his house had belonged to Mrs Rowe.",
+          "translations": {
+            "uk": "Тридцять років це не мало значення, бо друга половина його будинку належала місіс Роу."
+          }
+        },
+        {
+          "text": "She was deaf in one ear and went to bed at nine.",
+          "translations": {
+            "uk": "Вона недочувала на одне вухо й лягала спати о дев'ятій."
+          }
+        },
+        {
+          "text": "In April Mrs Rowe moved to the seaside to live near her son.",
+          "translations": {
+            "uk": "У квітні місіс Роу переїхала до моря, ближче до сина."
+          }
+        },
+        {
+          "text": "In May a young woman called Sol moved in, and on her first evening she took out a trumpet.",
+          "translations": {
+            "uk": "У травні в'їхала молода жінка на ім'я Сол, і першого ж вечора вона дістала трубу."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Raymond had nothing against music.",
+          "translations": {
+            "uk": "Реймонд нічого не мав проти музики."
+          }
+        },
+        {
+          "text": "He had driven a bus for forty years with the radio on.",
+          "translations": {
+            "uk": "Сорок років він водив автобус з увімкненим радіо."
+          }
+        },
+        {
+          "text": "Every morning, while the kettle boiled, he still whistled the same old song his mother used to sing in the kitchen.",
+          "translations": {
+            "uk": "А щоранку, поки закипав чайник, він і досі насвистував ту саму стару пісню, яку колись співала на кухні його мати."
+          }
+        },
+        {
+          "text": "He had never known its name, and he had never needed to, because he had never once forgotten a note of it.",
+          "translations": {
+            "uk": "Він ніколи не знав її назви, і йому це й не було потрібно, бо він жодного разу не забув із неї ані ноти."
+          }
+        },
+        {
+          "text": "But what came through the wall at seven o'clock that evening was not music.",
+          "translations": {
+            "uk": "Але те, що того вечора о сьомій долинуло крізь стіну, музикою не було."
+          }
+        },
+        {
+          "text": "It was a long, wet, uncertain noise, like a goose with a cold.",
+          "translations": {
+            "uk": "Це був довгий, мокрий, невпевнений звук, наче гусак із нежиттю."
+          }
+        },
+        {
+          "text": "It stopped, started again, climbed bravely towards a high note and fell off it.",
+          "translations": {
+            "uk": "Він замовкав, починався знову, хоробро дерся до високої ноти й зривався з неї."
+          }
+        },
+        {
+          "text": "Then there was a pause, and the whole thing began again from the beginning.",
+          "translations": {
+            "uk": "Потім була пауза, і все починалося спочатку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It went on for an hour.",
+          "translations": {
+            "uk": "Так тривало годину."
+          }
+        },
+        {
+          "text": "It went on the next evening, and the one after that.",
+          "translations": {
+            "uk": "Так тривало наступного вечора й ще наступного."
+          }
+        },
+        {
+          "text": "By the end of the week, Raymond knew every mistake by heart.",
+          "translations": {
+            "uk": "До кінця тижня Реймонд знав кожну помилку напам'ять."
+          }
+        },
+        {
+          "text": "There was one place, about halfway through, where the noise nearly became a tune, a slow, rising phrase that he felt he ought to recognise.",
+          "translations": {
+            "uk": "Було одне місце, десь посередині, де шум майже ставав мелодією, — повільна фраза, що здіймалася вгору, і йому здавалося, що він мав би її впізнати."
+          }
+        },
+        {
+          "text": "Then the goose came back and ruined it.",
+          "translations": {
+            "uk": "Потім повертався гусак і все псував."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Saturday he wrote a note.",
+          "translations": {
+            "uk": "У суботу він написав записку."
+          }
+        },
+        {
+          "text": "He was a polite man, and it took him three drafts to make it polite enough.",
+          "translations": {
+            "uk": "Він був чемною людиною, і знадобилося три чернетки, щоб вона стала достатньо чемною."
+          }
+        },
+        {
+          "text": "\"Dear neighbour, welcome to the street.",
+          "translations": {
+            "uk": "«Шановна сусідко, ласкаво просимо на нашу вулицю."
+          }
+        },
+        {
+          "text": "I wonder whether you are aware how thin our wall is.",
+          "translations": {
+            "uk": "Не знаю, чи вам відомо, яка тонка між нами стіна."
+          }
+        },
+        {
+          "text": "I would be very grateful if the trumpet could be played a little more quietly, or perhaps a little less often.",
+          "translations": {
+            "uk": "Я був би дуже вдячний, якби на трубі грали трохи тихіше або, можливо, трохи рідше."
+          }
+        },
+        {
+          "text": "Yours sincerely, Raymond, number fourteen.\"",
+          "translations": {
+            "uk": "Щиро ваш, Реймонд, будинок чотирнадцять»."
+          }
+        },
+        {
+          "text": "He pushed it through her letterbox and felt much better, although he spent the rest of the evening wondering whether \"yours sincerely\" had been too cold.",
+          "translations": {
+            "uk": "Він просунув її в поштову щілину її дверей і відчув велике полегшення, хоча решту вечора думав, чи не було «щиро ваш» надто холодним."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The next morning a reply appeared under his own door, on lined paper in very large handwriting.",
+          "translations": {
+            "uk": "Наступного ранку під його дверима з'явилася відповідь — на лінованому папері, дуже великим почерком."
+          }
+        },
+        {
+          "text": "\"So sorry!!\" it said.",
+          "translations": {
+            "uk": "«Дуже перепрошую!!» — було там написано."
+          }
+        },
+        {
+          "text": "\"I work nights, so evenings are my only time.",
+          "translations": {
+            "uk": "«Я працюю ночами, тож вечори — мій єдиний вільний час."
+          }
+        },
+        {
+          "text": "I'll move to the back bedroom.",
+          "translations": {
+            "uk": "Я перейду в задню спальню."
+          }
+        },
+        {
+          "text": "Sol, number sixteen.\"",
+          "translations": {
+            "uk": "Сол, будинок шістнадцять»."
+          }
+        },
+        {
+          "text": "Raymond was satisfied until seven o'clock, when he discovered that her back bedroom was next to his back bedroom, where he liked to read.",
+          "translations": {
+            "uk": "Реймонд був задоволений аж до сьомої, коли з'ясувалося, що її задня спальня — поруч із його задньою спальнею, де він любив читати."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The notes continued for two weeks.",
+          "translations": {
+            "uk": "Записки тривали два тижні."
+          }
+        },
+        {
+          "text": "His became shorter, and hers became more apologetic and contained more exclamation marks.",
+          "translations": {
+            "uk": "Його ставали коротшими, а її — дедалі вибачливішими, і знаків оклику в них було дедалі більше."
+          }
+        },
+        {
+          "text": "She tried playing with a towel inside the trumpet, which made it sound like a goose in a cupboard.",
+          "translations": {
+            "uk": "Вона пробувала грати з рушником усередині труби, і та звучала як гусак у шафі."
+          }
+        },
+        {
+          "text": "She tried playing at six in the evening instead of seven, which made no difference except to his dinner.",
+          "translations": {
+            "uk": "Пробувала грати о шостій вечора замість сьомої, що нічого не змінювало, хіба що для його вечері."
+          }
+        },
+        {
+          "text": "Once, in a moment he was not proud of, Raymond banged on the wall with the handle of a broom.",
+          "translations": {
+            "uk": "Одного разу, у момент, яким він не пишався, Реймонд постукав у стіну держаком віника."
+          }
+        },
+        {
+          "text": "The trumpet stopped immediately.",
+          "translations": {
+            "uk": "Труба одразу замовкла."
+          }
+        },
+        {
+          "text": "Then, very quietly, it played the nearly-tune again, as if it were asking a question.",
+          "translations": {
+            "uk": "А тоді, дуже тихо, знову зіграла ту майже-мелодію, наче ставила запитання."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He did not sleep well that night.",
+          "translations": {
+            "uk": "Тієї ночі він спав погано."
+          }
+        },
+        {
+          "text": "He was angry, which he was used to, and also ashamed, which he was not.",
+          "translations": {
+            "uk": "Він сердився, до чого він звик, а ще йому було соромно, до чого він не звик."
+          }
+        },
+        {
+          "text": "In the morning he put the kettle on and began to whistle without thinking, as he always did.",
+          "translations": {
+            "uk": "Уранці він поставив чайник і, як завжди, не думаючи, почав насвистувати."
+          }
+        },
+        {
+          "text": "Halfway through the song he stopped with the cup in his hand.",
+          "translations": {
+            "uk": "Посеред пісні він завмер із чашкою в руці."
+          }
+        },
+        {
+          "text": "He whistled the phrase again, slowly.",
+          "translations": {
+            "uk": "Він ще раз, повільно, насвистів ту фразу."
+          }
+        },
+        {
+          "text": "It rose, the way it always rose, towards the line his mother used to sing loudest.",
+          "translations": {
+            "uk": "Вона здіймалася, як здіймалася завжди, до того рядка, який його мати співала найголосніше."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He went round to number sixteen in his slippers.",
+          "translations": {
+            "uk": "Він пішов до будинку шістнадцять у капцях."
+          }
+        },
+        {
+          "text": "Sol opened the door in a white baker's jacket covered in flour, with the tired face of someone who had just finished a night shift.",
+          "translations": {
+            "uk": "Сол відчинила двері в білій пекарській куртці, вкритій борошном, і з утомленим обличчям людини, яка щойно відпрацювала нічну зміну."
+          }
+        },
+        {
+          "text": "When she saw who it was, she went pale.",
+          "translations": {
+            "uk": "Побачивши, хто це, вона зблідла."
+          }
+        },
+        {
+          "text": "\"I know,\" she said, before he could speak.",
+          "translations": {
+            "uk": "— Я знаю, — сказала вона, перш ніж він устиг заговорити."
+          }
+        },
+        {
+          "text": "\"I'll sell it.",
+          "translations": {
+            "uk": "— Я її продам."
+          }
+        },
+        {
+          "text": "I'm sorry, I'm hopeless, I'll sell it today.\"",
+          "translations": {
+            "uk": "Вибачте, я безнадійна, сьогодні ж продам."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"What are you trying to play?\" asked Raymond.",
+          "translations": {
+            "uk": "— Що ви намагаєтеся зіграти? — спитав Реймонд."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She looked at the floor.",
+          "translations": {
+            "uk": "Вона опустила очі."
+          }
+        },
+        {
+          "text": "She came home from the bakery every morning at half past six, she explained.",
+          "translations": {
+            "uk": "Вона щоранку о пів на сьому повертається з пекарні, пояснила вона."
+          }
+        },
+        {
+          "text": "The first thing she heard through the wall, while she was taking off her shoes, was him whistling.",
+          "translations": {
+            "uk": "І перше, що чує крізь стіну, поки знімає черевики, — це його свист."
+          }
+        },
+        {
+          "text": "The same song, every single morning.",
+          "translations": {
+            "uk": "Ту саму пісню, кожного ранку."
+          }
+        },
+        {
+          "text": "She had moved to the town knowing nobody, and the whistling was the only thing that made the house feel like a home.",
+          "translations": {
+            "uk": "Вона переїхала в місто, нікого тут не знаючи, і цей свист був єдиним, від чого дім здавався рідним."
+          }
+        },
+        {
+          "text": "Then the postman had mentioned that the man at number fourteen would be seventy-five in June.",
+          "translations": {
+            "uk": "А потім листоноша згадав, що чоловікові з чотирнадцятого в червні виповниться сімдесят п'ять."
+          }
+        },
+        {
+          "text": "\"I had a trumpet from school,\" she said.",
+          "translations": {
+            "uk": "— У мене була труба ще зі школи, — сказала вона."
+          }
+        },
+        {
+          "text": "\"I thought I could learn your song and play it for you on your birthday.",
+          "translations": {
+            "uk": "— Я подумала, що зможу вивчити вашу пісню й зіграти її вам на день народження."
+          }
+        },
+        {
+          "text": "As a surprise.",
+          "translations": {
+            "uk": "Як сюрприз."
+          }
+        },
+        {
+          "text": "I didn't think about the wall.\"",
+          "translations": {
+            "uk": "Про стіну я не подумала."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Raymond stood on her doorstep in his slippers for quite a long time.",
+          "translations": {
+            "uk": "Реймонд досить довго стояв на її порозі в капцях."
+          }
+        },
+        {
+          "text": "Then he asked whether she had any coffee, because he thought this would take a while.",
+          "translations": {
+            "uk": "Потім спитав, чи є в неї кава, бо, на його думку, це мало зайняти чимало часу."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It took a month.",
+          "translations": {
+            "uk": "Це зайняло місяць."
+          }
+        },
+        {
+          "text": "Every evening at seven, Raymond sat in his back bedroom with his ear close to the wall and whistled one line at a time.",
+          "translations": {
+            "uk": "Щовечора о сьомій Реймонд сідав у своїй задній спальні, притуляв вухо до стіни й насвистував по одному рядку."
+          }
+        },
+        {
+          "text": "On the other side, Sol played it back to him.",
+          "translations": {
+            "uk": "По той бік Сол зігравала йому цей рядок у відповідь."
+          }
+        },
+        {
+          "text": "When it was wrong he knocked once, and when it was right he knocked twice.",
+          "translations": {
+            "uk": "Коли було неправильно, він стукав один раз, а коли правильно — двічі."
+          }
+        },
+        {
+          "text": "In the first week, he knocked once nearly every time.",
+          "translations": {
+            "uk": "Першого тижня він майже щоразу стукав один раз."
+          }
+        },
+        {
+          "text": "By the third week, the goose had almost disappeared.",
+          "translations": {
+            "uk": "До третього тижня гусак майже зник."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On his birthday his daughter put tables in the garden and invited half the street.",
+          "translations": {
+            "uk": "На його день народження донька поставила в саду столи й запросила пів вулиці."
+          }
+        },
+        {
+          "text": "After the cake, Sol stood up, red in the face, and took the trumpet out of its case.",
+          "translations": {
+            "uk": "Після торта Сол підвелася, червона на виду, і дістала трубу з футляра."
+          }
+        },
+        {
+          "text": "She played the song from beginning to end.",
+          "translations": {
+            "uk": "Вона зіграла пісню від початку до кінця."
+          }
+        },
+        {
+          "text": "It was not perfect.",
+          "translations": {
+            "uk": "Не бездоганно."
+          }
+        },
+        {
+          "text": "The high note was a little flat, and in one place she had to stop and start again.",
+          "translations": {
+            "uk": "Висока нота була трохи заниженою, а в одному місці вона мусила зупинитися й почати знову."
+          }
+        },
+        {
+          "text": "But when she reached the line his mother used to sing loudest, Raymond found that he could not see the garden very clearly, and that he was whistling along.",
+          "translations": {
+            "uk": "Але коли вона дійшла до рядка, який його мати співала найголосніше, Реймонд помітив, що сад перед очима розпливається і що він насвистує разом із нею."
+          }
+        }
+      ]
+    }
+  ]
+}

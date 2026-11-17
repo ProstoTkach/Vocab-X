@@ -28,8 +28,16 @@ export interface ExampleCredit {
   license: string;
 }
 
+/** The library text a sentence was saved from, and its number in that text (from 0). */
+export interface ExampleFrom {
+  textId: string;
+  sentence: number;
+}
+
 export interface Example {
   text: string;
+  /** Set for a sentence saved from a library text: the reader opens the text at it. */
+  from?: ExampleFrom | undefined;
   /** Set for sentences taken from Tatoeba: shown next to the sentence. */
   credit?: ExampleCredit | undefined;
   /** Translations of the sentence keyed by language. */
@@ -75,6 +83,8 @@ export interface Deck {
   origin: 'own' | 'builtin';
   /** Set when an own deck was imported from a built-in one. */
   builtinId?: Id;
+  /** Set on the "words of this text" deck: the id of the library text (one deck per text). */
+  textId?: string;
   /** Words of the built-in deck the learner looked at while picking and chose not to add. */
   skippedIds?: Id[];
   /**
@@ -148,6 +158,33 @@ export const studyModeOf = (
 ): StudyMode =>
   s.sentenceMode ? 'sentences' : s.quizMode ? 'quiz' : (s.mixedMode ?? true) ? 'mixed' : 'cards';
 
+/**
+ * The reading tab (docs/READING_PLAN.md). Absent until the learner has been through the topic
+ * choice (or skipped it); kept per device like the other settings.
+ */
+export interface ReadingSettings {
+  /** Topics of the library the learner likes; an empty list is "no preference". */
+  topics: string[];
+  /** Share of a text's words the shelves aim to be known (0.9 harder … 0.98 easier). */
+  targetCoverage: number;
+  /** Mark the words that are new to the learner in the text. */
+  tint: boolean;
+  /** Accent for the device voice that reads an own text aloud, a BCP 47 tag ("en-GB"). */
+  voice?: string;
+  /** Speed of that voice, 1 = normal. */
+  rate?: number;
+}
+
+/** XP earned by finishing texts: kept on the device, added to the player's total. */
+export interface ReadingXp {
+  /** Lifetime reading XP. */
+  total: number;
+  /** Local date YYYY-MM-DD of `today`. */
+  day: string;
+  /** Reading XP earned on `day`, for the daily cap. */
+  today: number;
+}
+
 export interface AppSettings {
   themeId: string;
   /** The size of all text in the app, as a share of the usual (1). */
@@ -180,6 +217,8 @@ export interface AppSettings {
   levelSeen: number;
   /** Demo/dev: XP added to the earned total (e.g. to show a high level). */
   xpBonus: number;
+  reading?: ReadingSettings;
+  readingXp?: ReadingXp;
 }
 
 /** Materialized card state; can always be rebuilt from the review log. */

@@ -1,0 +1,91 @@
+{
+  "id": "text:en-a2-eighteen-thousand-steps",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 1,
+  "format": "story",
+  "title": "Eighteen Thousand Steps",
+  "titleI18n": {
+    "uk": "Вісімнадцять тисяч кроків"
+  },
+  "summaryI18n": {
+    "uk": "Дункан цілий день сидів за столом, а годинник каже, що він пройшов рекорд.",
+    "en": "Duncan sat at his desk all day, but his watch says he walked a record."
+  },
+  "topics": ["health", "home"],
+  "keywords": ["step", "watch", "dog", "walk", "neighbour", "desk"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Duncan did not leave his desk all day on Tuesday.",
+          "translations": {
+            "uk": "Дункан цілий вівторок не вставав з-за столу."
+          }
+        },
+        {
+          "text": "But in the evening his new watch said eighteen thousand steps.",
+          "translations": {
+            "uk": "Але ввечері новий годинник показав вісімнадцять тисяч кроків."
+          }
+        },
+        {
+          "text": "That was more than on his best day!",
+          "translations": {
+            "uk": "Це більше, ніж у його найкращий день!"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then he remembered the morning.",
+          "translations": {
+            "uk": "Тоді він згадав ранок."
+          }
+        },
+        {
+          "text": "He put the watch on the table by the door, next to Dex's lead.",
+          "translations": {
+            "uk": "Він поклав годинник на столик біля дверей, поруч із повідцем Декса."
+          }
+        },
+        {
+          "text": "At noon, as always, his neighbour came and took Dex for a walk.",
+          "translations": {
+            "uk": "Опівдні, як завжди, прийшла сусідка й повела Декса на прогулянку."
+          }
+        },
+        {
+          "text": "She took the lead from the table, and the watch with it.",
+          "translations": {
+            "uk": "Вона взяла зі столика повідець, а разом із ним і годинник."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Now Dex was asleep by the door.",
+          "translations": {
+            "uk": "Тепер Декс спав біля дверей."
+          }
+        },
+        {
+          "text": "\"Good dog,\" Duncan said.",
+          "translations": {
+            "uk": "— Молодець, — сказав Дункан."
+          }
+        },
+        {
+          "text": "\"Tomorrow I'm coming too.\"",
+          "translations": {
+            "uk": "— Завтра я йду з вами."
+          }
+        }
+      ]
+    }
+  ]
+}

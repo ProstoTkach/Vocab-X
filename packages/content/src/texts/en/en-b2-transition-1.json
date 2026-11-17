@@ -1,0 +1,206 @@
+{
+  "id": "text:en-b2-transition-1",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 3,
+  "format": "serial",
+  "title": "A Period of Transition: The Advert",
+  "titleI18n": {
+    "uk": "Перехідний період: оголошення"
+  },
+  "summaryI18n": {
+    "uk": "Начальник просить Імоджен знайти нового керівника операційного відділу. Проблема в тому, що цю посаду обіймає вона сама.",
+    "en": "Imogen's boss asks her to find a new head of operations. The trouble is that the job is hers."
+  },
+  "topics": ["career", "work"],
+  "keywords": ["recruit", "job", "advert", "candidate", "transition", "boss"],
+  "series": {
+    "id": "series:en-b2-transition",
+    "episode": 1,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Imogen Hale had run operations at the furniture company for eleven years, and she knew where every chair, invoice and complaint was.",
+          "translations": {
+            "uk": "Імоджен Гейл одинадцять років керувала операційним відділом меблевої компанії й знала, де лежить кожен стілець, кожен рахунок і кожна скарга."
+          }
+        },
+        {
+          "text": "So when her boss, Mr Hartley, asked her to recruit a new head of operations, she assumed she had misheard him.",
+          "translations": {
+            "uk": "Тож коли її начальник, пан Гартлі, попросив її знайти нового керівника операційного відділу, вона вирішила, що недочула."
+          }
+        },
+        {
+          "text": "\"But that's my job,\" she said.",
+          "translations": {
+            "uk": "«Але ж це моя посада», — сказала вона."
+          }
+        },
+        {
+          "text": "\"Exactly, so nobody understands it better,\" he replied, and turned back to the sailing calendar on his wall.",
+          "translations": {
+            "uk": "«Саме так, тож ніхто не розуміється на ній краще», — відповів він і знову задивився на календар із вітрильниками на стіні."
+          }
+        },
+        {
+          "text": "He had been looking at that calendar a lot lately.",
+          "translations": {
+            "uk": "Останнім часом він часто дивився на той календар."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Back at her desk, Imogen read the job description three times, hoping it would change.",
+          "translations": {
+            "uk": "Повернувшись до свого столу, Імоджен тричі перечитала опис вакансії, сподіваючись, що він зміниться."
+          }
+        },
+        {
+          "text": "It did not.",
+          "translations": {
+            "uk": "Він не змінився."
+          }
+        },
+        {
+          "text": "It described her own responsibilities almost word for word, from the weekly supplier meetings to the warehouse budget.",
+          "translations": {
+            "uk": "У ньому майже слово в слово були описані її власні обов'язки — від щотижневих нарад із постачальниками до бюджету складу."
+          }
+        },
+        {
+          "text": "At the bottom, someone had added a line she had never seen before: \"The successful candidate will work closely with the current head of operations during a period of transition.\"",
+          "translations": {
+            "uk": "Унизу хтось додав рядок, якого вона раніше не бачила: «Обраний кандидат тісно співпрацюватиме з чинним керівником операційного відділу протягом перехідного періоду»."
+          }
+        },
+        {
+          "text": "Imogen knew what transition meant.",
+          "translations": {
+            "uk": "Імоджен знала, що означає «перехідний період»."
+          }
+        },
+        {
+          "text": "It meant that someone was going to sit in her chair while she packed her mug and her plant into a cardboard box.",
+          "translations": {
+            "uk": "Це означало, що хтось сяде в її крісло, а вона складатиме чашку й вазон у картонну коробку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She went over the last few months in her head, looking for the mistake that had cost her the job.",
+          "translations": {
+            "uk": "Вона перебирала в голові останні місяці, шукаючи помилку, через яку втратила посаду."
+          }
+        },
+        {
+          "text": "There was the delayed order of desks for a school, but that had been the supplier's fault.",
+          "translations": {
+            "uk": "Була затримка з партами для школи, але там завинив постачальник."
+          }
+        },
+        {
+          "text": "There was the time she had told the finance director that his new system was \"a very expensive way to lose paperwork\".",
+          "translations": {
+            "uk": "Був випадок, коли вона сказала фінансовому директорові, що його нова система — «дуже дорогий спосіб губити документи»."
+          }
+        },
+        {
+          "text": "That was possible, she admitted.",
+          "translations": {
+            "uk": "Це могло зіграти роль, визнала вона."
+          }
+        },
+        {
+          "text": "On the other hand, Mr Hartley had laughed at the time, and the system had in fact lost the paperwork.",
+          "translations": {
+            "uk": "З іншого боку, пан Гартлі тоді засміявся, а система справді загубила документи."
+          }
+        },
+        {
+          "text": "None of it seemed serious enough to replace her, which somehow made it worse.",
+          "translations": {
+            "uk": "Ніщо з цього не здавалося достатньо серйозним, щоб її замінити, і від цього чомусь було ще гірше."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At six o'clock, Mr Hartley stopped by on his way out, carrying a blue folder that he closed whenever anyone came near.",
+          "translations": {
+            "uk": "О шостій пан Гартлі зазирнув до неї дорогою додому, тримаючи синю папку, яку закривав щоразу, коли хтось наближався."
+          }
+        },
+        {
+          "text": "\"Take your time with this one,\" he said.",
+          "translations": {
+            "uk": "«Не поспішай із цим», — сказав він."
+          }
+        },
+        {
+          "text": "\"Find someone really good, and then you'll finally get your evenings back.\"",
+          "translations": {
+            "uk": "«Знайди когось справді хорошого, і тоді нарешті матимеш вільні вечори»."
+          }
+        },
+        {
+          "text": "He smiled as if he had given her a present.",
+          "translations": {
+            "uk": "Він усміхнувся так, ніби зробив їй подарунок."
+          }
+        },
+        {
+          "text": "Imogen smiled back, because eleven years in operations had taught her to smile at almost anything.",
+          "translations": {
+            "uk": "Імоджен усміхнулася у відповідь, бо одинадцять років в операційному відділі навчили її всміхатися майже до всього."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "When he had gone, Imogen sat in the empty office and stared at the advert on her screen.",
+          "translations": {
+            "uk": "Коли він пішов, Імоджен сиділа в порожньому офісі й дивилася на оголошення на екрані."
+          }
+        },
+        {
+          "text": "She would run the interviews herself, as he had asked.",
+          "translations": {
+            "uk": "Вона проведе співбесіди сама, як він і просив."
+          }
+        },
+        {
+          "text": "She would read every application with great care.",
+          "translations": {
+            "uk": "Вона уважно прочитає кожну заяву."
+          }
+        },
+        {
+          "text": "And if the best candidate happened to be slightly less impressive than the current head of operations, nobody could say that was her fault.",
+          "translations": {
+            "uk": "А якщо найкращий кандидат випадково виявиться трохи менш вражаючим, ніж чинний керівник операційного відділу, ніхто не зможе сказати, що це її провина."
+          }
+        },
+        {
+          "text": "She pressed \"publish\" before she could change her mind.",
+          "translations": {
+            "uk": "Вона натиснула «опублікувати», поки не передумала."
+          }
+        }
+      ]
+    }
+  ]
+}

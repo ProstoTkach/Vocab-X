@@ -1,0 +1,378 @@
+{
+  "id": "text:en-a2-fourth-floor",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 3,
+  "format": "dialogue",
+  "title": "The Fourth Floor",
+  "titleI18n": {
+    "uk": "Четвертий поверх"
+  },
+  "summaryI18n": {
+    "uk": "Едіт проводить свою першу співбесіду й хвилюється більше, ніж кандидат.",
+    "en": "Edith is doing her first job interview, and she is more nervous than the person she is interviewing."
+  },
+  "topics": ["work"],
+  "keywords": ["interview", "job", "manager", "question", "coffee", "bank", "dog"],
+  "paragraphs": [
+    {
+      "speaker": "Edith",
+      "sentences": [
+        {
+          "text": "Good morning!",
+          "translations": {
+            "uk": "Доброго ранку!"
+          }
+        },
+        {
+          "text": "Please sit down.",
+          "translations": {
+            "uk": "Сідайте, будь ласка."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Dev",
+      "sentences": [
+        {
+          "text": "Thank you.",
+          "translations": {
+            "uk": "Дякую."
+          }
+        },
+        {
+          "text": "This is the fourth floor, right?",
+          "translations": {
+            "uk": "Це ж четвертий поверх, так?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Edith",
+      "sentences": [
+        {
+          "text": "Yes, it is.",
+          "translations": {
+            "uk": "Так, четвертий."
+          }
+        },
+        {
+          "text": "Sorry, I'm a bit nervous today.",
+          "translations": {
+            "uk": "Вибачте, я сьогодні трохи хвилююся."
+          }
+        },
+        {
+          "text": "This is my first interview as a manager.",
+          "translations": {
+            "uk": "Це моя перша співбесіда в ролі менеджерки."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Dev",
+      "sentences": [
+        {
+          "text": "Don't worry.",
+          "translations": {
+            "uk": "Не хвилюйтеся."
+          }
+        },
+        {
+          "text": "I went to eleven interviews this year, so I know how they go.",
+          "translations": {
+            "uk": "Цього року я був на одинадцяти співбесідах, тож знаю, як вони проходять."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Edith",
+      "sentences": [
+        {
+          "text": "Eleven!",
+          "translations": {
+            "uk": "Одинадцять!"
+          }
+        },
+        {
+          "text": "Okay.",
+          "translations": {
+            "uk": "Гаразд."
+          }
+        },
+        {
+          "text": "So, where are my questions?",
+          "translations": {
+            "uk": "Так, а де мої запитання?"
+          }
+        },
+        {
+          "text": "I printed them this morning.",
+          "translations": {
+            "uk": "Я ж роздрукувала їх уранці."
+          }
+        },
+        {
+          "text": "They were here, on the table.",
+          "translations": {
+            "uk": "Вони були тут, на столі."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Dev",
+      "sentences": [
+        {
+          "text": "I think they're under your coffee.",
+          "translations": {
+            "uk": "Здається, вони під вашою кавою."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Edith",
+      "sentences": [
+        {
+          "text": "Oh no.",
+          "translations": {
+            "uk": "Ой ні."
+          }
+        },
+        {
+          "text": "Now they're brown, and I can't read the first one.",
+          "translations": {
+            "uk": "Тепер вони коричневі, і перше я не можу прочитати."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Dev",
+      "sentences": [
+        {
+          "text": "The first question is always the same: \"Tell me about yourself.\"",
+          "translations": {
+            "uk": "Перше запитання завжди однакове: «Розкажіть про себе»."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Edith",
+      "sentences": [
+        {
+          "text": "Right!",
+          "translations": {
+            "uk": "Точно!"
+          }
+        },
+        {
+          "text": "Tell me about yourself, then.",
+          "translations": {
+            "uk": "Тоді розкажіть про себе."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Dev",
+      "sentences": [
+        {
+          "text": "I'm thirty.",
+          "translations": {
+            "uk": "Мені тридцять."
+          }
+        },
+        {
+          "text": "I worked in a hotel for six years.",
+          "translations": {
+            "uk": "Шість років я працював у готелі."
+          }
+        },
+        {
+          "text": "I'm good with people and with computers.",
+          "translations": {
+            "uk": "Я вмію працювати з людьми й з комп'ютерами."
+          }
+        },
+        {
+          "text": "And I'm never late.",
+          "translations": {
+            "uk": "І я ніколи не спізнююся."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Edith",
+      "sentences": [
+        {
+          "text": "Very good.",
+          "translations": {
+            "uk": "Дуже добре."
+          }
+        },
+        {
+          "text": "The second question is easy too.",
+          "translations": {
+            "uk": "Друге запитання теж просте."
+          }
+        },
+        {
+          "text": "Why do you want this job?",
+          "translations": {
+            "uk": "Чому ви хочете цю роботу?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Dev",
+      "sentences": [
+        {
+          "text": "Because I love numbers, and banks are nice and quiet.",
+          "translations": {
+            "uk": "Бо я люблю цифри, а в банках приємно й тихо."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Edith",
+      "sentences": [
+        {
+          "text": "Banks?",
+          "translations": {
+            "uk": "Банки?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Dev",
+      "sentences": [
+        {
+          "text": "Yes.",
+          "translations": {
+            "uk": "Так."
+          }
+        },
+        {
+          "text": "This is the bank, isn't it?",
+          "translations": {
+            "uk": "Це ж банк, правда?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Edith",
+      "sentences": [
+        {
+          "text": "No, it isn't.",
+          "translations": {
+            "uk": "Ні."
+          }
+        },
+        {
+          "text": "This is Happy Paws, and we make food for dogs.",
+          "translations": {
+            "uk": "Це «Щасливі лапки», ми робимо корм для собак."
+          }
+        },
+        {
+          "text": "The bank is on the fourth floor of the next building.",
+          "translations": {
+            "uk": "Банк — на четвертому поверсі сусіднього будинку."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Dev",
+      "sentences": [
+        {
+          "text": "Oh no.",
+          "translations": {
+            "uk": "Ой ні."
+          }
+        },
+        {
+          "text": "I'm so sorry.",
+          "translations": {
+            "uk": "Мені так незручно."
+          }
+        },
+        {
+          "text": "Now I'm going to be late!",
+          "translations": {
+            "uk": "Тепер я спізнюся!"
+          }
+        },
+        {
+          "text": "And I told you I'm never late.",
+          "translations": {
+            "uk": "А я ж казав, що ніколи не спізнююся."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Edith",
+      "sentences": [
+        {
+          "text": "Wait.",
+          "translations": {
+            "uk": "Зачекайте."
+          }
+        },
+        {
+          "text": "You found my questions, and you helped me with my first interview.",
+          "translations": {
+            "uk": "Ви знайшли мої запитання й допомогли мені з першою співбесідою."
+          }
+        },
+        {
+          "text": "Do you like dogs?",
+          "translations": {
+            "uk": "Ви любите собак?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Dev",
+      "sentences": [
+        {
+          "text": "I love dogs.",
+          "translations": {
+            "uk": "Обожнюю."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Edith",
+      "sentences": [
+        {
+          "text": "Then forget the bank.",
+          "translations": {
+            "uk": "Тоді забудьте про банк."
+          }
+        },
+        {
+          "text": "Can you start on Monday?",
+          "translations": {
+            "uk": "Можете вийти в понеділок?"
+          }
+        }
+      ]
+    }
+  ]
+}

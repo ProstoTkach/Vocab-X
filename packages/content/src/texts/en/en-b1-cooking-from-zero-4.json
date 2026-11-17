@@ -1,0 +1,548 @@
+{
+  "id": "text:en-b1-cooking-from-zero-4",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 8,
+  "format": "serial",
+  "title": "Cooking from Zero: A Recipe in Pencil",
+  "titleI18n": {
+    "uk": "Готуємо з нуля: рецепт олівцем"
+  },
+  "summaryI18n": {
+    "uk": "До вечері для кімнати 14 лишилося два тижні. Кеннет хоче спекти улюблений торт дружини, але рецепт треба знайти так, щоб вона не помітила.",
+    "en": "Two weeks before the dinner for Room 14, Kenneth wants to bake his wife's favourite cake, but he has to find the recipe without her noticing."
+  },
+  "topics": ["food", "education"],
+  "keywords": ["cake", "lemon", "recipe", "card", "practise", "smoke", "sugar"],
+  "series": {
+    "id": "series:en-b1-cooking-from-zero",
+    "episode": 4,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Kenneth's first idea was to stay at home.",
+          "translations": {
+            "uk": "Перше, що спало Кеннетові на думку, — залишитися вдома."
+          }
+        },
+        {
+          "text": "In two weeks, his cooking class would make a dinner for the car class from Room 14.",
+          "translations": {
+            "uk": "За два тижні його кулінарна група мала готувати вечерю для автомобільної групи з кімнати 14."
+          }
+        },
+        {
+          "text": "And in the car class, wearing overalls and a red scarf, was his wife.",
+          "translations": {
+            "uk": "А в автомобільній групі, в комбінезоні й червоному шарфі, була його дружина."
+          }
+        },
+        {
+          "text": "He could tell Kemi that he had a cold.",
+          "translations": {
+            "uk": "Він міг сказати Кемі, що застудився."
+          }
+        },
+        {
+          "text": "He could tell Judith that the pub had burned down.",
+          "translations": {
+            "uk": "Міг сказати Джудіт, що паб згорів."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "But Kian needed a partner.",
+          "translations": {
+            "uk": "Але Кіанові потрібна була пара."
+          }
+        },
+        {
+          "text": "“If you don't come, I'll have to work with Jasper,” said Kian. “Jasper hasn't spoken since the bread.”",
+          "translations": {
+            "uk": "«Якщо ви не прийдете, мені доведеться працювати з Джаспером, — сказав Кіан. — Джаспер не промовив ні слова відтоді, як ми пекли хліб»."
+          }
+        },
+        {
+          "text": "So Kenneth stayed in the class, and the two of them planned their dinner.",
+          "translations": {
+            "uk": "Тож Кеннет лишився в групі, і вони вдвох узялися планувати вечерю."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Kian would make the soup, because soup was the one thing the twins never complained about.",
+          "translations": {
+            "uk": "Кіан готуватиме суп, бо суп був єдиним, на що близнючки ніколи не скаржилися."
+          }
+        },
+        {
+          "text": "They would make the main course together: chicken with the onions that Kenneth now cut like a professional.",
+          "translations": {
+            "uk": "Основну страву вони зроблять разом: курку з цибулею, яку Кеннет тепер різав, як професіонал."
+          }
+        },
+        {
+          "text": "And Kenneth would make the dessert.",
+          "translations": {
+            "uk": "А Кеннет приготує десерт."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He already knew which one.",
+          "translations": {
+            "uk": "Він уже знав, який саме."
+          }
+        },
+        {
+          "text": "Judith's mother had made a lemon cake for every family birthday for fifty years.",
+          "translations": {
+            "uk": "П'ятдесят років мати Джудіт пекла лимонний торт на кожен родинний день народження."
+          }
+        },
+        {
+          "text": "It was not very sweet.",
+          "translations": {
+            "uk": "Він був не дуже солодкий."
+          }
+        },
+        {
+          "text": "It was a little sour, in fact, and the children had always complained about it, and they had always eaten two pieces.",
+          "translations": {
+            "uk": "Навіть трохи кислуватий, і діти завжди на нього скаржилися — і завжди з'їдали по два шматки."
+          }
+        },
+        {
+          "text": "When Judith's mother stopped baking, the lemon cake stopped too.",
+          "translations": {
+            "uk": "Коли мати Джудіт перестала пекти, не стало й лимонного торта."
+          }
+        },
+        {
+          "text": "Nobody had made it for fifteen years.",
+          "translations": {
+            "uk": "Його ніхто не пік уже п'ятнадцять років."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The problem was the recipe.",
+          "translations": {
+            "uk": "Проблема була в рецепті."
+          }
+        },
+        {
+          "text": "Kenneth could not ask Judith for it, so he had to find it himself.",
+          "translations": {
+            "uk": "Кеннет не міг попросити його в Джудіт, тож мав знайти сам."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Thursday, Judith went to the dentist.",
+          "translations": {
+            "uk": "У четвер Джудіт пішла до стоматолога."
+          }
+        },
+        {
+          "text": "Kenneth waited until her car had turned the corner.",
+          "translations": {
+            "uk": "Кеннет почекав, поки її машина зникне за рогом."
+          }
+        },
+        {
+          "text": "Then he went to the kitchen and took down the old wooden box that stood on top of the fridge.",
+          "translations": {
+            "uk": "Тоді він пішов на кухню й зняв стару дерев'яну скриньку, що стояла на холодильнику."
+          }
+        },
+        {
+          "text": "He had seen it there every day for thirty-eight years and had never opened it.",
+          "translations": {
+            "uk": "Він тридцять вісім років бачив її там щодня й жодного разу не відкривав."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Inside were hundreds of small cards.",
+          "translations": {
+            "uk": "Усередині лежали сотні маленьких карток."
+          }
+        },
+        {
+          "text": "Some were in Judith's neat writing, some in her mother's, and some in a writing he did not know at all.",
+          "translations": {
+            "uk": "Одні були написані акуратним почерком Джудіт, інші — почерком її матері, а ще інші — почерком, якого він зовсім не знав."
+          }
+        },
+        {
+          "text": "There were recipes for soups he had eaten and cakes he had forgotten.",
+          "translations": {
+            "uk": "Там були рецепти супів, які він їв, і тортів, які він забув."
+          }
+        },
+        {
+          "text": "There was even one dish called “Kenneth's Monday Stew”, which made him sit down.",
+          "translations": {
+            "uk": "Була навіть страва під назвою «Понеділкове рагу Кеннета», від чого йому довелося сісти."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The lemon cake was near the back.",
+          "translations": {
+            "uk": "Лимонний торт знайшовся ближче до кінця."
+          }
+        },
+        {
+          "text": "The card was yellow with age, and the recipe was written in pencil, in her mother's small, round letters.",
+          "translations": {
+            "uk": "Картка пожовкла від часу, а рецепт був написаний олівцем — дрібними круглими літерами її матері."
+          }
+        },
+        {
+          "text": "“Three lemons,” it began. “Not two. Your father always says two. He is wrong.”",
+          "translations": {
+            "uk": "«Три лимони, — так він починався. — Не два. Твій батько завжди каже два. Він помиляється»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Kenneth smiled and turned the card over.",
+          "translations": {
+            "uk": "Кеннет усміхнувся й перевернув картку."
+          }
+        },
+        {
+          "text": "On the back, in Judith's writing, in blue ink, were five words.",
+          "translations": {
+            "uk": "На звороті почерком Джудіт, синім чорнилом, було п'ять слів."
+          }
+        },
+        {
+          "text": "“For K., when he is ready.”",
+          "translations": {
+            "uk": "«Для К., коли він буде готовий»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He read it again.",
+          "translations": {
+            "uk": "Він перечитав це ще раз."
+          }
+        },
+        {
+          "text": "The ink was old.",
+          "translations": {
+            "uk": "Чорнило було старе."
+          }
+        },
+        {
+          "text": "It was the same blue ink as the birthday cards she had written in the year their son started school.",
+          "translations": {
+            "uk": "Те саме синє чорнило, яким вона підписувала листівки на дні народження того року, коли їхній син пішов до школи."
+          }
+        },
+        {
+          "text": "She had written this thirty years ago, and put it back in the box, and waited.",
+          "translations": {
+            "uk": "Вона написала це тридцять років тому, поклала картку назад у скриньку й чекала."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Kenneth copied the recipe into his notebook very carefully.",
+          "translations": {
+            "uk": "Кеннет дуже старанно переписав рецепт у свій записник."
+          }
+        },
+        {
+          "text": "Then he put the card back exactly where he had found it.",
+          "translations": {
+            "uk": "Потім поклав картку назад точно туди, де знайшов."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He practised on Saturday, while Judith was at the garden centre with Jean.",
+          "translations": {
+            "uk": "Він тренувався в суботу, поки Джудіт була із Джин у садовому центрі."
+          }
+        },
+        {
+          "text": "The first cake did not rise.",
+          "translations": {
+            "uk": "Перший торт не піднявся."
+          }
+        },
+        {
+          "text": "It came out of the oven as flat as a plate.",
+          "translations": {
+            "uk": "Він вийшов із духовки пласкіший за тарілку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The second cake rose beautifully.",
+          "translations": {
+            "uk": "Другий торт піднявся чудово."
+          }
+        },
+        {
+          "text": "Then Kenneth forgot the timer, and the kitchen filled with smoke, and the smoke alarm began to scream.",
+          "translations": {
+            "uk": "А тоді Кеннет забув про таймер, кухня наповнилася димом, і запищала пожежна сигналізація."
+          }
+        },
+        {
+          "text": "He opened all the windows and waved a towel at the ceiling like a man waving at a train.",
+          "translations": {
+            "uk": "Він відчинив усі вікна й махав рушником під стелею, як людина, що махає потягу."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Mr Kerr from next door looked over the fence.",
+          "translations": {
+            "uk": "Сусід, містер Керр, визирнув через паркан."
+          }
+        },
+        {
+          "text": "“Everything all right, Kenneth?”",
+          "translations": {
+            "uk": "«Усе гаразд, Кеннете?»"
+          }
+        },
+        {
+          "text": "“Testing the alarm,” said Kenneth.",
+          "translations": {
+            "uk": "«Перевіряю сигналізацію», — сказав Кеннет."
+          }
+        },
+        {
+          "text": "“With a cake?”",
+          "translations": {
+            "uk": "«Тортом?»"
+          }
+        },
+        {
+          "text": "“It's the best way,” said Kenneth, and closed the window.",
+          "translations": {
+            "uk": "«Найкращий спосіб», — сказав Кеннет і зачинив вікно."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The third cake was perfect, or he thought it was.",
+          "translations": {
+            "uk": "Третій торт вийшов ідеальний — принаймні так він думав."
+          }
+        },
+        {
+          "text": "He took it to class on Tuesday, wrapped in a tea towel, and asked Kemi to taste it.",
+          "translations": {
+            "uk": "У вівторок він приніс його на заняття, загорнутий у кухонний рушник, і попросив Кемі скуштувати."
+          }
+        },
+        {
+          "text": "Kian tasted it first and made a face.",
+          "translations": {
+            "uk": "Першим скуштував Кіан і скривився."
+          }
+        },
+        {
+          "text": "“It's sour, Mr Jarvis,” he said. “Put more sugar in.”",
+          "translations": {
+            "uk": "«Він кислий, містере Джарвіс, — сказав він. — Додайте більше цукру»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Kemi took a small piece and closed her eyes.",
+          "translations": {
+            "uk": "Кемі взяла маленький шматочок і заплющила очі."
+          }
+        },
+        {
+          "text": "For a moment, she did not say anything.",
+          "translations": {
+            "uk": "Якусь мить вона мовчала."
+          }
+        },
+        {
+          "text": "“No,” she said at last. “Don't change it. A lemon cake should be a little sour. That's the point of it.”",
+          "translations": {
+            "uk": "«Ні, — сказала вона нарешті. — Нічого не міняйте. Лимонний торт має бути трохи кислим. У цьому вся суть»."
+          }
+        },
+        {
+          "text": "She looked at Kenneth strangely, as if the cake had reminded her of something.",
+          "translations": {
+            "uk": "Вона якось дивно подивилася на Кеннета, ніби торт їй щось нагадав."
+          }
+        },
+        {
+          "text": "“Where did you get this recipe?”",
+          "translations": {
+            "uk": "«Де ви взяли цей рецепт?»"
+          }
+        },
+        {
+          "text": "“From a box,” said Kenneth.",
+          "translations": {
+            "uk": "«Зі скриньки», — сказав Кеннет."
+          }
+        },
+        {
+          "text": "Kemi nodded slowly, as if that was a full answer.",
+          "translations": {
+            "uk": "Кемі повільно кивнула, ніби це була вичерпна відповідь."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The last week went very fast.",
+          "translations": {
+            "uk": "Останній тиждень промайнув дуже швидко."
+          }
+        },
+        {
+          "text": "Judith packed her bag for Scotland.",
+          "translations": {
+            "uk": "Джудіт пакувала сумку до Шотландії."
+          }
+        },
+        {
+          "text": "Kenneth practised the cake twice more, both times while she was out.",
+          "translations": {
+            "uk": "Кеннет ще двічі тренувався пекти торт, обидва рази — коли її не було вдома."
+          }
+        },
+        {
+          "text": "Each time, he opened every window afterwards and sprayed the kitchen with something that smelled of pine trees.",
+          "translations": {
+            "uk": "Щоразу після цього він відчиняв усі вікна й бризкав на кухні чимось, що пахло сосною."
+          }
+        },
+        {
+          "text": "Each time, when she came home, Judith stood in the kitchen and breathed in deeply.",
+          "translations": {
+            "uk": "І щоразу, повернувшись додому, Джудіт ставала посеред кухні й глибоко вдихала."
+          }
+        },
+        {
+          "text": "“Pine trees,” she said. “How strange.”",
+          "translations": {
+            "uk": "«Сосна, — казала вона. — Як дивно»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On the morning of the last Tuesday, she came down to breakfast in her best blouse.",
+          "translations": {
+            "uk": "Уранці останнього вівторка вона спустилася до сніданку у своїй найкращій блузці."
+          }
+        },
+        {
+          "text": "“Don't wait for me tonight,” she said. “My book club is having a dinner. Somebody is cooking for us.”",
+          "translations": {
+            "uk": "«Не чекай мене сьогодні, — сказала вона. — У нашого книжкового клубу вечеря. Хтось для нас готує»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“That's nice,” said Kenneth. His voice came out higher than usual.",
+          "translations": {
+            "uk": "«Чудово», — сказав Кеннет. Голос у нього вийшов вищий, ніж зазвичай."
+          }
+        },
+        {
+          "text": "“Yes,” said Judith. “I'm looking forward to it very much.”",
+          "translations": {
+            "uk": "«Так, — сказала Джудіт. — Я дуже на неї чекаю»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then she looked at him over her cup for a second longer than necessary.",
+          "translations": {
+            "uk": "Тоді вона подивилася на нього поверх чашки на секунду довше, ніж треба."
+          }
+        },
+        {
+          "text": "Kenneth had seen that look once before.",
+          "translations": {
+            "uk": "Кеннет уже бачив такий погляд."
+          }
+        },
+        {
+          "text": "He had seen it on Kemi's face, on the first evening, when she read his name from her list.",
+          "translations": {
+            "uk": "Він бачив його на обличчі Кемі першого вечора, коли вона прочитала його прізвище зі списку."
+          }
+        }
+      ]
+    }
+  ]
+}

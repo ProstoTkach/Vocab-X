@@ -1,0 +1,105 @@
+{
+  "id": "text:en-b1-winter-pockets",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 1,
+  "format": "story",
+  "title": "Winter Pockets",
+  "titleI18n": {
+    "uk": "Зимові кишені"
+  },
+  "summaryI18n": {
+    "uk": "Щолистопада Джаміла перевіряє кишені зимового пальта. Цього року там на неї чекає записка.",
+    "en": "Every November, Jamila checks the pockets of her winter coat. This year a note is waiting for her."
+  },
+  "topics": ["money"],
+  "keywords": ["coat", "pocket", "note", "money", "winter", "mirror"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Every November, Jamila took her winter coat out of the wardrobe and checked the pockets.",
+          "translations": {
+            "uk": "Щолистопада Джаміла діставала з шафи зимове пальто й перевіряла кишені."
+          }
+        },
+        {
+          "text": "She always hoped for money, and she always found old tissues.",
+          "translations": {
+            "uk": "Вона завжди сподівалася знайти гроші, а завжди знаходила старі серветки."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "This year, the right pocket had a folded note in her own handwriting.",
+          "translations": {
+            "uk": "Цього року в правій кишені була складена записка, написана її власним почерком."
+          }
+        },
+        {
+          "text": "She did not remember writing it.",
+          "translations": {
+            "uk": "Вона не пам'ятала, щоб її писала."
+          }
+        },
+        {
+          "text": "“Hello, next-winter me,” it said. “I know what you're looking for. Try the other pocket.”",
+          "translations": {
+            "uk": "«Привіт, я наступної зими, — було там написано. — Знаю, що ти шукаєш. Спробуй іншу кишеню»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "In the left pocket, there was a twenty-pound note and a second piece of paper.",
+          "translations": {
+            "uk": "У лівій кишені лежали двадцять фунтів і ще один папірець."
+          }
+        },
+        {
+          "text": "“This is for a new coat,” it said. “Look in the mirror. You know why.”",
+          "translations": {
+            "uk": "«Це на нове пальто, — було там написано. — Подивися в дзеркало. Ти знаєш чому»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Jamila looked.",
+          "translations": {
+            "uk": "Джаміла подивилася."
+          }
+        },
+        {
+          "text": "The coat had a hole in one elbow.",
+          "translations": {
+            "uk": "На лікті пальта була дірка."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She laughed, put the money in her purse and wore the old coat all winter.",
+          "translations": {
+            "uk": "Вона засміялася, поклала гроші в гаманець і проходила в старому пальті всю зиму."
+          }
+        },
+        {
+          "text": "In March, she wrote a new note.",
+          "translations": {
+            "uk": "У березні вона написала нову записку."
+          }
+        }
+      ]
+    }
+  ]
+}

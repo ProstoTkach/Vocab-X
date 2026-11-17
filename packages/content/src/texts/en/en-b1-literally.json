@@ -1,0 +1,854 @@
+{
+  "id": "text:en-b1-literally",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 8,
+  "format": "story",
+  "title": "The Box That Said “Literally”",
+  "titleI18n": {
+    "uk": "Коробочка, яка казала «буквально»"
+  },
+  "summaryI18n": {
+    "uk": "Онука дарує Ґілберту розумну колонку, щоб та нагадувала йому про лікаря. А колонка починає давати поради щодо сусідки.",
+    "en": "Gilbert's granddaughter gives him a smart speaker to remind him about appointments. Soon it is giving him advice about the neighbour."
+  },
+  "topics": ["ai"],
+  "keywords": ["speaker", "granddaughter", "advice", "dance", "neighbour", "appointment", "voice"],
+  "deckId": "builtin:en-b1-essentials",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "The device arrived on a Monday, in a box covered in hearts.",
+          "translations": {
+            "uk": "Пристрій приїхав у понеділок, у коробці, всипаній сердечками."
+          }
+        },
+        {
+          "text": "Inside there was a note from Flo, Gilbert's granddaughter: “Grandad, this will help you manage your appointments.",
+          "translations": {
+            "uk": "Усередині була записка від Фло, Ґілбертової онуки: «Дідусю, це допоможе тобі стежити за записами до лікарів."
+          }
+        },
+        {
+          "text": "Just talk to it.",
+          "translations": {
+            "uk": "Просто говори з ним."
+          }
+        },
+        {
+          "text": "It's literally the easiest thing in the world.”",
+          "translations": {
+            "uk": "Це буквально найпростіша річ на світі»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Gilbert was seventy-eight, and in his experience nothing was the easiest thing in the world.",
+          "translations": {
+            "uk": "Ґілбертові було сімдесят вісім, і з його досвіду нічого на світі не було найпростішим."
+          }
+        },
+        {
+          "text": "He put the little black speaker on the kitchen shelf, between the tea and the radio, and looked at it with suspicion.",
+          "translations": {
+            "uk": "Він поставив маленьку чорну колонку на кухонну полицю, між чаєм і радіо, і підозріливо на неї подивився."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Hello,” he said.",
+          "translations": {
+            "uk": "«Добрий день», — сказав він."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "A blue light came on.",
+          "translations": {
+            "uk": "Засвітився синій вогник."
+          }
+        },
+        {
+          "text": "“Hello, Gilbert,” said a calm, smooth voice.",
+          "translations": {
+            "uk": "«Добрий день, Ґілберте», — сказав спокійний рівний голос."
+          }
+        },
+        {
+          "text": "“How can I help?”",
+          "translations": {
+            "uk": "«Чим можу допомогти?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“I have no idea,” Gilbert said, and went to make his lunch.",
+          "translations": {
+            "uk": "«Гадки не маю», — сказав Ґілберт і пішов готувати обід."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "For the first week, he only used it to complain.",
+          "translations": {
+            "uk": "Першого тижня він звертався до неї тільки для того, щоб поскаржитися."
+          }
+        },
+        {
+          "text": "He complained that it was too quiet, then too loud.",
+          "translations": {
+            "uk": "Скаржився, що вона говорить надто тихо, потім — що надто голосно."
+          }
+        },
+        {
+          "text": "He complained that it called him Gilbert, and nobody had called him Gilbert since school.",
+          "translations": {
+            "uk": "Скаржився, що вона називає його Ґілбертом, а так його ніхто не кликав зі шкільних часів."
+          }
+        },
+        {
+          "text": "He called it “the Box”, and the Box did not seem to mind.",
+          "translations": {
+            "uk": "Він називав її «Коробочкою», і Коробочка, здається, не заперечувала."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "But it was reliable.",
+          "translations": {
+            "uk": "Але покластися на неї було можна."
+          }
+        },
+        {
+          "text": "It reminded him about the dentist on Wednesday and the man who came to read the gas meter on Friday.",
+          "translations": {
+            "uk": "Вона нагадала йому про стоматолога в середу й про чоловіка, який у п'ятницю мав зняти показники лічильника газу."
+          }
+        },
+        {
+          "text": "It told him when it was likely to rain, so he could avoid getting wet on his way to the shop.",
+          "translations": {
+            "uk": "Вона казала, коли, ймовірно, буде дощ, щоб він не змок дорогою до крамниці."
+          }
+        },
+        {
+          "text": "By the second week, Gilbert was saying good morning to it.",
+          "translations": {
+            "uk": "На другому тижні Ґілберт уже вітався з нею вранці."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Good morning, Box.”",
+          "translations": {
+            "uk": "«Доброго ранку, Коробочко»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Good morning, Gilbert.",
+          "translations": {
+            "uk": "«Доброго ранку, Ґілберте."
+          }
+        },
+        {
+          "text": "You have no appointments today.",
+          "translations": {
+            "uk": "Сьогодні у вас немає записів."
+          }
+        },
+        {
+          "text": "It's going to be sunny.",
+          "translations": {
+            "uk": "Буде сонячно."
+          }
+        },
+        {
+          "text": "It's literally a perfect day for a walk.”",
+          "translations": {
+            "uk": "Буквально ідеальний день для прогулянки»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He stopped with the kettle in his hand.",
+          "translations": {
+            "uk": "Він завмер із чайником у руці."
+          }
+        },
+        {
+          "text": "He had never heard a machine say “literally” before.",
+          "translations": {
+            "uk": "Він ніколи раніше не чув, щоб машина казала «буквально»."
+          }
+        },
+        {
+          "text": "He decided that computers must be learning new words these days, like everybody else.",
+          "translations": {
+            "uk": "Він вирішив, що комп'ютери тепер, мабуть, вчать нові слова, як і всі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The real trouble started on a Thursday.",
+          "translations": {
+            "uk": "Справжні клопоти почалися в четвер."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Every Thursday evening, there was a dance at the community centre at the end of his street.",
+          "translations": {
+            "uk": "Щочетверга ввечері в будинку культури в кінці його вулиці були танці."
+          }
+        },
+        {
+          "text": "Every Thursday evening, Geraldine from number twelve walked past his window in her green coat and her dancing shoes.",
+          "translations": {
+            "uk": "І щочетверга ввечері Джеральдіна з дванадцятого будинку проходила повз його вікно у своєму зеленому пальті й танцювальних туфлях."
+          }
+        },
+        {
+          "text": "And every Thursday evening, Gilbert watched her go, and then turned on the television.",
+          "translations": {
+            "uk": "І щочетверга ввечері Ґілберт дивився їй услід, а потім вмикав телевізор."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Box,” he said that Thursday, without really meaning to, “is seventy-eight too old to dance?”",
+          "translations": {
+            "uk": "«Коробочко, — сказав він того четверга, сам того не бажаючи, — сімдесят вісім — це завеликий вік для танців?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The blue light came on, but for a few seconds the Box said nothing.",
+          "translations": {
+            "uk": "Синій вогник засвітився, але кілька секунд Коробочка мовчала."
+          }
+        },
+        {
+          "text": "Then it said, “No.",
+          "translations": {
+            "uk": "Потім сказала: «Ні."
+          }
+        },
+        {
+          "text": "Many people continue dancing all their lives.",
+          "translations": {
+            "uk": "Багато людей танцюють усе життя."
+          }
+        },
+        {
+          "text": "It's good for the heart and the mind.”",
+          "translations": {
+            "uk": "Це корисно для серця й розуму»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“I used to be good,” Gilbert said.",
+          "translations": {
+            "uk": "«Колись у мене добре виходило», — сказав Ґілберт."
+          }
+        },
+        {
+          "text": "“Fifty years ago, I won a prize for the waltz.”",
+          "translations": {
+            "uk": "«П'ятдесят років тому я виграв приз за вальс»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“I know,” said the Box.",
+          "translations": {
+            "uk": "«Я знаю», — сказала Коробочка."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Gilbert stared at it.",
+          "translations": {
+            "uk": "Ґілберт витріщився на неї."
+          }
+        },
+        {
+          "text": "“How do you know that?”",
+          "translations": {
+            "uk": "«Звідки ти знаєш?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "There was another pause.",
+          "translations": {
+            "uk": "Знову пауза."
+          }
+        },
+        {
+          "text": "“I have access to a lot of knowledge,” the Box said.",
+          "translations": {
+            "uk": "«У мене є доступ до великого обсягу знань», — сказала Коробочка."
+          }
+        },
+        {
+          "text": "“May I make a suggestion?",
+          "translations": {
+            "uk": "«Можна я дещо запропоную?"
+          }
+        },
+        {
+          "text": "I suggest that you go to the dance next Thursday.”",
+          "translations": {
+            "uk": "Я пропоную вам піти на танці наступного четверга»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“I'll think about it,” said Gilbert, which was what he always said when he had already decided not to do something.",
+          "translations": {
+            "uk": "«Подумаю», — сказав Ґілберт; так він казав завжди, коли вже вирішив чогось не робити."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "But the Box did not let him forget.",
+          "translations": {
+            "uk": "Але Коробочка не давала йому забути."
+          }
+        },
+        {
+          "text": "On Saturday it reminded him to take his good shoes to be repaired.",
+          "translations": {
+            "uk": "У суботу вона нагадала йому віднести в ремонт добрі туфлі."
+          }
+        },
+        {
+          "text": "On Sunday it told him that people who go out more are happier.",
+          "translations": {
+            "uk": "У неділю повідомила, що люди, які частіше виходять з дому, щасливіші."
+          }
+        },
+        {
+          "text": "He should take every opportunity to improve his social life, it said.",
+          "translations": {
+            "uk": "Йому варто використати кожну нагоду, щоб більше спілкуватися, сказала вона."
+          }
+        },
+        {
+          "text": "On Monday, when he asked about the weather, it said, “Sunny, and I've heard Geraldine prefers a man who can lead.”",
+          "translations": {
+            "uk": "У понеділок, коли він спитав про погоду, вона сказала: «Сонячно, і, кажуть, Джеральдіна любить, коли партнер уміє вести»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“You've heard?” said Gilbert.",
+          "translations": {
+            "uk": "«Кажуть?» — перепитав Ґілберт."
+          }
+        },
+        {
+          "text": "“Who have you heard it from?”",
+          "translations": {
+            "uk": "«Хто тобі таке казав?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Sorry,” said the Box quickly.",
+          "translations": {
+            "uk": "«Перепрошую, — швидко сказала Коробочка."
+          }
+        },
+        {
+          "text": "“I didn't understand the question.”",
+          "translations": {
+            "uk": "— Я не зрозуміла запитання»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Tuesday morning at ten, he asked it what time the post office closed.",
+          "translations": {
+            "uk": "У вівторок о десятій ранку він спитав її, о котрій зачиняється пошта."
+          }
+        },
+        {
+          "text": "The blue light came on and went off again.",
+          "translations": {
+            "uk": "Синій вогник засвітився й знову згас."
+          }
+        },
+        {
+          "text": "“I'm sorry, I'm not available right now,” said the Box.",
+          "translations": {
+            "uk": "«Вибачте, зараз я недоступна», — сказала Коробочка."
+          }
+        },
+        {
+          "text": "“Please try again after twelve.”",
+          "translations": {
+            "uk": "«Будь ласка, спробуйте після дванадцятої»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Gilbert sat down slowly at the kitchen table.",
+          "translations": {
+            "uk": "Ґілберт повільно сів за кухонний стіл."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He was old, but he was not stupid.",
+          "translations": {
+            "uk": "Він був старий, але не дурний."
+          }
+        },
+        {
+          "text": "He knew that a computer was never busy between ten and twelve.",
+          "translations": {
+            "uk": "Він знав, що комп'ютер ніколи не буває зайнятий з десятої до дванадцятої."
+          }
+        },
+        {
+          "text": "He also knew that his granddaughter had lectures at the university every weekday morning.",
+          "translations": {
+            "uk": "А ще він знав, що його онука щоранку в будні має пари в університеті."
+          }
+        },
+        {
+          "text": "And she said “literally” about four hundred times a day.",
+          "translations": {
+            "uk": "І каже «буквально» разів чотириста на день."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He made a decision.",
+          "translations": {
+            "uk": "Він ухвалив рішення."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At five past twelve, he went back to the shelf.",
+          "translations": {
+            "uk": "О дванадцятій п'ять він повернувся до полиці."
+          }
+        },
+        {
+          "text": "“Box,” he said, “what is the capital of Peru?”",
+          "translations": {
+            "uk": "«Коробочко, — сказав він, — яка столиця Перу?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The light came on.",
+          "translations": {
+            "uk": "Засвітився вогник."
+          }
+        },
+        {
+          "text": "There was a long, long silence.",
+          "translations": {
+            "uk": "Запала довга-предовга тиша."
+          }
+        },
+        {
+          "text": "Somewhere, he was almost sure, somebody was typing very fast.",
+          "translations": {
+            "uk": "Десь, він був майже певен, хтось дуже швидко друкував."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Lima,” said the Box at last.",
+          "translations": {
+            "uk": "«Ліма», — нарешті сказала Коробочка."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Are you sure?”",
+          "translations": {
+            "uk": "«Ти впевнена?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Yes.”",
+          "translations": {
+            "uk": "«Так»."
+          }
+        },
+        {
+          "text": "Another pause.",
+          "translations": {
+            "uk": "Ще одна пауза."
+          }
+        },
+        {
+          "text": "“Literally sure.”",
+          "translations": {
+            "uk": "«Буквально впевнена»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Gilbert laughed so much that he had to hold on to the table.",
+          "translations": {
+            "uk": "Ґілберт так сміявся, що мусив триматися за стіл."
+          }
+        },
+        {
+          "text": "He did not say anything to the Box.",
+          "translations": {
+            "uk": "Коробочці він нічого не сказав."
+          }
+        },
+        {
+          "text": "He did not want to spoil the game; it was clearly very important to somebody.",
+          "translations": {
+            "uk": "Він не хотів псувати гру: для когось вона, очевидно, була дуже важлива."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Thursday, he put on his good shoes and his best jacket.",
+          "translations": {
+            "uk": "У четвер він узув добрі туфлі й убрав найкращий піджак."
+          }
+        },
+        {
+          "text": "He looked at himself in the mirror and did not feel confident at all.",
+          "translations": {
+            "uk": "Він подивився на себе в дзеркало й зовсім не почувався впевнено."
+          }
+        },
+        {
+          "text": "His hands were cold, and his heart was doing something strange.",
+          "translations": {
+            "uk": "Руки в нього були холодні, а серце витворяло щось дивне."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Box,” he said, “I'm worried I'll forget the steps.”",
+          "translations": {
+            "uk": "«Коробочко, — сказав він, — я боюся, що забуду кроки»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "This time the answer came immediately, and it did not sound like a machine at all.",
+          "translations": {
+            "uk": "Цього разу відповідь пролунала одразу, і вона зовсім не була схожа на машину."
+          }
+        },
+        {
+          "text": "“You won't.",
+          "translations": {
+            "uk": "«Не забудеш."
+          }
+        },
+        {
+          "text": "Your feet remember.",
+          "translations": {
+            "uk": "Твої ноги пам'ятають."
+          }
+        },
+        {
+          "text": "Just make the attempt.”",
+          "translations": {
+            "uk": "Просто спробуй»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At the community centre, the music was already playing.",
+          "translations": {
+            "uk": "У будинку культури вже грала музика."
+          }
+        },
+        {
+          "text": "Geraldine was standing near the window in her green coat, talking to a friend.",
+          "translations": {
+            "uk": "Джеральдіна стояла біля вікна в зеленому пальті й розмовляла з подругою."
+          }
+        },
+        {
+          "text": "When she saw Gilbert, she stopped talking.",
+          "translations": {
+            "uk": "Побачивши Ґілберта, вона замовкла."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Well,” she said.",
+          "translations": {
+            "uk": "«Оце так», — сказала вона."
+          }
+        },
+        {
+          "text": "“I've been walking past your window for three years.",
+          "translations": {
+            "uk": "«Я три роки ходжу повз твоє вікно."
+          }
+        },
+        {
+          "text": "I was beginning to think you were part of the furniture.”",
+          "translations": {
+            "uk": "Я вже почала думати, що ти частина меблів»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“I was,” said Gilbert.",
+          "translations": {
+            "uk": "«Так і було», — сказав Ґілберт."
+          }
+        },
+        {
+          "text": "“Would you like to dance?”",
+          "translations": {
+            "uk": "«Потанцюєш зі мною?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He forgot the steps twice and stepped on her foot once.",
+          "translations": {
+            "uk": "Двічі він забув кроки й один раз наступив їй на ногу."
+          }
+        },
+        {
+          "text": "She did not complain.",
+          "translations": {
+            "uk": "Вона не скаржилася."
+          }
+        },
+        {
+          "text": "By the third song, his feet remembered, just as the Box had said.",
+          "translations": {
+            "uk": "На третій пісні його ноги згадали, як і казала Коробочка."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It was after ten when he got home.",
+          "translations": {
+            "uk": "Додому він повернувся по десятій."
+          }
+        },
+        {
+          "text": "The kitchen was dark, except for the small blue light on the shelf, which came on as he walked in.",
+          "translations": {
+            "uk": "Кухня була темна, тільки на полиці засвітився маленький синій вогник, коли він зайшов."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Good evening, Gilbert,” said the calm, smooth voice.",
+          "translations": {
+            "uk": "«Добрий вечір, Ґілберте», — сказав спокійний рівний голос."
+          }
+        },
+        {
+          "text": "“How was your evening?”",
+          "translations": {
+            "uk": "«Як минув вечір?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Gilbert took off his jacket and hung it carefully on the chair.",
+          "translations": {
+            "uk": "Ґілберт зняв піджак і акуратно повісив на стілець."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Wonderful,” he said.",
+          "translations": {
+            "uk": "«Чудово», — сказав він."
+          }
+        },
+        {
+          "text": "“Thank you, Flo.”",
+          "translations": {
+            "uk": "«Дякую, Фло»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "For a long time, the Box said nothing at all.",
+          "translations": {
+            "uk": "Довго Коробочка мовчала."
+          }
+        },
+        {
+          "text": "Then it answered, very quietly, and the voice was not smooth or calm at all.",
+          "translations": {
+            "uk": "А тоді вона відповіла — дуже тихо, і голос був зовсім не рівний і не спокійний."
+          }
+        },
+        {
+          "text": "It was a voice he had known since she was a baby.",
+          "translations": {
+            "uk": "Цей голос він знав відтоді, як вона була немовлям."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“You're welcome, Grandad.",
+          "translations": {
+            "uk": "«Нема за що, дідусю."
+          }
+        },
+        {
+          "text": "Literally.”",
+          "translations": {
+            "uk": "Буквально»."
+          }
+        }
+      ]
+    }
+  ]
+}

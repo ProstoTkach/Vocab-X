@@ -1,0 +1,292 @@
+{
+  "id": "text:en-c1-in-defence-of-the-queue",
+  "lang": "en",
+  "cefr": "C1",
+  "minutes": 5,
+  "format": "essay",
+  "title": "In Defence of the Queue",
+  "titleI18n": {
+    "uk": "На захист черги"
+  },
+  "summaryI18n": {
+    "uk": "Черга дратує всіх, але, можливо, це найдивовижніша угода, яку незнайомці укладають щодня без жодного слова.",
+    "en": "Everybody hates queues, but they may be the most remarkable agreement strangers make every day without a word."
+  },
+  "topics": ["society", "social"],
+  "keywords": ["queue", "stranger", "fairness", "rule", "patience", "agreement"],
+  "deckId": "builtin:en-c1-proficient",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Nobody has ever written a love letter to a queue, and I can see why.",
+          "translations": {
+            "uk": "Ніхто ще не написав любовного листа черзі, і я розумію чому."
+          }
+        },
+        {
+          "text": "A queue is where time goes to be wasted, where the person in front always has a complicated parcel and the person behind always stands slightly too close.",
+          "translations": {
+            "uk": "Черга — це місце, де час марнується, де людина попереду завжди має складну посилку, а людина позаду завжди стоїть трохи заблизько."
+          }
+        },
+        {
+          "text": "And yet the longer I stand in them, the more convinced I become that the queue is one of the most quietly impressive things human beings have ever invented.",
+          "translations": {
+            "uk": "І все ж що довше я в них стою, то більше переконуюся, що черга — один із найтихіше вражаючих винаходів людства."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Consider what actually happens when you join one.",
+          "translations": {
+            "uk": "Подумайте, що насправді відбувається, коли ви в неї стаєте."
+          }
+        },
+        {
+          "text": "Nobody gives you instructions.",
+          "translations": {
+            "uk": "Ніхто не дає вам вказівок."
+          }
+        },
+        {
+          "text": "There is rarely a sign, and almost never anyone in charge.",
+          "translations": {
+            "uk": "Табличка буває рідко, а відповідальна особа — майже ніколи."
+          }
+        },
+        {
+          "text": "The rules are nowhere written down, yet everybody seems to know them: you go to the back, you move when the person ahead moves, and you do not pretend you were there first.",
+          "translations": {
+            "uk": "Правила ніде не записані, але всі їх наче знають: стаєш у кінець, рушаєш, коли рушає той, хто попереду, і не вдаєш, що прийшов першим."
+          }
+        },
+        {
+          "text": "None of this is explicit, and that is precisely what makes it remarkable.",
+          "translations": {
+            "uk": "Ніщо з цього не сказано вголос, і саме це робить усе таким дивовижним."
+          }
+        },
+        {
+          "text": "A group of strangers who will never meet again reaches a consensus within seconds about who deserves to be served next, and then, with very few exceptions, respects it.",
+          "translations": {
+            "uk": "Група незнайомців, які більше ніколи не зустрінуться, за лічені секунди доходить згоди щодо того, хто заслуговує, щоб його обслужили наступним, а тоді, за рідкісними винятками, цієї згоди дотримується."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The principle behind it is almost childishly simple: whoever arrived first goes first.",
+          "translations": {
+            "uk": "Принцип, що лежить в основі, майже дитячо простий: хто раніше прийшов, той першим і проходить."
+          }
+        },
+        {
+          "text": "One could argue that this is arbitrary, and in a sense it is.",
+          "translations": {
+            "uk": "Можна заперечити, що це довільно, і певною мірою так і є."
+          }
+        },
+        {
+          "text": "Arriving early is not a virtue; sometimes it simply means that your bus was on time and someone else's was not.",
+          "translations": {
+            "uk": "Прийти раніше — не чеснота; іноді це лише означає, що ваш автобус приїхав вчасно, а чийсь — ні."
+          }
+        },
+        {
+          "text": "But the inherent fairness of the queue lies not in its logic but in its visibility.",
+          "translations": {
+            "uk": "Але закладена в черзі справедливість полягає не в її логіці, а в її наочності."
+          }
+        },
+        {
+          "text": "Everyone can see the order, everyone can check it, and nobody can quietly rearrange it in a back office.",
+          "translations": {
+            "uk": "Порядок бачать усі, кожен може його перевірити, і ніхто не може тишком переставити його в якомусь кабінеті."
+          }
+        },
+        {
+          "text": "In a world full of systems we cannot inspect, the queue is a system you can count with your finger.",
+          "translations": {
+            "uk": "У світі, повному систем, які ми не здатні перевірити, черга — це система, яку можна перерахувати пальцем."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "This is why queue-jumping provokes a reaction out of all proportion to the few minutes it actually costs.",
+          "translations": {
+            "uk": "Ось чому, коли хтось лізе без черги, реакція несумірна з тими кількома хвилинами, які це насправді забирає."
+          }
+        },
+        {
+          "text": "I once watched a man in a smart coat step confidently past eleven people at a post office counter, and the silence that followed was extraordinary.",
+          "translations": {
+            "uk": "Якось я бачила, як чоловік у гарному пальті впевнено обійшов одинадцятьох людей біля віконця на пошті, і тиша, що запала після цього, була неймовірною."
+          }
+        },
+        {
+          "text": "Nobody shouted.",
+          "translations": {
+            "uk": "Ніхто не закричав."
+          }
+        },
+        {
+          "text": "Nobody needed to.",
+          "translations": {
+            "uk": "Нікому й не треба було."
+          }
+        },
+        {
+          "text": "A woman near the front simply cleared her throat in a way that conveyed, with great precision, centuries of disappointment.",
+          "translations": {
+            "uk": "Жінка біля віконця просто кашлянула так, що з великою точністю передала розчарування цілих століть."
+          }
+        },
+        {
+          "text": "The man turned round, discerned the mood of the room, and walked to the back with the dignity of someone pretending he had always intended to.",
+          "translations": {
+            "uk": "Чоловік обернувся, вловив настрій присутніх і пішов у кінець черги з гідністю людини, яка вдає, що саме так і збиралася вчинити."
+          }
+        },
+        {
+          "text": "What struck me was not his embarrassment but the fact that eleven strangers had defended an agreement none of them had signed.",
+          "translations": {
+            "uk": "Мене вразило не його збентеження, а те, що одинадцятеро незнайомців захистили угоду, якої ніхто з них не підписував."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It is tempting to treat this as a quaint habit, the social equivalent of saying sorry to a lamppost.",
+          "translations": {
+            "uk": "Можна сприйняти це як кумедну звичку — щось на кшталт суспільного еквівалента вибачення перед ліхтарним стовпом."
+          }
+        },
+        {
+          "text": "I find that notion unconvincing.",
+          "translations": {
+            "uk": "Мене таке уявлення не переконує."
+          }
+        },
+        {
+          "text": "A more plausible explanation is that queues work because they ask so little of us and give so much back.",
+          "translations": {
+            "uk": "Правдоподібніше пояснення — черги працюють, бо вимагають від нас так мало, а повертають так багато."
+          }
+        },
+        {
+          "text": "They require nothing more elaborate than patience and a willingness to look at the back of a stranger's head for a while.",
+          "translations": {
+            "uk": "Вони не вимагають нічого складнішого за терпіння й готовність якийсь час дивитися на потилицю незнайомця."
+          }
+        },
+        {
+          "text": "In return, they guarantee that your wait will be finite and that nobody, however important they deem themselves, will be served before their turn.",
+          "translations": {
+            "uk": "Натомість вони гарантують, що ваше чекання матиме кінець і що нікого, хоч би яким важливим він себе вважав, не обслужать раніше його черги."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Of course, not every queue is a model of civic harmony.",
+          "translations": {
+            "uk": "Звісно, не кожна черга — зразок громадянської гармонії."
+          }
+        },
+        {
+          "text": "There are the people who stand in two queues at once, hopping between them like nervous birds.",
+          "translations": {
+            "uk": "Є люди, які стоять одразу у двох чергах, перестрибуючи між ними, мов знервовані птахи."
+          }
+        },
+        {
+          "text": "There are the ones who leave a bag to hold their place and disappear for twenty minutes, an act which undermines the entire arrangement, because the queue depends on bodies, not belongings.",
+          "translations": {
+            "uk": "Є ті, хто лишає сумку, щоб «зайняти місце», і зникає на двадцять хвилин, — а це підриває весь устрій, бо черга тримається на людях, а не на речах."
+          }
+        },
+        {
+          "text": "And there is the eternal question, never fully resolved, of whether a person who has gone to fetch a forgotten item may return to their original position.",
+          "translations": {
+            "uk": "І є одвічне, так ніколи й не розв'язане питання: чи може людина, яка відійшла по забуту річ, повернутися на своє колишнє місце."
+          }
+        },
+        {
+          "text": "I have seen this debated with an intensity usually reserved for legal disputes.",
+          "translations": {
+            "uk": "Я бачила, як це обговорювали з пристрастю, яка зазвичай буває хіба що в судових суперечках."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Still, the most compelling evidence for the queue is what happens when it disappears.",
+          "translations": {
+            "uk": "І все ж найпереконливіший доказ на користь черги — те, що трапляється, коли її немає."
+          }
+        },
+        {
+          "text": "Anyone who has tried to get a drink at a crowded bar knows the alternative: a loose crowd in which the loudest, the tallest and the most shameless are served first, and everyone else waves banknotes with growing despair.",
+          "translations": {
+            "uk": "Кожен, хто намагався замовити напій у переповненому барі, знає, що буває натомість: безладний натовп, де першими обслуговують найгучніших, найвищих і найнахабніших, а всі інші дедалі розпачливіше розмахують купюрами."
+          }
+        },
+        {
+          "text": "Without the queue, waiting becomes a competition, and competitions are exhausting when all you wanted was a stamp.",
+          "translations": {
+            "uk": "Без черги чекання перетворюється на змагання, а змагання виснажують, коли тобі потрібна була лише марка."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "I am not suggesting that we should enjoy queuing.",
+          "translations": {
+            "uk": "Я не стверджую, що чергами слід насолоджуватися."
+          }
+        },
+        {
+          "text": "I am suggesting that we notice it, just occasionally, for what it is: a small, daily proof that people who owe each other nothing can still agree to be fair.",
+          "translations": {
+            "uk": "Я пропоную іноді помічати, чим вони є насправді: маленьким щоденним доказом того, що люди, які нічим одне одному не зобов'язані, все ж можуть домовитися бути чесними."
+          }
+        },
+        {
+          "text": "Last week, at the bakery, the woman ahead of me realised she had left her purse in the car.",
+          "translations": {
+            "uk": "Минулого тижня в пекарні жінка переді мною зрозуміла, що залишила гаманець у машині."
+          }
+        },
+        {
+          "text": "She hesitated, looked at the line behind her, and asked, tentatively, whether we would hold her place.",
+          "translations": {
+            "uk": "Вона завагалася, озирнулася на чергу позаду й несміливо спитала, чи притримаємо ми її місце."
+          }
+        },
+        {
+          "text": "Six strangers nodded at once, as solemnly as if we had been asked to guard a crown.",
+          "translations": {
+            "uk": "Шестеро незнайомців водночас кивнули — так урочисто, ніби нас попросили вартувати корону."
+          }
+        }
+      ]
+    }
+  ]
+}

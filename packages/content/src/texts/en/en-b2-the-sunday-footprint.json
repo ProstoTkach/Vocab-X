@@ -1,0 +1,228 @@
+{
+  "id": "text:en-b2-the-sunday-footprint",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 3,
+  "format": "story",
+  "title": "The Sunday Footprint",
+  "titleI18n": {
+    "uk": "Недільний слід"
+  },
+  "summaryI18n": {
+    "uk": "Рафі має шкільний проєкт: порахувати вуглецевий слід недільного обіду. Його дідусь Ральф певен, що переможе. Бабуся Сигрід мовчки приносить свій суп.",
+    "en": "Rafi has a school project: work out the carbon footprint of Sunday lunch. His grandfather Ralf is sure he will win. His grandmother Sigrid quietly brings her soup."
+  },
+  "topics": ["climate", "food"],
+  "keywords": ["lunch", "footprint", "project", "grandfather", "soup", "calculator", "competition"],
+  "deckId": "builtin:en-topic-climate",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Rafi's geography project had one rule: work out the carbon footprint of a real family meal, dish by dish, and present the results to the class.",
+          "translations": {
+            "uk": "Шкільний проєкт Рафі з географії мав одне правило: порахувати вуглецевий слід справжньої сімейної трапези, страву за стравою, і представити результати класові."
+          }
+        },
+        {
+          "text": "His mother, Sabine, suggested Sunday lunch, because that was when his grandparents came, and his grandparents argued about everything.",
+          "translations": {
+            "uk": "Його мама, Сабіна, запропонувала недільний обід, бо саме тоді приходили дідусь із бабусею, а вони сперечалися про все."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "His grandfather Ralf was delighted.",
+          "translations": {
+            "uk": "Дідусь Ральф був у захваті."
+          }
+        },
+        {
+          "text": "He had spent the whole summer complaining about the heatwave, the drought and the people on television who said that both had anything to do with him.",
+          "translations": {
+            "uk": "Усе літо він нарікав на спеку, посуху й на людей у телевізорі, які казали, що він має до цього якийсь стосунок."
+          }
+        },
+        {
+          "text": "Now he saw a chance to prove them wrong.",
+          "translations": {
+            "uk": "Тепер він побачив нагоду довести, що вони помиляються."
+          }
+        },
+        {
+          "text": "\"Mine will be the lowest,\" he announced.",
+          "translations": {
+            "uk": "— У мене буде найменший, — оголосив він."
+          }
+        },
+        {
+          "text": "\"I've never wasted anything in my life.\"",
+          "translations": {
+            "uk": "— Я в житті нічого не змарнував."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He arrived with a large piece of beef and a box of strawberries that had flown further than he ever had.",
+          "translations": {
+            "uk": "Він прийшов із великим шматком яловичини й коробкою полуниць, які пролетіли більше, ніж він сам за все життя."
+          }
+        },
+        {
+          "text": "He also brought a pack of disposable plates, so that nobody would have to do the washing-up.",
+          "translations": {
+            "uk": "А ще приніс пачку одноразових тарілок, щоб нікому не довелося мити посуд."
+          }
+        },
+        {
+          "text": "\"And my oven runs on renewable electricity,\" he added, as if that settled the matter.",
+          "translations": {
+            "uk": "— І моя духовка працює на відновлюваній електроенергії, — додав він, ніби це все вирішувало."
+          }
+        },
+        {
+          "text": "His wife Sigrid arrived with a saucepan.",
+          "translations": {
+            "uk": "Його дружина Сигрід прийшла з каструлею."
+          }
+        },
+        {
+          "text": "In it was the soup she made every week from whatever was left in the fridge.",
+          "translations": {
+            "uk": "У ній був суп, який вона щотижня варила з усього, що лишалося в холодильнику."
+          }
+        },
+        {
+          "text": "This week it was the ends of carrots, half an onion, two sad potatoes and some bread from Thursday.",
+          "translations": {
+            "uk": "Цього тижня — кінчики моркви, половина цибулини, дві сумні картоплини й трохи хліба з четверга."
+          }
+        },
+        {
+          "text": "Ralf called it her waste soup and had been making the same joke about it for forty years.",
+          "translations": {
+            "uk": "Ральф називав його її «супом із відходів» і сорок років жартував про нього той самий жарт."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Rafi sat at the end of the table with a notebook and a calculator.",
+          "translations": {
+            "uk": "Рафі сидів у кінці столу з зошитом і калькулятором."
+          }
+        },
+        {
+          "text": "He counted the emissions from the farm, the transport and the cooking, and he asked questions that made his grandfather go quiet.",
+          "translations": {
+            "uk": "Він рахував викиди від ферми, перевезення й готування і ставив запитання, від яких дідусь замовкав."
+          }
+        },
+        {
+          "text": "How far had the strawberries come?",
+          "translations": {
+            "uk": "Звідки привезли полуниці?"
+          }
+        },
+        {
+          "text": "Could the plates be recycled?",
+          "translations": {
+            "uk": "Чи можна переробити тарілки?"
+          }
+        },
+        {
+          "text": "They could not, because they were covered in gravy.",
+          "translations": {
+            "uk": "Не можна, бо вони були в підливі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "When he read out the results, the beef was at the top of the list by a long way.",
+          "translations": {
+            "uk": "Коли він зачитав результати, яловичина була на першому місці з величезним відривом."
+          }
+        },
+        {
+          "text": "The strawberries came second.",
+          "translations": {
+            "uk": "Полуниці — на другому."
+          }
+        },
+        {
+          "text": "At the very bottom, with a number so small that Rafi checked it twice, was the waste soup.",
+          "translations": {
+            "uk": "А в самому низу, з таким маленьким числом, що Рафі двічі його перевірив, був суп із відходів."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Sigrid did not say anything.",
+          "translations": {
+            "uk": "Сигрід нічого не сказала."
+          }
+        },
+        {
+          "text": "She simply passed her husband the bread.",
+          "translations": {
+            "uk": "Вона просто передала чоловікові хліб."
+          }
+        },
+        {
+          "text": "Ralf looked at the calculator for a long time, as though it had personally insulted him.",
+          "translations": {
+            "uk": "Ральф довго дивився на калькулятор, наче той особисто його образив."
+          }
+        },
+        {
+          "text": "Then he said that calculators, like weather forecasts and grandsons, were not always right.",
+          "translations": {
+            "uk": "Потім сказав, що калькулятори, як і прогнози погоди та онуки, не завжди мають рацію."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The following Sunday, he arrived early, carrying a bag of vegetables from his own garden, a box of real plates and a notebook of his own.",
+          "translations": {
+            "uk": "Наступної неділі він прийшов раніше, з торбою овочів із власного городу, коробкою справжніх тарілок і власним зошитом."
+          }
+        },
+        {
+          "text": "\"Right,\" he said to his wife, rolling up his sleeves.",
+          "translations": {
+            "uk": "— Отже, — сказав він дружині, закочуючи рукави."
+          }
+        },
+        {
+          "text": "\"Show me how you make that soup.",
+          "translations": {
+            "uk": "— Покажи, як ти вариш той суп."
+          }
+        },
+        {
+          "text": "I intend to beat it.\"",
+          "translations": {
+            "uk": "Я маю намір його перевершити."
+          }
+        }
+      ]
+    }
+  ]
+}

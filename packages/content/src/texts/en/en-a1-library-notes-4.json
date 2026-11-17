@@ -1,0 +1,248 @@
+{
+  "id": "text:en-a1-library-notes-4",
+  "lang": "en",
+  "cefr": "A1",
+  "minutes": 3,
+  "format": "serial",
+  "title": "Notes from the Library: Two Cups",
+  "titleI18n": {
+    "uk": "Записки з бібліотеки: Дві чашки"
+  },
+  "summaryI18n": {
+    "uk": "Лео й Ава стоять біля зелених дверей. Хтось у цьому місті знає їхні імена.",
+    "en": "Leo and Ava are at the green door. Somebody in this town knows their names."
+  },
+  "topics": ["social", "home"],
+  "keywords": ["door", "key", "room", "tea", "glasses", "note"],
+  "series": {
+    "id": "series:en-a1-library-notes",
+    "episode": 4,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Leo and Ava are new in town.",
+          "translations": {
+            "uk": "Лео й Ава в місті новенькі."
+          }
+        },
+        {
+          "text": "They don't know each other.",
+          "translations": {
+            "uk": "Вони не знайомі."
+          }
+        },
+        {
+          "text": "But they have the same green book and the same notes.",
+          "translations": {
+            "uk": "Але в них та сама зелена книжка й ті самі записки."
+          }
+        },
+        {
+          "text": "Now they are at a green door on Hill Street.",
+          "translations": {
+            "uk": "І ось вони стоять біля зелених дверей на вулиці Гілл."
+          }
+        },
+        {
+          "text": "And Ava's note has Leo's name on it.",
+          "translations": {
+            "uk": "А в записці Ави написано ім'я Лео."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“How does somebody know my name?” Leo asks.",
+          "translations": {
+            "uk": "— Звідки хтось знає моє ім'я? — питає Лео."
+          }
+        },
+        {
+          "text": "“I know nobody here.”",
+          "translations": {
+            "uk": "— Я тут нікого не знаю."
+          }
+        },
+        {
+          "text": "“Where is your book from?” Ava asks.",
+          "translations": {
+            "uk": "— Звідки у вас книжка? — питає Ава."
+          }
+        },
+        {
+          "text": "“From the library, from a woman with red glasses.”",
+          "translations": {
+            "uk": "— З бібліотеки, від жінки в червоних окулярах."
+          }
+        },
+        {
+          "text": "Ava's eyes are big.",
+          "translations": {
+            "uk": "В Ави округлюються очі."
+          }
+        },
+        {
+          "text": "“Me too!",
+          "translations": {
+            "uk": "— У мене теж!"
+          }
+        },
+        {
+          "text": "She knows everybody.”",
+          "translations": {
+            "uk": "Вона всіх знає."
+          }
+        },
+        {
+          "text": "Leo thinks.",
+          "translations": {
+            "uk": "Лео думає."
+          }
+        },
+        {
+          "text": "“The waiter at the café has red glasses too.”",
+          "translations": {
+            "uk": "— Офіціант у кав'ярні теж у червоних окулярах."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Ava's dog sits at the door and looks at them.",
+          "translations": {
+            "uk": "Собака Ави сідає біля дверей і дивиться на них."
+          }
+        },
+        {
+          "text": "“Okay,” Ava says.",
+          "translations": {
+            "uk": "— Гаразд, — каже Ава."
+          }
+        },
+        {
+          "text": "“Now you are here, so we can open it.”",
+          "translations": {
+            "uk": "— Тепер ви тут, тож можна відчиняти."
+          }
+        },
+        {
+          "text": "Leo puts the key in the door.",
+          "translations": {
+            "uk": "Лео вставляє ключ у двері."
+          }
+        },
+        {
+          "text": "It opens.",
+          "translations": {
+            "uk": "Вони відчиняються."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "There is one small room.",
+          "translations": {
+            "uk": "Там одна маленька кімната."
+          }
+        },
+        {
+          "text": "It is clean and warm.",
+          "translations": {
+            "uk": "Вона чиста й тепла."
+          }
+        },
+        {
+          "text": "There are a lot of books on the walls.",
+          "translations": {
+            "uk": "На стінах багато книжок."
+          }
+        },
+        {
+          "text": "In the middle, there is a table with two chairs.",
+          "translations": {
+            "uk": "Посередині стоїть стіл і два стільці."
+          }
+        },
+        {
+          "text": "On the table, there are two cups and a pot of tea.",
+          "translations": {
+            "uk": "На столі дві чашки й чайник."
+          }
+        },
+        {
+          "text": "Leo touches the pot.",
+          "translations": {
+            "uk": "Лео торкається чайника."
+          }
+        },
+        {
+          "text": "It is hot.",
+          "translations": {
+            "uk": "Він гарячий."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Somebody is here,” Ava says quietly.",
+          "translations": {
+            "uk": "— Тут хтось є, — тихо каже Ава."
+          }
+        },
+        {
+          "text": "Next to the cups, there is a third note.",
+          "translations": {
+            "uk": "Біля чашок лежить третя записка."
+          }
+        },
+        {
+          "text": "“Sit down.",
+          "translations": {
+            "uk": "«Сідайте."
+          }
+        },
+        {
+          "text": "Drink the tea.",
+          "translations": {
+            "uk": "Пийте чай."
+          }
+        },
+        {
+          "text": "I'm coming at five.”",
+          "translations": {
+            "uk": "Я прийду о п'ятій»."
+          }
+        },
+        {
+          "text": "Leo looks at his watch.",
+          "translations": {
+            "uk": "Лео дивиться на годинник."
+          }
+        },
+        {
+          "text": "It is five o'clock.",
+          "translations": {
+            "uk": "Рівно п'ята."
+          }
+        },
+        {
+          "text": "There are steps on the stairs.",
+          "translations": {
+            "uk": "На сходах чути кроки."
+          }
+        }
+      ]
+    }
+  ]
+}

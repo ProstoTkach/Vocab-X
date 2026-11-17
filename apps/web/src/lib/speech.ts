@@ -6,11 +6,18 @@ export interface Speech {
   /** True when the device has a voice for the language (e.g. "en-US", falls back to "en"). */
   canSpeak: (speechLang: string) => boolean;
   /** Resolves once the text has been said (or cut off, or could not be said). */
-  speak: (text: string, speechLang: string) => Promise<void>;
+  speak: (text: string, speechLang: string, options?: SpeakOptions) => Promise<void>;
+  /** Accents the device has a voice for within one language ("en" → "en-GB", "en-US"), sorted. */
+  accents: (baseLang: string) => string[];
   /** Stops whatever is being said. */
   stop: () => void;
   /** Wakes the device's voice ahead of the first word, without a sound. */
   warmUp: (speechLang: string) => void;
+}
+
+export interface SpeakOptions {
+  /** Speed, 1 = normal; the default is a little slower than normal (0.95). */
+  rate?: number;
 }
 
 /** Some browsers never report the end of a long text: it is taken as said after this long. */
@@ -53,6 +60,13 @@ export function useSpeech(): Speech {
   return useMemo<Speech>(
     () => ({
       canSpeak: (lang) => !!pickVoice(voices, lang),
+      accents: (base) => {
+        const want = base.toLowerCase();
+        const tags = voices
+          .map((v) => v.lang.replace('_', '-'))
+          .filter((l) => l.toLowerCase().split('-')[0] === want && l.includes('-'));
+        return [...new Set(tags)].sort();
+      },
       stop: () => {
         if (typeof speechSynthesis !== 'undefined') speechSynthesis.cancel();
       },
@@ -72,7 +86,7 @@ export function useSpeech(): Speech {
         };
         speechSynthesis.speak(u);
       },
-      speak: (text, lang) => {
+      speak: (text, lang, options) => {
         const voice = pickVoice(voices, lang);
         if (!voice) return Promise.resolve();
         // Cancelling an idle synthesizer holds the next word back on Android for a moment.
@@ -80,7 +94,7 @@ export function useSpeech(): Speech {
         const u = new SpeechSynthesisUtterance(text);
         u.voice = voice;
         u.lang = voice.lang;
-        u.rate = 0.95;
+        u.rate = options?.rate ?? 0.95;
         if (SILENT) u.volume = 0;
         const said = new Promise<void>((resolve) => {
           const done = () => {

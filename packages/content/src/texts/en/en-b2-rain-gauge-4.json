@@ -1,0 +1,360 @@
+{
+  "id": "text:en-b2-rain-gauge-4",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 5,
+  "format": "serial",
+  "title": "The Rain Gauge: Thirty-One Years",
+  "titleI18n": {
+    "uk": "Дощомір: Тридцять один рік"
+  },
+  "summaryI18n": {
+    "uk": "За сніданком Рональд пояснює, навіщо ночами носить у чужий сад воду. Тепер Ріс мусить вирішити, які цифри піти до метеослужби, — а час спливає.",
+    "en": "Over breakfast, Ronald explains why he carries water into someone else's garden at night. Now Rhys has to decide which numbers go to the weather service, and time is running out."
+  },
+  "topics": ["climate", "home", "emotions"],
+  "keywords": ["breakfast", "bet", "record", "number", "decision", "photo", "call"],
+  "series": {
+    "id": "series:en-b2-rain-gauge",
+    "episode": 4,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "At four o'clock that morning, Rhys had watched his neighbour Ronald pour a carefully measured jug of water into Mrs Sutton's rain gauge.",
+          "translations": {
+            "uk": "О четвертій ранку Ріс бачив, як його сусід Рональд вилив у дощомір місіс Саттон ретельно відміряний глечик води."
+          }
+        },
+        {
+          "text": "At eight, he was sitting in Ronald's kitchen with the record book on his knees, waiting to find out why.",
+          "translations": {
+            "uk": "О восьмій він сидів у Рональдовій кухні з журналом на колінах і чекав, щоб дізнатися чому."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The kitchen was full of weather.",
+          "translations": {
+            "uk": "Кухня була повна погоди."
+          }
+        },
+        {
+          "text": "There were three barometers on the wall, a calendar of famous clouds, and a thermometer on the window that Ronald checked twice while he was frying the eggs.",
+          "translations": {
+            "uk": "На стіні висіли три барометри й календар зі знаменитими хмарами, а на вікні — термометр, на який Рональд двічі глянув, поки смажив яйця."
+          }
+        },
+        {
+          "text": "He put a plate in front of Rhys, sat down, and held out his hand for the book.",
+          "translations": {
+            "uk": "Він поставив перед Рісом тарілку, сів і простягнув руку по журнал."
+          }
+        },
+        {
+          "text": "He did not open it at June.",
+          "translations": {
+            "uk": "Він не розгорнув його на червні."
+          }
+        },
+        {
+          "text": "He turned it over and opened the back cover.",
+          "translations": {
+            "uk": "Він перевернув його й відкрив задню обкладинку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On the inside, in Mrs Sutton's small, straight handwriting, were three lines in pencil.",
+          "translations": {
+            "uk": "Зсередини, дрібним рівним почерком місіс Саттон, олівцем було написано три рядки."
+          }
+        },
+        {
+          "text": "\"Last book.",
+          "translations": {
+            "uk": "«Останній журнал."
+          }
+        },
+        {
+          "text": "Give the record to the county office in January.",
+          "translations": {
+            "uk": "У січні передати записи до окружної служби."
+          }
+        },
+        {
+          "text": "Find somebody young?\"",
+          "translations": {
+            "uk": "Знайти когось молодого?»"
+          }
+        },
+        {
+          "text": "Rhys read it twice, slowly, and felt his face go hot.",
+          "translations": {
+            "uk": "Ріс прочитав двічі, повільно, і відчув, як у нього запашіли щоки."
+          }
+        },
+        {
+          "text": "He had carried this book across the lane every morning for ten days and had never once looked at the back.",
+          "translations": {
+            "uk": "Він десять днів щоранку носив цей журнал через провулок і жодного разу не зазирнув у кінець."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"She's eighty-three,\" Ronald said.",
+          "translations": {
+            "uk": "— Їй вісімдесят три, — сказав Рональд."
+          }
+        },
+        {
+          "text": "\"Her knees are tired of that garden, and she knows it, even if she won't say so.",
+          "translations": {
+            "uk": "— Її коліна втомилися від того саду, і вона це знає, хоч і не визнає."
+          }
+        },
+        {
+          "text": "I only saw this because I helped her carry the old books down from the attic in March.",
+          "translations": {
+            "uk": "Я побачив це лише тому, що в березні допомагав їй знести старі журнали з горища."
+          }
+        },
+        {
+          "text": "We've had our bet for thirty-one years, Rhys.",
+          "translations": {
+            "uk": "У нас із нею парі вже тридцять один рік, Рісе."
+          }
+        },
+        {
+          "text": "She has won four times.",
+          "translations": {
+            "uk": "Вона вигравала чотири рази."
+          }
+        },
+        {
+          "text": "She sings at the fair every summer, terribly, and she pretends she doesn't mind.\"",
+          "translations": {
+            "uk": "Щоліта вона співає на ярмарку, жахливо, і вдає, що їй байдуже."
+          }
+        },
+        {
+          "text": "He looked down at his eggs.",
+          "translations": {
+            "uk": "Він опустив погляд на свої яйця."
+          }
+        },
+        {
+          "text": "\"I wanted her to win the last one, that's all.\"",
+          "translations": {
+            "uk": "— Я хотів, щоб останнє вона виграла, от і все."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"So you've been making it rain.\"",
+          "translations": {
+            "uk": "— Тож ви влаштовували дощ."
+          }
+        },
+        {
+          "text": "\"Only when it's dry,\" said Ronald, a little offended.",
+          "translations": {
+            "uk": "— Лише коли сухо, — трохи ображено сказав Рональд."
+          }
+        },
+        {
+          "text": "\"And only with rainwater, from her own butt, because she tastes it sometimes.",
+          "translations": {
+            "uk": "— І лише дощовою водою, з її власної бочки, бо вона іноді куштує воду."
+          }
+        },
+        {
+          "text": "Don't ask me why, but she does, and she would know the difference.",
+          "translations": {
+            "uk": "Не питай мене чому, але куштує, і вона відчула б різницю."
+          }
+        },
+        {
+          "text": "I've written down every drop.\"",
+          "translations": {
+            "uk": "Я записував кожну краплю."
+          }
+        },
+        {
+          "text": "He showed Rhys his notebook: twelve, nine, seven and five, thirty-three millimetres altogether, with the times.",
+          "translations": {
+            "uk": "Він показав Рісові записник: дванадцять, дев'ять, сім і п'ять, разом тридцять три міліметри, із зазначенням часу."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Rhys stared at his plate.",
+          "translations": {
+            "uk": "Ріс утупився в тарілку."
+          }
+        },
+        {
+          "text": "It was a kind reason, and it made everything worse.",
+          "translations": {
+            "uk": "Причина була добра, і через неї все ставало тільки гірше."
+          }
+        },
+        {
+          "text": "At the end of the month, the numbers in the book would go to the weather service, where scientists would use them to understand the summer.",
+          "translations": {
+            "uk": "Наприкінці місяця цифри з журналу підуть до метеослужби, де науковці використовуватимуть їх, щоб зрозуміти це літо."
+          }
+        },
+        {
+          "text": "If he left Ronald's water in, the oldest record in the village would contain a lie.",
+          "translations": {
+            "uk": "Якщо він залишить Рональдову воду, найстаріші записи в селі міститимуть брехню."
+          }
+        },
+        {
+          "text": "If he took it out, Mrs Sutton would see the changed numbers and ask questions, because he had already sent her a photo of every page.",
+          "translations": {
+            "uk": "Якщо прибере — місіс Саттон побачить змінені цифри й почне розпитувати, бо він уже надіслав їй фото кожної сторінки."
+          }
+        },
+        {
+          "text": "And then the whole story would come out, and her last summer would be the summer someone had felt sorry for her.",
+          "translations": {
+            "uk": "І тоді випливе вся історія, а її останнє літо стане літом, коли хтось її пожалів."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "While Ronald washed the pan, Rhys turned back to the first pages of June, the days before she had left.",
+          "translations": {
+            "uk": "Поки Рональд мив сковорідку, Ріс повернувся до перших сторінок червня, до днів перед її від'їздом."
+          }
+        },
+        {
+          "text": "Next to each of her readings, so small he needed to bring the book close to his face, was a second number in brackets.",
+          "translations": {
+            "uk": "Біля кожного її запису, так дрібно, що довелося піднести журнал до самого обличчя, стояло друге число в дужках."
+          }
+        },
+        {
+          "text": "Usually it was the same as the first.",
+          "translations": {
+            "uk": "Зазвичай воно збігалося з першим."
+          }
+        },
+        {
+          "text": "Once or twice it was a millimetre different.",
+          "translations": {
+            "uk": "Раз чи двічі відрізнялося на міліметр."
+          }
+        },
+        {
+          "text": "His own entries, of course, had nothing in brackets at all.",
+          "translations": {
+            "uk": "Його ж власні записи, звісно, не мали жодних дужок."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"What are these?\" he asked.",
+          "translations": {
+            "uk": "— Що це? — спитав він."
+          }
+        },
+        {
+          "text": "Ronald dried his hands and looked over his shoulder.",
+          "translations": {
+            "uk": "Рональд витер руки й зазирнув йому через плече."
+          }
+        },
+        {
+          "text": "\"I've been seeing those for thirty years,\" he said slowly.",
+          "translations": {
+            "uk": "— Я бачу їх уже тридцять років, — повільно сказав він."
+          }
+        },
+        {
+          "text": "\"I never dared to ask.\"",
+          "translations": {
+            "uk": "— І жодного разу не наважився спитати."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Rhys spent the rest of the day not deciding.",
+          "translations": {
+            "uk": "Решту дня Ріс провів у нерішучості."
+          }
+        },
+        {
+          "text": "The sheet for the weather service had to be posted on Monday.",
+          "translations": {
+            "uk": "Аркуш для метеослужби треба було надіслати в понеділок."
+          }
+        },
+        {
+          "text": "He wrote it out twice, once with Ronald's water and once without, and put both copies in a drawer.",
+          "translations": {
+            "uk": "Він двічі переписав його — один раз із Рональдовою водою, другий без неї — і поклав обидва в шухляду."
+          }
+        },
+        {
+          "text": "At eleven that night, when he was finally falling asleep, his phone lit up on the pillow.",
+          "translations": {
+            "uk": "Об одинадцятій вечора, коли він нарешті засинав, на подушці засвітився телефон."
+          }
+        },
+        {
+          "text": "It was a video call from New Zealand, where it was already morning.",
+          "translations": {
+            "uk": "Це був відеодзвінок із Нової Зеландії, де вже настав ранок."
+          }
+        },
+        {
+          "text": "Mrs Sutton's face appeared, very close to the screen, with a cup of tea in front of it.",
+          "translations": {
+            "uk": "На екрані з'явилося обличчя місіс Саттон, зовсім близько, з чашкою чаю перед ним."
+          }
+        },
+        {
+          "text": "\"Rhys,\" she said, \"I've been looking at your photos.",
+          "translations": {
+            "uk": "— Рісе, — сказала вона, — я переглядала твої фото."
+          }
+        },
+        {
+          "text": "I think we need to talk about the rain.\"",
+          "translations": {
+            "uk": "Думаю, нам треба поговорити про дощ."
+          }
+        }
+      ]
+    }
+  ]
+}

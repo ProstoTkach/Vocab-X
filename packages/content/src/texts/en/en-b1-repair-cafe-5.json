@@ -1,0 +1,488 @@
+{
+  "id": "text:en-b1-repair-cafe-5",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 5,
+  "format": "serial",
+  "title": "The Repair Café: Fifty-One",
+  "titleI18n": {
+    "uk": "Кафе ремонту: п'ятдесят один"
+  },
+  "summaryI18n": {
+    "uk": "Гас пояснює, звідки бралися коробки. А до останньої суботи місяця лишається кілька днів.",
+    "en": "Gus explains where the boxes came from. And there are only a few days left until the last Saturday of the month."
+  },
+  "topics": ["tech", "climate"],
+  "keywords": ["clock", "explain", "visitor", "repair", "neighbour", "lamp", "count"],
+  "series": {
+    "id": "series:en-b1-repair-cafe",
+    "episode": 5,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "For three weeks, mystery boxes had appeared outside Freya's repair café.",
+          "translations": {
+            "uk": "Три тижні під дверима Фреїного кафе ремонту з'являлися таємничі коробки."
+          }
+        },
+        {
+          "text": "Now an old photo had shown her who had left them: Gus, her helper, with the anchor on his wrist.",
+          "translations": {
+            "uk": "Тепер старе фото показало їй, хто їх залишав: Гас, її помічник, із якорем на зап'ястку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Gus put the bag of jam jars on the table and sat down.",
+          "translations": {
+            "uk": "Гас поставив пакет із банками на стіл і сів."
+          }
+        },
+        {
+          "text": "He looked older than usual.",
+          "translations": {
+            "uk": "Він здавався старшим, ніж зазвичай."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“I worked here when I was twenty,” he said.",
+          "translations": {
+            "uk": "«Я працював тут, коли мені було двадцять, — сказав він."
+          }
+        },
+        {
+          "text": "“I was the electrician for the fire service.",
+          "translations": {
+            "uk": "— Я був електриком пожежної служби."
+          }
+        },
+        {
+          "text": "I looked after the lights, the radios and that clock.",
+          "translations": {
+            "uk": "Я доглядав світло, рації й той годинник."
+          }
+        },
+        {
+          "text": "When they closed the station, they were going to throw the clock away.",
+          "translations": {
+            "uk": "Коли частину закрили, годинник збиралися викинути."
+          }
+        },
+        {
+          "text": "So I took it home, to keep it safe.",
+          "translations": {
+            "uk": "Тож я забрав його додому, щоб зберегти."
+          }
+        },
+        {
+          "text": "It's been in my garage for almost forty years.”",
+          "translations": {
+            "uk": "Він майже сорок років стоїть у мене в гаражі»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“And the boxes?” said Freya.",
+          "translations": {
+            "uk": "«А коробки?» — спитала Фрея."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“All mine,” said Gus.",
+          "translations": {
+            "uk": "«Усі мої, — сказав Гас."
+          }
+        },
+        {
+          "text": "“The radio, the toaster, the laptop.",
+          "translations": {
+            "uk": "— Радіо, тостер, ноутбук."
+          }
+        },
+        {
+          "text": "I get up at five every day, so it was easy.",
+          "translations": {
+            "uk": "Я щодня встаю о п'ятій, тож це було легко."
+          }
+        },
+        {
+          "text": "I took them apart at home and broke them very carefully.”",
+          "translations": {
+            "uk": "Я розбирав їх удома й дуже обережно псував»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“But why?”",
+          "translations": {
+            "uk": "«Але навіщо?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Gus was quiet for a moment.",
+          "translations": {
+            "uk": "Гас якийсь час мовчав."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Because of your face,” he said at last.",
+          "translations": {
+            "uk": "«Через твоє обличчя, — нарешті сказав він."
+          }
+        },
+        {
+          "text": "“When Mrs Gale said fifty people, you looked as if you were going to give up.",
+          "translations": {
+            "uk": "— Коли місіс Гейл сказала про п'ятдесят людей, у тебе був такий вигляд, наче ти зараз здасися."
+          }
+        },
+        {
+          "text": "I've seen a lot of good things close in this town.",
+          "translations": {
+            "uk": "Я бачив, як у цьому місті закрилося багато добрих справ."
+          }
+        },
+        {
+          "text": "I didn't want this one to close too.",
+          "translations": {
+            "uk": "Я не хотів, щоб закрилася й ця."
+          }
+        },
+        {
+          "text": "And I thought: people don't come for a repair, but they'll come for a mystery.”",
+          "translations": {
+            "uk": "І подумав: заради ремонту люди не прийдуть, а заради таємниці — прийдуть»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Fiona's mouth was open.",
+          "translations": {
+            "uk": "Фіона роззявила рота."
+          }
+        },
+        {
+          "text": "“And the paper at the window?",
+          "translations": {
+            "uk": "«А папірець на вікні?"
+          }
+        },
+        {
+          "text": "‘Good morning, Fiona'?”",
+          "translations": {
+            "uk": "„Доброго ранку, Фіоно\"?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“That was me too,” said Gus, and for the first time he smiled a little.",
+          "translations": {
+            "uk": "«Теж я», — сказав Гас і вперше ледь усміхнувся."
+          }
+        },
+        {
+          "text": "“I'm sorry.",
+          "translations": {
+            "uk": "«Вибач."
+          }
+        },
+        {
+          "text": "I couldn't stop myself.”",
+          "translations": {
+            "uk": "Не міг стриматися»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“You told me you had no idea,” said Freya.",
+          "translations": {
+            "uk": "«Ти казав мені, що гадки не маєш», — сказала Фрея."
+          }
+        },
+        {
+          "text": "“You stood right there and said it.”",
+          "translations": {
+            "uk": "«Стояв отут і казав»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“I said I had no idea why anyone would do it,” said Gus.",
+          "translations": {
+            "uk": "«Я казав, що гадки не маю, навіщо комусь таке робити, — відповів Гас."
+          }
+        },
+        {
+          "text": "“I had lots of ideas.",
+          "translations": {
+            "uk": "— Ідей у мене було повно."
+          }
+        },
+        {
+          "text": "That was the problem.”",
+          "translations": {
+            "uk": "Ото й біда»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Freya wanted to be angry.",
+          "translations": {
+            "uk": "Фреї хотілося розсердитися."
+          }
+        },
+        {
+          "text": "She tried for about ten seconds.",
+          "translations": {
+            "uk": "Вона намагалася секунд десять."
+          }
+        },
+        {
+          "text": "Then she started to laugh, and Fiona laughed too, and Gus put his face in his hands.",
+          "translations": {
+            "uk": "А тоді засміялася, і Фіона теж, а Гас затулив обличчя руками."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Bring the clock,” said Freya.",
+          "translations": {
+            "uk": "«Принеси годинник, — сказала Фрея."
+          }
+        },
+        {
+          "text": "“On Saturday.",
+          "translations": {
+            "uk": "— У суботу."
+          }
+        },
+        {
+          "text": "If this is the last day, I want it to be on the wall.”",
+          "translations": {
+            "uk": "Якщо це останній день, хай він висить на стіні»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On the last Saturday of the month, Fiona's father and Gus carried the clock in through the big red door.",
+          "translations": {
+            "uk": "В останню суботу місяця батько Фіони й Гас внесли годинник крізь великі червоні двері."
+          }
+        },
+        {
+          "text": "It took an hour to put it up.",
+          "translations": {
+            "uk": "Щоб повісити його, знадобилася година."
+          }
+        },
+        {
+          "text": "Fiona had told everybody online, and people started to arrive before it was finished.",
+          "translations": {
+            "uk": "Фіона розповіла про все в мережі, і люди почали сходитися ще до того, як роботу закінчили."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Mrs Gale stood at the door and counted, as before.",
+          "translations": {
+            "uk": "Місіс Гейл, як і минулого разу, стояла біля дверей і рахувала."
+          }
+        },
+        {
+          "text": "People came with lamps and bicycles and kettles.",
+          "translations": {
+            "uk": "Люди несли лампи, велосипеди й чайники."
+          }
+        },
+        {
+          "text": "Some came with nothing; they only wanted to see the clock.",
+          "translations": {
+            "uk": "Дехто приходив з порожніми руками — тільки подивитися на годинник."
+          }
+        },
+        {
+          "text": "At three o'clock, Mrs Gale said, “Forty-nine.”",
+          "translations": {
+            "uk": "О третій місіс Гейл сказала: «Сорок дев'ять»."
+          }
+        },
+        {
+          "text": "At four, she said it again.",
+          "translations": {
+            "uk": "О четвертій повторила те саме."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At five minutes to five, the door opened.",
+          "translations": {
+            "uk": "За п'ять хвилин до п'ятої двері відчинилися."
+          }
+        },
+        {
+          "text": "Gordon came in, holding an old desk lamp.",
+          "translations": {
+            "uk": "Увійшов Гордон зі старою настільною лампою в руках."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“It's broken,” he said.",
+          "translations": {
+            "uk": "«Вона зламалася, — сказав він."
+          }
+        },
+        {
+          "text": "“I was going to buy a new one.",
+          "translations": {
+            "uk": "— Я збирався купити нову."
+          }
+        },
+        {
+          "text": "I've decided to try it your way.",
+          "translations": {
+            "uk": "Вирішив спробувати по-вашому."
+          }
+        },
+        {
+          "text": "Once.”",
+          "translations": {
+            "uk": "Один раз»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Fifty,” said Mrs Gale.",
+          "translations": {
+            "uk": "«П'ятдесят», — сказала місіс Гейл."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Behind Gordon, a little boy ran in with a toy robot that had lost its arm.",
+          "translations": {
+            "uk": "Слідом за Гордоном забіг хлопчик з іграшковим роботом, який загубив руку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Fifty-one,” said Mrs Gale.",
+          "translations": {
+            "uk": "«П'ятдесят один», — сказала місіс Гейл."
+          }
+        },
+        {
+          "text": "She looked around the noisy, crowded hall and sighed.",
+          "translations": {
+            "uk": "Вона окинула поглядом гамірну, переповнену залу й зітхнула."
+          }
+        },
+        {
+          "text": "“I'll tell the gym no.”",
+          "translations": {
+            "uk": "«Скажу спортзалу ні»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Gus climbed the ladder one more time and moved the big black hand.",
+          "translations": {
+            "uk": "Гас ще раз виліз на драбину й посунув велику чорну стрілку."
+          }
+        },
+        {
+          "text": "At exactly five o'clock, for the first time in forty years, the bell above the red door rang over Garden Lane.",
+          "translations": {
+            "uk": "Рівно о п'ятій, уперше за сорок років, дзвін над червоними дверима пролунав над Ґарден-лейн."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "In the crowd, Gordon looked up at the clock and listened.",
+          "translations": {
+            "uk": "Гордон у натовпі підвів очі на годинник і прислухався."
+          }
+        },
+        {
+          "text": "For once, he didn't say it was too loud.",
+          "translations": {
+            "uk": "Уперше він не сказав, що надто гучно."
+          }
+        }
+      ]
+    }
+  ]
+}

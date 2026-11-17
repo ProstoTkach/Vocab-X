@@ -1,0 +1,342 @@
+{
+  "id": "text:en-b1-night-bus-5",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Night Bus: Three Short Sounds",
+  "titleI18n": {
+    "uk": "Нічний автобус: три короткі сигнали"
+  },
+  "summaryI18n": {
+    "uk": "Нора, Фінн і кішка загубилися в тумані. Звідкись із темряви долинає знайомий звук.",
+    "en": "Nora, Finn and the cat are lost in the fog. From somewhere in the dark comes a sound Nora knows well."
+  },
+  "topics": ["travel"],
+  "keywords": ["fog", "horn", "river", "bridge", "light", "morning", "mast"],
+  "series": {
+    "id": "series:en-b1-night-bus",
+    "episode": 5,
+    "of": 6
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Nora was sailing home in a boat she had asked for when she was nine.",
+          "translations": {
+            "uk": "Нора пливла додому човном, про який попросила, коли їй було дев'ять."
+          }
+        },
+        {
+          "text": "Now she was lost in thick fog, and her teacher, Finn, had never sailed in fog before.",
+          "translations": {
+            "uk": "Тепер вона загубилася в густому тумані, а її вчитель Фінн ще ніколи не ходив у тумані."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She took out her phone.",
+          "translations": {
+            "uk": "Вона дістала телефон."
+          }
+        },
+        {
+          "text": "There was still no signal.",
+          "translations": {
+            "uk": "Сигналу так і не було."
+          }
+        },
+        {
+          "text": "The map showed a blue dot in the middle of nothing.",
+          "translations": {
+            "uk": "Мапа показувала синю крапку посеред порожнечі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“We could wait until morning,” Finn said.",
+          "translations": {
+            "uk": "«Можна дочекатися ранку», — сказав Фінн."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“And if the wind takes us out to sea?”",
+          "translations": {
+            "uk": "«А якщо вітер віднесе нас у море?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Finn didn't answer.",
+          "translations": {
+            "uk": "Фінн не відповів."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then Ginger stood up at the front of the boat.",
+          "translations": {
+            "uk": "Тоді Джинджер підвелася на носі човна."
+          }
+        },
+        {
+          "text": "Her ears turned to the left, and she made a small, angry sound.",
+          "translations": {
+            "uk": "Її вуха повернулися ліворуч, і вона невдоволено нявкнула."
+          }
+        },
+        {
+          "text": "A second later, Nora heard it too.",
+          "translations": {
+            "uk": "За секунду Нора теж це почула."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Three short sounds, far away.",
+          "translations": {
+            "uk": "Три короткі сигнали, десь далеко."
+          }
+        },
+        {
+          "text": "Then three more.",
+          "translations": {
+            "uk": "Потім ще три."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“That's a bus,” Nora said.",
+          "translations": {
+            "uk": "«Це автобус», — сказала Нора."
+          }
+        },
+        {
+          "text": "She knew that horn.",
+          "translations": {
+            "uk": "Вона знала цей гудок."
+          }
+        },
+        {
+          "text": "She had heard it every night for three years.",
+          "translations": {
+            "uk": "Вона чула його щовечора протягом трьох років."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“It's Mum!”",
+          "translations": {
+            "uk": "«Це мама!»"
+          }
+        },
+        {
+          "text": "Finn pulled the rope, and the boat turned slowly towards the sound.",
+          "translations": {
+            "uk": "Фінн потягнув мотузку, і човен повільно повернув на звук."
+          }
+        },
+        {
+          "text": "Soon they saw two yellow lights moving along the coast, stopping, waiting, and moving again.",
+          "translations": {
+            "uk": "Незабаром вони побачили два жовті вогні, що рухалися вздовж берега, зупинялися, чекали й знову рушали."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They followed the lights for a long time.",
+          "translations": {
+            "uk": "Вони довго йшли за вогнями."
+          }
+        },
+        {
+          "text": "Little by little, the fog became thinner, and the water became calm and narrow.",
+          "translations": {
+            "uk": "Поступово туман рідшав, а вода ставала спокійною і вужчою."
+          }
+        },
+        {
+          "text": "There were trees on both sides now.",
+          "translations": {
+            "uk": "Тепер обабіч росли дерева."
+          }
+        },
+        {
+          "text": "They were on the river.",
+          "translations": {
+            "uk": "Вони були на річці."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“That's impossible,” Nora said.",
+          "translations": {
+            "uk": "«Це неможливо, — сказала Нора."
+          }
+        },
+        {
+          "text": "“My city is two hundred kilometres from the sea.”",
+          "translations": {
+            "uk": "— Моє місто за двісті кілометрів від моря»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Not at night,” said Finn.",
+          "translations": {
+            "uk": "«Не вночі», — сказав Фінн."
+          }
+        },
+        {
+          "text": "“Around here, roads are shorter at night.",
+          "translations": {
+            "uk": "«У наших краях уночі дороги коротші."
+          }
+        },
+        {
+          "text": "Rivers too.”",
+          "translations": {
+            "uk": "І річки теж»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At a small wooden bridge, the bus was waiting with its doors open.",
+          "translations": {
+            "uk": "Біля невеличкого дерев'яного мосту чекав автобус із відчиненими дверима."
+          }
+        },
+        {
+          "text": "Gwen waved from behind the wheel.",
+          "translations": {
+            "uk": "Гвен помахала з-за керма."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“This is my stop,” Finn said.",
+          "translations": {
+            "uk": "«Це моя зупинка», — сказав Фінн."
+          }
+        },
+        {
+          "text": "“I have school in the morning.",
+          "translations": {
+            "uk": "«Зранку мені до школи."
+          }
+        },
+        {
+          "text": "Just keep in the middle of the river, and don't let Ginger steer.”",
+          "translations": {
+            "uk": "Тримайтеся середини річки й не давайте Джинджер кермувати»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He jumped onto the bank, and the bus drove away into the trees.",
+          "translations": {
+            "uk": "Він стрибнув на берег, і автобус поїхав між дерев."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Nora sailed on alone.",
+          "translations": {
+            "uk": "Нора попливла далі сама."
+          }
+        },
+        {
+          "text": "The sky turned grey, then pink.",
+          "translations": {
+            "uk": "Небо посіріло, потім порожевіло."
+          }
+        },
+        {
+          "text": "She began to recognise things: a factory, a football field, the backs of houses.",
+          "translations": {
+            "uk": "Вона почала впізнавати місця: фабрику, футбольне поле, задні двори будинків."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then she saw the bridge on Mill Road.",
+          "translations": {
+            "uk": "А тоді побачила міст на Мілл-роуд."
+          }
+        },
+        {
+          "text": "It was very low, much lower than she remembered.",
+          "translations": {
+            "uk": "Він був дуже низький, набагато нижчий, ніж вона пам'ятала."
+          }
+        },
+        {
+          "text": "The river was moving fast here, and it was pulling the boat straight towards it.",
+          "translations": {
+            "uk": "Течія тут була швидка й несла човен просто на міст."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The mast was at least a metre too tall.",
+          "translations": {
+            "uk": "Щогла була вища щонайменше на метр."
+          }
+        }
+      ]
+    }
+  ]
+}

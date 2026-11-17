@@ -1,0 +1,220 @@
+{
+  "id": "text:en-a2-the-bench-book",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 3,
+  "format": "story",
+  "title": "The Bench Book",
+  "titleI18n": {
+    "uk": "Книжка на лаві"
+  },
+  "summaryI18n": {
+    "uk": "Дора рік у шкільній футбольній команді, але жодного разу не зіграла цілий матч — тільки читає на лаві.",
+    "en": "Dora has been on the school football team for a year, but she only ever reads on the bench."
+  },
+  "topics": ["sport", "education"],
+  "keywords": ["football", "team", "referee", "rule", "whistle", "match", "coach"],
+  "deckId": "builtin:en-topic-sport",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Dora was on the school football team for a whole year.",
+          "translations": {
+            "uk": "Дора була в шкільній футбольній команді вже цілий рік."
+          }
+        },
+        {
+          "text": "But she never played a full match.",
+          "translations": {
+            "uk": "Але жодного разу не зіграла цілий матч."
+          }
+        },
+        {
+          "text": "She sat on the bench with a book of football rules.",
+          "translations": {
+            "uk": "Вона сиділа на лаві з книжкою футбольних правил."
+          }
+        },
+        {
+          "text": "She knew every rule in it, even the strange ones.",
+          "translations": {
+            "uk": "Вона знала в ній кожне правило, навіть найдивніші."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Saturday the team had its biggest match of the year.",
+          "translations": {
+            "uk": "У суботу в команди був найважливіший матч року."
+          }
+        },
+        {
+          "text": "The players did their exercises and stretched on the grass.",
+          "translations": {
+            "uk": "Гравці робили вправи й розтягувалися на траві."
+          }
+        },
+        {
+          "text": "Coach Evans looked at his watch again and again.",
+          "translations": {
+            "uk": "Тренер Еванс знову й знову дивився на годинник."
+          }
+        },
+        {
+          "text": "The referee was late.",
+          "translations": {
+            "uk": "Арбітр запізнювався."
+          }
+        },
+        {
+          "text": "Then the coach's phone rang.",
+          "translations": {
+            "uk": "Потім у тренера задзвонив телефон."
+          }
+        },
+        {
+          "text": "The referee's car did not start, and he could not come.",
+          "translations": {
+            "uk": "У арбітра не завелася машина, і він не міг приїхати."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"No referee, no match,\" said the other coach.",
+          "translations": {
+            "uk": "— Нема арбітра — нема матчу, — сказав тренер суперників."
+          }
+        },
+        {
+          "text": "The players looked at their feet.",
+          "translations": {
+            "uk": "Гравці дивилися собі під ноги."
+          }
+        },
+        {
+          "text": "Then Coach Evans looked at the bench.",
+          "translations": {
+            "uk": "Тоді тренер Еванс подивився на лаву."
+          }
+        },
+        {
+          "text": "\"Dora,\" he said.",
+          "translations": {
+            "uk": "— Доро, — сказав він."
+          }
+        },
+        {
+          "text": "\"Do you know the rules?\"",
+          "translations": {
+            "uk": "— Ти знаєш правила?"
+          }
+        },
+        {
+          "text": "Dora closed her book.",
+          "translations": {
+            "uk": "Дора закрила книжку."
+          }
+        },
+        {
+          "text": "\"All of them,\" she said.",
+          "translations": {
+            "uk": "— Усі до одного, — сказала вона."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He gave her his whistle.",
+          "translations": {
+            "uk": "Він дав їй свій свисток."
+          }
+        },
+        {
+          "text": "At first her legs shook a little.",
+          "translations": {
+            "uk": "Спочатку в неї трохи тремтіли ноги."
+          }
+        },
+        {
+          "text": "But she ran up and down the field for the whole match and saw everything.",
+          "translations": {
+            "uk": "Але вона весь матч бігала полем туди й назад і все бачила."
+          }
+        },
+        {
+          "text": "When a boy from her own team fell on purpose, she gave him a yellow card.",
+          "translations": {
+            "uk": "Коли хлопець із її ж команди навмисно впав, вона показала йому жовту картку."
+          }
+        },
+        {
+          "text": "He was angry for a minute, then he laughed.",
+          "translations": {
+            "uk": "Хвилину він сердився, а потім засміявся."
+          }
+        },
+        {
+          "text": "The score was two all, and nobody cared who won.",
+          "translations": {
+            "uk": "Рахунок був два — два, і нікого не цікавило, хто переміг."
+          }
+        },
+        {
+          "text": "Both teams shook her hand.",
+          "translations": {
+            "uk": "Обидві команди потиснули їй руку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "After the match Dora was more tired than ever, but very happy.",
+          "translations": {
+            "uk": "Після матчу Дора була втомлена як ніколи, але дуже щаслива."
+          }
+        },
+        {
+          "text": "\"You're fit,\" said Coach Evans.",
+          "translations": {
+            "uk": "— Ти в гарній формі, — сказав тренер Еванс."
+          }
+        },
+        {
+          "text": "\"You didn't stop once.",
+          "translations": {
+            "uk": "— Жодного разу не зупинилася."
+          }
+        },
+        {
+          "text": "Next week you can play.\"",
+          "translations": {
+            "uk": "Наступного тижня можеш грати."
+          }
+        },
+        {
+          "text": "Dora looked at the whistle in her hand.",
+          "translations": {
+            "uk": "Дора подивилася на свисток у руці."
+          }
+        },
+        {
+          "text": "\"Can I keep this instead?\" she asked.",
+          "translations": {
+            "uk": "— А можна натомість залишити собі оце? — спитала вона."
+          }
+        }
+      ]
+    }
+  ]
+}

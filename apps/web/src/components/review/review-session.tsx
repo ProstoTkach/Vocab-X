@@ -123,6 +123,7 @@ export function ReviewSession({ lab = false }: { lab?: boolean } = {}) {
       canSpeak: rawSpeech.canSpeak,
       stop: rawSpeech.stop,
       warmUp: rawSpeech.warmUp,
+      accents: rawSpeech.accents,
       speak: (text: string, lang: string) => {
         statsOf(shownKey.current).audio = true;
         return rawSpeech.speak(text, lang);

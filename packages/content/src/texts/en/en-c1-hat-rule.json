@@ -1,0 +1,298 @@
+{
+  "id": "text:en-c1-hat-rule",
+  "lang": "en",
+  "cefr": "C1",
+  "minutes": 5,
+  "format": "story",
+  "title": "The Hat Rule",
+  "titleI18n": {
+    "uk": "Правило капелюхів"
+  },
+  "summaryI18n": {
+    "uk": "Йоланда певна, що бюлетень її житлового комплексу ніхто не читає, і вирішує це перевірити.",
+    "en": "Yolanda is sure that nobody reads her housing estate's newsletter, and she decides to test it."
+  },
+  "topics": ["society", "home"],
+  "keywords": ["newsletter", "editor", "hat", "garden", "meeting", "neighbour", "rule"],
+  "deckId": "builtin:en-topic-society",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "For three years Yolanda had edited the Willow Court residents' newsletter, and for three years she had suspected that nobody read a word of it.",
+          "translations": {
+            "uk": "Три роки Йоланда редагувала бюлетень для мешканців Віллоу-Корт і три роки підозрювала, що ніхто не читає в ньому жодного слова."
+          }
+        },
+        {
+          "text": "She had become its editor the way most people acquire responsibilities on a housing estate: by being the only volunteer who failed to leave the meeting quickly enough.",
+          "translations": {
+            "uk": "Редакторкою вона стала так, як зазвичай і набувають обов'язків у житловому комплексі: виявилася єдиною волонтеркою, яка не встигла вчасно втекти зі зборів."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It was not an onerous job.",
+          "translations": {
+            "uk": "Обтяжливою ця робота не була."
+          }
+        },
+        {
+          "text": "Once a month she collected notices about bin collections, lost cats and the broken lift, arranged them under a cheerful headline and pushed a copy through each of the hundred and twelve letterboxes.",
+          "translations": {
+            "uk": "Раз на місяць вона збирала оголошення про вивіз сміття, загублених котів і зламаний ліфт, розміщувала їх під бадьорим заголовком і вкидала примірник у кожну зі ста дванадцяти поштових скриньок."
+          }
+        },
+        {
+          "text": "Before she had retrained as a school librarian, Yolanda had been a journalist on a regional paper, and she still could not quite bring herself to write anything badly.",
+          "translations": {
+            "uk": "До того як перекваліфікуватися на шкільну бібліотекарку, Йоланда працювала журналісткою в обласній газеті й досі не могла змусити себе написати щось абияк."
+          }
+        },
+        {
+          "text": "This was a pity, because the evidence suggested that her careful paragraphs went straight from the letterboxes into the recycling.",
+          "translations": {
+            "uk": "Шкода, бо все свідчило про те, що її старанні абзаци потрапляли зі скриньок просто в контейнер для макулатури."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The evidence was this.",
+          "translations": {
+            "uk": "А свідчило ось що."
+          }
+        },
+        {
+          "text": "In the spring issue she had misprinted the date of the summer party, announcing that it would take place on a Tuesday at three o'clock in the morning.",
+          "translations": {
+            "uk": "У весняному номері вона помилилася з датою літнього свята й оголосила, що воно відбудеться у вівторок о третій ночі."
+          }
+        },
+        {
+          "text": "Nobody rang, nobody laughed, and nobody, as far as she could tell, turned up at three in the morning.",
+          "translations": {
+            "uk": "Ніхто не подзвонив, ніхто не посміявся, і, наскільки вона могла судити, ніхто не прийшов о третій ночі."
+          }
+        },
+        {
+          "text": "The newsletter's only genuine crisis in a decade, according to the archive box she had inherited from the previous editor, had been a misprinted bin day in a year nobody now remembered.",
+          "translations": {
+            "uk": "Єдиною справжньою кризою бюлетеня за десятиліття, якщо вірити архівній коробці, яку вона успадкувала від попереднього редактора, був неправильно надрукований день вивозу сміття в році, якого вже ніхто не пам'ятав."
+          }
+        },
+        {
+          "text": "She had leafed through that box only once, out of politeness, and remembered nothing but faded type and a few drawings of people at long-forgotten parties.",
+          "translations": {
+            "uk": "Вона гортала ту коробку лише раз, із ввічливості, і запам'ятала тільки вицвілий шрифт і кілька малюнків із людьми на давно забутих святах."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "There was a certain freedom in being unread, and in October Yolanda decided to enjoy it.",
+          "translations": {
+            "uk": "У тому, що тебе не читають, була певна свобода, і в жовтні Йоланда вирішила нею насолодитися."
+          }
+        },
+        {
+          "text": "At the bottom of page two, between a notice about the boiler and a plea for the return of a borrowed ladder, she printed a single sentence in small type.",
+          "translations": {
+            "uk": "Унизу другої сторінки, між оголошенням про котел і проханням повернути позичену драбину, вона надрукувала дрібним шрифтом одне-єдине речення."
+          }
+        },
+        {
+          "text": "\"Residents are reminded that, under the old rules of Willow Court, the communal garden belongs on Wednesday afternoons to anyone wearing a hat.\"",
+          "translations": {
+            "uk": "«Нагадуємо мешканцям, що за давніми правилами Віллоу-Корт у середу по обіді спільний сад належить кожному, хто має на голові капелюх»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She felt a small, journalistic pang about spreading misinformation, and then she reasoned that misinformation needs an audience to do any harm.",
+          "translations": {
+            "uk": "Її кольнуло журналістське сумління через поширення неправдивої інформації, але потім вона розміркувала, що неправдива інформація шкодить лише тоді, коли в неї є аудиторія."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Wednesday afternoon, she looked out of her kitchen window and dropped a teaspoon.",
+          "translations": {
+            "uk": "У середу по обіді вона визирнула з кухонного вікна й упустила чайну ложку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The garden, which was normally occupied by two pigeons and an abandoned trolley, contained at least thirty people.",
+          "translations": {
+            "uk": "У саду, де зазвичай були лише двоє голубів і покинутий візок із супермаркету, зібралося щонайменше тридцять людей."
+          }
+        },
+        {
+          "text": "There were woolly hats, sun hats and a fisherman's hat with hooks still attached.",
+          "translations": {
+            "uk": "Тут були в'язані шапки, капелюхи від сонця і рибальський капелюх, на якому досі висіли гачки."
+          }
+        },
+        {
+          "text": "A boy from the fourth floor was wearing a saucepan.",
+          "translations": {
+            "uk": "Хлопчик із четвертого поверху вдягнув на голову каструлю."
+          }
+        },
+        {
+          "text": "Mr Wolstenholme, who lived on the ground floor and had never been seen to smile, sat on the bench in a magnificent grey bowler, reading a newspaper with the air of a man exercising his rights.",
+          "translations": {
+            "uk": "Пан Вулстенголм, який жив на першому поверсі й якого ніхто ніколи не бачив усміхненим, сидів на лавці в чудовому сірому котелку й читав газету з виглядом людини, що користується своїми законними правами."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "So they read it, Yolanda thought, staring at the saucepan.",
+          "translations": {
+            "uk": "Отже, вони таки читають, подумала Йоланда, витріщаючись на каструлю."
+          }
+        },
+        {
+          "text": "They simply ignored everything that was true.",
+          "translations": {
+            "uk": "Вони просто ігнорують усе, що є правдою."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The discovery would have remained a private joke, had the management company not chosen the following month to announce a new policy.",
+          "translations": {
+            "uk": "Це відкриття так і лишилося б її власним жартом, якби наступного місяця керуюча компанія не оголосила нового правила."
+          }
+        },
+        {
+          "text": "To reduce \"underused green space\", the communal garden would be paved over and converted into twelve parking spaces.",
+          "translations": {
+            "uk": "Щоб скоротити «невикористаний зелений простір», спільний сад мали заасфальтувати й перетворити на дванадцять паркомісць."
+          }
+        },
+        {
+          "text": "The decision could be blocked only if a majority of residents voted against it at the next residents' meeting, an event that was usually attended by three people and a sandwich.",
+          "translations": {
+            "uk": "Скасувати рішення можна було лише тоді, якщо більшість мешканців проголосує проти на найближчих зборах мешканців — події, на яку зазвичай приходили троє людей і один бутерброд."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Yolanda wrote a long, reasonable article about the garden, the trees and the importance of every citizen of Willow Court taking part.",
+          "translations": {
+            "uk": "Йоланда написала довгу, розважливу статтю про сад, дерева й про те, як важливо, щоб кожен мешканець Віллоу-Корт узяв участь."
+          }
+        },
+        {
+          "text": "Then she deleted the whole thing and wrote one sentence instead.",
+          "translations": {
+            "uk": "Потім стерла все й написала натомість одне речення."
+          }
+        },
+        {
+          "text": "\"Under the same old rules, only residents wearing a hat may vote at Thursday's meeting.\"",
+          "translations": {
+            "uk": "«За тими самими давніми правилами голосувати на зборах у четвер можуть лише мешканці в капелюхах»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Thursday the community room was so full that people stood in the corridor.",
+          "translations": {
+            "uk": "У четвер кімната для зборів була так заповнена, що люди стояли в коридорі."
+          }
+        },
+        {
+          "text": "Ninety-one residents came, ninety-one hats were counted, and the paving of the garden was rejected by a majority so large that the representative of the management company asked for the result to be checked twice.",
+          "translations": {
+            "uk": "Прийшов дев'яносто один мешканець, нарахували дев'яносто один капелюх, і заасфальтувати сад відмовилися такою більшістю, що представник керуючої компанії попросив перерахувати голоси двічі."
+          }
+        },
+        {
+          "text": "The boy from the fourth floor voted in his saucepan, although, strictly speaking, he was nine and had no vote at all.",
+          "translations": {
+            "uk": "Хлопчик із четвертого поверху голосував у каструлі, хоча, строго кажучи, йому було дев'ять і права голосу він не мав."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Afterwards, as Yolanda was stacking chairs, Mr Wolstenholme stopped beside her and lifted his bowler a polite centimetre.",
+          "translations": {
+            "uk": "Потім, коли Йоланда складала стільці, пан Вулстенголм зупинився біля неї й чемно підняв котелок на сантиметр."
+          }
+        },
+        {
+          "text": "\"Nicely done,\" he said. \"Though you might have checked the archive before inventing the law.\"",
+          "translations": {
+            "uk": "— Чудова робота, — сказав він. — Хоча, перш ніж вигадувати закон, варто було зазирнути в архів."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The next morning she opened the box she had inherited and went through it properly for the first time.",
+          "translations": {
+            "uk": "Наступного ранку вона відкрила успадковану коробку й уперше уважно переглянула її вміст."
+          }
+        },
+        {
+          "text": "Near the bottom she found an issue from long before she had moved in, and a drawing she remembered without ever having looked at it: a crowded garden on a Wednesday afternoon, full of hats.",
+          "translations": {
+            "uk": "Майже на самому дні вона знайшла номер, виданий задовго до того, як вона сюди переїхала, і малюнок, який пам'ятала, хоча ніколи до нього не придивлялася: переповнений сад у середу по обіді, повний капелюхів."
+          }
+        },
+        {
+          "text": "Underneath, in small type, the editor had written exactly the same rule, and signed it with two initials.",
+          "translations": {
+            "uk": "Під ним дрібним шрифтом редактор надрукував те саме правило й підписався двома ініціалами."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They were Mr Wolstenholme's.",
+          "translations": {
+            "uk": "Це були ініціали пана Вулстенголма."
+          }
+        }
+      ]
+    }
+  ]
+}

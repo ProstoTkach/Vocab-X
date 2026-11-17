@@ -1,0 +1,232 @@
+{
+  "id": "text:en-c2-weather-ledger-1",
+  "lang": "en",
+  "cefr": "C2",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Weather Ledger: Forty Years of Rain",
+  "titleI18n": {
+    "uk": "Журнал погоди: сорок років дощу"
+  },
+  "summaryI18n": {
+    "uk": "Закрити сільську метеостанцію — справа одного ранку, доки Петра не знаходить єдиний тиждень, який її доглядач так і не записав.",
+    "en": "Closing a village weather station should take a morning — until Petra finds the one week its keeper never wrote down."
+  },
+  "topics": ["climate", "emotions"],
+  "keywords": ["weather", "station", "ledger", "rain", "record", "gap", "village"],
+  "series": {
+    "id": "series:en-c2-weather-ledger",
+    "episode": 1,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Petra Quist had been dispatched to Upcombe to decommission a weather station, a task her manager had assured her would occupy a single morning.",
+          "translations": {
+            "uk": "Петру Квіст відрядили в Апкум закрити метеостанцію — завдання, яке, як запевнив її керівник, забере один-єдиний ранок."
+          }
+        },
+        {
+          "text": "By four o'clock she was still in Owen Urquhart's garden, holding a clipboard and a cup of tea she had not asked for, and the station was no nearer to being closed.",
+          "translations": {
+            "uk": "О четвертій вона все ще стояла в саду Оуена Еркарта з планшетом для паперів і чашкою чаю, якої не просила, а до закриття станції було так само далеко, як і зранку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The station itself was scarcely worth the journey: a weathervane on the shed roof, a funnel sunk in the lawn to catch the rain and a thermometer in a slatted cupboard.",
+          "translations": {
+            "uk": "Сама станція навряд чи була варта поїздки: флюгер на даху сарайчика, лійка в газоні, що збирала дощ, і термометр у шпаристій шафці."
+          }
+        },
+        {
+          "text": "The thermometer, Mr Urquhart informed her, had been replaced only twice since he inherited it.",
+          "translations": {
+            "uk": "Термометр, як повідомив їй пан Еркарт, міняли лише двічі відтоді, як станція перейшла до нього."
+          }
+        },
+        {
+          "text": "For forty years he had walked out at nine every morning, read the instruments with meticulous care and entered the figures in a ledger, transcribing them at the end of each month onto a form for the national meteorological service.",
+          "translations": {
+            "uk": "Сорок років він щоранку о дев'ятій виходив надвір, ретельно знімав показники приладів і вносив цифри в журнал, а наприкінці кожного місяця переписував їх на бланк для національної метеорологічної служби."
+          }
+        },
+        {
+          "text": "The service now relied on automatic sensors that did the same job every ten minutes without needing tea, and it had decided, politely and in writing, that it no longer required him.",
+          "translations": {
+            "uk": "Тепер служба мала автоматичні датчики, що робили ту саму роботу кожні десять хвилин і чаю не потребували, тож вона ввічливо й письмово вирішила, що він їй більше не потрібен."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"I've read the letter,\" he said, before she could explain.",
+          "translations": {
+            "uk": "— Я читав листа, — сказав він, перш ніж вона встигла пояснити."
+          }
+        },
+        {
+          "text": "\"It was impeccably written, and somebody clearly laboured for hours to say nothing whatsoever.\"",
+          "translations": {
+            "uk": "— Написано бездоганно, і хтось явно годинами трудився, щоб не сказати взагалі нічого."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Petra, who had in fact drafted the letter, tactfully decided not to mention it.",
+          "translations": {
+            "uk": "Петра, яка насправді й склала того листа, тактовно вирішила про це не згадувати."
+          }
+        },
+        {
+          "text": "She was twenty-nine, she had a cramped flat in the city overlooking a car park, and she had applied for a job in the forecasting team, with an interview on Friday.",
+          "translations": {
+            "uk": "Їй було двадцять дев'ять, вона мала квартиру в місті з видом на автостоянку й подала заявку на посаду в команді прогнозистів — співбесіда мала бути в п'ятницю."
+          }
+        },
+        {
+          "text": "Closing stations was not the vocation she had envisaged, but it was the work she had been given, and she had promised her manager, Quentin, that this one would be quick.",
+          "translations": {
+            "uk": "Закривати станції — не те покликання, яке вона собі уявляла, але саме її їй доручили, і вона пообіцяла своєму керівникові Квентіну, що з цією впорається швидко."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"We'd like to collect the ledgers,\" she said.",
+          "translations": {
+            "uk": "— Ми хотіли б забрати журнали, — сказала вона."
+          }
+        },
+        {
+          "text": "\"They'll be scanned and kept in the national archive, so nothing will be lost.\"",
+          "translations": {
+            "uk": "— Їх відсканують і зберігатимуть у національному архіві, тож нічого не загубиться."
+          }
+        },
+        {
+          "text": "Mr Urquhart regarded her over his spectacles with the forbearance of a man who had watched a great many clouds drift by.",
+          "translations": {
+            "uk": "Пан Еркарт подивився на неї поверх окулярів із терпінням людини, яка бачила, як мимо пропливає дуже багато хмар."
+          }
+        },
+        {
+          "text": "\"Nothing is lost when it's on my shelf,\" he said, and went inside, leaving the door open in a way that was not quite an invitation.",
+          "translations": {
+            "uk": "— На моїй полиці нічого не губиться, — сказав він і зайшов у дім, лишивши двері відчиненими так, що це було не зовсім запрошенням."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The ledgers filled an entire wall of the front room, forty tall green volumes arranged by year, their spines bleached unevenly by the sun from the window.",
+          "translations": {
+            "uk": "Журнали займали цілу стіну вітальні: сорок високих зелених томів, розставлених за роками, корінці яких нерівно вицвіли від сонця з вікна."
+          }
+        },
+        {
+          "text": "Petra took one down at random and found what she had expected: columns of temperatures, rainfall in millimetres and wind direction, all in the same small, upright, faintly old-fashioned hand.",
+          "translations": {
+            "uk": "Петра навмання зняла один і знайшла те, чого й чекала: стовпчики температур, опади в міліметрах, напрям вітру — усе тим самим дрібним, рівним, трохи старомодним почерком."
+          }
+        },
+        {
+          "text": "It was the most scrupulous record she had ever seen, and she said so, because it was true and because she hoped a little flattery might curtail the afternoon.",
+          "translations": {
+            "uk": "Це був найсумлінніший запис, який вона будь-коли бачила, і вона так і сказала — бо це була правда і бо сподівалася, що трохи лестощів скоротять цей день."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"Scrupulous,\" he repeated, as if tasting the word and finding it slightly underdone.",
+          "translations": {
+            "uk": "— Сумлінний, — повторив він, ніби пробуючи слово на смак і вважаючи його трохи недопеченим."
+          }
+        },
+        {
+          "text": "\"Look at the third one from the left.\"",
+          "translations": {
+            "uk": "— Подивіться третій зліва."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She pulled out the third volume and turned the pages until, halfway through a June, the columns simply stopped.",
+          "translations": {
+            "uk": "Вона витягла третій том і гортала сторінки, аж поки посеред якогось червня стовпчики просто не обірвалися."
+          }
+        },
+        {
+          "text": "Seven days were missing, with no figures, no explanation, not even a perfunctory line through the empty boxes, and then the record resumed as if nothing had happened.",
+          "translations": {
+            "uk": "Сім днів бракувало: ані цифр, ані пояснень, навіть недбалої рисочки в порожніх клітинках, а далі записи тривали так, ніби нічого не сталося."
+          }
+        },
+        {
+          "text": "In forty years of unwavering routine it was the only lapse.",
+          "translations": {
+            "uk": "За сорок років незмінного розпорядку це була єдина прогалина."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"What happened that week?\" Petra asked.",
+          "translations": {
+            "uk": "— Що сталося того тижня? — спитала Петра."
+          }
+        },
+        {
+          "text": "Mr Urquhart took the ledger from her, closed it gently and returned it to the shelf with something close to reverence.",
+          "translations": {
+            "uk": "Пан Еркарт узяв у неї журнал, обережно закрив і поставив на полицю майже з благоговінням."
+          }
+        },
+        {
+          "text": "\"Weather happened that week,\" he said, \"as it does every week, and I simply wasn't here to write it down.\"",
+          "translations": {
+            "uk": "— Того тижня сталася погода, — сказав він, — як і щотижня, просто мене тут не було, щоб її записати."
+          }
+        },
+        {
+          "text": "Then he asked whether she would like more tea, in a tone that made it plain the subject was closed, while the station, regrettably, was not.",
+          "translations": {
+            "uk": "Потім він спитав, чи не хоче вона ще чаю, таким тоном, що стало ясно: тема закрита, а от станція, на жаль, ні."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Driving back to the city at dusk, Petra found she was not thinking about Friday's interview at all, but about seven empty rows in a green book, and about a man who had never missed a morning except, apparently, when it mattered.",
+          "translations": {
+            "uk": "Їдучи в сутінках назад до міста, Петра помітила, що думає зовсім не про п'ятничну співбесіду, а про сім порожніх рядків у зеленій книзі й про чоловіка, який жодного разу не пропустив ранку — окрім, вочевидь, того разу, коли це справді мало значення."
+          }
+        }
+      ]
+    }
+  ]
+}

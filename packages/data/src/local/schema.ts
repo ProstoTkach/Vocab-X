@@ -14,6 +14,13 @@ export const KEYS = {
   log: 'log',
   stats: 'stats',
   gamification: 'gamification',
+  /**
+   * Where the learner stopped in each library text; local only (not in the sync journal). New and
+   * optional, so the schema version stays: the frozen v2 data must open without being rewritten.
+   */
+  reading: 'reading',
+  /** Texts the learner pasted or shared in; local only, kept within the limits of `OWN_LIMITS`. */
+  readingOwn: 'reading-own',
 } as const;
 
 export interface Meta {

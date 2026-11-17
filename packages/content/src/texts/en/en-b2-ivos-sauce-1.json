@@ -1,0 +1,102 @@
+{
+  "id": "text:en-b2-ivos-sauce-1",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 1,
+  "format": "serial",
+  "title": "Ivo's Sauce: Two Hundred Jars",
+  "titleI18n": {
+    "uk": "Соус Іво: двісті банок"
+  },
+  "summaryI18n": {
+    "uk": "Іво приносить в офіс банку соусу чилі власного приготування. Керівниця куштує — і робить пропозицію, до якої він не готовий.",
+    "en": "Ivo brings a jar of his own chilli sauce to the office. His manager tastes it and makes an offer he is not ready for."
+  },
+  "topics": ["money", "work"],
+  "keywords": ["sauce", "chilli", "jar", "manager", "order", "market"],
+  "series": {
+    "id": "series:en-b2-ivos-sauce",
+    "episode": 1,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Every Monday, Ivo Horvat brought the same jar to the office, and nobody at the accounting firm knew what was in it.",
+          "translations": {
+            "uk": "Щопонеділка Іво Горват приносив в офіс ту саму банку, і ніхто в бухгалтерській фірмі не знав, що в ній."
+          }
+        },
+        {
+          "text": "It was chilli sauce, made in his tiny kitchen on Sunday nights and sold at the Saturday market.",
+          "translations": {
+            "uk": "Це був соус чилі, який він варив у своїй крихітній кухні в неділю ввечері й продавав на суботньому ринку."
+          }
+        },
+        {
+          "text": "Ivo wanted one thing: to earn enough from the sauce to stop counting other people's money.",
+          "translations": {
+            "uk": "Іво хотів одного: заробляти на соусі достатньо, щоб більше не рахувати чужі гроші."
+          }
+        },
+        {
+          "text": "When nobody was looking, he drew tiny chillies in the margins of his spreadsheets.",
+          "translations": {
+            "uk": "Коли ніхто не бачив, він малював крихітні перчики на полях своїх таблиць."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Monday, his manager, Mrs Haddad, stopped by his desk while he was eating lunch.",
+          "translations": {
+            "uk": "У понеділок його керівниця, пані Хаддад, зупинилася біля його столу, коли він обідав."
+          }
+        },
+        {
+          "text": "\"What is that smell?\" she asked, and before he could answer, she had dipped a cracker in the jar.",
+          "translations": {
+            "uk": "«Що це за запах?» — запитала вона, і не встиг він відповісти, як вона вже вмочила крекер у банку."
+          }
+        },
+        {
+          "text": "Her eyes filled with tears, but she kept chewing.",
+          "translations": {
+            "uk": "Її очі наповнилися сльозами, але вона й далі жувала."
+          }
+        },
+        {
+          "text": "\"Perfect,\" she said at last.",
+          "translations": {
+            "uk": "«Ідеально», — нарешті сказала вона."
+          }
+        },
+        {
+          "text": "\"Our firm turns fifty next month, and every client we have will be at the party.\"",
+          "translations": {
+            "uk": "«Наступного місяця нашій фірмі п'ятдесят, і на вечірці будуть усі наші клієнти»."
+          }
+        },
+        {
+          "text": "\"I want two hundred jars, one for each guest, by the twelfth.\"",
+          "translations": {
+            "uk": "«Мені потрібно двісті банок, по одній для кожного гостя, до дванадцятого»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Ivo, who usually made twelve, said yes before his brain could stop him.",
+          "translations": {
+            "uk": "Іво, який зазвичай робив дванадцять, сказав «так» раніше, ніж мозок устиг його зупинити."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -9,6 +9,7 @@ export function sharedSettings(settings: AppSettings): Partial<AppSettings> {
     devTools: _tools,
     devUnlocked: _unlocked,
     xpBonus: _bonus,
+    readingXp: _readingXp,
     ...shared
   } = settings;
   return shared;
@@ -60,7 +61,9 @@ const singleKey = (d: Deck): string | null =>
       ? `${d.lang}:learned`
       : d.builtinId
         ? `builtin:${d.builtinId}`
-        : null;
+        : d.textId
+          ? `text:${d.textId}`
+          : null;
 
 /**
  * One deck per key: the oldest one stays (so every device picks the same) with the words of the

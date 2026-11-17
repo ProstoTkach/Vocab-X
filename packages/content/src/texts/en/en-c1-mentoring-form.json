@@ -1,0 +1,473 @@
+{
+  "id": "text:en-c1-mentoring-form",
+  "lang": "en",
+  "cefr": "C1",
+  "minutes": 8,
+  "format": "story",
+  "title": "The Mentoring Form",
+  "titleI18n": {
+    "uk": "Форма для наставництва"
+  },
+  "summaryI18n": {
+    "uk": "Досвідченій авторці інструкцій за пів року до пенсії дають підопічного, який пише інструкції за сорок секунд, — і щомісяця вони мусять заповнювати форму про те, чого навчилися одне в одного.",
+    "en": "Six months before she retires, a veteran writer of instruction manuals is given a mentee who writes manuals in forty seconds, and every month they must fill in a form about what they have learnt from each other."
+  },
+  "topics": ["career", "ai", "work"],
+  "keywords": ["mentor", "manual", "form", "toaster", "retirement", "graduate", "instruction"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Wanjiru had written instruction manuals for thirty-four years, and she was quietly certain that she had prevented more household accidents than the fire brigade.",
+          "translations": {
+            "uk": "Ванджіру писала інструкції з експлуатації тридцять чотири роки й була тихо переконана, що запобігла більшій кількості побутових нещасть, ніж пожежна команда."
+          }
+        },
+        {
+          "text": "Her manuals were famous within the company for a quality nobody could quite define, although customers described it in their reviews as \"the feeling that someone is standing next to you\".",
+          "translations": {
+            "uk": "Її інструкції славилися в компанії якістю, яку ніхто не міг точно визначити, хоча клієнти у відгуках описували її як «відчуття, що поруч із тобою хтось стоїть»."
+          }
+        },
+        {
+          "text": "She had six months left before she retired, and she intended to spend them finishing the manual for a new toaster in peace.",
+          "translations": {
+            "uk": "До пенсії їй лишалося пів року, і вона збиралася спокійно провести їх, дописуючи інструкцію до нового тостера."
+          }
+        },
+        {
+          "text": "She had already chosen the pencil she would use for the final edit.",
+          "translations": {
+            "uk": "Вона вже навіть вибрала олівець для останньої редактури."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Wendy from Human Resources had other plans.",
+          "translations": {
+            "uk": "Але Венді з відділу кадрів мала інші плани."
+          }
+        },
+        {
+          "text": "The company had launched a mentoring scheme, and Wanjiru had been paired with a graduate called Vincent, who was twenty-three, extremely polite and capable of producing a complete manual in about forty seconds.",
+          "translations": {
+            "uk": "Компанія запустила програму наставництва, і Ванджіру поставили в пару з випускником на ім'я Вінсент — двадцятитрирічним, надзвичайно ввічливим і здатним створити цілу інструкцію приблизно за сорок секунд."
+          }
+        },
+        {
+          "text": "He did this by describing the product to a piece of software and then tidying whatever came out.",
+          "translations": {
+            "uk": "Робив він це так: описував виріб програмі, а тоді причісував те, що вона видавала."
+          }
+        },
+        {
+          "text": "At the end of every month, mentor and mentee were required to complete a form together, describing what each had learnt from the other.",
+          "translations": {
+            "uk": "Наприкінці кожного місяця наставниця й підопічний мали разом заповнювати форму, описуючи, чого кожен навчився від іншого."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The first form was not a success.",
+          "translations": {
+            "uk": "Перша форма успіхом не стала."
+          }
+        },
+        {
+          "text": "Under \"Skills the mentor has passed on\", Vincent wrote, with evident good will, \"Where the good biscuits are kept.\"",
+          "translations": {
+            "uk": "У графі «Навички, які передала наставниця» Вінсент із щирою доброзичливістю написав: «Де зберігається смачне печиво»."
+          }
+        },
+        {
+          "text": "Under \"Skills the mentee has passed on\", Wanjiru wrote, \"Where the mute button is on the video call.\"",
+          "translations": {
+            "uk": "У графі «Навички, які передав підопічний» Ванджіру написала: «Де на відеодзвінку кнопка вимкнення звуку»."
+          }
+        },
+        {
+          "text": "Wendy returned the form with a sticky note that said, \"Let's aim a little higher next month!\", and a small drawing of a mountain.",
+          "translations": {
+            "uk": "Венді повернула форму з наліпкою: «Наступного місяця цілимося трохи вище!» — і маленьким малюнком гори."
+          }
+        },
+        {
+          "text": "Wanjiru suspected that Wendy had never written an instruction in her life that was not followed by an exclamation mark.",
+          "translations": {
+            "uk": "Ванджіру підозрювала, що Венді за все життя не написала жодної вказівки без знака оклику."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It was not that Wanjiru disliked Vincent.",
+          "translations": {
+            "uk": "Не те щоб Ванджіру не любила Вінсента."
+          }
+        },
+        {
+          "text": "He was attentive, he made excellent tea, and he ate the same bowl of cereal at his desk every lunchtime with the contentment of a man who had never needed anything more elaborate.",
+          "translations": {
+            "uk": "Він був уважний, заварював чудовий чай і щодня в обід їв за своїм столом ту саму миску пластівців із задоволенням людини, якій ніколи не було потрібно нічого складнішого."
+          }
+        },
+        {
+          "text": "What troubled her was the speed.",
+          "translations": {
+            "uk": "Її непокоїла швидкість."
+          }
+        },
+        {
+          "text": "She had spent her career believing that a manual was slow by nature, because it had to imagine every confused, distracted person who would one day hold it in one hand while trying to assemble something with the other.",
+          "translations": {
+            "uk": "Усю свою кар'єру вона вважала, що інструкція повільна за природою, бо мусить уявити кожну розгублену, неуважну людину, яка колись триматиме її в одній руці, а другою намагатиметься щось зібрати."
+          }
+        },
+        {
+          "text": "If a machine could do that in forty seconds, she was not sure what the previous thirty-four years had been for.",
+          "translations": {
+            "uk": "Якщо машина здатна зробити це за сорок секунд, вона вже не була певна, навіщо були попередні тридцять чотири роки."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "In the second month, as a kind of experiment, she asked Vincent to produce a manual for the new toaster.",
+          "translations": {
+            "uk": "На другий місяць вона, ніби заради експерименту, попросила Вінсента підготувати інструкцію до нового тостера."
+          }
+        },
+        {
+          "text": "He finished it before her tea had cooled.",
+          "translations": {
+            "uk": "Він упорався, перш ніж її чай вистиг."
+          }
+        },
+        {
+          "text": "It was fluent, well organised and correct in every particular except one: it told the reader to press the defrost button twice for frozen bread, whereas pressing it twice on this model cancelled the defrost setting entirely.",
+          "translations": {
+            "uk": "Інструкція була гладка, добре структурована й правильна в усьому, крім одного: вона радила натиснути кнопку розморожування двічі для замороженого хліба, тоді як у цій моделі подвійне натискання повністю скасовувало розморожування."
+          }
+        },
+        {
+          "text": "The machine had never held a frozen crumpet, so it had guessed.",
+          "translations": {
+            "uk": "Машина ніколи не тримала в руках замороженого млинця, тож просто вгадала."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"How would I have known that?\" Vincent asked, genuinely puzzled.",
+          "translations": {
+            "uk": "— Як я мав це знати? — щиро здивувався Вінсент."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Wanjiru took the sample toaster out of its box and placed it on his desk, beside the bowl of cereal.",
+          "translations": {
+            "uk": "Ванджіру витягла зразок тостера з коробки й поставила йому на стіл поруч із мискою пластівців."
+          }
+        },
+        {
+          "text": "\"By using it,\" she said.",
+          "translations": {
+            "uk": "— Користуючись ним, — сказала вона."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They spent the afternoon making toast.",
+          "translations": {
+            "uk": "Вони провели все пообіддя, роблячи тости."
+          }
+        },
+        {
+          "text": "It emerged, about halfway through the second loaf, that Vincent had never owned a toaster.",
+          "translations": {
+            "uk": "Десь посеред другої хлібини з'ясувалося, що Вінсент ніколи не мав тостера."
+          }
+        },
+        {
+          "text": "He had grown up in a house where his grandmother made bread on a griddle, and since then he had lived with flatmates who ate takeaway.",
+          "translations": {
+            "uk": "Він виріс у домі, де бабуся пекла хліб на сковорідці, а потім жив із сусідами по квартирі, які харчувалися їжею на винос."
+          }
+        },
+        {
+          "text": "He was, therefore, an ideal reader: intelligent, willing and entirely ignorant.",
+          "translations": {
+            "uk": "Тож він був ідеальним читачем: розумним, охочим і цілковито необізнаним."
+          }
+        },
+        {
+          "text": "Wanjiru watched him burn four slices in a row and made eleven pages of notes.",
+          "translations": {
+            "uk": "Ванджіру спостерігала, як він спалив чотири скибки поспіль, і списала одинадцять сторінок нотаток."
+          }
+        },
+        {
+          "text": "Under \"Skills the mentor has passed on\", the second form said, \"How to read a product with your hands.\"",
+          "translations": {
+            "uk": "У графі «Навички, які передала наставниця» друга форма містила: «Як читати виріб руками»."
+          }
+        },
+        {
+          "text": "Under \"Skills the mentee has passed on\", Wanjiru wrote, after some thought, \"How to set off the smoke alarm in a new and creative way.\"",
+          "translations": {
+            "uk": "У графі «Навички, які передав підопічний» Ванджіру, трохи подумавши, написала: «Як по-новому й творчо змусити спрацювати пожежну сигналізацію»."
+          }
+        },
+        {
+          "text": "Wendy drew a slightly larger mountain.",
+          "translations": {
+            "uk": "Венді намалювала трохи більшу гору."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The third month brought the safety warnings.",
+          "translations": {
+            "uk": "Третій місяць приніс попередження про безпеку."
+          }
+        },
+        {
+          "text": "Every manual the company published contained the same forty warnings, arranged in nine different formats for nine different markets.",
+          "translations": {
+            "uk": "Кожна інструкція компанії містила ті самі сорок застережень у дев'яти різних форматах для дев'яти різних ринків."
+          }
+        },
+        {
+          "text": "Wanjiru had spent part of every working week for three decades copying them by hand into each new document.",
+          "translations": {
+            "uk": "Три десятиліття Ванджіру щотижня витрачала частину робочого часу на те, щоб вручну переносити їх у кожен новий документ."
+          }
+        },
+        {
+          "text": "She regarded this as a form of penance.",
+          "translations": {
+            "uk": "Вона вважала це своєрідною покутою."
+          }
+        },
+        {
+          "text": "Vincent watched her do it once, said nothing, and the next morning showed her how to make the software do it in a fraction of the time, checking every line against the official list.",
+          "translations": {
+            "uk": "Вінсент одного разу подивився, як вона це робить, нічого не сказав, а наступного ранку показав, як змусити програму виконувати це в рази швидше, звіряючи кожен рядок з офіційним переліком."
+          }
+        },
+        {
+          "text": "Wanjiru was suspicious for a week, then cautiously grateful, and then, to her own surprise, rather annoyed that nobody had shown her twenty years earlier.",
+          "translations": {
+            "uk": "Тиждень Ванджіру ставилася до цього підозріливо, потім обережно вдячно, а тоді, на власний подив, навіть розсердилася, що ніхто не показав їй цього двадцять років тому."
+          }
+        },
+        {
+          "text": "That month, for the first time, both columns of the form were full.",
+          "translations": {
+            "uk": "Того місяця обидві графи форми вперше були заповнені."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "In the fourth and fifth months they settled into a rhythm that neither of them would have chosen and both of them came to rely on.",
+          "translations": {
+            "uk": "На четвертий і п'ятий місяці вони увійшли в ритм, якого жоден із них не обрав би, але на який обоє почали покладатися."
+          }
+        },
+        {
+          "text": "Vincent produced drafts at alarming speed, and Wanjiru took them to pieces with a pencil, asking at every step what a tired person in a kitchen would actually do.",
+          "translations": {
+            "uk": "Вінсент видавав чернетки з тривожною швидкістю, а Ванджіру розбирала їх олівцем на шматки, на кожному кроці питаючи, що насправді зробила б утомлена людина на кухні."
+          }
+        },
+        {
+          "text": "Vincent began, without being asked, to test every product before he described it.",
+          "translations": {
+            "uk": "Вінсент почав, без жодного прохання, випробовувати кожен виріб, перш ніж його описати."
+          }
+        },
+        {
+          "text": "He assembled a bookcase upside down, set a kettle to boil without water and once spent forty minutes trapped in the instructions for a folding chair.",
+          "translations": {
+            "uk": "Він зібрав книжкову шафу догори дриґом, поставив кип'ятитися чайник без води, а одного разу на сорок хвилин застряг в інструкції до розкладного стільця."
+          }
+        },
+        {
+          "text": "When he finally emerged, he rewrote the instructions from the beginning, and the new version opened with the sentence: \"This chair is cleverer than it looks, but so are you.\"",
+          "translations": {
+            "uk": "Коли він нарешті вибрався, то переписав інструкцію з самого початку, і нова версія відкривалася реченням: «Цей стілець розумніший, ніж здається, але ви теж»."
+          }
+        },
+        {
+          "text": "Wanjiru, who had avoided jokes in manuals on principle for three decades, read it twice and left it in.",
+          "translations": {
+            "uk": "Ванджіру, яка три десятиліття принципово уникала жартів в інструкціях, перечитала це двічі й залишила."
+          }
+        },
+        {
+          "text": "His manuals became slower, and better, and the customer reviews began to mention that strange feeling of someone standing next to you.",
+          "translations": {
+            "uk": "Його інструкції стали повільнішими — і кращими, а у відгуках клієнтів почало з'являтися те саме дивне відчуття, ніби поруч хтось стоїть."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The toaster manual was finished in her final week.",
+          "translations": {
+            "uk": "Інструкцію до тостера завершили в її останній тиждень."
+          }
+        },
+        {
+          "text": "Wanjiru read it from beginning to end with a pencil in her hand and found nothing to correct, which had never happened to her before with anyone's work, including her own.",
+          "translations": {
+            "uk": "Ванджіру прочитала її від початку до кінця з олівцем у руці й не знайшла нічого, що варто виправити, — такого з нею не траплялося ще ніколи, з нічиєю роботою, зокрема й власною."
+          }
+        },
+        {
+          "text": "Vincent read it over her shoulder and pretended not to be pleased.",
+          "translations": {
+            "uk": "Вінсент прочитав через її плече й удав, що не радіє."
+          }
+        },
+        {
+          "text": "She put the pencil down and felt, for a moment, slightly lost.",
+          "translations": {
+            "uk": "Вона відклала олівець і на мить відчула легку розгубленість."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On her last afternoon there was cake, a speech from Wendy and a card signed by people she had never spoken to.",
+          "translations": {
+            "uk": "Останнього дня по обіді був торт, промова Венді й листівка з підписами людей, з якими вона ніколи не розмовляла."
+          }
+        },
+        {
+          "text": "Vincent gave her a thin booklet with a plain cover.",
+          "translations": {
+            "uk": "Вінсент подарував їй тоненьку брошурку в простій обкладинці."
+          }
+        },
+        {
+          "text": "It was handwritten, and he told her, a little defensively, that he had not used the software for any of it.",
+          "translations": {
+            "uk": "Вона була написана від руки, і він трохи захисним тоном сказав, що не використовував програму для жодного її рядка."
+          }
+        },
+        {
+          "text": "The title read: \"How to Operate Wanjiru: A User's Guide.\"",
+          "translations": {
+            "uk": "Назва була така: «Як користуватися Ванджіру: посібник користувача»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She opened it at the first page.",
+          "translations": {
+            "uk": "Вона розгорнула першу сторінку."
+          }
+        },
+        {
+          "text": "\"Before use,\" it began, \"allow her to finish her first cup of tea. Do not interrupt her while she is holding a pencil.\"",
+          "translations": {
+            "uk": "«Перед використанням, — починалася брошурка, — дайте їй допити першу чашку чаю. Не перебивайте, поки вона тримає олівець»."
+          }
+        },
+        {
+          "text": "\"If she asks what a tired person in a kitchen would do, answer honestly.\"",
+          "translations": {
+            "uk": "«Якщо вона питає, що зробила б утомлена людина на кухні, відповідайте чесно»."
+          }
+        },
+        {
+          "text": "\"Warning: she will claim to dislike the mentoring form. This is not true.\"",
+          "translations": {
+            "uk": "«Застереження: вона стверджуватиме, що не любить форму для наставництва. Це неправда»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "There was a section on troubleshooting, a diagram of her desk, and a final page headed \"Retirement mode\", which recommended long walks, frozen crumpets and, in Vincent's careful handwriting, \"pressing the defrost button twice\".",
+          "translations": {
+            "uk": "Був розділ про усунення несправностей, схема її столу й остання сторінка під заголовком «Режим пенсії», де радили довгі прогулянки, заморожені млинці й, старанним Вінсентовим почерком, «натиснути кнопку розморожування двічі»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Wanjiru read that line, and her hand moved automatically towards her pencil.",
+          "translations": {
+            "uk": "Ванджіру прочитала цей рядок, і її рука машинально потяглася до олівця."
+          }
+        },
+        {
+          "text": "Then she looked at Vincent, who was watching her with an expression she recognised from the day he had burned four slices of toast, and she understood that the mistake was deliberate.",
+          "translations": {
+            "uk": "Тоді вона глянула на Вінсента, який дивився на неї з тим самим виразом, що й того дня, коли спалив чотири скибки, і зрозуміла, що помилка навмисна."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She left it exactly as it was.",
+          "translations": {
+            "uk": "Вона залишила все як є."
+          }
+        },
+        {
+          "text": "On the final form, under \"Skills the mentor has passed on\", she wrote one word, \"Everything,\" and under \"Skills the mentee has passed on\", after a long pause, she wrote, \"When to put the pencil down.\"",
+          "translations": {
+            "uk": "В останній формі в графі «Навички, які передала наставниця» вона написала одне слово: «Усе», а в графі «Навички, які передав підопічний» після довгої паузи вивела: «Коли відкласти олівець»."
+          }
+        },
+        {
+          "text": "Wendy returned it with a drawing of the same mountain, and this time there was a small flag on the top.",
+          "translations": {
+            "uk": "Венді повернула її з малюнком тієї самої гори, але цього разу на вершині майорів маленький прапорець."
+          }
+        }
+      ]
+    }
+  ]
+}

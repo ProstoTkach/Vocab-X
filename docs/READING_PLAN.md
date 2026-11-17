@@ -10,8 +10,13 @@ checks); the session rows below replace its "Sessions" table for this module.
 
 ## Progress and handoff
 
-Next: **owner decisions** (section "Owner decisions"), then session **R1**.
-Done: R0 (this document, six pilot texts in `packages/content/src/texts/en/`, 2026-11-16).
+Next: **R6** (audio script and the provider's voices, Opus design / Sonnet script) starts only after the owner has seen that reading is used, and R7 follows R6. Owner decisions 1–3 were taken as accepted when
+the owner started R1; decision 3 still waits for the legal review. The library set was changed to
+favour B1–B2 (owner, 2026-11-17).
+Done: R0 (this document, six pilot texts in `packages/content/src/texts/en/`, 2026-11-16); R1 (word
+data, `lemmatize` for `en`, `core/reading/*`, `pnpm reading:validate`, thresholds calibrated on
+the pilots, 2026-11-17); R2 run 1 (A1, nine texts, 2026-11-17); R2 run 2 (A2 part 1, fifteen texts:
+two series of five, 2026-11-17; run 3 takes lengths 4 × 1 min, 4 × 8 min and one free); R3 (reader page `/reading/<slug>`, plain list `/reading`, word popover with "add", reading record, service worker rule, 2026-11-17); R4 (deck of a text with `Deck.textId`, add / skip warm-up, quiz after reading, `deckToTsv` and the export button on the deck page, 2026-11-17). R5 (reading tab: topics on first open, shelves, text card, keyword search and filters, `AppSettings.reading`, 2026-11-17). R8 (own texts: paste or `.txt`, local key `reading-own` with limits, share target `GET /reading/new`, device voice by accent and speed, 2026-11-17). R9 without the audio-host items (events `reading_*`, XP for a finished library text via `awardReadingXp` with `READING_XP`: once per text, daily cap, `settings.readingXp` on the device; README, DEVELOPMENT, DATA_MAP, `/privacy`, e2e and axe, 2026-11-17); the audio-host lines of `/privacy` and DATA_MAP wait for R6.
 
 Handoff: as in `docs/PRELAUNCH_PLAN.md` ("Handoff rule"): work log entry headed `R<n>`, manual
 checks, then the model and a ready prompt for the next row. Update the two lines above.
@@ -56,34 +61,36 @@ checks, then the model and a ready prompt for the next row. Update the two lines
 6. **No new value in `WordSource`.** A word saved from a library text gets `source: 'public_deck'`
    and the new optional `Example.text`; that field, not the source, says where it came from.
 7. **First version:** English only; sentence translations into Ukrainian only; two accents
-   (en-US, en-GB), one voice each; 120 texts (6 levels × 20).
+   (en-US, en-GB), one voice each; 120 texts, most of them B1–B2 (section "Library set").
 
 ## Word data for English (licences)
 
 Found by search on 2026-11-16; licence texts were not opened one by one. **R1 opens each licence
 page before adding a file** and writes the entry in `docs/LICENSES.md` and the Credits page.
 
-| Data                | Source                                             | Licence (as found)                                           | Use                                                          |
-| ------------------- | -------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| CEFR levels A1–B2   | CEFR-J Wordlist 1.5 (Tono Lab, TUFS)               | free for research and commercial use, citation required      | **primary level of a word**                                  |
-| CEFR levels C1–C2   | Octanove Vocabulary Profile 1.0                    | CC BY-SA 4.0                                                 | **primary level of a word**                                  |
-| Frequency           | hermitdave/FrequencyWords `en` (film subtitles)    | data CC BY-SA 4.0 (code MIT)                                 | **rank of a lemma** (spoken, fits stories and dialogues)     |
-| Frequency, other    | wordfreq                                           | data CC BY-SA 4.0 (code MIT/Apache by version)               | alternative if the subtitle list proves too noisy            |
-| Core words          | NGSL 1.2 (2809 words)                              | CC BY-SA 4.0                                                 | check of the first bands only; too short to be the main list |
-| Form → lemma        | 12dicts (`2+2+3lem`)                               | public domain (the 12dicts package; file name not confirmed) | **primary lemma table**                                      |
-| Form → lemma, other | michmech/lemmatization-lists                       | ODbL 1.0                                                     | fills gaps                                                   |
-| Form → lemma, other | AGID (Kevin Atkinson)                              | permissive, WordNet-style notice                             | fills gaps                                                   |
-| **Not to be used**  | Oxford 3000/5000, English Vocabulary Profile, COCA | proprietary                                                  | —                                                            |
+| Data                | Source                                             | Licence (as found)                                      | Use                                                          |
+| ------------------- | -------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------------------------ |
+| CEFR levels A1–B2   | CEFR-J Wordlist 1.5 (Tono Lab, TUFS)               | free for research and commercial use, citation required | **primary level of a word** (used, R1)                       |
+| CEFR levels C1–C2   | Octanove Vocabulary Profile 1.0                    | CC BY-SA 4.0                                            | **primary level of a word**                                  |
+| Frequency           | hermitdave/FrequencyWords `en` (film subtitles)    | data CC BY-SA 4.0 (code MIT)                            | **rank of a lemma** (spoken, fits stories and dialogues)     |
+| Frequency, other    | wordfreq                                           | data CC BY-SA 4.0 (code MIT/Apache by version)          | alternative if the subtitle list proves too noisy            |
+| Core words          | NGSL 1.2 (2809 words)                              | CC BY-SA 4.0                                            | check of the first bands only; too short to be the main list |
+| Form → lemma        | 12dicts (`2+2+3lem`)                               | public domain                                           | **not used (R1)**: mixes derived words ("childish") in       |
+| Form → lemma, other | michmech/lemmatization-lists                       | ODbL 1.0                                                | not used (R1): AGID is enough, no second share-alike licence |
+| Form → lemma        | AGID 2016.01.19 (Kevin Atkinson)                   | permissive, notice kept; WordNet 1.6 notice             | **lemma table** (used, R1)                                   |
+| **Not to be used**  | Oxford 3000/5000, English Vocabulary Profile, COCA | proprietary                                             | —                                                            |
 
 CC BY-SA and ODbL are share-alike: the file built from them is published under the same licence
 and credited. Reading taken here (to be confirmed in the owner's legal review, `docs/LEGAL_REVIEW.md`):
 the data file is a separate work, the application code is not covered. R1 therefore keeps the
 derived file apart from code (one JSON per language) with its licence beside it.
 
-Shape of the derived file (`packages/content/src/lexicon/en.json`, built by a script from the
-sources, loaded lazily, never in the main bundle): the first 20 000 lemmas in rank order with a
-level where one is known, and a form → lemma table for forms that differ from their lemma.
-Estimate: 300–500 KB gzipped (20 000 lemmas ≈ 150 KB, ≈ 60 000 forms ≈ 300 KB; to be measured in R1).
+Shape of the derived file (`packages/content/src/lexicon/en.json`, built by `pnpm lexicon:build`
+from the sources, loaded lazily by `loadLexicon('en')`, never in the main bundle): the first 20 000
+lemmas in rank order plus the CEFR-tagged lemmas beyond them, one tag character per lemma, and only
+the forms the regular rules (`lexicon/rules.ts`) get wrong. Lemmas use British spelling ("color" →
+colour). Measured in R1: 21 563 lemmas (8 502 tagged), 6 285 stored forms, 268 KB, **111 KB gzipped**.
+Licence and notices: `packages/content/src/lexicon/LICENSE.md`, `docs/LICENSES.md` 4.1.
 
 ## Level criteria (starting values, estimate)
 
@@ -91,18 +98,25 @@ Counted on tokens after lemmatization. Names (a capitalized token that is not fi
 sentence and is not in the list) and numbers are left out of every share.
 
 A token is **at level L or below** when its lemma's CEFR tag is ≤ L, or, with no tag, when its
-rank is within the fallback rank of L.
+rank is within the fallback rank of L. Calibrated in R1 on the six pilots (values in
+`packages/core/src/config/params.ts`, `READING_LEVELS`; measurements in `docs/WORKLOG.md`, R1).
 
-| Level | Fallback rank | Tokens at ≤ L, min | Tokens two levels above or more, max | Unique lemmas at exactly L, min | Mean sentence, words | Longest sentence |
-| ----- | ------------- | ------------------ | ------------------------------------ | ------------------------------- | -------------------- | ---------------- |
-| A1    | 1 000         | 92%                | 2%                                   | —                               | 5–8                  | 12               |
-| A2    | 2 000         | 90%                | 2%                                   | 8%                              | 7–10                 | 16               |
-| B1    | 3 500         | 90%                | 2%                                   | 8%                              | 9–13                 | 23               |
-| B2    | 6 000         | 90%                | 3%                                   | 8%                              | 12–17                | 30               |
-| C1    | 10 000        | 90%                | 3% outside the first 20 000          | 8%                              | 14–21                | 40               |
-| C2    | 20 000        | —                  | 4% outside the first 20 000          | 8% at C1 or C2                  | 15–24                | 45               |
+| Level | Fallback rank | Tokens at ≤ L, min | Tokens two levels above or more, max | Unique lemmas at L or harder, min | Mean sentence, words | Longest sentence |
+| ----- | ------------- | ------------------ | ------------------------------------ | --------------------------------- | -------------------- | ---------------- |
+| A1    | 1 000         | 95%                | 2%                                   | —                                 | 5–8                  | 12               |
+| A2    | 2 000         | 95%                | 2%                                   | 5%                                | 7–10                 | 16               |
+| B1    | 3 500         | 95%                | 2%                                   | 3%                                | 8–13                 | 23               |
+| B2    | 6 000         | 95%                | 3%                                   | 2.5%                              | 12–17                | 30               |
+| C1    | 10 000        | 95%                | 3% outside the first 20 000          | 3%                                | 14–21                | 40               |
+| C2    | 20 000        | —                  | 4% outside the first 20 000          | 8% at C1 or harder                | 15–24                | 45               |
 
-- "Unique lemmas at exactly L" keeps a text from being too easy for its level.
+- "Unique lemmas at L or harder" (off the list included) keeps a text from being too easy for its
+  level. R1 replaced "at exactly L": the C1 pilot has more C2 words than C1 ones, and CEFR-J puts
+  many common words high ("friendly" B2, "sometimes" B1), so the exact band said little. Each
+  threshold sits between the pilot of the level and the pilot one level down.
+- Names: a capitalized word no CEFR list has (not first in its sentence, or not in the list at
+  all), two capitalized words in a row inside a sentence ("Mill Road"), and the speakers of a
+  dialogue. Words in capitals ("NOT") are emphasis, not names.
 - The upper bound of the mean and the longest sentence fail a text; the **lower bound of the mean
   only warns**. One-word lines pull the mean down in any format: measured on the pilots
   (2026-11-16), the C1 letter has a mean of 10.0 because of four quoted one-word sentences, the
@@ -128,8 +142,8 @@ Length is promised to the learner as reading time. Words = minutes × reading ra
 | C1    | 170            | 170   | 510   | 850   | 1360  |
 | C2    | 190            | 190   | 570   | 950   | 1520  |
 
-First library, 20 texts a level with the four lengths in equal numbers: 85 minutes a level,
-≈ 63 750 words in all (85 × the sum of the rates, 750), ≈ 365 000 characters (× 5.7, estimate).
+First library (section "Library set"): 120 texts, lengths spread evenly inside a level, A1
+without 8 minutes: ≈ 61 000 words, ≈ 350 000 characters (× 5.7, estimate).
 
 ## Formats and what makes a text worth reading
 
@@ -143,8 +157,12 @@ Rules for the author:
    describes ("My family", "My day").
 2. **The first two sentences raise a question** the reader wants answered.
 3. **An episode of a serial stops at an open question**; the last episode answers all of them.
-   A series has 5–8 episodes of one level and one length.
-4. **People, not types.** A name, one concrete detail, one thing the person wants.
+   A series has 5–8 episodes of one level and one length. Each episode also stands on its own:
+   one or two early sentences remind what happened, without "In the last episode…".
+4. **People, not types.** A name, one concrete detail, one thing the person wants, and something
+   in the way. The reader should know by the third sentence what the hero wants. Show it in
+   scenes — action and a few lines of speech, not "She was angry and they argued"; a surprise is
+   prepared earlier (a detail the reader saw but did not weigh), never pulled from nowhere.
 5. **Humour and warmth over drama.** No violence, no politics, no religion, no illness as a plot,
    nothing that reads badly out of context.
 6. **Nothing about the real world that can be wrong**: no real people, events, dates, figures or
@@ -157,9 +175,62 @@ Rules for the author:
     name is written the same way through the whole series.
 11. A text built on a deck (`deckId`) uses at least 8 of the deck's words, each in a sentence that
     shows its meaning.
+12. **New people and new plots.** Before writing, look at the titles, keywords and names of the
+    texts already in `packages/content/src/texts/en/`; no hero name, setting or twist twice in
+    the library. Topics spread over the topic decks, not all `home` and `travel`.
+13. **The card line (`summaryI18n`) hooks without telling the ending.**
 
-A level's set of 20: 2 series of 5 episodes, 6 stories, 4 dialogues, chats, letters or diaries
-(and essays from C1); lengths 1, 3, 5 and 8 minutes in equal numbers; 4 texts built on a deck.
+## Library set
+
+Most learners are around B1–B2, so the middle levels get most texts (owner, 2026-11-17). The six
+pilots count in their level. A series has one level and one length; lengths 1, 3, 5, 8 minutes are
+spread evenly over a level's other texts (A1: 1, 3, 5 only — 480 words at A1 drag). Texts built on
+a deck are about one in five.
+
+| Level | Texts | Series (episodes)                     | Stories | Dialogues, chats, letters, diaries, howto, essays | On a deck | Pilot counted                 |
+| ----- | ----- | ------------------------------------- | ------- | ------------------------------------------------- | --------- | ----------------------------- |
+| A1    | 10    | 1 (5)                                 | 3       | 2                                                 | 2         | `wrong-bag` (story)           |
+| A2    | 25    | 2 (10)                                | 9       | 6                                                 | 5         | `feeding-milo` (chat)         |
+| B1    | 30    | 3 (16: `night-bus` has 6, two more 5) | 9       | 5                                                 | 6         | `night-bus-1` (serial)        |
+| B2    | 30    | 3 (15)                                | 9       | 6                                                 | 6         | `two-weeks-notice` (dialogue) |
+| C1    | 15    | 1 (5)                                 | 6       | 4 (2 of them essays)                              | 3         | `previous-tenant` (letter)    |
+| C2    | 10    | 1 (5)                                 | 3       | 2 (essays or letters)                             | 2         | `unfinished-things` (essay)   |
+
+### R2 runs
+
+Nine chats; each writes only new texts (the pilot is already there). A run works on its own in
+batches of five and stops only when all its texts pass. Every run is Opus (Fable is no longer
+available, owner, 2026-11-17): effort high for a run with a series, medium for runs 3, 5, 7.
+
+| Run | Model | Level, part | New texts | Composition                                                            | On a deck |
+| --- | ----- | ----------- | --------- | ---------------------------------------------------------------------- | --------- |
+| 1   | O     | A1          | 9         | 1 series of 5; 2 stories, 1 dialogue, 1 chat                           | 2         |
+| 2   | O     | A2, 1 of 2  | 15        | 2 series of 5; 3 stories, 1 dialogue, 1 letter                         | 3         |
+| 3   | O     | A2, 2 of 2  | 9         | 6 stories, 1 dialogue, 1 chat, 1 diary                                 | 2         |
+| 4   | O     | B1, 1 of 2  | 15        | `night-bus` episodes 2–6; 1 series of 5; 3 stories, 1 dialogue, 1 chat | 3         |
+| 5   | O     | B1, 2 of 2  | 14        | 1 series of 5; 6 stories, 1 letter, 1 diary, 1 howto                   | 3         |
+| 6   | O     | B2, 1 of 2  | 15        | 2 series of 5; 3 stories, 1 letter, 1 diary                            | 3         |
+| 7   | O     | B2, 2 of 2  | 14        | 1 series of 5; 6 stories, 1 chat, 1 diary, 1 howto                     | 3         |
+| 8   | O     | C1          | 14        | 1 series of 5; 6 stories, 1 dialogue, 2 essays                         | 3         |
+| 9   | O     | C2          | 9         | 1 series of 5; 3 stories, 1 letter                                     | 2         |
+
+Prompt of a run (only the four lines of the header change):
+
+```
+РАН: <номер из таблицы «R2 runs»>
+УРОВЕНЬ: <A1…C2>, <часть>
+НОВЫХ ТЕКСТОВ: <число>
+СОСТАВ: <строка «Composition» и «On a deck» из таблицы>
+
+Сессия R2 из docs/READING_PLAN.md. Прочитай только разделы «Formats and what makes a text
+worth reading», «Library set» (с «R2 runs»), «Length», «Level criteria», «File formats → Text»,
+пилот своего уровня и заголовки/keywords/имена уже лежащих текстов в packages/content/src/texts/en/.
+Пиши тексты пачками по пять, без остановок: после каждой пачки `pnpm reading:validate -v`, упавшие
+переписывай (лексикой и длиной предложений, пороги не трогай). Если текст проходит только ценой
+живости — оставь живой вариант и вынеси его в отчёт. В конце: таблица текстов с долями из
+валидатора, 2–3 текста, которые владельцу вычитать первыми, запись в WORKLOG, раздел в
+to_test_locally и шапка следующего рана.
+```
 
 ## File formats
 
@@ -216,9 +287,11 @@ Written by `pnpm reading:validate`, never by hand. One entry per text:
   "keywords": ["bus", "night", "stranger", "mystery"],
   "series": { "id": "series:en-b1-night-bus", "episode": 1, "of": 6 },
   "deckId": null,
-  // Ranks of the unique lemmas, ascending; 0 stands for a lemma outside the list.
+  // Ranks of the unique lemmas, ascending; one 0 for each lemma outside the list. Names left out.
   // Coverage and "has my words" are computed from this without opening the text.
   "lemmas": [1, 2, 3, 5, 8, 13],
+  // Tokens of each lemma, aligned with "lemmas" (added in R1: coverage is a share of tokens).
+  "counts": [9, 6, 4, 1, 2, 1],
   "audio": [
     {
       "voice": "en-GB-1",
@@ -265,8 +338,8 @@ reading tab is first opened and cached.
 
 - A changed text gets a new hash; the manifest lists audio only when `textHash` matches, so the
   player never highlights the wrong sentence. The script re-records only what changed.
-- Size of the first library (estimate): ≈ 63 750 words at ≈ 140 words a minute ≈ 455 minutes
-  ≈ 220 MB per voice, 440 MB for two.
+- Size of the first library (estimate): ≈ 61 000 words at ≈ 140 words a minute ≈ 435 minutes
+  ≈ 210 MB per voice, 420 MB for two.
 
 ## TTS providers
 
@@ -311,11 +384,14 @@ max-age=31536000, immutable`); the security headers get `media-src` for the audi
 | `AppSettings`                       | `reading?: { topics: string[]; targetCoverage: number; tint: boolean; voice?: string; rate?: number }` | settings stay per device, as today                                                                              |
 | local only, key `vocabx:v1:reading` | `{ [textId]: { sentence: number; openedAt: number; finishedAt?: number; quizAt?: number } }`           | at most 200 texts, oldest dropped; not synced in the first version                                              |
 
-- R1 checks first how the zod schemas in `packages/core/src/schemas.ts` treat an unknown key
-  (strip or reject). If an older device rejects a word because of `Example.text`, the field waits
-  for a `SYNC_PROTOCOL` step and R3 stores the reference only in the local reading record.
-- The local schema change follows "Ключові рішення" in `docs/DEVELOPMENT.md`: a migration in
-  `packages/data/src/local/schema.ts`, the frozen `storage-v2.json` test stays green.
+- R1 checked: `exampleSchema` in `packages/core/src/schemas.ts` is a plain `z.object`, which
+  **strips** an unknown key. An older device accepts a word with `Example.text` but drops the
+  field; if it then saves the word again, the link back to the text is lost (the sentence itself
+  stays). R3 decided: acceptable (the sentence stays, only the "open in the text" link is lost); the
+  field is `Example.from`, because `Example.text` is the sentence itself.
+- The local schema change follows "Ключові рішення" in `docs/DEVELOPMENT.md`. R3: the new key
+  `reading` and `Example.from` are optional, so no migration and no version bump (a bump rewrites
+  `meta` on open and breaks the frozen `storage-v2.json` test); `schema.ts` only gets the key.
 - Known lemmas are derived on the device and not stored: lemmas of the learner's words that have
   progress, the "learned" deck, and every lemma at or below the level **under** the placement
   level (placed at B1 ⇒ A1 and A2 words count as known). Estimate; R1 may tune it.
@@ -333,22 +409,24 @@ due words in the text, topic match, not read yet, next episode of a started seri
 
 ## Sessions
 
-One row = one chat. Models: **F** Fable, **O** Opus, **S** Sonnet, **H** Haiku.
+One row = one chat. Models: **O** Opus, **S** Sonnet, **H** Haiku (**F** Fable only for R0; no
+longer available).
 MVP is R1–R5 (reading). R6–R7 (audio) start after the owner has seen that reading is used.
 
-| #   | Model                    | Steps                                                                                                                                                                                            | Why together                                              | Start from                                                                                             | Gate                                                  |
-| --- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | ----------------------------------------------------- |
-| R1  | O, high                  | Word data for English (licences opened, `LICENSES.md`, Credits); `lemmatize` for `en`; `core/reading/*`; `tools/reading-validate` + `pnpm reading:validate`; thresholds calibrated on the pilots | The validator is the first user of the data and the logic | `packages/core/src/language.ts`, `schemas.ts`, `packages/content/src/adapters/en.ts`, the pilot texts  | owner decisions 1–3 below                             |
-| R2  | F or O, one chat a level | 20 texts of the level, validated in batches of five                                                                                                                                              | One level's rules and vocabulary stay in one context      | "Formats", "Length", "Level criteria", "Text" above; the pilot text of the level                       | owner reads the list flagged for review               |
-| R3  | S                        | Reader page: text by sentences, word tint by status, word popover and "add", sentence translation, reading record, `/reading/*` in the service worker                                            | One screen and its data                                   | `components/review`, `lib/lexicon/use-lexicon.ts`, `packages/data/src/local/schema.ts`, `public/sw.js` | —                                                     |
-| R4  | S                        | Deck of a text (add / skip picker), warm-up before, quiz after, `deckToTsv` and the export button                                                                                                | All of it turns a text into cards                         | `components/library/word-picker.tsx`, `core/decks.ts` (`builtinPickState`), `core/sentence.ts`         | —                                                     |
-| R5  | S                        | Reading tab: topics on first open, shelves, card of a text, keyword search and filters                                                                                                           | One screen over the manifest                              | `components/shell/sidebar.tsx`, `components/library/*`, `core/reading/search.ts`, `rank.ts`            | owner decides whether audio (R6–R7) goes ahead        |
-| R6  | O design, S script       | `tools/reading-tts`: record, join, timings, upload, manifest; `media-src`; the six pilots in both candidate voices                                                                               | The timing format and the script that writes it           | "Audio and timings" above, `next.config.ts` headers                                                    | owner picks the provider by ear; provider account, R2 |
-| R7  | O, medium                | Audio player in the reader: highlight, jump, speed, accent, pause-and-repeat, listen first, dictation, lock-screen controls, save for offline                                                    | Playback state and its edge cases in one place            | R3's reader, `core/reading/timings.ts`, `core/grading.ts`                                              | —                                                     |
-| R8  | S                        | Own text: paste or `.txt`, kept on the device with a size limit; share target; device voice by accent and speed                                                                                  | The same reader fed from another source                   | R3's reader, `lib/speech.ts`, the web manifest                                                         | —                                                     |
-| R9  | S (key parity: H)        | Analytics events, XP for a finished text with a daily cap, full e2e, axe, README, `DEVELOPMENT.md`, `DATA_MAP.md`, `/privacy`                                                                    | Closing checklist                                         | `lib/analytics/schema.ts`, `core/xp.ts`, `e2e/fixtures.ts`                                             | owner's legal read of the `/privacy` lines            |
+| #   | Model              | Steps                                                                                                                                                                                            | Why together                                              | Start from                                                                                             | Gate                                                  |
+| --- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | ----------------------------------------------------- |
+| R1  | O, high            | Word data for English (licences opened, `LICENSES.md`, Credits); `lemmatize` for `en`; `core/reading/*`; `tools/reading-validate` + `pnpm reading:validate`; thresholds calibrated on the pilots | The validator is the first user of the data and the logic | `packages/core/src/language.ts`, `schemas.ts`, `packages/content/src/adapters/en.ts`, the pilot texts  | owner decisions 1–3 below                             |
+| R2  | O, nine runs       | The texts of "Library set" in the runs of "R2 runs", validated in batches of five                                                                                                                | One level's rules and vocabulary stay in one context      | "Formats", "Length", "Level criteria", "Text" above; the pilot text of the level                       | owner reads the list flagged for review               |
+| R3  | S                  | Reader page: text by sentences, word tint by status, word popover and "add", sentence translation, reading record, `/reading/*` in the service worker                                            | One screen and its data                                   | `components/review`, `lib/lexicon/use-lexicon.ts`, `packages/data/src/local/schema.ts`, `public/sw.js` | —                                                     |
+| R4  | S                  | Deck of a text (add / skip picker), warm-up before, quiz after, `deckToTsv` and the export button                                                                                                | All of it turns a text into cards                         | `components/library/word-picker.tsx`, `core/decks.ts` (`builtinPickState`), `core/sentence.ts`         | —                                                     |
+| R5  | S                  | Reading tab: topics on first open, shelves, card of a text, keyword search and filters                                                                                                           | One screen over the manifest                              | `components/shell/sidebar.tsx`, `components/library/*`, `core/reading/search.ts`, `rank.ts`            | owner decides whether audio (R6–R7) goes ahead        |
+| R6  | O design, S script | `tools/reading-tts`: record, join, timings, upload, manifest; `media-src`; the six pilots in both candidate voices                                                                               | The timing format and the script that writes it           | "Audio and timings" above, `next.config.ts` headers                                                    | owner picks the provider by ear; provider account, R2 |
+| R7  | O, medium          | Audio player in the reader: highlight, jump, speed, accent, pause-and-repeat, listen first, dictation, lock-screen controls, save for offline                                                    | Playback state and its edge cases in one place            | R3's reader, `core/reading/timings.ts`, `core/grading.ts`                                              | —                                                     |
+| R8  | S                  | Own text: paste or `.txt`, kept on the device with a size limit; share target; device voice by accent and speed                                                                                  | The same reader fed from another source                   | R3's reader, `lib/speech.ts`, the web manifest                                                         | —                                                     |
+| R9  | S (key parity: H)  | Analytics events, XP for a finished text with a daily cap, full e2e, axe, README, `DEVELOPMENT.md`, `DATA_MAP.md`, `/privacy`                                                                    | Closing checklist                                         | `lib/analytics/schema.ts`, `core/xp.ts`, `e2e/fixtures.ts`                                             | owner's legal read of the `/privacy` lines            |
 
-Effort: R1 Opus high; R2 the highest writing quality available, medium; R7 Opus medium; the
+Effort: R1 Opus high; R2 Opus high for the runs with a series (1, 2, 4, 6, 8, 9: the episodes
+are planned together), medium for runs 3, 5, 7; R7 Opus medium; the
 Sonnet rows medium. A Sonnet session stuck on a design question stops and hands off to Opus.
 
 ## Owner decisions

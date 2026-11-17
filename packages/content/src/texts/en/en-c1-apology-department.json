@@ -1,0 +1,546 @@
+{
+  "id": "text:en-c1-apology-department",
+  "lang": "en",
+  "cefr": "C1",
+  "minutes": 8,
+  "format": "story",
+  "title": "The Apology Department",
+  "titleI18n": {
+    "uk": "Відділ вибачень"
+  },
+  "summaryI18n": {
+    "uk": "Нова програма пише такі чудові листи з вибаченнями, що клієнти починають скаржитися навмисно.",
+    "en": "A new program writes such beautiful letters of apology that customers start complaining on purpose."
+  },
+  "topics": ["ai", "work"],
+  "keywords": ["apology", "complaint", "customer", "department", "letter", "bench", "software"],
+  "deckId": "builtin:en-topic-work",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Vikram had managed the complaints department of a company that sold garden furniture by post for six years, and in that time he had learnt that there are only three kinds of complaint.",
+          "translations": {
+            "uk": "Вікрам шість років керував відділом скарг компанії, що продавала садові меблі поштою, і за цей час з'ясував, що скарги бувають лише трьох видів."
+          }
+        },
+        {
+          "text": "The bench arrived broken; the bench arrived late; or the bench arrived exactly as described, and the customer had simply expected it to change their life.",
+          "translations": {
+            "uk": "Лавка прибула зламаною; лавка прибула із запізненням; або лавка прибула точнісінько такою, як в описі, а клієнт просто сподівався, що вона змінить йому життя."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "His team consisted of four employees, a coffee machine with opinions and a workload that had doubled since the spring.",
+          "translations": {
+            "uk": "Його команда складалася з чотирьох працівників, кавоварки з характером і обсягу роботи, який з весни подвоївся."
+          }
+        },
+        {
+          "text": "Every morning there were more letters than the day before, and every evening Yvonne, his most senior colleague, stayed on to finish them, although she was not paid for the overtime and had stopped pretending she minded.",
+          "translations": {
+            "uk": "Щоранку листів було більше, ніж напередодні, і щовечора Івонн, його найдосвідченіша колега, залишалася, щоб їх доробити, хоча понаднормові їй не оплачували, а вдавати, що їй це байдуже, вона вже перестала."
+          }
+        },
+        {
+          "text": "Vikram had written three reports to head office requesting another person.",
+          "translations": {
+            "uk": "Вікрам написав до головного офісу три доповідні з проханням про ще одного працівника."
+          }
+        },
+        {
+          "text": "Head office had replied, eventually, with a piece of software.",
+          "translations": {
+            "uk": "Головний офіс зрештою відповів програмою."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The program was supposed to draft replies to complaints, which a human being would then check and send.",
+          "translations": {
+            "uk": "Програма мала складати чернетки відповідей на скарги, а людина потім перевіряла б їх і надсилала."
+          }
+        },
+        {
+          "text": "Vikram distrusted it on principle, as he distrusted anything that promised to save time.",
+          "translations": {
+            "uk": "Вікрам принципово їй не довіряв, як не довіряв будь-чому, що обіцяло заощадити час."
+          }
+        },
+        {
+          "text": "But on the first morning he fed it a furious letter from a man whose deckchair had collapsed during a family barbecue, and the reply it produced was, he had to admit, magnificent.",
+          "translations": {
+            "uk": "Але першого ж ранку він згодував їй розлючений лист від чоловіка, чий шезлонг склався під час сімейного барбекю, і відповідь, яку вона видала, була, мусив визнати Вікрам, чудовою."
+          }
+        },
+        {
+          "text": "It apologised without grovelling, explained without making excuses, and included a sentence about the dignity of a man who had been betrayed by his furniture in front of his relatives.",
+          "translations": {
+            "uk": "Вона вибачалася, не плазуючи, пояснювала, не виправдовуючись, і містила речення про гідність чоловіка, якого власні меблі зрадили на очах у родичів."
+          }
+        },
+        {
+          "text": "The customer wrote back to say he had framed it.",
+          "translations": {
+            "uk": "Клієнт відповів, що вставив лист у рамку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Within a month the department had cleared its backlog.",
+          "translations": {
+            "uk": "За місяць відділ розібрав усі завали."
+          }
+        },
+        {
+          "text": "Yvonne went home at five for the first time in a year, and was so disoriented that she rang Vikram from the bus to ask what people normally did in the evenings.",
+          "translations": {
+            "uk": "Івонн уперше за рік пішла додому о п'ятій і була така розгублена, що подзвонила Вікрамові з автобуса й спитала, чим зазвичай займаються люди вечорами."
+          }
+        },
+        {
+          "text": "Vikram spent the afternoons reading the program's letters before they were sent, correcting the occasional oddity.",
+          "translations": {
+            "uk": "Вікрам після обіду читав листи програми, перш ніж їх надсилали, і виправляв поодинокі дивацтва."
+          }
+        },
+        {
+          "text": "Once it promised a customer a replacement umbrella the company had never made.",
+          "translations": {
+            "uk": "Якось вона пообіцяла клієнтові на заміну парасольку, якої компанія ніколи не виготовляла."
+          }
+        },
+        {
+          "text": "Once, in a reply to an elderly woman called Mrs Wexley, it expressed the hope that \"Biscuit will enjoy the new bench as much as you do\".",
+          "translations": {
+            "uk": "А одного разу у відповіді літній жінці на ім'я пані Векслі висловила надію, що «Біскіт тішитиметься новою лавкою не менше за вас»."
+          }
+        },
+        {
+          "text": "Mrs Wexley had not mentioned anyone called Biscuit, and Vikram deleted the line, assuming the program had invented a dog in a moment of misplaced enthusiasm.",
+          "translations": {
+            "uk": "Пані Векслі ні про якого Біскіта не згадувала, і Вікрам видалив рядок, вирішивши, що програма вигадала собаку в пориві недоречного ентузіазму."
+          }
+        },
+        {
+          "text": "Then, because he was tired and the letter was otherwise perfect, he sent it.",
+          "translations": {
+            "uk": "А тоді, оскільки він був утомлений, а решта листа була бездоганною, надіслав його."
+          }
+        },
+        {
+          "text": "It was only the next day that he realised he had deleted the line from the wrong draft.",
+          "translations": {
+            "uk": "Лише наступного дня він зрозумів, що видалив рядок не з тієї чернетки."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At the end of the second month, the complaints began to rise again.",
+          "translations": {
+            "uk": "Наприкінці другого місяця скарг знову побільшало."
+          }
+        },
+        {
+          "text": "This was puzzling, because nothing else had changed: the benches were no more broken and the deliveries no later than before.",
+          "translations": {
+            "uk": "Це було дивно, бо більше нічого не змінилося: лавки не ламалися частіше, а доставка не запізнювалася більше, ніж раніше."
+          }
+        },
+        {
+          "text": "By the third month there were forty per cent more letters than in the spring.",
+          "translations": {
+            "uk": "На третій місяць листів було на сорок відсотків більше, ніж навесні."
+          }
+        },
+        {
+          "text": "A manager from head office, a brisk young man who said \"going forward\" in every sentence, arranged a remote meeting to discuss what he called the apology problem.",
+          "translations": {
+            "uk": "Менеджер із головного офісу, моторний молодик, який у кожному реченні казав «надалі», призначив онлайн-нараду, щоб обговорити те, що він назвав проблемою вибачень."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"Going forward,\" he said, \"we need to understand why customers who received an apology are complaining again within a fortnight.\"",
+          "translations": {
+            "uk": "— Надалі, — сказав він, — нам треба зрозуміти, чому клієнти, які отримали вибачення, знову скаржаться за два тижні."
+          }
+        },
+        {
+          "text": "He had a chart.",
+          "translations": {
+            "uk": "У нього була діаграма."
+          }
+        },
+        {
+          "text": "The chart had a line on it that went up.",
+          "translations": {
+            "uk": "На діаграмі була лінія, яка йшла вгору."
+          }
+        },
+        {
+          "text": "\"I'll need a report by Friday.\"",
+          "translations": {
+            "uk": "— Звіт мені потрібен до п'ятниці."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Vikram printed out the repeat complaints and spread them across the meeting table.",
+          "translations": {
+            "uk": "Вікрам роздрукував повторні скарги й розклав їх на столі для нарад."
+          }
+        },
+        {
+          "text": "It took Yvonne about four minutes to see what he had missed.",
+          "translations": {
+            "uk": "Івонн знадобилося хвилини чотири, щоб побачити те, що він проґавив."
+          }
+        },
+        {
+          "text": "\"These aren't complaints,\" she said, holding up a letter. \"Look at them properly. Nobody is angry.\"",
+          "translations": {
+            "uk": "— Це не скарги, — сказала вона, піднявши один лист. — Подивися уважно. Ніхто не сердиться."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She was right.",
+          "translations": {
+            "uk": "Вона мала рацію."
+          }
+        },
+        {
+          "text": "A man wrote that his garden table was a fraction of a centimetre lower on one side, and that he would be grateful for \"one of your thoughtful replies\".",
+          "translations": {
+            "uk": "Один чоловік писав, що його садовий стіл з одного боку на частку сантиметра нижчий, і що був би вдячний за «одну з ваших уважних відповідей»."
+          }
+        },
+        {
+          "text": "A woman complained that the colour of her parasol was \"slightly too optimistic\".",
+          "translations": {
+            "uk": "Одна жінка скаржилася, що колір її пляжної парасолі «трохи занадто оптимістичний»."
+          }
+        },
+        {
+          "text": "Mrs Wexley, who had written every single week since the spring, now complained about nothing at all.",
+          "translations": {
+            "uk": "Пані Векслі, яка відтоді, як настала весна, писала щотижня, тепер узагалі ні на що не скаржилася."
+          }
+        },
+        {
+          "text": "Her latest letter simply described the weather, a bird on the fence and the view from her new bench, and ended, \"I look forward to hearing from you.\"",
+          "translations": {
+            "uk": "Її останній лист просто описував погоду, пташку на паркані й вид із нової лавки та закінчувався словами: «Чекаю на вашу відповідь»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"They're not complaining,\" Yvonne said. \"They're writing to a pen friend.\"",
+          "translations": {
+            "uk": "— Вони не скаржаться, — сказала Івонн. — Вони пишуть другові по листуванню."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Vikram did not know how to put this in a report.",
+          "translations": {
+            "uk": "Вікрам не знав, як написати про це у звіті."
+          }
+        },
+        {
+          "text": "He was still trying when Mrs Wexley's next letter arrived.",
+          "translations": {
+            "uk": "Він усе ще намагався, коли надійшов наступний лист від пані Векслі."
+          }
+        },
+        {
+          "text": "It was shorter than usual and written in a careful, determined hand.",
+          "translations": {
+            "uk": "Він був коротший, ніж зазвичай, і написаний старанним, рішучим почерком."
+          }
+        },
+        {
+          "text": "She would very much like, she wrote, to meet the person who had been replying to her, so that she could thank them properly.",
+          "translations": {
+            "uk": "Вона дуже хотіла б, писала вона, зустрітися з людиною, яка їй відповідала, щоб належно подякувати."
+          }
+        },
+        {
+          "text": "She lived only two stops from the office, and she baked on Tuesdays.",
+          "translations": {
+            "uk": "Вона жила лише за дві зупинки від офісу, а пекла по вівторках."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Yvonne looked at Vikram, and Vikram looked at the screen on which the program sat, patient and tireless, waiting to apologise to someone.",
+          "translations": {
+            "uk": "Івонн подивилася на Вікрама, а Вікрам — на екран, де терпляче й невтомно чекала програма, готова перед кимось вибачитися."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He considered several options.",
+          "translations": {
+            "uk": "Він обміркував кілька варіантів."
+          }
+        },
+        {
+          "text": "He could ignore the letter.",
+          "translations": {
+            "uk": "Можна було проігнорувати лист."
+          }
+        },
+        {
+          "text": "He could let the program write a gracious refusal, which it would no doubt do beautifully.",
+          "translations": {
+            "uk": "Можна було дозволити програмі написати ввічливу відмову, з чим вона, без сумніву, чудово впоралася б."
+          }
+        },
+        {
+          "text": "Or he could take the bus two stops on Tuesday and explain to an elderly woman that her pen friend was a piece of software bought by head office to reduce his overtime.",
+          "translations": {
+            "uk": "Або ж він міг у вівторок проїхати дві зупинки автобусом і пояснити літній жінці, що її друг по листуванню — програма, яку купив головний офіс, щоб скоротити йому понаднормові."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Tuesday he took the bus.",
+          "translations": {
+            "uk": "У вівторок він поїхав автобусом."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Mrs Wexley opened the door before he could knock, and a small, scruffy brown dog shot past her ankles and attached itself to his shoelaces.",
+          "translations": {
+            "uk": "Пані Векслі відчинила двері ще до того, як він постукав, і маленький кошлатий коричневий собака прошмигнув повз її ноги та вчепився йому в шнурки."
+          }
+        },
+        {
+          "text": "\"Biscuit,\" she said firmly. \"We do not eat guests.\"",
+          "translations": {
+            "uk": "— Біскіте, — суворо сказала вона. — Гостей ми не їмо."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Vikram stared at the dog.",
+          "translations": {
+            "uk": "Вікрам утупився в собаку."
+          }
+        },
+        {
+          "text": "\"You didn't have a dog in the spring,\" he said, before he could stop himself.",
+          "translations": {
+            "uk": "— Навесні у вас не було собаки, — вихопилося в нього, перш ніж він устиг стриматися."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"No,\" Mrs Wexley agreed, leading him into a kitchen that smelled of cinnamon.",
+          "translations": {
+            "uk": "— Не було, — погодилася пані Векслі, проводячи його до кухні, де пахло корицею."
+          }
+        },
+        {
+          "text": "\"But your letter said you hoped Biscuit would enjoy the bench, and I couldn't bear for it to be untrue.\"",
+          "translations": {
+            "uk": "— Але у вашому листі йшлося, що ви сподіваєтеся, що Біскіт тішитиметься лавкою, і я не могла допустити, щоб це виявилося неправдою."
+          }
+        },
+        {
+          "text": "\"So I went to the shelter the following week and found the scruffiest one they had.\"",
+          "translations": {
+            "uk": "— Тож наступного тижня я пішла до притулку й вибрала найкошлатішого, який там був."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "There was nothing for it after that.",
+          "translations": {
+            "uk": "Після цього іншого виходу вже не було."
+          }
+        },
+        {
+          "text": "Over a cup of tea and a slice of something with apples in it, Vikram told her the truth: about the workload, the program, the line he had meant to delete.",
+          "translations": {
+            "uk": "За чашкою чаю й шматком чогось із яблуками Вікрам розповів їй правду: про обсяг роботи, про програму, про рядок, який він збирався видалити."
+          }
+        },
+        {
+          "text": "He waited for her to be hurt.",
+          "translations": {
+            "uk": "Він чекав, що вона образиться."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Mrs Wexley listened without interrupting and then laughed until she had to put her cup down.",
+          "translations": {
+            "uk": "Пані Векслі вислухала, не перебиваючи, а тоді так сміялася, що мусила поставити чашку."
+          }
+        },
+        {
+          "text": "\"My dear young man, I'm eighty-four, not foolish.\"",
+          "translations": {
+            "uk": "— Любий юначе, мені вісімдесят чотири, а не розум відібрало."
+          }
+        },
+        {
+          "text": "\"Nobody in this country has written letters that elegant since before I was born.\"",
+          "translations": {
+            "uk": "— Такі вишукані листи в цій країні не писав ніхто відтоді, як я ще й не народилася."
+          }
+        },
+        {
+          "text": "\"I knew perfectly well it was a machine.\"",
+          "translations": {
+            "uk": "— Я чудово знала, що це машина."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"Then why did you keep writing?\"",
+          "translations": {
+            "uk": "— Тоді навіщо ви писали далі?"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She considered the question seriously.",
+          "translations": {
+            "uk": "Вона поставилася до запитання серйозно."
+          }
+        },
+        {
+          "text": "\"Because somebody had to read my letters before the machine could answer them,\" she said. \"I assumed that somebody was you.\"",
+          "translations": {
+            "uk": "— Бо хтось мусив прочитати мої листи, перш ніж машина могла на них відповісти, — сказала вона. — Я гадала, що цей хтось — ви."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On the bus back to the office, Vikram wrote a short report that head office would not understand.",
+          "translations": {
+            "uk": "В автобусі дорогою до офісу Вікрам написав короткий звіт, якого в головному офісі не зрозуміють."
+          }
+        },
+        {
+          "text": "From now on, the program would handle refunds, replacements and the deliveries that went astray.",
+          "translations": {
+            "uk": "Відтепер програма займатиметься поверненнями коштів, замінами й доставками, що загубилися."
+          }
+        },
+        {
+          "text": "The schedule, however, would include a new task for every employee in the department: half an hour each afternoon reading the letters that were not really complaints, and answering one of them by hand.",
+          "translations": {
+            "uk": "Проте до розкладу додавалося нове завдання для кожного працівника відділу: щодня по обіді півгодини читати листи, які насправді не були скаргами, і на один із них відповідати власноруч."
+          }
+        },
+        {
+          "text": "The complaints fell within a month, and the line on the manager's chart, to his visible confusion, went down.",
+          "translations": {
+            "uk": "За місяць скарг поменшало, і лінія на діаграмі менеджера, на його помітний подив, пішла вниз."
+          }
+        },
+        {
+          "text": "Yvonne chose the man with the uneven table and sent him a sketch showing how to fold a beer mat and slide it under the short leg.",
+          "translations": {
+            "uk": "Івонн вибрала чоловіка з нерівним столом і надіслала йому малюнок, як скласти підставку під пиво й підсунути її під коротку ніжку."
+          }
+        },
+        {
+          "text": "He replied that the table was now perfectly level and that he was, regrettably, out of reasons to write, but he wrote anyway.",
+          "translations": {
+            "uk": "Він відповів, що стіл тепер стоїть ідеально рівно і що в нього, на жаль, не лишилося приводів писати, — але написав однаково."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Vikram's first handwritten reply went to Mrs Wexley.",
+          "translations": {
+            "uk": "Першу власноручну відповідь Вікрам надіслав пані Векслі."
+          }
+        },
+        {
+          "text": "It was clumsy, it was far too short, and it contained, she pointed out in her answer, three spelling mistakes and a coffee stain.",
+          "translations": {
+            "uk": "Вона була незграбна, надто коротка й містила, як зауважила пані Векслі у відповіді, три орфографічні помилки й пляму від кави."
+          }
+        },
+        {
+          "text": "\"Much better,\" she wrote. \"Biscuit sends his regards. Write again next week.\"",
+          "translations": {
+            "uk": "«Значно краще, — писала вона. — Біскіт передає вітання. Напишіть знову наступного тижня»."
+          }
+        }
+      ]
+    }
+  ]
+}

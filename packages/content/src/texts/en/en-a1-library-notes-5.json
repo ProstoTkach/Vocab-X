@@ -1,0 +1,240 @@
+{
+  "id": "text:en-a1-library-notes-5",
+  "lang": "en",
+  "cefr": "A1",
+  "minutes": 3,
+  "format": "serial",
+  "title": "Notes from the Library: Now It's Your Turn",
+  "titleI18n": {
+    "uk": "Записки з бібліотеки: Тепер твоя черга"
+  },
+  "summaryI18n": {
+    "uk": "О п'ятій на сходах чути кроки. Лео й Ава нарешті дізнаються, хто пише записки.",
+    "en": "At five, there are steps on the stairs. Leo and Ava find out who writes the notes."
+  },
+  "topics": ["social"],
+  "keywords": ["note", "library", "friend", "cake", "turn", "town"],
+  "series": {
+    "id": "series:en-a1-library-notes",
+    "episode": 5,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Leo and Ava are new in town.",
+          "translations": {
+            "uk": "Лео й Ава в місті новенькі."
+          }
+        },
+        {
+          "text": "Notes from a library book bring them to Hill Street.",
+          "translations": {
+            "uk": "Записки з бібліотечної книжки приводять їх на вулицю Гілл."
+          }
+        },
+        {
+          "text": "There is hot tea on the table.",
+          "translations": {
+            "uk": "На столі гарячий чай."
+          }
+        },
+        {
+          "text": "It is five o'clock, and somebody is coming up the stairs.",
+          "translations": {
+            "uk": "Зараз п'ята, і хтось підіймається сходами."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The door opens.",
+          "translations": {
+            "uk": "Двері відчиняються."
+          }
+        },
+        {
+          "text": "It is the woman from the library, in her red glasses.",
+          "translations": {
+            "uk": "Це жінка з бібліотеки, у своїх червоних окулярах."
+          }
+        },
+        {
+          "text": "She has a big chocolate cake.",
+          "translations": {
+            "uk": "У неї великий шоколадний торт."
+          }
+        },
+        {
+          "text": "“Hello, Leo and Ava,” she says.",
+          "translations": {
+            "uk": "— Привіт, Лео й Аво, — каже вона."
+          }
+        },
+        {
+          "text": "“I'm Mrs Pell.”",
+          "translations": {
+            "uk": "— Я пані Пелл."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Are the notes from you?” Ava asks.",
+          "translations": {
+            "uk": "— Це ви пишете записки? — питає Ава."
+          }
+        },
+        {
+          "text": "“Yes, they are.",
+          "translations": {
+            "uk": "— Так, я."
+          }
+        },
+        {
+          "text": "Every new person in this town comes to my library.",
+          "translations": {
+            "uk": "Кожен новенький у цьому місті приходить до моєї бібліотеки."
+          }
+        },
+        {
+          "text": "I give them the green book.",
+          "translations": {
+            "uk": "Я даю їм зелену книжку."
+          }
+        },
+        {
+          "text": "Then I find two people and send them here.”",
+          "translations": {
+            "uk": "Потім знаходжу двох людей і надсилаю сюди."
+          }
+        },
+        {
+          "text": "“And the waiter?” Leo asks.",
+          "translations": {
+            "uk": "— А офіціант? — питає Лео."
+          }
+        },
+        {
+          "text": "Mrs Pell laughs.",
+          "translations": {
+            "uk": "Пані Пелл сміється."
+          }
+        },
+        {
+          "text": "“That's my grandson, Ned.",
+          "translations": {
+            "uk": "— Це мій онук, Нед."
+          }
+        },
+        {
+          "text": "He helps me.”",
+          "translations": {
+            "uk": "Він мені допомагає."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They eat cake and drink tea.",
+          "translations": {
+            "uk": "Вони їдять торт і п'ють чай."
+          }
+        },
+        {
+          "text": "Ava's dog sleeps under the table.",
+          "translations": {
+            "uk": "Собака Ави спить під столом."
+          }
+        },
+        {
+          "text": "Leo talks about his job.",
+          "translations": {
+            "uk": "Лео розповідає про свою роботу."
+          }
+        },
+        {
+          "text": "Ava talks about her family.",
+          "translations": {
+            "uk": "Ава розповідає про свою родину."
+          }
+        },
+        {
+          "text": "It is dark outside, but they are still talking.",
+          "translations": {
+            "uk": "Надворі вже темно, а вони все розмовляють."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At nine, Mrs Pell stands up.",
+          "translations": {
+            "uk": "О дев'ятій пані Пелл підводиться."
+          }
+        },
+        {
+          "text": "She gives Leo a new green book and a pen.",
+          "translations": {
+            "uk": "Вона дає Лео нову зелену книжку й ручку."
+          }
+        },
+        {
+          "text": "“There is a new man in town.",
+          "translations": {
+            "uk": "— У місті новий чоловік."
+          }
+        },
+        {
+          "text": "He starts work on Monday.",
+          "translations": {
+            "uk": "Він виходить на роботу в понеділок."
+          }
+        },
+        {
+          "text": "Now it's your turn.”",
+          "translations": {
+            "uk": "Тепер твоя черга."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Leo opens the book.",
+          "translations": {
+            "uk": "Лео розгортає книжку."
+          }
+        },
+        {
+          "text": "He thinks for a moment and smiles.",
+          "translations": {
+            "uk": "Він хвилинку думає й усміхається."
+          }
+        },
+        {
+          "text": "Then he writes: “Hello, new person.",
+          "translations": {
+            "uk": "Потім пише: «Привіт, новенький."
+          }
+        },
+        {
+          "text": "Do you want a friend?”",
+          "translations": {
+            "uk": "Хочеш мати друга?»"
+          }
+        }
+      ]
+    }
+  ]
+}

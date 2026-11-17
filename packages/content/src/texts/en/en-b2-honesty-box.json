@@ -1,0 +1,487 @@
+{
+  "id": "text:en-b2-honesty-box",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 8,
+  "format": "story",
+  "title": "The Honesty Box",
+  "titleI18n": {
+    "uk": "Скринька довіри"
+  },
+  "summaryI18n": {
+    "uk": "Інес продає яйця біля хвіртки, і покупці самі кладуть гроші в бляшанку. Щотижня там більше, ніж мало б бути, — і вона хоче знати чому.",
+    "en": "Ines sells eggs at her gate, and customers pay into a tin. Every week it holds more than it should, and she wants to know why."
+  },
+  "topics": ["money", "social"],
+  "keywords": ["egg", "honesty", "tin", "sister", "gate", "hen", "generosity"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Every Sunday evening, Ines Herrera counted the money in the tin at her gate, and every Sunday there was too much of it.",
+          "translations": {
+            "uk": "Щонеділі ввечері Інес Еррера перераховувала гроші в бляшанці біля хвіртки, і щонеділі їх було забагато."
+          }
+        },
+        {
+          "text": "She sold eggs from a wooden box by the road, two pounds for six, and customers paid into the tin when nobody was watching.",
+          "translations": {
+            "uk": "Вона продавала яйця з дерев'яної скриньки біля дороги, два фунти за шість штук, і покупці клали гроші в бляшанку, коли ніхто не бачив."
+          }
+        },
+        {
+          "text": "It was an honesty box, and Ines had expected a certain amount of dishonesty.",
+          "translations": {
+            "uk": "Це була скринька довіри, і Інес очікувала певної частки нечесності."
+          }
+        },
+        {
+          "text": "What she had not expected was generosity on this scale.",
+          "translations": {
+            "uk": "Чого вона не очікувала, то це щедрості такого масштабу."
+          }
+        },
+        {
+          "text": "This week she had sold thirty-six eggs, which should have made twelve pounds, and the tin contained twenty-two.",
+          "translations": {
+            "uk": "Цього тижня вона продала тридцять шість яєць, тобто мала б отримати дванадцять фунтів, а в бляшанці лежало двадцять два."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "A year earlier, Ines had left a well-paid job in the city and bought a cottage with a muddy garden and nine hens.",
+          "translations": {
+            "uk": "Роком раніше Інес покинула добре оплачувану роботу в місті й купила будиночок із багнистим садом і дев'ятьма курками."
+          }
+        },
+        {
+          "text": "Her older sister, Helena, had given her six months before she came back with muddy boots and an empty bank account.",
+          "translations": {
+            "uk": "Її старша сестра Гелена дала їй пів року, після яких та, мовляв, повернеться в забрьоханих чоботях і з порожнім рахунком."
+          }
+        },
+        {
+          "text": "Helena managed a bakery in the next town, got up at four every day and had always been the sensible one.",
+          "translations": {
+            "uk": "Гелена керувала пекарнею в сусідньому місті, щодня вставала о четвертій і завжди була розсудливою."
+          }
+        },
+        {
+          "text": "Every Sunday she rang to ask, in a voice of great concern, whether Ines was still enjoying her little adventure.",
+          "translations": {
+            "uk": "Щонеділі вона телефонувала й дуже стурбованим голосом питала, чи Інес досі подобається її маленька пригода."
+          }
+        },
+        {
+          "text": "Ines wanted, more than anything, to prove her sister wrong.",
+          "translations": {
+            "uk": "Найбільше на світі Інес хотіла довести сестрі, що та помиляється."
+          }
+        },
+        {
+          "text": "The eggs did not make her rich, but they paid for the hens' food, and she had begun to think of the tin as a kind of school report.",
+          "translations": {
+            "uk": "Яйця не робили її багатою, але окуповували корм для курей, і вона почала сприймати бляшанку як своєрідний шкільний табель."
+          }
+        },
+        {
+          "text": "So far, the report was suspiciously good.",
+          "translations": {
+            "uk": "Поки що оцінки в табелі були підозріло добрими."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Her first theory was that someone was making a mistake.",
+          "translations": {
+            "uk": "Спершу вона припустила, що хтось просто помиляється."
+          }
+        },
+        {
+          "text": "Perhaps a short-sighted customer was confusing coins, or a child was emptying a piggy bank for fun.",
+          "translations": {
+            "uk": "Може, якийсь короткозорий покупець плутав монети, або дитина для розваги спорожнювала скарбничку."
+          }
+        },
+        {
+          "text": "But the extra money never came in coins.",
+          "translations": {
+            "uk": "Але зайві гроші ніколи не надходили монетами."
+          }
+        },
+        {
+          "text": "It came in notes, and each note was folded into a small, neat triangle, like a paper boat that someone had flattened.",
+          "translations": {
+            "uk": "Вони надходили банкнотами, і кожна була складена в маленький акуратний трикутник, наче хтось розплющив паперовий кораблик."
+          }
+        },
+        {
+          "text": "Nobody folds money like that by accident, and for a moment it reminded her of something she could not quite name.",
+          "translations": {
+            "uk": "Ніхто не складає гроші так випадково, і на мить це їй щось нагадало, але що саме, вона не могла збагнути."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Her second theory involved her neighbour, Mr Hollis, and she rejected it almost immediately.",
+          "translations": {
+            "uk": "Друга її версія стосувалася сусіда, пана Голліса, і вона майже одразу її відкинула."
+          }
+        },
+        {
+          "text": "Mr Hollis lived alone in the grey house across the lane, and in a year he had spoken to her exactly four times, always to complain.",
+          "translations": {
+            "uk": "Пан Голліс жив сам у сірому будинку через провулок і за рік заговорив до неї рівно чотири рази — і щоразу зі скаргою."
+          }
+        },
+        {
+          "text": "He had complained about the hens, about the smell of the hens and about the cockerel, which according to him began shouting at a quarter to five.",
+          "translations": {
+            "uk": "Він скаржився на курей, на запах курей і на півня, який, за його словами, починав горлати о чверть на п'яту."
+          }
+        },
+        {
+          "text": "\"Some of us like to sleep,\" he had said, standing at her gate in his dressing gown.",
+          "translations": {
+            "uk": "«Деякі з нас люблять поспати», — сказав він тоді, стоячи біля її хвіртки в халаті."
+          }
+        },
+        {
+          "text": "Ines had apologised, although privately she thought that a man who walked his dog at five every morning could hardly be woken by anything.",
+          "translations": {
+            "uk": "Інес перепросила, хоча подумки вважала, що чоловіка, який щоранку о п'ятій вигулює собаку, навряд чи щось може розбудити."
+          }
+        },
+        {
+          "text": "A man like that did not pay extra for eggs.",
+          "translations": {
+            "uk": "Такий чоловік не переплачує за яйця."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "So she decided to find out properly.",
+          "translations": {
+            "uk": "Тож вона вирішила з'ясувати все як слід."
+          }
+        },
+        {
+          "text": "On Monday she moved a chair to the bedroom window, which had a clear view of the egg box through a gap in the hedge.",
+          "translations": {
+            "uk": "У понеділок вона переставила стілець до вікна спальні, звідки крізь просвіт у живоплоті було добре видно скриньку з яйцями."
+          }
+        },
+        {
+          "text": "She told herself this was market research, not spying.",
+          "translations": {
+            "uk": "Вона переконувала себе, що це дослідження ринку, а не стеження."
+          }
+        },
+        {
+          "text": "That day she saw a cyclist, two mothers with pushchairs and a delivery driver who bought a dozen and paid exactly.",
+          "translations": {
+            "uk": "Того дня вона побачила велосипедиста, двох мам із візочками й кур'єра, який купив дюжину й заплатив рівно стільки, скільки треба."
+          }
+        },
+        {
+          "text": "On Tuesday a retired teacher she knew from the village shop left a note asking for brown eggs next time.",
+          "translations": {
+            "uk": "У вівторок учителька на пенсії, яку вона знала із сільської крамниці, залишила записку з проханням наступного разу покласти коричневі яйця."
+          }
+        },
+        {
+          "text": "The note was not folded into a triangle.",
+          "translations": {
+            "uk": "Записка не була складена трикутником."
+          }
+        },
+        {
+          "text": "On Wednesday it rained, and the only visitor was a fox, who looked at the box with interest and left without paying.",
+          "translations": {
+            "uk": "У середу йшов дощ, і єдиним відвідувачем був лис, який із цікавістю оглянув скриньку й пішов, не заплативши."
+          }
+        },
+        {
+          "text": "By the evening her neck hurt, the hens were furious about their late breakfast, and she had learned nothing at all.",
+          "translations": {
+            "uk": "До вечора в неї боліла шия, кури були обурені пізнім сніданком, а вона так нічого й не дізналася."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Thursday, she gave up watching in the daytime and set her alarm for half past four instead.",
+          "translations": {
+            "uk": "У четвер вона перестала чатувати вдень і натомість поставила будильник на пів на п'яту."
+          }
+        },
+        {
+          "text": "If someone wanted to remain anonymous, she reasoned, they would come when the lane was empty.",
+          "translations": {
+            "uk": "Якщо хтось хотів залишитися анонімним, міркувала вона, то приходив би, коли в провулку порожньо."
+          }
+        },
+        {
+          "text": "It was still dark when she took her place at the window with a blanket and a flask of tea.",
+          "translations": {
+            "uk": "Було ще темно, коли вона сіла біля вікна з ковдрою й термосом чаю."
+          }
+        },
+        {
+          "text": "At a quarter to five, the cockerel began shouting, exactly as Mr Hollis had described.",
+          "translations": {
+            "uk": "О чверть на п'яту півень почав горлати — точнісінько, як описував пан Голліс."
+          }
+        },
+        {
+          "text": "At five, Mr Hollis himself appeared with a torch and a small, elderly dog.",
+          "translations": {
+            "uk": "О п'ятій з'явився й сам пан Голліс — з ліхтариком і маленьким старим собакою."
+          }
+        },
+        {
+          "text": "He stopped at the egg box, and Ines held her breath.",
+          "translations": {
+            "uk": "Він зупинився біля скриньки з яйцями, і Інес затамувала подих."
+          }
+        },
+        {
+          "text": "Then he said something short and rude to the cockerel and walked on without touching anything.",
+          "translations": {
+            "uk": "А тоді коротко й грубо щось сказав півневі та пішов далі, нічого не торкнувшись."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At twenty past five, headlights came slowly down the lane, and a small red car stopped by the gate.",
+          "translations": {
+            "uk": "О двадцятій на шосту провулком повільно проїхали фари, і біля хвіртки зупинилася маленька червона машина."
+          }
+        },
+        {
+          "text": "A woman got out, still in the white jacket of someone who works with flour.",
+          "translations": {
+            "uk": "З неї вийшла жінка, ще в білому кітелі людини, яка працює з борошном."
+          }
+        },
+        {
+          "text": "She did not take any eggs.",
+          "translations": {
+            "uk": "Вона не взяла жодного яйця."
+          }
+        },
+        {
+          "text": "Instead, she took something from her pocket, folded it carefully with both hands, and pushed it into the tin.",
+          "translations": {
+            "uk": "Натомість дістала щось із кишені, обережно склала обома руками й просунула в бляшанку."
+          }
+        },
+        {
+          "text": "Then she straightened the egg boxes so that their edges were in a perfect line.",
+          "translations": {
+            "uk": "Потім вирівняла коробки з яйцями так, що їхні краї стали в ідеальну лінію."
+          }
+        },
+        {
+          "text": "Ines did not need to see her face.",
+          "translations": {
+            "uk": "Інес не потрібно було бачити її обличчя."
+          }
+        },
+        {
+          "text": "Only one person she knew lined things up like that, and only one person had been taught by their grandmother to fold paper boats out of bus tickets.",
+          "translations": {
+            "uk": "Лише одна знайома їй людина так вирівнювала речі, і лише одну людину бабуся навчила складати паперові кораблики з автобусних квитків."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She was downstairs and out of the door before she had decided what to say.",
+          "translations": {
+            "uk": "Вона збігла вниз і вискочила з дому раніше, ніж вирішила, що сказати."
+          }
+        },
+        {
+          "text": "Helena froze with one hand still on the tin, looking more guilty than Ines had ever seen her.",
+          "translations": {
+            "uk": "Гелена завмерла, однією рукою ще тримаючись за бляшанку, і вигляд у неї був винуватіший, ніж Інес будь-коли бачила."
+          }
+        },
+        {
+          "text": "\"I was passing,\" she said, which was obviously untrue, because the bakery was in the other direction.",
+          "translations": {
+            "uk": "«Я проїжджала повз», — сказала вона, і це була очевидна неправда, бо пекарня була в протилежному напрямку."
+          }
+        },
+        {
+          "text": "\"Every day?\" Ines asked.",
+          "translations": {
+            "uk": "«Щодня?» — запитала Інес."
+          }
+        },
+        {
+          "text": "For a long moment Helena looked at the tin as if it had betrayed her.",
+          "translations": {
+            "uk": "Гелена довго дивилася на бляшанку, наче та її зрадила."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"When you left, everyone said you would be back in six months,\" she said at last.",
+          "translations": {
+            "uk": "«Коли ти поїхала, усі казали, що за пів року ти повернешся», — нарешті сказала вона."
+          }
+        },
+        {
+          "text": "\"I said it loudest, because I was sure I was right.\"",
+          "translations": {
+            "uk": "«Я казала це найголосніше, бо була певна, що маю рацію»."
+          }
+        },
+        {
+          "text": "\"Then I came to see the place one morning, and you had painted the box, and there was a little sign about the hens' names.\"",
+          "translations": {
+            "uk": "«А тоді одного ранку я приїхала подивитися, а ти пофарбувала скриньку, і там була табличка з іменами курей»."
+          }
+        },
+        {
+          "text": "She shrugged, embarrassed.",
+          "translations": {
+            "uk": "Вона ніяково знизала плечима."
+          }
+        },
+        {
+          "text": "\"I realised I didn't want to be right, that's all.\"",
+          "translations": {
+            "uk": "«І я зрозуміла, що не хочу мати рацію, от і все»."
+          }
+        },
+        {
+          "text": "\"It's a twenty-minute detour, and I'm awake anyway.\"",
+          "translations": {
+            "uk": "«Це двадцять хвилин гаком, а я однаково не сплю»."
+          }
+        },
+        {
+          "text": "Ines thought of herself at her own window all week, spying on the egg box, and very nearly laughed.",
+          "translations": {
+            "uk": "Інес згадала, як сама цілий тиждень стежила зі свого вікна за скринькою, і ледь не засміялася."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"You know you've been paying for eggs you never take,\" she said.",
+          "translations": {
+            "uk": "«Ти ж знаєш, що платиш за яйця, яких ніколи не береш», — сказала вона."
+          }
+        },
+        {
+          "text": "\"I run a bakery,\" said Helena, with great dignity.",
+          "translations": {
+            "uk": "«Я керую пекарнею», — із великою гідністю сказала Гелена."
+          }
+        },
+        {
+          "text": "\"I have more eggs than I know what to do with.\"",
+          "translations": {
+            "uk": "«У мене яєць більше, ніж я можу придумати, куди їх подіти»."
+          }
+        },
+        {
+          "text": "Ines looked at the tin, which was full of small paper triangles, and at her sister, who was still holding the last one.",
+          "translations": {
+            "uk": "Інес подивилася на бляшанку, повну маленьких паперових трикутників, і на сестру, яка ще тримала останній."
+          }
+        },
+        {
+          "text": "Then she made an offer that she had not planned at all.",
+          "translations": {
+            "uk": "І тоді вона зробила пропозицію, якої зовсім не планувала."
+          }
+        },
+        {
+          "text": "A bakery that had too many eggs, she said, might be interested in a regular supplier with nine hens and very reasonable prices.",
+          "translations": {
+            "uk": "Пекарня, у якої забагато яєць, сказала вона, могла б зацікавитися постійним постачальником із дев'ятьма курками й дуже помірними цінами."
+          }
+        },
+        {
+          "text": "She would deliver on Fridays, and Helena would pay the correct amount, unfolded.",
+          "translations": {
+            "uk": "Вона привозитиме яйця щоп'ятниці, а Гелена платитиме правильну суму й нерозгорнутими банкнотами."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Helena considered the offer with the seriousness of a woman reading a contract.",
+          "translations": {
+            "uk": "Гелена обмірковувала пропозицію з серйозністю людини, яка читає договір."
+          }
+        },
+        {
+          "text": "\"Brown ones only,\" she said.",
+          "translations": {
+            "uk": "«Тільки коричневі», — сказала вона."
+          }
+        },
+        {
+          "text": "\"And you have to stop telling Mum that I worry about you.\"",
+          "translations": {
+            "uk": "«І ти мусиш перестати казати мамі, що я за тебе хвилююся»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They shook hands at the gate as the sun came up.",
+          "translations": {
+            "uk": "Вони потисли руки біля хвіртки, коли сходило сонце."
+          }
+        },
+        {
+          "text": "That Sunday, the tin contained exactly the right amount, and when Helena rang, she asked about the hens by name.",
+          "translations": {
+            "uk": "Тієї неділі в бляшанці була точнісінько потрібна сума, а коли Гелена зателефонувала, то розпитувала про курей на ім'я."
+          }
+        },
+        {
+          "text": "Across the lane, Mr Hollis went on complaining about the cockerel every morning, and as far as Ines could tell, he had never been happier.",
+          "translations": {
+            "uk": "Через провулок пан Голліс і далі щоранку скаржився на півня, і, наскільки Інес могла судити, ще ніколи не був такий щасливий."
+          }
+        }
+      ]
+    }
+  ]
+}

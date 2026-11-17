@@ -1,0 +1,234 @@
+{
+  "id": "text:en-a2-yellow-umbrella-2",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Yellow Umbrella: Two Letters",
+  "titleI18n": {
+    "uk": "Жовта парасолька: дві літери"
+  },
+  "summaryI18n": {
+    "uk": "Кемаль вирішує побачити, хто щоп'ятниці забирає жовту парасольку, але власник щоразу встигає раніше.",
+    "en": "Kemal decides to see who takes the yellow umbrella home every Friday, but the owner is always one step ahead."
+  },
+  "topics": ["work", "travel"],
+  "keywords": ["umbrella", "owner", "letter", "handle", "name", "office"],
+  "series": {
+    "id": "series:en-a2-yellow-umbrella",
+    "episode": 2,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Every Monday, a man in a green coat brought the same yellow umbrella to the office.",
+          "translations": {
+            "uk": "Щопонеділка чоловік у зеленому пальті приносив до бюро знахідок ту саму жовту парасольку."
+          }
+        },
+        {
+          "text": "And every Friday, the owner came and took it home.",
+          "translations": {
+            "uk": "А щоп'ятниці власник приходив і забирав її додому."
+          }
+        },
+        {
+          "text": "Kemal worked there for only one week, but he wanted to know who the owner was.",
+          "translations": {
+            "uk": "Кемаль пропрацював там лише тиждень, але дуже хотів дізнатися, хто ж цей власник."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Tuesday, he looked at the umbrella very carefully.",
+          "translations": {
+            "uk": "У вівторок він уважно роздивився парасольку."
+          }
+        },
+        {
+          "text": "It was old, and one side was a little broken.",
+          "translations": {
+            "uk": "Вона була стара, і з одного боку трохи зламана."
+          }
+        },
+        {
+          "text": "On the handle, somebody wrote two small letters in black pen: R.M.",
+          "translations": {
+            "uk": "На ручці хтось вивів чорною ручкою дві маленькі літери: R.M."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Friday, Kemal didn't go to lunch.",
+          "translations": {
+            "uk": "У п'ятницю Кемаль не пішов на обід."
+          }
+        },
+        {
+          "text": "He sat at the window all day and watched every face.",
+          "translations": {
+            "uk": "Він цілий день сидів біля віконця й дивився на кожне обличчя."
+          }
+        },
+        {
+          "text": "A woman came for her gloves.",
+          "translations": {
+            "uk": "Жінка прийшла по свої рукавички."
+          }
+        },
+        {
+          "text": "A boy came for his football.",
+          "translations": {
+            "uk": "Хлопчик прийшов по свій м'яч."
+          }
+        },
+        {
+          "text": "Nobody came for the umbrella.",
+          "translations": {
+            "uk": "По парасольку не прийшов ніхто."
+          }
+        },
+        {
+          "text": "At five o'clock, Rosa put on her coat.",
+          "translations": {
+            "uk": "О п'ятій Роза вдягнула пальто."
+          }
+        },
+        {
+          "text": "“Go home, Kemal,” she said.",
+          "translations": {
+            "uk": "— Іди додому, Кемалю, — сказала вона."
+          }
+        },
+        {
+          "text": "“I can close the office today.”",
+          "translations": {
+            "uk": "— Сьогодні я сама зачиню бюро."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Monday morning, Kemal opened the big book.",
+          "translations": {
+            "uk": "У понеділок уранці Кемаль розгорнув велику книгу."
+          }
+        },
+        {
+          "text": "Next to Friday, there was a new line: “Owner came.”",
+          "translations": {
+            "uk": "Біля п'ятниці з'явився новий запис: «Власник прийшов»."
+          }
+        },
+        {
+          "text": "The shelf was empty.",
+          "translations": {
+            "uk": "Полиця була порожня."
+          }
+        },
+        {
+          "text": "“When?” he asked.",
+          "translations": {
+            "uk": "— Коли? — спитав він."
+          }
+        },
+        {
+          "text": "“Five past five,” said Rosa.",
+          "translations": {
+            "uk": "— О п'ятій хвилин на п'ять, — відповіла Роза."
+          }
+        },
+        {
+          "text": "She didn't look at him.",
+          "translations": {
+            "uk": "Вона на нього не дивилася."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At ten past nine, the man in the green coat came back with the umbrella.",
+          "translations": {
+            "uk": "О дев'ятій десять чоловік у зеленому пальті знову прийшов із парасолькою."
+          }
+        },
+        {
+          "text": "This time Kemal was faster.",
+          "translations": {
+            "uk": "Цього разу Кемаль був спритніший."
+          }
+        },
+        {
+          "text": "“Can I have your name, please?”",
+          "translations": {
+            "uk": "— Можна ваше ім'я, будь ласка?"
+          }
+        },
+        {
+          "text": "“Arthur,” said the man.",
+          "translations": {
+            "uk": "— Артур, — сказав чоловік."
+          }
+        },
+        {
+          "text": "He looked over Kemal's shoulder.",
+          "translations": {
+            "uk": "Він зазирнув Кемалеві через плече."
+          }
+        },
+        {
+          "text": "“Is Rosa here today?”",
+          "translations": {
+            "uk": "— А Роза сьогодні тут?"
+          }
+        },
+        {
+          "text": "But Rosa was in the kitchen again.",
+          "translations": {
+            "uk": "Але Роза знову була на кухні."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "After he left, Kemal looked at the list of names on the office door.",
+          "translations": {
+            "uk": "Коли Артур пішов, Кемаль глянув на список імен на дверях бюро."
+          }
+        },
+        {
+          "text": "There were only two.",
+          "translations": {
+            "uk": "Їх там було лише два."
+          }
+        },
+        {
+          "text": "Kemal Aydin.",
+          "translations": {
+            "uk": "Кемаль Айдин."
+          }
+        },
+        {
+          "text": "Rosa Marsh.",
+          "translations": {
+            "uk": "Роза Марш."
+          }
+        }
+      ]
+    }
+  ]
+}

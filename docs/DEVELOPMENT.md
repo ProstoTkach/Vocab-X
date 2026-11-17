@@ -53,6 +53,9 @@ pnpm e2e:changed   # лише тести того, що змінилося (ди
 pnpm --filter @vocabx/web e2e:browsers   # smoke у WebKit (десктоп + iPhone 14) і Firefox
 pnpm screenshots   # скріншоти /dev/ui і сторінок у 5 в'юпортах × 5 тем → apps/web/screenshots
 pnpm metrics       # трафік, збірка, запити за сесію, вміст → docs/METRICS.md (≈ 3 хв, не входить в e2e)
+pnpm reading:validate   # тексти бібліотеки проти критеріїв рівня (-v: слова вище рівня, імена);
+                        # без помилок пише маніфест у apps/web/public/reading/<мова>/ (згенероване)
+pnpm lexicon:build <тека>  # перезбирає packages/content/src/lexicon/en.json з джерел (див. lexicon-cli.ts)
 ```
 
 Перед першим `pnpm e2e`: `pnpm --filter @vocabx/web exec playwright install chromium`.
@@ -106,10 +109,13 @@ apps/web                 Next.js (App Router), Tailwind CSS v4, next-intl, Radix
   src/themes/            реєстр тем і токени кольорів
   src/i18n/              реєстр локалей, маршрутизація, завантаження повідомлень
 packages/core            чисті функції: FSRS-6, XP, стопка, оцінювання відповіді, журнал подій,
-                         інтерфейси репозиторіїв, Clock/Rng, параметри моделі (src/config)
-packages/content         реєстр мов, мовні адаптери, вбудовані колоди (src/decks/*.json)
+                         інтерфейси репозиторіїв, Clock/Rng, параметри моделі (src/config),
+                         читання (src/reading: профіль тексту, рівень, покриття, пошук, полиці)
+packages/content         реєстр мов, мовні адаптери, вбудовані колоди (src/decks/*.json),
+                         тексти читання (src/texts), словникові дані (src/lexicon, ліниво, CC BY-SA)
 packages/data            реалізації репозиторіїв: LocalStorageRepo (фаза A)
 tools/eslint-plugin-vocabx  правила: design-tokens, no-jsx-literals
+tools/reading-validate   pnpm reading:validate і pnpm lexicon:build (docs/READING_PLAN.md)
 reference/               еталонні файли, з яких перенесено ядро
 ```
 
@@ -128,6 +134,19 @@ reference/               еталонні файли, з яких перенес
   лише через `useRepos()`; лінтер забороняє `localStorage` у компонентах. Коли запис не вміщається,
   сховище спершу викидає кеш словників (`vocabx:cache:*`), потім старшу половину журналу відповідей
   (вони вже в денній статистиці й картках) і пробує знову; міграція та імпорт — «все або нічого».
+- **Читання** (`/reading`, модуль у `docs/READING_PLAN.md`): тексти й маніфест — статичні файли,
+  які `pnpm reading:validate` пише в `apps/web/public/reading/<lang>/` (перед `dev` і `build` це робить
+  `apps/web/scripts/sync-reading.mjs`; текст, що не пройшов перевірку рівня, зупиняє збірку).
+  Підсвітка слів і «ви знаєте N%» рахуються на пристрої з `core/reading/*` і словникових даних
+  (`loadLexicon`); службовий воркер тримає `/reading/*` (файли з хешем — «спершу кеш»,
+  `latest.json` — «спершу мережа»). Слово з тексту зберігається з `source: 'public_deck'` і
+  `Example.from`; місце в тексті — локальний ключ `reading` (схема v3, не синхронізується).
+  XP за прочитаний текст: `core/reading/xp.ts` (`awardReadingXp`, параметри `READING_XP`): раз на
+  текст бібліотеки, 10 XP за хвилину читання, не більше 60 XP на день, нічого за власний текст і за
+  «пролистування» швидше чверті обіцяного часу. Сума лежить у `settings.readingXp` (на пристрої, не
+  синхронізується, як `xpBonus`; `sharedSettings` її відсікає) і додається до рівня в `lib/player.tsx`;
+  у лігу й `DailyStats` не йде. Події аналітики: `reading_open`, `reading_finish`, `reading_quiz`,
+  `reading_own_save`; екрани `reading`, `reading_new`, `reading_text` у `screenOf`.
   Сьогоднішній формат заморожено в `packages/data/src/local/fixtures/storage-v2.json`
   (`format-v2.test.ts`): якщо зміна ламає цей тест, потрібна міграція в `schema.ts`, а не новий
   файл; файл ніколи не перегенеровують, для v3 додають `storage-v3.json` поруч. Розміри й поведінку

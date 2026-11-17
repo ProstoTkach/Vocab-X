@@ -1,0 +1,79 @@
+{
+  "id": "text:en-c1-asking-the-way",
+  "lang": "en",
+  "cefr": "C1",
+  "minutes": 1,
+  "format": "essay",
+  "title": "Why I Still Ask the Way",
+  "titleI18n": {
+    "uk": "Чому я досі питаю дорогу"
+  },
+  "summaryI18n": {
+    "uk": "Телефон знає дорогу куди завгодно, а авторка однаково зупиняє перехожих. Навіщо?",
+    "en": "The phone knows the way to anywhere, yet the author still stops passers-by. Why?"
+  },
+  "topics": ["society", "ai"],
+  "keywords": ["stranger", "direction", "map", "trust", "city", "phone"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "My phone knows the way to everywhere, and yet I still stop strangers in the street to ask how to get to the station.",
+          "translations": {
+            "uk": "Мій телефон знає дорогу куди завгодно, а я однаково зупиняю на вулиці незнайомців і питаю, як дістатися до вокзалу."
+          }
+        },
+        {
+          "text": "This is not nostalgia, and it is certainly not efficiency.",
+          "translations": {
+            "uk": "Це не ностальгія і вже точно не ефективність."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "A map answers the question I asked; a stranger answers the question I should have asked, and usually several I had not thought of.",
+          "translations": {
+            "uk": "Карта відповідає на запитання, яке я поставила, а незнайомець — на те, яке мені слід було поставити, і зазвичай ще на кілька, про які я не подумала."
+          }
+        },
+        {
+          "text": "I have been told which exit avoids the stairs, which café near the platform serves tolerable coffee and, once, by a woman walking an elderly dog, that I was holding my map upside down.",
+          "translations": {
+            "uk": "Мені підказували, який вихід дозволяє обійти сходи, у якій кав'ярні біля платформи пристойна кава, а одного разу жінка зі старим собакою повідомила, що я тримаю карту догори дриґом."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The exchange costs each of us perhaps forty seconds, and it leaves a small deposit of trust in the world.",
+          "translations": {
+            "uk": "Ця розмова забирає в кожного з нас секунд сорок і залишає у світі невеликий внесок довіри."
+          }
+        },
+        {
+          "text": "The stranger discovers that they are useful; I discover that the city is populated by people rather than obstacles.",
+          "translations": {
+            "uk": "Незнайомець дізнається, що він корисний, а я — що місто населене людьми, а не перешкодами."
+          }
+        },
+        {
+          "text": "Algorithms are superb at routes, but they have no stake whatsoever in whether I arrive.",
+          "translations": {
+            "uk": "Алгоритми чудово прокладають маршрути, але їм зовсім байдуже, чи я дійду."
+          }
+        },
+        {
+          "text": "The woman with the elderly dog, I am fairly sure, watched me all the way to the corner.",
+          "translations": {
+            "uk": "Жінка зі старим собакою, я майже певна, дивилася мені вслід аж до рогу."
+          }
+        }
+      ]
+    }
+  ]
+}

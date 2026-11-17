@@ -1,0 +1,298 @@
+{
+  "id": "text:en-b2-rain-gauge-2",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 5,
+  "format": "serial",
+  "title": "The Rain Gauge: A Cloudless Night",
+  "titleI18n": {
+    "uk": "Дощомір: Безхмарна ніч"
+  },
+  "summaryI18n": {
+    "uk": "Дощ, якого не було, знову потрапляє в дощомір. Продавчиня з крамниці розповідає Рісові про давнє парі, а сусід навпроти надто швидко пропонує версію про їжака.",
+    "en": "Rain that never fell keeps appearing in the gauge. The woman at the shop tells Rhys about an old bet, and the neighbour across the lane suggests a hedgehog a little too quickly."
+  },
+  "topics": ["climate", "home"],
+  "keywords": ["rain", "bet", "neighbour", "shop", "camera", "footprint", "night"],
+  "series": {
+    "id": "series:en-b2-rain-gauge",
+    "episode": 2,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Twelve millimetres of rain had fallen into Mrs Sutton's gauge on a night without a single cloud, and Rhys had spent the whole day trying to explain it.",
+          "translations": {
+            "uk": "Дванадцять міліметрів дощу потрапили в дощомір місіс Саттон за ніч без жодної хмаринки, і Ріс цілий день намагався це пояснити."
+          }
+        },
+        {
+          "text": "He was looking after the gauge while she visited her sister on the other side of the world.",
+          "translations": {
+            "uk": "Він доглядав за дощоміром, поки вона гостювала в сестри на іншому кінці світу."
+          }
+        },
+        {
+          "text": "So far he had found no explanation that did not involve a ghost, and he did not believe in ghosts, at least not in daylight.",
+          "translations": {
+            "uk": "Досі він не знайшов пояснення, у якому не було б привида, а в привидів він не вірив — принаймні вдень."
+          }
+        },
+        {
+          "text": "The next morning, the bottle was heavy again.",
+          "translations": {
+            "uk": "Наступного ранку пляшка знову була важка."
+          }
+        },
+        {
+          "text": "Nine millimetres, under a sky so clear that he could still see the moon.",
+          "translations": {
+            "uk": "Дев'ять міліметрів — під небом таким чистим, що ще було видно місяць."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He decided to ask at the shop, because the shop knew everything.",
+          "translations": {
+            "uk": "Він вирішив розпитати в крамниці, бо крамниця знала все."
+          }
+        },
+        {
+          "text": "Stella, who had run it for twenty years, listened while she put tins of beans on a shelf.",
+          "translations": {
+            "uk": "Стелла, яка тримала її вже двадцять років, слухала, розставляючи на полиці банки з квасолею."
+          }
+        },
+        {
+          "text": "\"Have you asked Ronald?\" she said, without turning round.",
+          "translations": {
+            "uk": "— А Рональда ти питав? — сказала вона, не обертаючись."
+          }
+        },
+        {
+          "text": "\"Ronald across the lane?\"",
+          "translations": {
+            "uk": "— Рональда з того боку провулка?"
+          }
+        },
+        {
+          "text": "\"Ronald has his own gauge, up on the hill behind his house.",
+          "translations": {
+            "uk": "— У Рональда свій дощомір, на пагорбі за будинком."
+          }
+        },
+        {
+          "text": "He and Sylvia have had a bet every year since before you were born.",
+          "translations": {
+            "uk": "Вони з Сильвією щороку б'ються об заклад — ще відтоді, як тебе на світі не було."
+          }
+        },
+        {
+          "text": "Whoever records more rain by the end of December wins, and the loser has to stand up at the summer fair and sing.\"",
+          "translations": {
+            "uk": "Хто до кінця грудня запише більше дощу, той виграв, а той, хто програв, має вийти на літньому ярмарку й заспівати."
+          }
+        },
+        {
+          "text": "She put down the last tin.",
+          "translations": {
+            "uk": "Вона поставила останню банку."
+          }
+        },
+        {
+          "text": "\"Sylvia has sung twenty-seven times.",
+          "translations": {
+            "uk": "— Сильвія співала двадцять сім разів."
+          }
+        },
+        {
+          "text": "She has a terrible voice, and the whole village looks forward to it.\"",
+          "translations": {
+            "uk": "Голос у неї жахливий, і все село цього чекає."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Rhys thought about this all the way back.",
+          "translations": {
+            "uk": "Ріс думав про це всю дорогу назад."
+          }
+        },
+        {
+          "text": "If Ronald wanted to win, he would take water out of her gauge, not put water in.",
+          "translations": {
+            "uk": "Якби Рональд хотів виграти, він би виливав воду з її дощоміра, а не доливав."
+          }
+        },
+        {
+          "text": "It made no sense, which did not stop him knocking on Ronald's door.",
+          "translations": {
+            "uk": "У цьому не було жодного сенсу, але це не завадило Рісові постукати в Рональдові двері."
+          }
+        },
+        {
+          "text": "He had never spoken to Ronald for longer than it took to say good morning, and he was not sure how to begin.",
+          "translations": {
+            "uk": "Досі він ніколи не розмовляв із Рональдом довше, ніж треба, щоб сказати «доброго ранку», і не знав, з чого почати."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Ronald was a tall, polite man in a cardigan with leather patches on the elbows.",
+          "translations": {
+            "uk": "Рональд був високим увічливим чоловіком у кардигані зі шкіряними латками на ліктях."
+          }
+        },
+        {
+          "text": "He offered Rhys lemonade and showed him his own gauge, which stood in long grass at the top of the hill and was, he said, the finest in the county.",
+          "translations": {
+            "uk": "Він пригостив Ріса лимонадом і показав свій дощомір, що стояв у високій траві на вершині пагорба і був, за його словами, найкращим в окрузі."
+          }
+        },
+        {
+          "text": "It had recorded nothing at all for two weeks.",
+          "translations": {
+            "uk": "Уже два тижні він не записав анічогісінько."
+          }
+        },
+        {
+          "text": "When Rhys described the twelve millimetres, Ronald looked at him with great interest.",
+          "translations": {
+            "uk": "Коли Ріс розповів про дванадцять міліметрів, Рональд подивився на нього з великою цікавістю."
+          }
+        },
+        {
+          "text": "\"A hedgehog, perhaps,\" he said.",
+          "translations": {
+            "uk": "— Можливо, їжак, — сказав він."
+          }
+        },
+        {
+          "text": "\"They climb more than you'd think.\"",
+          "translations": {
+            "uk": "— Вони лазять краще, ніж здається."
+          }
+        },
+        {
+          "text": "He said it quickly, like a man who had prepared the answer in advance, and then he changed the subject to cricket.",
+          "translations": {
+            "uk": "Він сказав це швидко, як людина, що заздалегідь приготувала відповідь, і одразу перевів розмову на крикет."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "That evening Rhys fixed his old phone to the side of the shed with tape, pointed it at the gauge and set it to record all night.",
+          "translations": {
+            "uk": "Того вечора Ріс приклеїв скотчем свій старий телефон до стіни сарая, навів його на дощомір і поставив запис на всю ніч."
+          }
+        },
+        {
+          "text": "He went to bed feeling clever, and for the first time in a week he slept without dreaming about water.",
+          "translations": {
+            "uk": "Він ліг спати, почуваючись дуже кмітливим, і вперше за тиждень спав, не бачачи уві сні води."
+          }
+        },
+        {
+          "text": "He woke up at seven and ran across the lane in his socks.",
+          "translations": {
+            "uk": "Він прокинувся о сьомій і перебіг через провулок у шкарпетках."
+          }
+        },
+        {
+          "text": "The phone had stopped recording at a quarter past one, when its memory was full.",
+          "translations": {
+            "uk": "Телефон перестав знімати о чверть на другу, коли заповнилася пам'ять."
+          }
+        },
+        {
+          "text": "He had three hours of film of a gauge doing nothing.",
+          "translations": {
+            "uk": "У нього було три години відео, на якому дощомір нічого не робив."
+          }
+        },
+        {
+          "text": "The bottle, of course, held seven millimetres.",
+          "translations": {
+            "uk": "А в пляшці, звісно, було сім міліметрів."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He was about to give up when he noticed the grass.",
+          "translations": {
+            "uk": "Він уже збирався здатися, коли помітив траву."
+          }
+        },
+        {
+          "text": "It was early, and the lawn was still grey with dew, and across the dew ran a line of dark footprints.",
+          "translations": {
+            "uk": "Було рано, газон іще сивів від роси, і по росі тягнувся ланцюжок темних слідів."
+          }
+        },
+        {
+          "text": "They were bigger than his, with a deep pattern of lines like the bottom of a wellington boot.",
+          "translations": {
+            "uk": "Вони були більші за його, з глибоким візерунком смужок, як на підошві гумового чобота."
+          }
+        },
+        {
+          "text": "They came from the gauge, went straight down the garden to the big green water butt beside the greenhouse, and came back again.",
+          "translations": {
+            "uk": "Вони йшли від дощоміра просто вниз садом до великої зеленої бочки для дощової води біля теплиці — і поверталися назад."
+          }
+        },
+        {
+          "text": "Then they went to the hedge at the side of the garden, where there was a gap just wide enough for a person, and disappeared.",
+          "translations": {
+            "uk": "Потім вели до живоплоту збоку саду, де була шпарина якраз на одну людину, і зникали."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Rhys crouched by the gap.",
+          "translations": {
+            "uk": "Ріс присів біля шпарини."
+          }
+        },
+        {
+          "text": "On the other side was the lane, and on the other side of the lane was a house with its curtains still closed.",
+          "translations": {
+            "uk": "За нею був провулок, а за провулком — будинок, у якому ще були засунуті фіранки."
+          }
+        },
+        {
+          "text": "He knew whose house it was.",
+          "translations": {
+            "uk": "Він знав, чий це будинок."
+          }
+        },
+        {
+          "text": "What he did not know was why a man who wanted to win a bet would spend his nights helping the other side.",
+          "translations": {
+            "uk": "Чого він не знав, то це навіщо людині, яка хоче виграти парі, ночами допомагати суперниці."
+          }
+        }
+      ]
+    }
+  ]
+}

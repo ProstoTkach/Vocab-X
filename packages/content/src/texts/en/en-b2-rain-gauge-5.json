@@ -1,0 +1,366 @@
+{
+  "id": "text:en-b2-rain-gauge-5",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 5,
+  "format": "serial",
+  "title": "The Rain Gauge: The Greenhouse",
+  "titleI18n": {
+    "uk": "Дощомір: Теплиця"
+  },
+  "summaryI18n": {
+    "uk": "Місіс Саттон дзвонить з іншого кінця світу й просить Ріса зробити те, чого він обіцяв не робити: зайти в теплицю.",
+    "en": "Mrs Sutton calls from the other side of the world and asks Rhys to do the one thing he promised not to do: go into the greenhouse."
+  },
+  "topics": ["climate", "home", "emotions"],
+  "keywords": ["greenhouse", "call", "truth", "record", "rain", "fair", "future"],
+  "series": {
+    "id": "series:en-b2-rain-gauge",
+    "episode": 5,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "For two weeks Rhys had been writing down the rain in Mrs Sutton's gauge, and for four of those mornings the rain had come from a watering can.",
+          "translations": {
+            "uk": "Два тижні Ріс записував дощ у дощомірі місіс Саттон, і чотири з тих ранків дощ узявся з лійки для поливу."
+          }
+        },
+        {
+          "text": "He knew who had brought it and why.",
+          "translations": {
+            "uk": "Він знав, хто його приніс і навіщо."
+          }
+        },
+        {
+          "text": "What he did not know was what to say to the small, serious face on his phone.",
+          "translations": {
+            "uk": "Чого він не знав, то це що сказати маленькому серйозному обличчю в телефоні."
+          }
+        },
+        {
+          "text": "It was holding a cup of tea on the other side of the world.",
+          "translations": {
+            "uk": "Воно тримало чашку чаю на іншому кінці світу."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"I check the weather at home every morning,\" Mrs Sutton said.",
+          "translations": {
+            "uk": "— Я щоранку перевіряю погоду вдома, — сказала місіс Саттон."
+          }
+        },
+        {
+          "text": "\"Old habits.",
+          "translations": {
+            "uk": "— Стара звичка."
+          }
+        },
+        {
+          "text": "And on the night you wrote twelve millimetres, the whole county was as dry as a biscuit.\"",
+          "translations": {
+            "uk": "А тієї ночі, коли ти записав дванадцять міліметрів, уся округа була суха, як сухар."
+          }
+        },
+        {
+          "text": "Rhys opened his mouth, but she raised a hand.",
+          "translations": {
+            "uk": "Ріс розтулив рота, але вона підняла руку."
+          }
+        },
+        {
+          "text": "\"Don't tell me who it was.",
+          "translations": {
+            "uk": "— Не кажи мені, хто це був."
+          }
+        },
+        {
+          "text": "There is only one man in this village who owns a measuring jug as accurate as mine, and he has been looking guilty at me across the lane since March.\"",
+          "translations": {
+            "uk": "У цьому селі лише в одного чоловіка є мірний глечик, такий самий точний, як мій, і він ще з березня дивиться на мене через провулок із винуватим виглядом."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"He wanted you to win,\" Rhys said, because it seemed important that she knew that part.",
+          "translations": {
+            "uk": "— Він хотів, щоб ви виграли, — сказав Ріс, бо йому здалося важливим, щоб вона знала саме це."
+          }
+        },
+        {
+          "text": "\"Because it's your last year.\"",
+          "translations": {
+            "uk": "— Бо це ваш останній рік."
+          }
+        },
+        {
+          "text": "For a moment she said nothing, and he was afraid he had made things worse.",
+          "translations": {
+            "uk": "Якусь мить вона мовчала, і він злякався, що зробив тільки гірше."
+          }
+        },
+        {
+          "text": "Then she put down her tea.",
+          "translations": {
+            "uk": "Потім вона відставила чай."
+          }
+        },
+        {
+          "text": "\"Go to the greenhouse,\" she said.",
+          "translations": {
+            "uk": "— Іди до теплиці, — сказала вона."
+          }
+        },
+        {
+          "text": "\"Now, please, while I'm watching.",
+          "translations": {
+            "uk": "— Зараз, будь ласка, поки я дивлюся."
+          }
+        },
+        {
+          "text": "Lift the door and push, and mind the spiders.\"",
+          "translations": {
+            "uk": "Підніми двері й штовхни, і обережно з павуками."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Rhys went across the lane in his pyjamas, holding the phone in front of him like a torch.",
+          "translations": {
+            "uk": "Ріс перейшов провулок у піжамі, тримаючи телефон перед собою, наче ліхтарик."
+          }
+        },
+        {
+          "text": "The greenhouse door stuck, as promised, then opened all at once.",
+          "translations": {
+            "uk": "Двері теплиці заїли, як і було обіцяно, а тоді відчинилися всі разом."
+          }
+        },
+        {
+          "text": "Inside it smelled of warm earth and tomato leaves.",
+          "translations": {
+            "uk": "Усередині пахло теплою землею й листям помідорів."
+          }
+        },
+        {
+          "text": "\"Look up,\" said Mrs Sutton.",
+          "translations": {
+            "uk": "— Подивися вгору, — сказала місіс Саттон."
+          }
+        },
+        {
+          "text": "One square of glass was missing from the roof.",
+          "translations": {
+            "uk": "У даху бракувало одного квадратика скла."
+          }
+        },
+        {
+          "text": "Directly under the hole, on a high shelf, stood a second rain gauge, older than the first and made of copper that had gone green with age.",
+          "translations": {
+            "uk": "Просто під цією дірою, на високій полиці, стояв другий дощомір, старіший за перший, мідний і позеленілий від часу."
+          }
+        },
+        {
+          "text": "Next to it lay a small notebook.",
+          "translations": {
+            "uk": "Поруч лежав маленький записник."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"Every serious observer keeps a check gauge,\" she said.",
+          "translations": {
+            "uk": "— Кожен серйозний спостерігач тримає контрольний дощомір, — сказала вона."
+          }
+        },
+        {
+          "text": "\"In case a bird drinks from the main one, or a cat knocks it over.",
+          "translations": {
+            "uk": "— На випадок, якщо з головного нап'ється птах або його перекине кіт."
+          }
+        },
+        {
+          "text": "Or a neighbour helps.\"",
+          "translations": {
+            "uk": "Або допоможе сусід."
+          }
+        },
+        {
+          "text": "The brackets in the book were the numbers from this one, she explained.",
+          "translations": {
+            "uk": "Числа в дужках у журналі — це його покази, пояснила вона."
+          }
+        },
+        {
+          "text": "She had not told Rhys about it because she had wanted to see how honest a sixteen-year-old could be when nobody was checking.",
+          "translations": {
+            "uk": "Вона не розповіла про нього Рісові, бо хотіла побачити, наскільки чесним може бути шістнадцятирічний, коли його ніхто не перевіряє."
+          }
+        },
+        {
+          "text": "\"Very, it turns out.",
+          "translations": {
+            "uk": "— Виявилося, що дуже."
+          }
+        },
+        {
+          "text": "You wrote the twelve, and you put a question mark next to it.",
+          "translations": {
+            "uk": "Ти записав дванадцять і поставив поруч знак питання."
+          }
+        },
+        {
+          "text": "That question mark is the most scientific thing anyone has written in that book for years.\"",
+          "translations": {
+            "uk": "Цей знак питання — найнауковіше, що хтось писав у тому журналі за багато років."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He checked the copper gauge.",
+          "translations": {
+            "uk": "Він перевірив мідний дощомір."
+          }
+        },
+        {
+          "text": "It held nothing but dust and one very surprised spider.",
+          "translations": {
+            "uk": "У ньому не було нічого, крім пилу й одного дуже здивованого павука."
+          }
+        },
+        {
+          "text": "She told him to send the numbers from the check gauge to the weather service, with a short note: \"Main gauge disturbed on four nights.\"",
+          "translations": {
+            "uk": "Вона сказала надіслати до метеослужби покази контрольного дощоміра з короткою приміткою: «Головний дощомір було порушено чотири ночі»."
+          }
+        },
+        {
+          "text": "\"Don't mention Ronald,\" she added.",
+          "translations": {
+            "uk": "— Рональда не згадуй, — додала вона."
+          }
+        },
+        {
+          "text": "\"Scientists don't need to know everything.\"",
+          "translations": {
+            "uk": "— Науковцям не обов'язково знати все."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then she asked him something else.",
+          "translations": {
+            "uk": "А тоді вона спитала про інше."
+          }
+        },
+        {
+          "text": "She had written a question on the back cover of the book, she said, and she had been thinking about the answer for months.",
+          "translations": {
+            "uk": "На задній обкладинці журналу вона написала одне питання, сказала вона, і місяцями думала над відповіддю."
+          }
+        },
+        {
+          "text": "Would he like to keep the record after her?",
+          "translations": {
+            "uk": "Чи не хотів би він вести записи після неї?"
+          }
+        },
+        {
+          "text": "Not for a month, but properly, every morning at nine, for as long as he lived in the village.",
+          "translations": {
+            "uk": "Не місяць, а по-справжньому, щоранку о дев'ятій, поки житиме в селі."
+          }
+        },
+        {
+          "text": "\"Will it still be forty pounds a week?\" Rhys asked.",
+          "translations": {
+            "uk": "— А це й далі буде сорок фунтів на тиждень? — спитав Ріс."
+          }
+        },
+        {
+          "text": "\"Certainly not,\" she said.",
+          "translations": {
+            "uk": "— Аж ніяк, — сказала вона."
+          }
+        },
+        {
+          "text": "\"It's an honour.\"",
+          "translations": {
+            "uk": "— Це честь."
+          }
+        },
+        {
+          "text": "And then, because he was still looking at her: \"Twenty.\"",
+          "translations": {
+            "uk": "А потім, бо він і далі на неї дивився: — Двадцять."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "In the morning he went across to Ronald's and told him everything.",
+          "translations": {
+            "uk": "Уранці він пішов до Рональда й розповів йому все."
+          }
+        },
+        {
+          "text": "Ronald sat down heavily on the step and asked whether she was angry.",
+          "translations": {
+            "uk": "Рональд важко сів на сходинку й спитав, чи вона сердиться."
+          }
+        },
+        {
+          "text": "\"She says you owe her a new water butt,\" said Rhys, \"and that she'll see you at the fair.\"",
+          "translations": {
+            "uk": "— Вона каже, що ви винні їй нову бочку для води, — сказав Ріс, — і що побачиться з вами на ярмарку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At nine o'clock it was raining, properly, on both sides of the lane, for the first time in a month.",
+          "translations": {
+            "uk": "О дев'ятій ішов дощ — справжній, по обидва боки провулка, уперше за місяць."
+          }
+        },
+        {
+          "text": "Rhys stood in Mrs Sutton's garden with water running down his neck and read the glass tube.",
+          "translations": {
+            "uk": "Ріс стояв у саду місіс Саттон, і вода стікала йому за комір, а він дивився на скляну трубку."
+          }
+        },
+        {
+          "text": "Then he climbed into the greenhouse, read the copper gauge, and wrote in the book, in his smallest and most careful handwriting: \"4 (4)\".",
+          "translations": {
+            "uk": "Потім заліз у теплицю, перевірив мідний дощомір і записав у журнал своїм найдрібнішим і найстаранішим почерком: «4 (4)»."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "text:en-b1-the-quietest-room",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 1,
+  "format": "story",
+  "title": "The Quietest Room",
+  "titleI18n": {
+    "uk": "Найтихіша зала"
+  },
+  "summaryI18n": {
+    "uk": "Двісті студентів, іспит і повна тиша. А Джолін пропустила сніданок.",
+    "en": "Two hundred students, an exam and total silence. And Jolene has skipped breakfast."
+  },
+  "topics": ["education", "food"],
+  "keywords": ["exam", "hall", "silence", "stomach", "breakfast", "biscuit"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Two hundred students sat in the hall in total silence.",
+          "translations": {
+            "uk": "Двісті студентів сиділи в залі в повній тиші."
+          }
+        },
+        {
+          "text": "Jolene had skipped breakfast to revise one more chapter.",
+          "translations": {
+            "uk": "Джолін пропустила сніданок, щоб повторити ще один розділ."
+          }
+        },
+        {
+          "text": "Mr Kidd, the examiner, walked slowly between the desks.",
+          "translations": {
+            "uk": "Екзаменатор, містер Кідд, повільно ходив між партами."
+          }
+        },
+        {
+          "text": "His pockets made a small sound of paper.",
+          "translations": {
+            "uk": "Його кишені тихо шаруділи папером."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Ten minutes into the exam, Jolene's stomach spoke.",
+          "translations": {
+            "uk": "На десятій хвилині іспиту озвався шлунок Джолін."
+          }
+        },
+        {
+          "text": "It was a long, deep sound, like a lonely whale.",
+          "translations": {
+            "uk": "Це був довгий, низький звук, наче кличе самотній кит."
+          }
+        },
+        {
+          "text": "Somebody laughed.",
+          "translations": {
+            "uk": "Хтось засміявся."
+          }
+        },
+        {
+          "text": "Mr Kidd turned and began to walk towards her.",
+          "translations": {
+            "uk": "Містер Кідд обернувся й рушив до неї."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Jolene looked at her paper and waited to be sent out.",
+          "translations": {
+            "uk": "Джолін дивилася у свій аркуш і чекала, що її виведуть."
+          }
+        },
+        {
+          "text": "He stopped at her desk.",
+          "translations": {
+            "uk": "Він зупинився біля її парти."
+          }
+        },
+        {
+          "text": "Without a word, he took a chocolate biscuit from his pocket, put it next to her pen and walked on.",
+          "translations": {
+            "uk": "Не кажучи ні слова, він дістав із кишені шоколадне печиво, поклав біля її ручки й пішов далі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Later, a second whale answered from the front of the hall.",
+          "translations": {
+            "uk": "Згодом із передньої частини зали відгукнувся другий кит."
+          }
+        },
+        {
+          "text": "This time, nobody laughed.",
+          "translations": {
+            "uk": "Цього разу ніхто не засміявся."
+          }
+        },
+        {
+          "text": "Jolene broke what was left of her biscuit in two.",
+          "translations": {
+            "uk": "Джолін розламала навпіл те, що лишилося від її печива."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "id": "text:en-a2-yellow-umbrella-5",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Yellow Umbrella: Owner Came",
+  "titleI18n": {
+    "uk": "Жовта парасолька: власник прийшов"
+  },
+  "summaryI18n": {
+    "uk": "Роза знаходить у своїй парасольці записку, яку написав зовсім не той, хто мав би.",
+    "en": "Rosa finds a note in her umbrella, written by the wrong person."
+  },
+  "topics": ["work", "emotions"],
+  "keywords": ["umbrella", "card", "coffee", "rain", "owner", "friday"],
+  "series": {
+    "id": "series:en-a2-yellow-umbrella",
+    "episode": 5,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "For ten weeks, the yellow umbrella travelled between Rosa and Arthur.",
+          "translations": {
+            "uk": "Десять тижнів жовта парасолька мандрувала між Розою та Артуром."
+          }
+        },
+        {
+          "text": "Rosa left it on the train, Arthur brought it to the office, and nobody spoke.",
+          "translations": {
+            "uk": "Роза залишала її в потязі, Артур приносив до бюро, і ніхто не казав ані слова."
+          }
+        },
+        {
+          "text": "Now there was a card inside it, and Rosa had it in her hand.",
+          "translations": {
+            "uk": "Тепер усередині лежала картка, і Роза тримала її в руці."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She read it twice.",
+          "translations": {
+            "uk": "Вона прочитала її двічі."
+          }
+        },
+        {
+          "text": "“This isn't Arthur's writing,” she said.",
+          "translations": {
+            "uk": "— Це не Артурів почерк, — сказала вона."
+          }
+        },
+        {
+          "text": "“It's yours.”",
+          "translations": {
+            "uk": "— Це твій."
+          }
+        },
+        {
+          "text": "Kemal's face went hot.",
+          "translations": {
+            "uk": "У Кемаля запалали щоки."
+          }
+        },
+        {
+          "text": "“I'm sorry,” he said.",
+          "translations": {
+            "uk": "— Вибач, — сказав він."
+          }
+        },
+        {
+          "text": "“He wants to ask you.",
+          "translations": {
+            "uk": "— Він хоче тебе запросити."
+          }
+        },
+        {
+          "text": "He's just afraid.”",
+          "translations": {
+            "uk": "Просто боїться."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Rosa sat down at her desk.",
+          "translations": {
+            "uk": "Роза сіла за свій стіл."
+          }
+        },
+        {
+          "text": "For a long time she didn't say anything.",
+          "translations": {
+            "uk": "Довго вона нічого не казала."
+          }
+        },
+        {
+          "text": "Then she took a pen, and she wrote something on the back of the card.",
+          "translations": {
+            "uk": "Тоді взяла ручку й щось написала на звороті картки."
+          }
+        },
+        {
+          "text": "She put it back inside the umbrella.",
+          "translations": {
+            "uk": "Вона поклала її назад у парасольку."
+          }
+        },
+        {
+          "text": "“This week, the owner isn't going to come on Friday,” she said.",
+          "translations": {
+            "uk": "— Цього тижня власник у п'ятницю не прийде, — сказала вона."
+          }
+        },
+        {
+          "text": "“The umbrella is going to stay here.”",
+          "translations": {
+            "uk": "— Парасолька залишиться тут."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The next Monday, it rained hard.",
+          "translations": {
+            "uk": "Наступного понеділка лив дощ."
+          }
+        },
+        {
+          "text": "At ten past nine, Arthur came to the window.",
+          "translations": {
+            "uk": "О дев'ятій десять Артур підійшов до віконця."
+          }
+        },
+        {
+          "text": "His coat was wet, and his hands were empty.",
+          "translations": {
+            "uk": "Пальто в нього було мокре, а руки — порожні."
+          }
+        },
+        {
+          "text": "“There was no umbrella on the train today,” he said sadly.",
+          "translations": {
+            "uk": "— Сьогодні в потязі парасольки не було, — сумно сказав він."
+          }
+        },
+        {
+          "text": "Kemal gave him the yellow umbrella from the shelf.",
+          "translations": {
+            "uk": "Кемаль подав йому жовту парасольку з полиці."
+          }
+        },
+        {
+          "text": "“There's something inside,” he said.",
+          "translations": {
+            "uk": "— Там дещо є всередині, — сказав він."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Arthur found the card and turned it over.",
+          "translations": {
+            "uk": "Артур знайшов картку й перевернув її."
+          }
+        },
+        {
+          "text": "On the back, in different writing, there were a few words.",
+          "translations": {
+            "uk": "На звороті іншим почерком було кілька слів."
+          }
+        },
+        {
+          "text": "“Yes. But please ask me yourself. R.”",
+          "translations": {
+            "uk": "«Так. Але, будь ласка, запроси мене сам. Р.»"
+          }
+        },
+        {
+          "text": "Arthur looked up.",
+          "translations": {
+            "uk": "Артур підвів очі."
+          }
+        },
+        {
+          "text": "This time Rosa was not in the kitchen.",
+          "translations": {
+            "uk": "Цього разу Роза не сховалася на кухні."
+          }
+        },
+        {
+          "text": "She stood next to Kemal, and her face was as red as his.",
+          "translations": {
+            "uk": "Вона стояла поруч із Кемалем, і обличчя в неї було таке ж червоне, як у нього."
+          }
+        },
+        {
+          "text": "“Rosa,” said Arthur.",
+          "translations": {
+            "uk": "— Розо, — сказав Артур."
+          }
+        },
+        {
+          "text": "“Can I buy you a coffee on Friday?”",
+          "translations": {
+            "uk": "— Можна пригостити тебе кавою в п'ятницю?"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Friday at five, it rained again.",
+          "translations": {
+            "uk": "У п'ятницю о п'ятій знову пішов дощ."
+          }
+        },
+        {
+          "text": "From the window, Kemal saw two people under one yellow umbrella.",
+          "translations": {
+            "uk": "З віконця Кемаль побачив двох людей під однією жовтою парасолькою."
+          }
+        },
+        {
+          "text": "He opened the big book and wrote one more line.",
+          "translations": {
+            "uk": "Він розгорнув велику книгу й дописав ще один рядок."
+          }
+        },
+        {
+          "text": "“Friday. Yellow umbrella. Owner came.”",
+          "translations": {
+            "uk": "«П'ятниця. Жовта парасолька. Власник прийшов»."
+          }
+        }
+      ]
+    }
+  ]
+}

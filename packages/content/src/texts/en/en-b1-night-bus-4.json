@@ -1,0 +1,306 @@
+{
+  "id": "text:en-b1-night-bus-4",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Night Bus: A Lesson in the Dark",
+  "titleI18n": {
+    "uk": "Нічний автобус: урок у темряві"
+  },
+  "summaryI18n": {
+    "uk": "Нора, яка ніколи не ходила під вітрилом, вирушає в море вночі. Учитель — підліток у навушниках, пасажир — кіт.",
+    "en": "Nora, who has never sailed, goes out to sea at night. Her teacher is a teenager in headphones, her passenger is a cat."
+  },
+  "topics": ["travel"],
+  "keywords": ["sail", "boat", "wind", "rope", "cat", "fog", "coast"],
+  "series": {
+    "id": "series:en-b1-night-bus",
+    "episode": 4,
+    "of": 6
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Twenty years ago, Nora had thrown a letter into the river, asking for a boat.",
+          "translations": {
+            "uk": "Двадцять років тому Нора кинула в річку лист із проханням про човен."
+          }
+        },
+        {
+          "text": "Tonight the boat was hers, and the only way to take it home was by water.",
+          "translations": {
+            "uk": "Сьогодні човен став її, і довезти його додому можна було тільки водою."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“I'll teach you,” said Finn.",
+          "translations": {
+            "uk": "«Я вас навчу», — сказав Фінн."
+          }
+        },
+        {
+          "text": "He put his headphones in his pocket.",
+          "translations": {
+            "uk": "Він сховав навушники до кишені."
+          }
+        },
+        {
+          "text": "“I've been sailing since I was five.",
+          "translations": {
+            "uk": "«Я ходжу під вітрилом з п'яти років."
+          }
+        },
+        {
+          "text": "It's easier than it looks.”",
+          "translations": {
+            "uk": "Це легше, ніж здається»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Everybody says that about everything,” said Nora.",
+          "translations": {
+            "uk": "«Так кажуть про все на світі», — сказала Нора."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "But she climbed into the boat.",
+          "translations": {
+            "uk": "Але вона залізла в човен."
+          }
+        },
+        {
+          "text": "Before she could sit down, something heavy and orange jumped in after her and lay down at the front.",
+          "translations": {
+            "uk": "Не встигла вона сісти, як за нею вскочило щось важке й руде і вляглося на носі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Ginger!” said Finn.",
+          "translations": {
+            "uk": "«Джинджер!» — вигукнув Фінн."
+          }
+        },
+        {
+          "text": "“Out!”",
+          "translations": {
+            "uk": "«Геть!»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The cat did not move.",
+          "translations": {
+            "uk": "Кішка не поворухнулася."
+          }
+        },
+        {
+          "text": "Nora looked at her and laughed for the first time that night.",
+          "translations": {
+            "uk": "Нора подивилася на неї й уперше за ніч засміялася."
+          }
+        },
+        {
+          "text": "“Leave her,” she said.",
+          "translations": {
+            "uk": "«Нехай лишається, — сказала вона."
+          }
+        },
+        {
+          "text": "“There's a place for a cat.",
+          "translations": {
+            "uk": "— Тут є місце для кота."
+          }
+        },
+        {
+          "text": "I asked for it.”",
+          "translations": {
+            "uk": "Я сама про це просила»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On the pier, Felix untied the rope and pushed them away.",
+          "translations": {
+            "uk": "На причалі Фелікс відв'язав мотузку й відштовхнув їх."
+          }
+        },
+        {
+          "text": "“Gwen will drive along the coast road,” he called.",
+          "translations": {
+            "uk": "«Гвен їхатиме дорогою вздовж узбережжя! — гукнув він."
+          }
+        },
+        {
+          "text": "“If you need help, look for the lights of the bus.”",
+          "translations": {
+            "uk": "— Якщо знадобиться допомога, шукайте вогні автобуса»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The wind filled the white sail, and the boat began to move.",
+          "translations": {
+            "uk": "Вітер наповнив біле вітрило, і човен рушив."
+          }
+        },
+        {
+          "text": "Finn showed Nora how to hold the rope and how to turn the boat.",
+          "translations": {
+            "uk": "Фінн показав Норі, як тримати мотузку й як повертати човен."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Not so tight,” he said.",
+          "translations": {
+            "uk": "«Не так міцно, — сказав він."
+          }
+        },
+        {
+          "text": "“You're holding it like it owes you money.”",
+          "translations": {
+            "uk": "— Ви тримаєте її, наче вона вам винна гроші»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Slowly, she began to feel the wind in her hands.",
+          "translations": {
+            "uk": "Поволі вона почала відчувати вітер руками."
+          }
+        },
+        {
+          "text": "When the boat leaned too far, she said, “Sorry!”",
+          "translations": {
+            "uk": "Коли човен надто нахилявся, вона казала: «Вибач!»"
+          }
+        },
+        {
+          "text": "When it went straight, she said, “Good girl.”",
+          "translations": {
+            "uk": "Коли йшов рівно, казала: «Молодчинка»."
+          }
+        },
+        {
+          "text": "Finn pretended not to hear.",
+          "translations": {
+            "uk": "Фінн удавав, що не чує."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "For half an hour they sailed along the dark coast.",
+          "translations": {
+            "uk": "Пів години вони пливли вздовж темного берега."
+          }
+        },
+        {
+          "text": "The lights of Gull Point became small behind them.",
+          "translations": {
+            "uk": "Вогні Чаячого Мису позаду ставали дедалі меншими."
+          }
+        },
+        {
+          "text": "Then the air turned cold and wet, and a white wall came towards them across the water.",
+          "translations": {
+            "uk": "Потім повітря стало холодним і вологим, і по воді до них насунулася біла стіна."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "In a minute the fog was everywhere.",
+          "translations": {
+            "uk": "За хвилину туман був усюди."
+          }
+        },
+        {
+          "text": "Nora could not see the coast, or the town, or even the end of the boat.",
+          "translations": {
+            "uk": "Нора не бачила ні берега, ні містечка, ні навіть кінця човна."
+          }
+        },
+        {
+          "text": "She could only hear the water and Ginger's heavy breathing.",
+          "translations": {
+            "uk": "Чула тільки воду й важке дихання кішки."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Finn,” she said carefully, “which way is the river?”",
+          "translations": {
+            "uk": "«Фінне, — обережно сказала вона, — у який бік річка?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "There was a long silence.",
+          "translations": {
+            "uk": "Запала довга тиша."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“I've never sailed in fog,” Finn said.",
+          "translations": {
+            "uk": "«Я ніколи не ходив у тумані», — сказав Фінн."
+          }
+        },
+        {
+          "text": "“Not even once.”",
+          "translations": {
+            "uk": "«Жодного разу»."
+          }
+        }
+      ]
+    }
+  ]
+}

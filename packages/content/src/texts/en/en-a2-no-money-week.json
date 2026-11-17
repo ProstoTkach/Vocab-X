@@ -1,0 +1,654 @@
+{
+  "id": "text:en-a2-no-money-week",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 8,
+  "format": "story",
+  "title": "The No-Money Week",
+  "titleI18n": {
+    "uk": "Тиждень без грошей"
+  },
+  "summaryI18n": {
+    "uk": "Беа і Йонас б'ються об заклад, хто з них протримається тиждень, не витративши ані пенні.",
+    "en": "Bea and Jonas make a bet: who can go a whole week without spending a penny?"
+  },
+  "topics": ["money", "home"],
+  "keywords": ["bet", "spend", "save", "wallet", "budget", "birthday", "gift", "flat"],
+  "deckId": "builtin:en-topic-money",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "On Monday morning, Bea looked at her phone and made a sad noise.",
+          "translations": {
+            "uk": "У понеділок уранці Беа глянула в телефон і жалібно застогнала."
+          }
+        },
+        {
+          "text": "“Jonas, come and look at this,” she said.",
+          "translations": {
+            "uk": "— Йонасе, іди подивися, — сказала вона."
+          }
+        },
+        {
+          "text": "Jonas came into the kitchen with toast in his mouth.",
+          "translations": {
+            "uk": "Йонас зайшов на кухню з тостом у роті."
+          }
+        },
+        {
+          "text": "On the screen, there was Bea's budget for last month.",
+          "translations": {
+            "uk": "На екрані був Беин бюджет за минулий місяць."
+          }
+        },
+        {
+          "text": "Most of the numbers were red.",
+          "translations": {
+            "uk": "Більшість чисел були червоні."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Coffee, sixty pounds,” she read.",
+          "translations": {
+            "uk": "— Кава — шістдесят фунтів, — прочитала вона."
+          }
+        },
+        {
+          "text": "“Pizza, forty-five pounds.",
+          "translations": {
+            "uk": "— Піца — сорок п'ять фунтів."
+          }
+        },
+        {
+          "text": "Things I don't remember, ninety pounds.”",
+          "translations": {
+            "uk": "Речі, яких я не пам'ятаю, — дев'яносто фунтів."
+          }
+        },
+        {
+          "text": "“I'm the same,” said Jonas.",
+          "translations": {
+            "uk": "— У мене те саме, — сказав Йонас."
+          }
+        },
+        {
+          "text": "“I want to save for a holiday, but the money just goes.”",
+          "translations": {
+            "uk": "— Хочу відкласти на відпустку, а гроші просто кудись зникають."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They shared a small flat above a bakery.",
+          "translations": {
+            "uk": "Вони винаймали разом маленьку квартиру над пекарнею."
+          }
+        },
+        {
+          "text": "Every morning the flat smelled of bread, and every morning they bought some.",
+          "translations": {
+            "uk": "Щоранку в квартирі пахло хлібом, і щоранку вони його купували."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“I have an idea,” said Bea.",
+          "translations": {
+            "uk": "— У мене ідея, — сказала Беа."
+          }
+        },
+        {
+          "text": "“For seven days, we spend nothing.",
+          "translations": {
+            "uk": "— Сім днів ми нічого не витрачаємо."
+          }
+        },
+        {
+          "text": "No coffee, no pizza, no shops.",
+          "translations": {
+            "uk": "Ні кави, ні піци, ні крамниць."
+          }
+        },
+        {
+          "text": "We eat the food in the flat, and we walk everywhere.”",
+          "translations": {
+            "uk": "Їмо те, що є вдома, і всюди ходимо пішки."
+          }
+        },
+        {
+          "text": "“And the person who spends money first?”",
+          "translations": {
+            "uk": "— А той, хто перший витратить гроші?"
+          }
+        },
+        {
+          "text": "“Cleans the bathroom for a month.”",
+          "translations": {
+            "uk": "— Місяць миє ванну."
+          }
+        },
+        {
+          "text": "Jonas looked at the bathroom door.",
+          "translations": {
+            "uk": "Йонас глянув на двері ванної."
+          }
+        },
+        {
+          "text": "“Deal,” he said.",
+          "translations": {
+            "uk": "— Домовилися, — сказав він."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They put their wallets and cards in an old shoe box on the top shelf.",
+          "translations": {
+            "uk": "Вони поклали гаманці й картки в стару коробку з-під взуття на верхню полицю."
+          }
+        },
+        {
+          "text": "Then Jonas turned on his old radio for the football news.",
+          "translations": {
+            "uk": "Тоді Йонас увімкнув своє старе радіо, щоб послухати футбольні новини."
+          }
+        },
+        {
+          "text": "It made a strange noise and went quiet.",
+          "translations": {
+            "uk": "Воно дивно захрипіло й замовкло."
+          }
+        },
+        {
+          "text": "He hit it twice, but nothing happened.",
+          "translations": {
+            "uk": "Він двічі по ньому стукнув, але нічого не сталося."
+          }
+        },
+        {
+          "text": "“Great,” he said.",
+          "translations": {
+            "uk": "— Чудово, — сказав він."
+          }
+        },
+        {
+          "text": "“A week without football too.”",
+          "translations": {
+            "uk": "— Ще й тиждень без футболу."
+          }
+        },
+        {
+          "text": "Bea watched him, and she said nothing.",
+          "translations": {
+            "uk": "Беа подивилася на нього й нічого не сказала."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“And my birthday is on Sunday,” she said later.",
+          "translations": {
+            "uk": "— А в мене в неділю день народження, — сказала вона згодом."
+          }
+        },
+        {
+          "text": "“So no party this year.",
+          "translations": {
+            "uk": "— Тож цього року без вечірки."
+          }
+        },
+        {
+          "text": "Just cake at home, and only if we find some flour.”",
+          "translations": {
+            "uk": "Просто торт удома, та й то якщо знайдемо борошно."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Tuesday, Jonas walked to work.",
+          "translations": {
+            "uk": "У вівторок Йонас пішов на роботу пішки."
+          }
+        },
+        {
+          "text": "It took forty minutes, and it rained.",
+          "translations": {
+            "uk": "Дорога зайняла сорок хвилин, і йшов дощ."
+          }
+        },
+        {
+          "text": "Bea made sandwiches from old bread and the last of the cheese.",
+          "translations": {
+            "uk": "Беа зробила бутерброди зі старого хліба й залишків сиру."
+          }
+        },
+        {
+          "text": "At lunch, her colleagues went to a café.",
+          "translations": {
+            "uk": "В обід її колеги пішли до кав'ярні."
+          }
+        },
+        {
+          "text": "She sat in the park with her sandwich and felt very proud.",
+          "translations": {
+            "uk": "Вона сиділа в парку зі своїм бутербродом і дуже собою пишалася."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Wednesday, it was harder.",
+          "translations": {
+            "uk": "У середу було важче."
+          }
+        },
+        {
+          "text": "Jonas passed his favourite café on the way home.",
+          "translations": {
+            "uk": "Дорогою додому Йонас проходив повз свою улюблену кав'ярню."
+          }
+        },
+        {
+          "text": "There was a sign in the window: “Today only!",
+          "translations": {
+            "uk": "У вікні висіло оголошення: «Лише сьогодні!"
+          }
+        },
+        {
+          "text": "Half price on all coffee!”",
+          "translations": {
+            "uk": "Уся кава за півціни!»"
+          }
+        },
+        {
+          "text": "He stood outside for a long time.",
+          "translations": {
+            "uk": "Він довго стояв під дверима."
+          }
+        },
+        {
+          "text": "Then he went home and drank hot water with a little sugar.",
+          "translations": {
+            "uk": "А тоді пішов додому й випив гарячої води з дрібкою цукру."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "That evening, they walked to the river together.",
+          "translations": {
+            "uk": "Того вечора вони разом пішли до річки."
+          }
+        },
+        {
+          "text": "Next to their building, there was a small second-hand shop.",
+          "translations": {
+            "uk": "Поруч із їхнім будинком була маленька крамничка вживаних речей."
+          }
+        },
+        {
+          "text": "In the window, there was a yellow lamp with a round glass top.",
+          "translations": {
+            "uk": "У вітрині стояла жовта лампа з круглим скляним плафоном."
+          }
+        },
+        {
+          "text": "The price on it was eight pounds.",
+          "translations": {
+            "uk": "На ній була ціна — вісім фунтів."
+          }
+        },
+        {
+          "text": "Bea stopped.",
+          "translations": {
+            "uk": "Беа зупинилася."
+          }
+        },
+        {
+          "text": "“Look at that,” she said.",
+          "translations": {
+            "uk": "— Ти тільки глянь, — сказала вона."
+          }
+        },
+        {
+          "text": "“It's perfect for my room.",
+          "translations": {
+            "uk": "— Вона ідеально пасує до моєї кімнати."
+          }
+        },
+        {
+          "text": "And eight pounds is a real bargain.”",
+          "translations": {
+            "uk": "А вісім фунтів — справжня знахідка."
+          }
+        },
+        {
+          "text": "“No shops,” said Jonas.",
+          "translations": {
+            "uk": "— Жодних крамниць, — сказав Йонас."
+          }
+        },
+        {
+          "text": "“I know, I know.”",
+          "translations": {
+            "uk": "— Знаю, знаю."
+          }
+        },
+        {
+          "text": "But she looked back at the window twice.",
+          "translations": {
+            "uk": "Але вона двічі озирнулася на вітрину."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Thursday, the fridge was nearly empty.",
+          "translations": {
+            "uk": "У четвер холодильник був майже порожній."
+          }
+        },
+        {
+          "text": "They found rice, two eggs, an onion and a tin with no label.",
+          "translations": {
+            "uk": "Вони знайшли рис, два яйця, цибулину й бляшанку без етикетки."
+          }
+        },
+        {
+          "text": "“Beans,” said Jonas.",
+          "translations": {
+            "uk": "— Квасоля, — сказав Йонас."
+          }
+        },
+        {
+          "text": "“Or soup.”",
+          "translations": {
+            "uk": "— Або суп."
+          }
+        },
+        {
+          "text": "It was peaches.",
+          "translations": {
+            "uk": "Це були персики."
+          }
+        },
+        {
+          "text": "They ate rice with peaches and onion, and they laughed so much that Bea cried.",
+          "translations": {
+            "uk": "Вони їли рис із персиками й цибулею і так сміялися, що Беа аж заплакала."
+          }
+        },
+        {
+          "text": "“It isn't bad,” said Jonas.",
+          "translations": {
+            "uk": "— А непогано, — сказав Йонас."
+          }
+        },
+        {
+          "text": "“It's terrible,” said Bea, and she took more.",
+          "translations": {
+            "uk": "— Жахливо, — сказала Беа й поклала собі ще."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Friday, their friends invited them to the cinema.",
+          "translations": {
+            "uk": "У п'ятницю друзі покликали їх у кіно."
+          }
+        },
+        {
+          "text": "“We can't,” said Bea.",
+          "translations": {
+            "uk": "— Ми не можемо, — сказала Беа."
+          }
+        },
+        {
+          "text": "“But come to our flat.”",
+          "translations": {
+            "uk": "— Але приходьте до нас."
+          }
+        },
+        {
+          "text": "Four friends came with a box of old board games.",
+          "translations": {
+            "uk": "Прийшло четверо друзів із коробкою старих настільних ігор."
+          }
+        },
+        {
+          "text": "Nobody spent anything, and it was the best Friday in months.",
+          "translations": {
+            "uk": "Ніхто нічого не витратив, і це була найкраща п'ятниця за багато місяців."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Saturday morning, Bea woke up early.",
+          "translations": {
+            "uk": "У суботу Беа прокинулася рано."
+          }
+        },
+        {
+          "text": "The flat was quiet.",
+          "translations": {
+            "uk": "У квартирі було тихо."
+          }
+        },
+        {
+          "text": "Jonas's door was open, and his bed was empty.",
+          "translations": {
+            "uk": "Двері до кімнати Йонаса були відчинені, а ліжко порожнє."
+          }
+        },
+        {
+          "text": "She looked at the shoe box on the top shelf.",
+          "translations": {
+            "uk": "Вона глянула на коробку з-під взуття на верхній полиці."
+          }
+        },
+        {
+          "text": "There was only one wallet in it, and it was hers.",
+          "translations": {
+            "uk": "У ній лежав лише один гаманець — її."
+          }
+        },
+        {
+          "text": "Bea smiled.",
+          "translations": {
+            "uk": "Беа всміхнулася."
+          }
+        },
+        {
+          "text": "Then she took her wallet, put on her coat and went out.",
+          "translations": {
+            "uk": "А тоді взяла свій гаманець, вдягнула пальто й вийшла."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Jonas came back at eleven with his hands behind his back.",
+          "translations": {
+            "uk": "Йонас повернувся об одинадцятій, ховаючи руки за спиною."
+          }
+        },
+        {
+          "text": "Bea came back at twelve with a bag under her coat.",
+          "translations": {
+            "uk": "Беа повернулася о дванадцятій із пакетом під пальтом."
+          }
+        },
+        {
+          "text": "They didn't ask any questions.",
+          "translations": {
+            "uk": "Вони не ставили одне одному запитань."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Sunday morning, there was a box on the kitchen table.",
+          "translations": {
+            "uk": "У неділю вранці на кухонному столі стояла коробка."
+          }
+        },
+        {
+          "text": "“Happy birthday,” said Jonas.",
+          "translations": {
+            "uk": "— З днем народження, — сказав Йонас."
+          }
+        },
+        {
+          "text": "Inside it, there was the yellow lamp.",
+          "translations": {
+            "uk": "У ній була та сама жовта лампа."
+          }
+        },
+        {
+          "text": "Bea held it and didn't speak for a moment.",
+          "translations": {
+            "uk": "Беа тримала її й якусь мить не могла нічого сказати."
+          }
+        },
+        {
+          "text": "“You spent money,” she said at last.",
+          "translations": {
+            "uk": "— Ти витратив гроші, — нарешті сказала вона."
+          }
+        },
+        {
+          "text": "“You lose!”",
+          "translations": {
+            "uk": "— Ти програв!"
+          }
+        },
+        {
+          "text": "“It was a bargain,” said Jonas.",
+          "translations": {
+            "uk": "— Це була знахідка, — сказав Йонас."
+          }
+        },
+        {
+          "text": "“And I can ask for a refund.”",
+          "translations": {
+            "uk": "— І я можу повернути її в магазин."
+          }
+        },
+        {
+          "text": "“Don't you dare.”",
+          "translations": {
+            "uk": "— Тільки спробуй."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then she went to her room and came back with the bag.",
+          "translations": {
+            "uk": "Тоді вона пішла до своєї кімнати й повернулася з пакетом."
+          }
+        },
+        {
+          "text": "Inside, there was a small grey radio.",
+          "translations": {
+            "uk": "У ньому було маленьке сіре радіо."
+          }
+        },
+        {
+          "text": "“From the same shop,” she said.",
+          "translations": {
+            "uk": "— З тієї самої крамнички, — сказала вона."
+          }
+        },
+        {
+          "text": "“Ten pounds, cash.”",
+          "translations": {
+            "uk": "— Десять фунтів, готівкою."
+          }
+        },
+        {
+          "text": "Jonas turned it on.",
+          "translations": {
+            "uk": "Йонас увімкнув його."
+          }
+        },
+        {
+          "text": "Football news filled the kitchen.",
+          "translations": {
+            "uk": "Кухню заповнили футбольні новини."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“So who cleans the bathroom?” he asked.",
+          "translations": {
+            "uk": "— І хто ж тоді миє ванну? — спитав він."
+          }
+        },
+        {
+          "text": "Bea thought about it.",
+          "translations": {
+            "uk": "Беа подумала."
+          }
+        },
+        {
+          "text": "“We both lost on Saturday morning,” she said.",
+          "translations": {
+            "uk": "— Ми обоє програли в суботу зранку, — сказала вона."
+          }
+        },
+        {
+          "text": "“So we clean it together.",
+          "translations": {
+            "uk": "— Тож миємо разом."
+          }
+        },
+        {
+          "text": "Half price.”",
+          "translations": {
+            "uk": "За півціни."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "id": "text:en-c2-hands-off-our-hours",
+  "lang": "en",
+  "cefr": "C2",
+  "minutes": 8,
+  "format": "story",
+  "title": "Hands Off Our Hours",
+  "titleI18n": {
+    "uk": "Руки геть від наших годин"
+  },
+  "summaryI18n": {
+    "uk": "Одна скарга на міський годинник — і за день усі знають, хто її написав і навіщо. Ума в цьому не певна.",
+    "en": "One complaint about the town clock, and within a day everyone knows who wrote it and why. Uma is not so sure."
+  },
+  "topics": ["society"],
+  "keywords": ["clock", "bell", "complaint", "newspaper", "protest", "rumour", "tune"],
+  "deckId": "builtin:en-topic-society",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Uma Pryce had been writing for the Weekly Courier for seven months, and in that time she had covered three dog shows, a sponge cake competition and the reopening of a public toilet.",
+          "translations": {
+            "uk": "Ума Прайс писала для «Щотижневого кур'єра» вже сім місяців і за цей час висвітлила три собачі виставки, конкурс бісквітів і повторне відкриття громадського туалету."
+          }
+        },
+        {
+          "text": "The editor had described the toilet, without discernible irony, as a story of genuine local significance.",
+          "translations": {
+            "uk": "Туалет редактор назвав, без жодної помітної іронії, подією справжнього місцевого значення."
+          }
+        },
+        {
+          "text": "She was sixteen, she was an unpaid volunteer, and she wanted, more fervently than she had ever wanted anything, to see her name beneath a headline on the front page.",
+          "translations": {
+            "uk": "Їй було шістнадцять, вона працювала волонтеркою без платні й понад усе на світі палко хотіла побачити своє ім'я під заголовком на першій шпальті."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The obstacle was Mr Penhaligon, who had edited the Courier for twenty-two years and who believed that the front page belonged to people with mortgages.",
+          "translations": {
+            "uk": "Перешкодою був пан Пенгалігон, який редагував «Кур'єр» двадцять два роки й вважав, що перша шпальта належить людям з іпотекою."
+          }
+        },
+        {
+          "text": "On the Monday it all began, Uma was waiting outside his office with a list of story ideas when the town hall clock across the square struck ten.",
+          "translations": {
+            "uk": "Того понеділка, коли все почалося, Ума чекала під його кабінетом зі списком ідей для матеріалів, аж тут годинник на ратуші через площу пробив десяту."
+          }
+        },
+        {
+          "text": "She had heard it every day of her life, and she noticed, idly, that it sounded like a choir with a heavy cold; then the door opened and she forgot about it.",
+          "translations": {
+            "uk": "Вона чула його щодня все життя й мимохідь зауважила, що він звучить, як хор із сильною застудою; потім двері відчинилися, і вона про це забула."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"Sheepdog trials,\" said Mr Penhaligon, before she could speak.",
+          "translations": {
+            "uk": "— Змагання вівчарок, — сказав пан Пенгалігон, перш ніж вона встигла заговорити."
+          }
+        },
+        {
+          "text": "\"Saturday, six hundred words, and do try to find a sheep with some personality.\"",
+          "translations": {
+            "uk": "— Субота, шістсот слів, і будь ласка, спробуй знайти вівцю з характером."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It was on her way out that she glimpsed the notice on the town council's website, which Mr Penhaligon had open on his second screen and had evidently not yet read.",
+          "translations": {
+            "uk": "Саме виходячи, вона краєм ока побачила оголошення на сайті міської ради, відкритому на другому моніторі пана Пенгалігона, якого він, вочевидь, ще не прочитав."
+          }
+        },
+        {
+          "text": "It was four lines long.",
+          "translations": {
+            "uk": "Воно мало чотири рядки."
+          }
+        },
+        {
+          "text": "Following a complaint from a resident, the council would review its policy on the town hall chimes, and in due course citizens would be invited to vote on the matter.",
+          "translations": {
+            "uk": "Після скарги одного з мешканців рада перегляне свою політику щодо дзвонів на ратуші, і згодом громадян запросять проголосувати з цього питання."
+          }
+        },
+        {
+          "text": "Uma read it twice and decided that it was, at best, a paragraph for page fourteen.",
+          "translations": {
+            "uk": "Ума прочитала його двічі й вирішила, що це, щонайбільше, абзац для чотирнадцятої сторінки."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "By lunchtime it was a crisis.",
+          "translations": {
+            "uk": "До обіду це вже була криза."
+          }
+        },
+        {
+          "text": "Someone on the town's community page had written that the council intended to silence the chimes for good, and someone else had added that the bells were to be sold for scrap to pay for a car park.",
+          "translations": {
+            "uk": "Хтось на громадській сторінці міста написав, що рада має намір назавжди змусити дзвони замовкнути, а хтось інший додав, що їх продадуть на брухт, щоб заплатити за автостоянку."
+          }
+        },
+        {
+          "text": "By the afternoon it was widely accepted that the complaint had come from affluent newcomers in the expensive flats by the river.",
+          "translations": {
+            "uk": "До вечора майже всі погодилися, що скарга надійшла від заможних новоприбулих із дорогих квартир біля річки."
+          }
+        },
+        {
+          "text": "They had moved to a market town, the theory went, and were now aghast to discover that it had a market and a clock.",
+          "translations": {
+            "uk": "Вони, згідно з цією версією, переїхали до ярмаркового містечка, а тепер жахнулися, виявивши, що в ньому є ярмарок і годинник."
+          }
+        },
+        {
+          "text": "None of these claims had a source, and all of them had several hundred shares.",
+          "translations": {
+            "uk": "Жодне з цих тверджень не мало джерела, і кожне мало кількасот поширень."
+          }
+        },
+        {
+          "text": "Uma's media studies teacher would have called it misinformation; Mr Penhaligon, when she showed him, called it engagement.",
+          "translations": {
+            "uk": "Вчителька Уми з медіаграмотності назвала б це дезінформацією; пан Пенгалігон, коли вона йому показала, назвав це залученістю."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The Friends of the Town Clock, a group of eight volunteers who climbed the tower every Thursday to wind the mechanism, convened an emergency meeting.",
+          "translations": {
+            "uk": "«Друзі міського годинника» — гурт із восьми волонтерів, які щочетверга піднімалися на вежу накрутити механізм, — скликали надзвичайні збори."
+          }
+        },
+        {
+          "text": "Their chairman, Mr Ulyett, was eighty-three and had wound the clock since long before the council possessed a website.",
+          "translations": {
+            "uk": "Їхньому голові, панові Ульєтту, було вісімдесят три, і він накручував годинник задовго до того, як у ради з'явився сайт."
+          }
+        },
+        {
+          "text": "He announced a protest for Saturday morning, and by Wednesday the windows of half the shops in town displayed a poster that read \"Hands Off Our Hours\".",
+          "translations": {
+            "uk": "Він оголосив протест на суботній ранок, і до середи у вітринах половини міських крамниць висів плакат: «Руки геть від наших годин»."
+          }
+        },
+        {
+          "text": "Mr Penhaligon, who could recognise a front page when it was being shouted at him, began drafting a story under the headline \"CHIME CRISIS: TOWN DIVIDED\".",
+          "translations": {
+            "uk": "Пан Пенгалігон, який умів розпізнати матеріал для першої шпальти, коли йому його викрикували в обличчя, почав писати статтю під заголовком «КРИЗА ДЗВОНІВ: МІСТО РОЗКОЛОТЕ»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Uma, who had read somewhere that a journalist's first duty was to verify, asked whether anyone had actually spoken to the person who complained.",
+          "translations": {
+            "uk": "Ума, яка десь читала, що перший обов'язок журналіста — перевіряти, спитала, чи хтось насправді поговорив із людиною, яка поскаржилася."
+          }
+        },
+        {
+          "text": "Mr Penhaligon replied that the council would not divulge the name, and that data protection law was unambiguous on the point.",
+          "translations": {
+            "uk": "Пан Пенгалігон відповів, що рада не розголосить імені і що закон про захист даних у цьому питанні цілком однозначний."
+          }
+        },
+        {
+          "text": "In any case, he added, the story was not the complaint but the reaction to it, which was what readers cared about.",
+          "translations": {
+            "uk": "Хай там як, додав він, новина — не сама скарга, а реакція на неї, і саме вона цікавить читачів."
+          }
+        },
+        {
+          "text": "Then he reminded her about the sheep.",
+          "translations": {
+            "uk": "Потім він нагадав їй про овець."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She went to the council offices anyway, after school, and asked the clerk at the front desk whether she might see the complaint with the name removed.",
+          "translations": {
+            "uk": "Однаково після школи вона пішла до ради й спитала клерка на рецепції, чи можна побачити скаргу без імені."
+          }
+        },
+        {
+          "text": "The clerk, a haggard young man who had spent three days fielding telephone calls from irate citizens, seemed so relieved to meet someone who was not shouting that he printed it out for her on the spot.",
+          "translations": {
+            "uk": "Клерк, виснажений молодий чоловік, який три дні відбивався від дзвінків розлючених громадян, здавалося, так зрадів людині, що не кричить, що одразу ж її роздрукував."
+          }
+        },
+        {
+          "text": "The name had been redacted with a thick black pen, but the rest was intact.",
+          "translations": {
+            "uk": "Ім'я було замазане товстим чорним маркером, але решта лишилася неушкодженою."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"I have lived opposite your clock for four months,\" it began, \"and I must inform you that every hour, on the hour, it commits an outrage against the human ear.\"",
+          "translations": {
+            "uk": "«Я живу навпроти вашого годинника чотири місяці, — так починався лист, — і мушу повідомити, що щогодини, рівно о кожній годині, він чинить наругу над людським вухом»."
+          }
+        },
+        {
+          "text": "It continued in this vein for a page and a half, in elegant handwriting, and it was very indignant indeed.",
+          "translations": {
+            "uk": "У такому дусі лист тривав півтори сторінки, вишуканим почерком, і був справді дуже обурений."
+          }
+        },
+        {
+          "text": "But nowhere, Uma noticed as she reread it on the bus home, did it say that the bells were too loud, or too frequent, or too early in the morning.",
+          "translations": {
+            "uk": "Але ніде, помітила Ума, перечитуючи його в автобусі дорогою додому, не говорилося, що дзвони надто гучні, чи б'ють надто часто, чи надто рано вранці."
+          }
+        },
+        {
+          "text": "What it said, over and over, in a dozen different ways, was that they were wrong.",
+          "translations": {
+            "uk": "Натомість у ньому знову й знову, на десяток ладів, повторювалося, що вони неправильні."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The letter divulged only one other detail: its author had \"spent forty-one years persuading other people's pianos to agree with themselves\".",
+          "translations": {
+            "uk": "Лист розкривав лише одну подробицю: його автор «сорок один рік умовляв чужі піаніно погоджуватися самі з собою»."
+          }
+        },
+        {
+          "text": "It took Uma one evening and three phone calls to identify the only retired piano tuner who had recently moved into the square.",
+          "translations": {
+            "uk": "Умі знадобилися один вечір і три дзвінки, щоб знайти єдиного настроювача піаніно на пенсії, який нещодавно переїхав на площу."
+          }
+        },
+        {
+          "text": "On Thursday afternoon she knocked on the door of a narrow flat directly opposite the clock tower.",
+          "translations": {
+            "uk": "У четвер по обіді вона постукала у двері вузької квартири просто навпроти годинникової вежі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Mrs Ogunleye was small, erect and immaculately dressed, and she had been following the crisis online with mounting horror.",
+          "translations": {
+            "uk": "Пані Огунлейє була невисока, пряма, мов струна, і бездоганно вбрана, і з дедалі більшим жахом стежила за кризою в інтернеті."
+          }
+        },
+        {
+          "text": "\"Silence them?\" she said, before Uma had finished her first question.",
+          "translations": {
+            "uk": "— Змусити їх замовкнути? — перепитала вона, перш ніж Ума закінчила перше запитання."
+          }
+        },
+        {
+          "text": "\"Why on earth would anyone wish to silence a perfectly good set of bells?",
+          "translations": {
+            "uk": "— Навіщо комусь у світі змушувати замовкнути цілком добрі дзвони?"
+          }
+        },
+        {
+          "text": "I want them tuned.",
+          "translations": {
+            "uk": "Я хочу, щоб їх настроїли."
+          }
+        },
+        {
+          "text": "The largest is very nearly a quarter-tone flat, and the other three have spent decades trying politely to agree with it, which is why your clock sounds like a choir with a heavy cold.\"",
+          "translations": {
+            "uk": "Найбільший звучить майже на чверть тону нижче, а решта три десятиліттями чемно намагаються з ним погодитися, тому ваш годинник і звучить, як хор із сильною застудою."
+          }
+        },
+        {
+          "text": "Uma, who had used precisely those words to herself on Monday morning, felt the back of her neck go cold.",
+          "translations": {
+            "uk": "Ума, яка в понеділок уранці подумки сказала собі саме ці слова, відчула, як у неї похолола потилиця."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "As the clock struck four, Mrs Ogunleye opened the window and took a tuning fork from a velvet case.",
+          "translations": {
+            "uk": "Коли годинник пробив четверту, пані Огунлейє відчинила вікно й дістала з оксамитового футляра камертон."
+          }
+        },
+        {
+          "text": "She struck it against the windowsill and held it up beside Uma's phone while Uma recorded.",
+          "translations": {
+            "uk": "Вона вдарила ним об підвіконня й піднесла його до телефона Уми, поки та записувала."
+          }
+        },
+        {
+          "text": "Even played back through a tinny speaker, the discrepancy was impossible to miss.",
+          "translations": {
+            "uk": "Навіть через деренчливий динамік розбіжність неможливо було не почути."
+          }
+        },
+        {
+          "text": "The fork sang a clean, bright note, and the great bell beside it groaned slightly beneath it, like a man lowering himself into a cold bath.",
+          "translations": {
+            "uk": "Камертон співав чисту, яскраву ноту, а великий дзвін поряд трохи стогнав під нею, як чоловік, що опускається в холодну ванну."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Mr Penhaligon listened to the recording three times on Friday morning with an expression of deepening discomfort.",
+          "translations": {
+            "uk": "У п'ятницю вранці пан Пенгалігон тричі прослухав запис із дедалі більшою ніяковістю на обличчі."
+          }
+        },
+        {
+          "text": "His front page had already been laid out, and the headline was set in the largest type the Courier possessed.",
+          "translations": {
+            "uk": "Його першу шпальту вже зверстали, і заголовок був набраний найбільшим шрифтом, який мав «Кур'єр»."
+          }
+        },
+        {
+          "text": "\"The story is the reaction,\" he said again, but with less conviction, as if he were reading the words from a card he no longer trusted.",
+          "translations": {
+            "uk": "— Новина — це реакція, — повторив він, але вже менш упевнено, ніби читав ці слова з картки, якій більше не довіряв."
+          }
+        },
+        {
+          "text": "\"The reaction is to something that isn't true,\" said Uma.",
+          "translations": {
+            "uk": "— Реакція на те, що неправда, — сказала Ума."
+          }
+        },
+        {
+          "text": "\"Half the town is going to protest tomorrow against a woman who agrees with them, and the only newspaper in town is about to tell them they're right to.\"",
+          "translations": {
+            "uk": "— Завтра пів міста протестуватиме проти жінки, яка з ними згодна, а єдина газета в місті ось-ось скаже їм, що вони мають рацію."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "There was a long pause, during which the town hall clock, with exquisite timing, struck eleven, sourly.",
+          "translations": {
+            "uk": "Запала довга пауза, під час якої годинник на ратуші з вишуканим відчуттям моменту кисло пробив одинадцяту."
+          }
+        },
+        {
+          "text": "Mr Penhaligon closed his eyes.",
+          "translations": {
+            "uk": "Пан Пенгалігон заплющив очі."
+          }
+        },
+        {
+          "text": "Then he deleted his headline, letter by letter, as though each one were a small personal bereavement.",
+          "translations": {
+            "uk": "Потім він стер свій заголовок, літеру за літерою, ніби кожна була маленькою особистою втратою."
+          }
+        },
+        {
+          "text": "He told her she had until two o'clock to write eight hundred words, and that if there was a single mistake in them she would be covering sheep until she was thirty.",
+          "translations": {
+            "uk": "Він сказав, що вона має час до другої, щоб написати вісімсот слів, і що коли там буде бодай одна помилка, вона писатиме про овець до тридцяти років."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The Courier appeared on Saturday morning under the headline \"CLOCK NOT TOO LOUD — JUST OUT OF TUNE\".",
+          "translations": {
+            "uk": "У суботу вранці «Кур'єр» вийшов під заголовком «ГОДИННИК НЕ ЗАНАДТО ГУЧНИЙ — ПРОСТО РОЗЛАДНАНИЙ»."
+          }
+        },
+        {
+          "text": "Beneath it were a link to the recording and a photograph of Mrs Ogunleye wielding her tuning fork like a conductor's baton.",
+          "translations": {
+            "uk": "Під ним були посилання на запис і фотографія пані Огунлейє, яка тримала камертон, мов диригентську паличку."
+          }
+        },
+        {
+          "text": "The protest went ahead, because the placards had already been painted and it seemed a shame to waste them, but it was a bemused, good-humoured affair.",
+          "translations": {
+            "uk": "Протест таки відбувся, бо плакати вже були намальовані й шкода було їх марнувати, але вийшов він спантеличеним і добродушним."
+          }
+        },
+        {
+          "text": "Mr Ulyett listened to the recording on a borrowed phone with his hearing aid turned up.",
+          "translations": {
+            "uk": "Пан Ульєтт прослухав запис на позиченому телефоні, підкрутивши слуховий апарат."
+          }
+        },
+        {
+          "text": "Then he crossed the square, knocked on Mrs Ogunleye's door and asked her, rather stiffly, whether she would care to inspect the bells.",
+          "translations": {
+            "uk": "Потім перетнув площу, постукав у двері пані Огунлейє й доволі сухо спитав, чи не бажає вона оглянути дзвони."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The vote, when it came a month later, was conducted with the gravity of a general election.",
+          "translations": {
+            "uk": "Голосування, що відбулося за місяць, провели з урочистістю загальнонаціональних виборів."
+          }
+        },
+        {
+          "text": "It produced a result that would have embarrassed most governments: ninety-four per cent in favour of retuning, six per cent in favour of leaving things as they were, and one spoiled ballot on which someone had drawn a sheep.",
+          "translations": {
+            "uk": "Воно дало результат, якого засоромився б майже будь-який уряд: дев'яносто чотири відсотки за перенастроювання, шість — за те, щоб усе лишити як є, і один зіпсований бюлетень, на якому хтось намалював вівцю."
+          }
+        },
+        {
+          "text": "Mrs Ogunleye and Mr Ulyett spent six Thursdays in the tower together, bickering about everything except the bells, and the Friends of the Town Clock acquired a ninth member.",
+          "translations": {
+            "uk": "Пані Огунлейє й пан Ульєтт провели разом у вежі шість четвергів, сперечаючись про все, крім дзвонів, і в «Друзів міського годинника» з'явився дев'ятий член."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Uma was standing in the square at noon on the day the work was finished.",
+          "translations": {
+            "uk": "Того дня, коли роботу завершили, опівдні Ума стояла на площі."
+          }
+        },
+        {
+          "text": "In her bag was a copy of the Courier that she had reread so often it had begun to disintegrate along the folds.",
+          "translations": {
+            "uk": "У її сумці лежав примірник «Кур'єра», який вона перечитувала так часто, що він почав розлазитися на згинах."
+          }
+        },
+        {
+          "text": "The clock began to strike, and the four bells, for the first time in living memory, agreed with one another completely.",
+          "translations": {
+            "uk": "Годинник почав бити, і чотири дзвони вперше на людській пам'яті цілковито погоджувалися один з одним."
+          }
+        },
+        {
+          "text": "People stopped in the street to listen.",
+          "translations": {
+            "uk": "Люди зупинялися на вулиці, щоб послухати."
+          }
+        },
+        {
+          "text": "Uma counted twelve strokes and realised, with a small jolt, that she had lived beneath this clock for sixteen years and had never once, until now, actually heard it.",
+          "translations": {
+            "uk": "Ума налічила дванадцять ударів і з легким поштовхом у грудях зрозуміла, що шістнадцять років прожила під цим годинником і жодного разу досі по-справжньому його не чула."
+          }
+        }
+      ]
+    }
+  ]
+}

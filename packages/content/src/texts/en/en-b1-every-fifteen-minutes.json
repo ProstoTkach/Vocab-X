@@ -1,0 +1,111 @@
+{
+  "id": "text:en-b1-every-fifteen-minutes",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 1,
+  "format": "story",
+  "title": "Every Fifteen Minutes",
+  "titleI18n": {
+    "uk": "Кожні п'ятнадцять хвилин"
+  },
+  "summaryI18n": {
+    "uk": "Лікар порадив Йозефові пити більше води, а донька поставила йому на телефон нагадування.",
+    "en": "The doctor told Jozef to drink more water, and his daughter put a reminder on his phone."
+  },
+  "topics": ["health"],
+  "keywords": ["water", "glass", "phone", "reminder", "daughter", "office"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "At his last visit, the doctor told Jozef to drink more water.",
+          "translations": {
+            "uk": "Під час останнього візиту лікар сказав Йозефові пити більше води."
+          }
+        },
+        {
+          "text": "His daughter Kalinda put a reminder on his phone.",
+          "translations": {
+            "uk": "Його донька Калінда поставила йому на телефон нагадування."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At nine o'clock, the phone said, “Time for water!”",
+          "translations": {
+            "uk": "О дев'ятій телефон сказав: «Час пити воду!»"
+          }
+        },
+        {
+          "text": "Jozef drank a glass.",
+          "translations": {
+            "uk": "Йозеф випив склянку."
+          }
+        },
+        {
+          "text": "At a quarter past nine, it said it again.",
+          "translations": {
+            "uk": "О дев'ятій п'ятнадцять він сказав це знову."
+          }
+        },
+        {
+          "text": "At half past nine, it played a little song.",
+          "translations": {
+            "uk": "О дев'ятій тридцять заграв пісеньку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "By lunchtime, Jozef had drunk thirteen glasses and walked to the toilet so often that his colleagues were taking bets.",
+          "translations": {
+            "uk": "До обіду Йозеф випив тринадцять склянок і так часто ходив до вбиральні, що колеги вже робили ставки."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He texted Kalinda: “Is this normal?”",
+          "translations": {
+            "uk": "Він написав Калінді: «Це нормально?»"
+          }
+        },
+        {
+          "text": "She phoned him immediately, laughing so much that she could hardly speak.",
+          "translations": {
+            "uk": "Вона одразу подзвонила, сміючись так, що ледве могла говорити."
+          }
+        },
+        {
+          "text": "She had chosen “every fifteen minutes” instead of “every hour”.",
+          "translations": {
+            "uk": "Вона вибрала «кожні п'ятнадцять хвилин» замість «щогодини»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Jozef changed the setting.",
+          "translations": {
+            "uk": "Йозеф змінив налаштування."
+          }
+        },
+        {
+          "text": "His colleague in accounts won forty pounds.",
+          "translations": {
+            "uk": "Колега з бухгалтерії виграв сорок фунтів."
+          }
+        }
+      ]
+    }
+  ]
+}

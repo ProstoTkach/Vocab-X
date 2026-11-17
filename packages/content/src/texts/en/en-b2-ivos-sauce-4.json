@@ -1,0 +1,92 @@
+{
+  "id": "text:en-b2-ivos-sauce-4",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 1,
+  "format": "serial",
+  "title": "Ivo's Sauce: Only for the Brave",
+  "titleI18n": {
+    "uk": "Соус Іво: тільки для сміливих"
+  },
+  "summaryI18n": {
+    "uk": "До вечірки лишається одна ніч, а двадцять банок соусу вийшли нестерпно гострими. Магазини зачинені, і Іво мусить щось вирішити.",
+    "en": "One night before the party, twenty jars of sauce are unbearably hot. The shops are closed, and Ivo has to decide something."
+  },
+  "topics": ["money", "work"],
+  "keywords": ["supplier", "chilli", "lid", "warning", "decision", "career"],
+  "series": {
+    "id": "series:en-b2-ivos-sauce",
+    "episode": 4,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Hiro had bought the chillies from a new supplier because they were cheaper, and he had not tasted them.",
+          "translations": {
+            "uk": "Хіро купив перець у нового постачальника, бо так було дешевше, і навіть не скуштував його."
+          }
+        },
+        {
+          "text": "Now twenty jars of Ivo's sauce were hot enough to strip paint, and his manager's party was the next evening.",
+          "translations": {
+            "uk": "Тепер двадцять банок соусу Іво були такі гострі, що могли б здерти фарбу, а вечірка його керівниці була наступного вечора."
+          }
+        },
+        {
+          "text": "\"We could make another batch tonight,\" said Ivo.",
+          "translations": {
+            "uk": "«Можна зробити ще одну партію сьогодні вночі», — сказав Іво."
+          }
+        },
+        {
+          "text": "\"With what?\" Hiro asked, holding up an empty box.",
+          "translations": {
+            "uk": "«З чого?» — запитав Хіро, показуючи порожній ящик."
+          }
+        },
+        {
+          "text": "Every shop that sold decent chillies was closed, and Mrs Ilic had gone to bed.",
+          "translations": {
+            "uk": "Усі крамниці з пристойним перцем були зачинені, а пані Ілич уже лягла спати."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Ivo thought about Mrs Haddad, who had cried over a single cracker.",
+          "translations": {
+            "uk": "Іво подумав про пані Хаддад, яка розплакалася від одного крекера."
+          }
+        },
+        {
+          "text": "He imagined twenty serious accountants opening the wrong jars in front of their clients.",
+          "translations": {
+            "uk": "Він уявив двадцятьох серйозних бухгалтерів, які відкривають не ті банки на очах у клієнтів."
+          }
+        },
+        {
+          "text": "At three in the morning he made a decision, and Hiro made coffee.",
+          "translations": {
+            "uk": "О третій ночі він ухвалив рішення, а Хіро зварив каву."
+          }
+        },
+        {
+          "text": "They painted a small red flame on each of the twenty lids and wrote a warning underneath: \"Only for the brave.\"",
+          "translations": {
+            "uk": "Вони намалювали маленький червоний вогник на кожній із двадцяти кришок і написали під ним попередження: «Тільки для сміливих»."
+          }
+        },
+        {
+          "text": "It was either very clever or the end of his career, and Ivo honestly did not know which.",
+          "translations": {
+            "uk": "Це було або дуже розумно, або кінець його кар'єри, і Іво чесно не знав, що саме."
+          }
+        }
+      ]
+    }
+  ]
+}

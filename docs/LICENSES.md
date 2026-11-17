@@ -108,12 +108,36 @@ not re-read this session (confirm during the owner's legal review, session 5).
 
 Versions from `node_modules/*/package.json` on 2026-11-12.
 
+## 4.1 Word data for reading (`packages/content/src/lexicon/en.json`) — checked
+
+Session R1 of `docs/READING_PLAN.md` (2026-11-17): every licence page below was opened before the
+file was built. The file is built by `pnpm lexicon:build` (`tools/reading-validate`) and kept apart
+from the code, with its own licence and the notices its sources require
+(`packages/content/src/lexicon/LICENSE.md`). It is a lazily loaded chunk, never in the main
+bundle, and nothing in the app loads it yet (the reader, R3, will).
+
+| Source                                                                       | Licence (as read)                                                                                                                                                                           | What we take                                     | Credit                                                                                      |
+| ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ | ------------------------------------------------------------------------------------------- |
+| CEFR-J Wordlist 1.5 (github.com/openlanguageprofiles/olp-en-cefrj)           | "can be used for research and commercial purposes with no charge, provided that you cite the dataset properly"; copyright Tono Laboratory, TUFS                                             | CEFR level A1–B2 of 7 800 headwords              | Citation on Credits and in the data licence                                                 |
+| Octanove Vocabulary Profile C1/C2 1.0 (same repository)                      | CC BY-SA 4.0                                                                                                                                                                                | CEFR level C1–C2 of 2 136 headwords              | Credits; the derived file is CC BY-SA 4.0                                                   |
+| hermitdave/FrequencyWords, `content/2018/en/en_50k.txt` (OpenSubtitles 2018) | README: "CC-by-sa-4.0 for content" (MIT for the code, which we do not take)                                                                                                                 | Counts of 50 000 word forms → rank of each lemma | Credits; the derived file is CC BY-SA 4.0                                                   |
+| AGID 2016.01.19 (Kevin Atkinson, wordlist.aspell.net)                        | Use, copy, modify, distribute and sell, keeping the copyright and permission notice; its part-of-speech data is WordNet 1.6 under Princeton's licence (notice and disclaimer on all copies) | Inflected form → lemma                           | Both notices in the data licence; named on Credits                                          |
+| **Not used:** 12dicts `2+2+3lem`                                             | Public domain (Alan Beale)                                                                                                                                                                  | —                                                | It groups derived words with inflections ("child" → "childish"), so it is not a lemma table |
+| **Not used:** michmech/lemmatization-lists                                   | ODbL 1.0                                                                                                                                                                                    | —                                                | AGID covers it; a second share-alike licence would complicate the file's own                |
+
+Share-alike: the derived file is a database built partly from CC BY-SA 4.0 data, so it is
+published under CC BY-SA 4.0 with the credits above. The reading taken in `docs/READING_PLAN.md`
+(the data file is a separate work; the application code is not covered) waits for the owner's
+legal review (`docs/LEGAL_REVIEW.md`). CEFR-J asks only for the citation, which the licence file
+and Credits give.
+
 ## 5. Credits screen — content for session 6
 
 1. Translations: "powered by Google Translate" (+ link) — also next to the suggestions in the word
    form, not only on Credits.
 2. Example sentences: Tatoeba (tatoeba.org), CC BY 2.0 FR; authors credited with each sentence.
 3. Definitions and translations: Wiktionary (CC BY-SA 4.0), through Free Dictionary API.
+   Word lists (R1, 2026-11-17): CEFR-J, Octanove, FrequencyWords, AGID with WordNet (section 4.1).
 4. Fonts: Inter, Manrope — SIL OFL 1.1.
 5. Icons: Lucide — ISC.
 6. Character art: the author of VocabX.

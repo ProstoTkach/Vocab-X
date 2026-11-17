@@ -1,0 +1,300 @@
+{
+  "id": "text:en-b2-the-big-room",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 5,
+  "format": "story",
+  "title": "The Big Room",
+  "titleI18n": {
+    "uk": "Велика кімната"
+  },
+  "summaryI18n": {
+    "uk": "Сусід з'їхав, і Айзек та Гетті мають вирішити, хто займе велику спальню. Вони домовилися не сваритися, а вести переговори — з порядком денним і печивом.",
+    "en": "A flatmate has moved out, and Isaac and Hattie must decide who gets the big bedroom. They agree not to fight but to negotiate, with an agenda and biscuits."
+  },
+  "topics": ["social", "money"],
+  "keywords": ["flat", "room", "negotiate", "rent", "agenda", "argument", "compromise"],
+  "deckId": "builtin:en-b2-advanced",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "When their third flatmate moved out, Isaac and Hattie agreed on one thing immediately: they would not fight about the big bedroom.",
+          "translations": {
+            "uk": "Коли їхній третій сусід по квартирі з'їхав, Айзек і Гетті одразу погодилися в одному: вони не сваритимуться через велику спальню."
+          }
+        },
+        {
+          "text": "They would negotiate, like adults.",
+          "translations": {
+            "uk": "Вони вестимуть переговори, як дорослі."
+          }
+        },
+        {
+          "text": "This was Isaac's idea, since he worked in human resources and believed that most problems could be resolved with a clear agenda and enough biscuits.",
+          "translations": {
+            "uk": "Це була ідея Айзека: він працював у відділі кадрів і вірив, що більшість проблем можна розв'язати з чітким порядком денним і достатньою кількістю печива."
+          }
+        },
+        {
+          "text": "Hattie, who taught nine-year-olds, was reluctant, but she was also too proud to say no.",
+          "translations": {
+            "uk": "Гетті, яка вчила дев'ятирічних, погодилася неохоче, але була надто гордою, щоб відмовитися."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The big room had two windows, a fireplace that did not work and enough space for a desk, a sofa and possibly a small horse.",
+          "translations": {
+            "uk": "У великій кімнаті було два вікна, камін, який не працював, і достатньо місця для письмового столу, дивана й, можливо, невеликого коня."
+          }
+        },
+        {
+          "text": "Whoever moved into it would pay forty pounds more a month, which seemed fair to both of them.",
+          "translations": {
+            "uk": "Той, хто туди переїде, платитиме на сорок фунтів на місяць більше, і обом це здавалося справедливим."
+          }
+        },
+        {
+          "text": "Isaac's own room was narrow but full of morning sun, and his lemon tree had grown to an impressive size on the windowsill.",
+          "translations": {
+            "uk": "Кімната Айзека була вузька, але вранці повна сонця, і його лимонне деревце на підвіконні виросло до вражаючого розміру."
+          }
+        },
+        {
+          "text": "Hattie's room was next to the boiler, which made it the warmest place in the flat, and she marked homework there in bed with a hot-water bottle.",
+          "translations": {
+            "uk": "Кімната Гетті була поруч із бойлером, тож це було найтепліше місце в квартирі, і вона перевіряла там зошити в ліжку з грілкою."
+          }
+        },
+        {
+          "text": "Neither of them mentioned this during the negotiation.",
+          "translations": {
+            "uk": "Під час переговорів ніхто з них про це не згадав."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Isaac opened the meeting on Sunday at eleven, with a printed agenda.",
+          "translations": {
+            "uk": "Айзек відкрив зустріч у неділю об одинадцятій із надрукованим порядком денним."
+          }
+        },
+        {
+          "text": "\"I'd like to begin by acknowledging that we both have a genuine claim,\" he said.",
+          "translations": {
+            "uk": "«Хочу почати з того, що визнаю: ми обоє маємо обґрунтовані права», — сказав він."
+          }
+        },
+        {
+          "text": "\"I'd like to begin with a biscuit,\" said Hattie, and did.",
+          "translations": {
+            "uk": "«А я хочу почати з печива», — сказала Гетті й так і зробила."
+          }
+        },
+        {
+          "text": "Isaac presented his case first, and it was extremely thorough.",
+          "translations": {
+            "uk": "Айзек виклав свої аргументи першим, і виклав надзвичайно ґрунтовно."
+          }
+        },
+        {
+          "text": "He had measured both rooms with a tape measure borrowed from work.",
+          "translations": {
+            "uk": "Він виміряв обидві кімнати рулеткою, позиченою на роботі."
+          }
+        },
+        {
+          "text": "He argued that a man who worked from home two days a week needed a proper desk, or the consequences for his back would be significant.",
+          "translations": {
+            "uk": "Він доводив, що людині, яка двічі на тиждень працює з дому, потрібен нормальний стіл, інакше наслідки для спини будуть серйозні."
+          }
+        },
+        {
+          "text": "He had even brought evidence: a photo of himself working at the kitchen table, looking tragic.",
+          "translations": {
+            "uk": "Він навіть приніс докази: фото, на якому він із трагічним виглядом працює за кухонним столом."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Hattie had not prepared anything, but she had spent six years with nine-year-olds, and she knew how to win an argument.",
+          "translations": {
+            "uk": "Гетті нічого не готувала, але провела шість років із дев'ятирічними й знала, як вигравати суперечки."
+          }
+        },
+        {
+          "text": "She explained that she had lived in the flat four months longer, which gave her seniority.",
+          "translations": {
+            "uk": "Вона пояснила, що прожила в квартирі на чотири місяці довше, а отже, має старшинство."
+          }
+        },
+        {
+          "text": "She argued that her sister visited twice a year and deserved somewhere adequate to sleep.",
+          "translations": {
+            "uk": "Вона доводила, що її сестра приїжджає двічі на рік і заслуговує на пристойне місце для сну."
+          }
+        },
+        {
+          "text": "Then she said that, since Isaac had used the word \"priority\" seven times, she assumed he was nervous, which made his case less persuasive.",
+          "translations": {
+            "uk": "А тоді сказала, що, оскільки Айзек ужив слово «пріоритет» сім разів, вона вважає, що він нервує, а це робить його аргументи менш переконливими."
+          }
+        },
+        {
+          "text": "Isaac denied being nervous and ate three biscuits in a row.",
+          "translations": {
+            "uk": "Айзек заперечив, що нервує, і з'їв три печива поспіль."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "By one o'clock they had abandoned the agenda.",
+          "translations": {
+            "uk": "О першій вони покинули порядок денний."
+          }
+        },
+        {
+          "text": "By two, they had proposed and rejected a rota, a coin toss and a system of alternate months.",
+          "translations": {
+            "uk": "До другої вони запропонували й відкинули графік, підкидання монетки та систему з чергуванням місяців."
+          }
+        },
+        {
+          "text": "That would have meant carrying every piece of furniture across the hall twelve times a year.",
+          "translations": {
+            "uk": "Це означало б переносити всі меблі через коридор дванадцять разів на рік."
+          }
+        },
+        {
+          "text": "Each of them was more and more determined to win, and less and less sure why.",
+          "translations": {
+            "uk": "Кожен дедалі більше прагнув перемогти й дедалі менше розумів навіщо."
+          }
+        },
+        {
+          "text": "Neither could persuade the other, and neither would admit it.",
+          "translations": {
+            "uk": "Жоден не міг переконати іншого, і жоден не хотів цього визнати."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It was the lemon tree that resolved it in the end.",
+          "translations": {
+            "uk": "Зрештою все вирішило лимонне деревце."
+          }
+        },
+        {
+          "text": "At half past two, Isaac went to water it, as he did every Sunday, and Hattie followed him to continue the argument.",
+          "translations": {
+            "uk": "О пів на третю Айзек пішов його полити, як щонеділі, а Гетті пішла слідом, щоб продовжити суперечку."
+          }
+        },
+        {
+          "text": "She found him standing at his narrow window with the watering can, looking at the sun on the leaves with an expression she had never seen at a meeting.",
+          "translations": {
+            "uk": "Вона побачила, як він стоїть біля свого вузького вікна з лійкою й дивиться на сонце на листі з таким виразом, якого вона ніколи не бачила на нарадах."
+          }
+        },
+        {
+          "text": "\"You don't want the big room at all,\" she said slowly.",
+          "translations": {
+            "uk": "«Тобі взагалі не потрібна велика кімната», — повільно сказала вона."
+          }
+        },
+        {
+          "text": "Isaac looked at the floor.",
+          "translations": {
+            "uk": "Айзек утупився в підлогу."
+          }
+        },
+        {
+          "text": "\"It faces north,\" he admitted.",
+          "translations": {
+            "uk": "«Вона виходить на північ», — зізнався він."
+          }
+        },
+        {
+          "text": "\"The tree would never survive in there.\"",
+          "translations": {
+            "uk": "«Деревце там не виживе»."
+          }
+        },
+        {
+          "text": "\"I assumed you wanted it, and I didn't want to be the one who gave up first.\"",
+          "translations": {
+            "uk": "«Я думав, що вона потрібна тобі, і не хотів першим здаватися»."
+          }
+        },
+        {
+          "text": "Hattie sat down on his bed and laughed until she had to wipe her eyes.",
+          "translations": {
+            "uk": "Гетті сіла на його ліжко й сміялася, аж довелося витирати сльози."
+          }
+        },
+        {
+          "text": "Then she told him about the boiler and the hot-water bottle.",
+          "translations": {
+            "uk": "А тоді розповіла йому про бойлер і грілку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They spent the next hour writing an advert, which was the first genuinely cooperative thing they had done all day.",
+          "translations": {
+            "uk": "Наступну годину вони писали оголошення — це була перша по-справжньому спільна справа за весь день."
+          }
+        },
+        {
+          "text": "It described the big room honestly, including the fireplace that did not work and the north-facing windows.",
+          "translations": {
+            "uk": "Воно чесно описувало велику кімнату, разом із каміном, що не працював, і вікнами на північ."
+          }
+        },
+        {
+          "text": "At Isaac's insistence, the rent for it was forty pounds higher than before, which reduced both of their shares.",
+          "translations": {
+            "uk": "На вимогу Айзека орендна плата за неї стала на сорок фунтів вищою, ніж раніше, і від цього частки обох зменшилися."
+          }
+        },
+        {
+          "text": "The new flatmate, a cheerful nurse called Ilona, moved in a fortnight later with a bicycle, a drum kit and a large dog.",
+          "translations": {
+            "uk": "Нова сусідка, весела медсестра на ім'я Ілона, переїхала за два тижні з велосипедом, барабанною установкою й великим собакою."
+          }
+        },
+        {
+          "text": "Isaac suggested that perhaps the drum kit should have been on the agenda.",
+          "translations": {
+            "uk": "Айзек зауважив, що, можливо, барабани варто було внести до порядку денного."
+          }
+        },
+        {
+          "text": "Hattie offered him a biscuit and said it was too late to negotiate now.",
+          "translations": {
+            "uk": "Гетті простягнула йому печиво й сказала, що домовлятися вже пізно."
+          }
+        }
+      ]
+    }
+  ]
+}

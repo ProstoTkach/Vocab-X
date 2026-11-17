@@ -14,6 +14,7 @@ import type meta from '../../messages/uk/meta.json';
 import type nav from '../../messages/uk/nav.json';
 import type onboarding from '../../messages/uk/onboarding.json';
 import type pages from '../../messages/uk/pages.json';
+import type reading from '../../messages/uk/reading.json';
 import type review from '../../messages/uk/review.json';
 import type settings from '../../messages/uk/settings.json';
 import type themes from '../../messages/uk/themes.json';
@@ -43,6 +44,7 @@ declare module 'next-intl' {
       nav: typeof nav;
       onboarding: typeof onboarding;
       pages: typeof pages;
+      reading: typeof reading;
       review: typeof review;
       settings: typeof settings;
       themes: typeof themes;

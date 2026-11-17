@@ -1,0 +1,396 @@
+{
+  "id": "text:en-b1-the-excuse-essay",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 5,
+  "format": "diary",
+  "title": "The Excuse Essay",
+  "titleI18n": {
+    "uk": "Твір про відмовки"
+  },
+  "summaryI18n": {
+    "uk": "Джасмін підробляє репетиторкою, а її новий учень ніколи не робить домашнього завдання. Зате в нього завжди є неймовірна відмовка.",
+    "en": "Jasmin works as a tutor, and her new pupil never does his homework. But he always has an amazing excuse."
+  },
+  "topics": ["education"],
+  "keywords": ["tutor", "homework", "excuse", "essay", "history", "research", "pupil"],
+  "deckId": "builtin:en-topic-education",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Monday, 6 March",
+          "translations": {
+            "uk": "Понеділок, 6 березня"
+          }
+        },
+        {
+          "text": "First lesson with Kenzo today.",
+          "translations": {
+            "uk": "Сьогодні перше заняття з Кензо."
+          }
+        },
+        {
+          "text": "He is fifteen, and his mother pays me to be his history tutor, because history is his worst subject.",
+          "translations": {
+            "uk": "Йому п'ятнадцять, і мама платить мені за те, що я його репетиторка з історії, бо історія — його найгірший предмет."
+          }
+        },
+        {
+          "text": "I need the money.",
+          "translations": {
+            "uk": "Мені потрібні гроші."
+          }
+        },
+        {
+          "text": "My scholarship pays for my books, but not for the bus to my lectures.",
+          "translations": {
+            "uk": "Моя стипендія покриває книжки, але не автобус на лекції."
+          }
+        },
+        {
+          "text": "Kenzo had not done his homework.",
+          "translations": {
+            "uk": "Кензо не зробив домашнього завдання."
+          }
+        },
+        {
+          "text": "He told me that a seagull had taken it out of his hand at the bus stop.",
+          "translations": {
+            "uk": "Він сказав мені, що на зупинці чайка вихопила його з рук."
+          }
+        },
+        {
+          "text": "He described the bird for ten minutes, with so many details that I almost believed him.",
+          "translations": {
+            "uk": "Він десять хвилин описував птаха з такою кількістю подробиць, що я майже повірила."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Wednesday, 8 March",
+          "translations": {
+            "uk": "Середа, 8 березня"
+          }
+        },
+        {
+          "text": "No homework again.",
+          "translations": {
+            "uk": "Знову без домашнього."
+          }
+        },
+        {
+          "text": "This time his grandmother's cat had had five kittens on it.",
+          "translations": {
+            "uk": "Цього разу кішка його бабусі народила на ньому п'ятьох кошенят."
+          }
+        },
+        {
+          "text": "He knew all their names.",
+          "translations": {
+            "uk": "Він знав, як звати кожне."
+          }
+        },
+        {
+          "text": "I am starting to feel curious about this boy.",
+          "translations": {
+            "uk": "Мене починає розбирати цікавість щодо цього хлопця."
+          }
+        },
+        {
+          "text": "He cannot write two lines about a king, but he can talk for half an hour about a cat.",
+          "translations": {
+            "uk": "Він не може написати двох рядків про короля, але може пів години говорити про кішку."
+          }
+        },
+        {
+          "text": "Also, my own essay for Dr Kaye is due in two weeks.",
+          "translations": {
+            "uk": "А ще мій власний твір для доктора Кей треба здати за два тижні."
+          }
+        },
+        {
+          "text": "So far I have written the title.",
+          "translations": {
+            "uk": "Поки що я написала назву."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Thursday, 9 March",
+          "translations": {
+            "uk": "Четвер, 9 березня"
+          }
+        },
+        {
+          "text": "I had an idea on the bus.",
+          "translations": {
+            "uk": "В автобусі мені спала на думку ідея."
+          }
+        },
+        {
+          "text": "I gave Kenzo new homework: five hundred words on why he never does his homework.",
+          "translations": {
+            "uk": "Я дала Кензо нове домашнє завдання: п'ятсот слів про те, чому він ніколи не робить домашнього."
+          }
+        },
+        {
+          "text": "“It must be true,” I said. “And you need three sources, like a real historian.”",
+          "translations": {
+            "uk": "«Це має бути правда, — сказала я. — І тобі потрібні три джерела, як справжньому історикові»."
+          }
+        },
+        {
+          "text": "He looked at me as if I had gone mad.",
+          "translations": {
+            "uk": "Він подивився на мене так, ніби я з'їхала з глузду."
+          }
+        },
+        {
+          "text": "Then, for the first time, he smiled.",
+          "translations": {
+            "uk": "А тоді вперше усміхнувся."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Saturday, 11 March",
+          "translations": {
+            "uk": "Субота, 11 березня"
+          }
+        },
+        {
+          "text": "At midnight, Kenzo emailed me fourteen hundred words.",
+          "translations": {
+            "uk": "Опівночі Кензо надіслав мені електронною поштою тисячу чотириста слів."
+          }
+        },
+        {
+          "text": "He had done real research.",
+          "translations": {
+            "uk": "Він провів справжнє дослідження."
+          }
+        },
+        {
+          "text": "He had found a library book about seagulls.",
+          "translations": {
+            "uk": "Він знайшов у бібліотеці книжку про чайок."
+          }
+        },
+        {
+          "text": "He had interviewed his grandmother.",
+          "translations": {
+            "uk": "Він узяв інтерв'ю в бабусі."
+          }
+        },
+        {
+          "text": "There was a photo of the kittens.",
+          "translations": {
+            "uk": "Там була фотографія кошенят."
+          }
+        },
+        {
+          "text": "It was funny and careful and very good, and it did not cheat once.",
+          "translations": {
+            "uk": "Це було смішно, ретельно й дуже добре, і він жодного разу не схитрував."
+          }
+        },
+        {
+          "text": "Kenzo can do history.",
+          "translations": {
+            "uk": "Історія Кензо до снаги."
+          }
+        },
+        {
+          "text": "He just doesn't care about kings.",
+          "translations": {
+            "uk": "Йому просто байдуже до королів."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Monday, 13 March",
+          "translations": {
+            "uk": "Понеділок, 13 березня"
+          }
+        },
+        {
+          "text": "I asked him what he does care about.",
+          "translations": {
+            "uk": "Я спитала його, що ж йому не байдуже."
+          }
+        },
+        {
+          "text": "“The harbour,” he said.",
+          "translations": {
+            "uk": "«Гавань», — сказав він."
+          }
+        },
+        {
+          "text": "His great-grandfather fixed boats there, and his grandmother still has the tools.",
+          "translations": {
+            "uk": "Його прадід лагодив там човни, а бабуся досі зберігає інструменти."
+          }
+        },
+        {
+          "text": "So his history project for this term is the story of the harbour, told by the people who worked there.",
+          "translations": {
+            "uk": "Тож його проєкт з історії на цей семестр — розповідь про гавань від імені людей, які там працювали."
+          }
+        },
+        {
+          "text": "His teacher said yes.",
+          "translations": {
+            "uk": "Його вчитель погодився."
+          }
+        },
+        {
+          "text": "His mother looked at me as if I had done magic.",
+          "translations": {
+            "uk": "Його мама подивилася на мене так, ніби я створила диво."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Friday, 17 March",
+          "translations": {
+            "uk": "П'ятниця, 17 березня"
+          }
+        },
+        {
+          "text": "Today we had our lesson at his grandmother's kitchen table.",
+          "translations": {
+            "uk": "Сьогодні в нас було заняття за кухонним столом його бабусі."
+          }
+        },
+        {
+          "text": "She showed us a box of old photos and a hammer that is older than her house.",
+          "translations": {
+            "uk": "Вона показала нам коробку старих фотографій і молоток, старший за її будинок."
+          }
+        },
+        {
+          "text": "Kenzo wrote down everything she said.",
+          "translations": {
+            "uk": "Кензо записував усе, що вона казала."
+          }
+        },
+        {
+          "text": "When she got a date wrong, he checked it in his library book and politely corrected her.",
+          "translations": {
+            "uk": "Коли вона помилилася з датою, він перевірив її у своїй бібліотечній книжці й чемно її виправив."
+          }
+        },
+        {
+          "text": "She was not pleased, but she was very proud.",
+          "translations": {
+            "uk": "Вона була не в захваті, але дуже ним пишалася."
+          }
+        },
+        {
+          "text": "On the bus home, I opened my laptop to work on my essay for Dr Kaye.",
+          "translations": {
+            "uk": "В автобусі дорогою додому я відкрила ноутбук, щоб попрацювати над твором для доктора Кей."
+          }
+        },
+        {
+          "text": "Instead, I watched a video about seagulls, and then another one, and then four more.",
+          "translations": {
+            "uk": "Натомість я подивилася відео про чайок, а тоді ще одне, а тоді ще чотири."
+          }
+        },
+        {
+          "text": "I have no excuse, except that seagulls are surprisingly interesting.",
+          "translations": {
+            "uk": "У мене немає відмовки, хіба що чайки напрочуд цікаві."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Friday, 24 March",
+          "translations": {
+            "uk": "П'ятниця, 24 березня"
+          }
+        },
+        {
+          "text": "Kenzo got the best grade in his class.",
+          "translations": {
+            "uk": "Кензо отримав найкращу оцінку в класі."
+          }
+        },
+        {
+          "text": "His mother cried on the phone.",
+          "translations": {
+            "uk": "Його мама плакала в слухавку."
+          }
+        },
+        {
+          "text": "Then Kenzo asked me something.",
+          "translations": {
+            "uk": "А тоді Кензо дещо в мене спитав."
+          }
+        },
+        {
+          "text": "“Miss, did you finish your essay for Dr Kaye?”",
+          "translations": {
+            "uk": "«Міс, а ви дописали свій твір для доктора Кей?»"
+          }
+        },
+        {
+          "text": "I had not.",
+          "translations": {
+            "uk": "Я не дописала."
+          }
+        },
+        {
+          "text": "He looked at me exactly the way I look at him.",
+          "translations": {
+            "uk": "Він подивився на мене точнісінько так, як я дивлюся на нього."
+          }
+        },
+        {
+          "text": "“What's your excuse?” he said.",
+          "translations": {
+            "uk": "«Яка у вас відмовка?» — спитав він."
+          }
+        },
+        {
+          "text": "“It's a long story.”",
+          "translations": {
+            "uk": "«Це довга історія»."
+          }
+        },
+        {
+          "text": "“Five hundred words,” said Kenzo. “Three sources.”",
+          "translations": {
+            "uk": "«П'ятсот слів, — сказав Кензо. — Три джерела»."
+          }
+        },
+        {
+          "text": "I finished it at two in the morning.",
+          "translations": {
+            "uk": "Я дописала його о другій ночі."
+          }
+        }
+      ]
+    }
+  ]
+}

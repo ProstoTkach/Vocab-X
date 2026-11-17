@@ -1,0 +1,134 @@
+{
+  "id": "text:en-a1-red-hat",
+  "lang": "en",
+  "cefr": "A1",
+  "minutes": 1,
+  "format": "chat",
+  "title": "The Boy in the Red Hat",
+  "titleI18n": {
+    "uk": "Хлопчик у червоній шапці"
+  },
+  "summaryI18n": {
+    "uk": "Бабуся пише онукові, чи він у школі. Оллі каже, що так, але бабуся бачить у парку когось знайомого.",
+    "en": "Gran asks Ollie if he is at school. He says yes, but Gran can see someone in the park."
+  },
+  "topics": ["education"],
+  "keywords": ["grandmother", "school", "park", "hat", "dance", "message"],
+  "paragraphs": [
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "Hi, Ollie!",
+          "translations": {
+            "uk": "Привіт, Оллі!"
+          }
+        },
+        {
+          "text": "Are you at school?",
+          "translations": {
+            "uk": "Ти в школі?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Ollie",
+      "sentences": [
+        {
+          "text": "Yes, Gran.",
+          "translations": {
+            "uk": "Так, бабусю."
+          }
+        },
+        {
+          "text": "I'm in my maths class.",
+          "translations": {
+            "uk": "У мене математика."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "That's strange.",
+          "translations": {
+            "uk": "Дивно."
+          }
+        },
+        {
+          "text": "I can see a boy in the park.",
+          "translations": {
+            "uk": "Я бачу в парку хлопчика."
+          }
+        },
+        {
+          "text": "He has your red hat.",
+          "translations": {
+            "uk": "У нього твоя червона шапка."
+          }
+        },
+        {
+          "text": "He is eating an ice cream.",
+          "translations": {
+            "uk": "Він їсть морозиво."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Ollie",
+      "sentences": [
+        {
+          "text": "Lots of boys have red hats.",
+          "translations": {
+            "uk": "Червоні шапки в багатьох хлопчиків."
+          }
+        },
+        {
+          "text": "Wait.",
+          "translations": {
+            "uk": "Стривай."
+          }
+        },
+        {
+          "text": "Gran, why are YOU in the park?",
+          "translations": {
+            "uk": "Бабусю, а чого це ТИ в парку?"
+          }
+        },
+        {
+          "text": "It's Tuesday.",
+          "translations": {
+            "uk": "Сьогодні вівторок."
+          }
+        },
+        {
+          "text": "You have your dance class.",
+          "translations": {
+            "uk": "У тебе танці."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "Dancing is boring too.",
+          "translations": {
+            "uk": "Танці теж нудні."
+          }
+        },
+        {
+          "text": "Do you want another ice cream?",
+          "translations": {
+            "uk": "Хочеш ще морозива?"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+{
+  "id": "text:en-c1-twenty-seven-names",
+  "lang": "en",
+  "cefr": "C1",
+  "minutes": 8,
+  "format": "story",
+  "title": "Twenty-Seven Wrong Names",
+  "titleI18n": {
+    "uk": "Двадцять сім чужих імен"
+  },
+  "summaryI18n": {
+    "uk": "Учитель на заміні має тиждень, щоб здобути постійну посаду, а клас, який йому дістався, за першу ж хвилину помінявся іменами.",
+    "en": "A supply teacher has one week to win a permanent job, and his new class swaps names within the first minute."
+  },
+  "topics": ["education", "career"],
+  "keywords": ["teacher", "class", "register", "name", "pupil", "prank", "drawing"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Yusuf had been a supply teacher for nine years, which meant that he had taught in forty-three schools and belonged to none of them.",
+          "translations": {
+            "uk": "Юсуф дев'ять років працював учителем на замінах, а це означало, що він викладав у сорока трьох школах і не належав до жодної з них."
+          }
+        },
+        {
+          "text": "He knew where to find the staff kettle in any building within five minutes, and he had perfected a smile that said both \"I am in charge\" and \"I will be gone by Friday\".",
+          "translations": {
+            "uk": "У будь-якій будівлі він за п'ять хвилин знаходив чайник у вчительській і довів до досконалості усмішку, яка водночас казала «тут головний я» і «до п'ятниці мене тут не буде»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "This time, however, he did not want to be gone by Friday.",
+          "translations": {
+            "uk": "Проте цього разу він не хотів, щоб до п'ятниці його тут не було."
+          }
+        },
+        {
+          "text": "The school by the canal had a permanent post in history, and the head teacher, Mrs Whitlock, had told him frankly that it was his if his week with the most difficult class in the building went well.",
+          "translations": {
+            "uk": "У школі біля каналу була постійна ставка вчителя історії, і директорка, пані Вітлок, відверто сказала йому, що посада його, якщо тиждень із найскладнішим класом у будівлі мине вдало."
+          }
+        },
+        {
+          "text": "She would observe his lesson on Friday morning.",
+          "translations": {
+            "uk": "У п'ятницю вранці вона прийде на його урок."
+          }
+        },
+        {
+          "text": "\"They're lovely, individually,\" she added, in the tone of someone describing wasps.",
+          "translations": {
+            "uk": "— Кожен окремо вони чудові, — додала вона тоном, яким описують ос."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The regular teacher, Ms Vale, had left him a seating plan covered in tiny, conscientious notes.",
+          "translations": {
+            "uk": "Постійна вчителька, пані Вейл, залишила йому план розсадження, вкритий дрібними сумлінними примітками."
+          }
+        },
+        {
+          "text": "Next to \"Viola\" she had written \"clever, organises everything, including trouble\".",
+          "translations": {
+            "uk": "Біля «Віоли» вона написала: «розумна, все організовує, зокрема й неприємності»."
+          }
+        },
+        {
+          "text": "Next to \"Warren\" it said \"funny, knows it\".",
+          "translations": {
+            "uk": "Біля «Воррена»: «смішний і знає про це»."
+          }
+        },
+        {
+          "text": "Next to a boy at the back called Wilf, in the corner by the radiator, it said only \"draws on everything — please make sure someone talks to him\".",
+          "translations": {
+            "uk": "А біля хлопця на задній парті на ім'я Вілф, у кутку біля батареї, стояло лише: «малює на всьому — будь ласка, простежте, щоб із ним хтось розмовляв»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Yusuf opened the register on Monday morning and began to read out the names.",
+          "translations": {
+            "uk": "У понеділок уранці Юсуф розгорнув журнал і почав зачитувати прізвища."
+          }
+        },
+        {
+          "text": "\"Viola?\"",
+          "translations": {
+            "uk": "— Віола?"
+          }
+        },
+        {
+          "text": "\"Here, sir,\" said a large boy in the front row, in a voice of injured innocence.",
+          "translations": {
+            "uk": "— Тут, сер, — відповів кремезний хлопець у першому ряду голосом ображеної невинності."
+          }
+        },
+        {
+          "text": "\"Warren?\"",
+          "translations": {
+            "uk": "— Воррен?"
+          }
+        },
+        {
+          "text": "\"Present,\" said a small girl with plaits, and somebody at the back snorted.",
+          "translations": {
+            "uk": "— Присутній, — сказала невисока дівчинка з кісками, і хтось ззаду пирхнув."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Within a minute it was clear that the entire class had exchanged names, and that they had rehearsed it.",
+          "translations": {
+            "uk": "За хвилину стало ясно, що весь клас помінявся іменами — і що вони це відрепетирували."
+          }
+        },
+        {
+          "text": "Every name he called was answered cheerfully by the wrong person.",
+          "translations": {
+            "uk": "На кожне ім'я, яке він називав, бадьоро озивалася не та людина."
+          }
+        },
+        {
+          "text": "Every name, that is, except one.",
+          "translations": {
+            "uk": "На кожне — крім одного."
+          }
+        },
+        {
+          "text": "When he reached \"Wilf\", there was a pause, and then the boy in the corner by the radiator said \"here\" so quietly that it was almost an apology.",
+          "translations": {
+            "uk": "Коли він дійшов до «Вілфа», запала пауза, а потім хлопець у кутку біля батареї сказав «тут» так тихо, що це прозвучало майже як вибачення."
+          }
+        },
+        {
+          "text": "Nobody had told him about the plan.",
+          "translations": {
+            "uk": "Про задум йому ніхто не сказав."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Yusuf had several conventional responses available.",
+          "translations": {
+            "uk": "Юсуф мав у запасі кілька звичних способів реагувати."
+          }
+        },
+        {
+          "text": "He could pretend not to notice, which would be humiliating by Wednesday.",
+          "translations": {
+            "uk": "Можна було вдати, що він нічого не помітив, але до середи це стало б принизливим."
+          }
+        },
+        {
+          "text": "He could announce that he knew, which would lead to a week of denial and giggling.",
+          "translations": {
+            "uk": "Можна було оголосити, що він усе знає, але тоді на нього чекав би тиждень заперечень і хихотіння."
+          }
+        },
+        {
+          "text": "Or he could do what nine years of supply teaching had taught him to do with any joke that a class has prepared carefully, which was to take it far more seriously than they did.",
+          "translations": {
+            "uk": "Або ж він міг зробити те, чого його навчили дев'ять років замін, коли клас ретельно підготував жарт: поставитися до нього значно серйозніше, ніж вони самі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"Thank you,\" he said, closing the register.",
+          "translations": {
+            "uk": "— Дякую, — сказав він, закриваючи журнал."
+          }
+        },
+        {
+          "text": "\"Since I don't know any of you, I'm going to rely entirely on the names you've given me, so please don't change them again, or my records will be inaccurate.\"",
+          "translations": {
+            "uk": "— Оскільки я нікого з вас не знаю, я повністю покладатимуся на імена, які ви мені назвали, тож, будь ласка, не міняйте їх більше, бо інакше мої записи будуть неточними."
+          }
+        },
+        {
+          "text": "\"Your first homework is a single page entitled 'Who I Am', written in the first person. It will count towards your end-of-term grade.\"",
+          "translations": {
+            "uk": "— Перше домашнє завдання — одна сторінка під назвою «Хто я», написана від першої особи. Вона враховуватиметься в підсумкову оцінку за семестр."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "There was a silence in which twenty-six teenagers performed the same calculation.",
+          "translations": {
+            "uk": "Запала тиша, під час якої двадцять шестеро підлітків зробили той самий підрахунок."
+          }
+        },
+        {
+          "text": "The large boy who was now Viola raised his hand.",
+          "translations": {
+            "uk": "Кремезний хлопець, який тепер був Віолою, підняв руку."
+          }
+        },
+        {
+          "text": "\"Sir, when you say 'who I am'…\"",
+          "translations": {
+            "uk": "— Сер, коли ви кажете «хто я»…"
+          }
+        },
+        {
+          "text": "\"I mean you, Viola,\" said Yusuf pleasantly. \"Who else?\"",
+          "translations": {
+            "uk": "— Я маю на увазі тебе, Віоло, — привітно сказав Юсуф. — Кого ж іще?"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "In the staffroom at lunchtime, a maths teacher asked him sympathetically whether the class had done \"the name thing\" yet.",
+          "translations": {
+            "uk": "В обідню перерву у вчительській учителька математики співчутливо спитала, чи клас уже влаштував йому «ту штуку з іменами»."
+          }
+        },
+        {
+          "text": "They did it to everyone, she said; one supply teacher had left at break and never come back for his umbrella.",
+          "translations": {
+            "uk": "Вони, за її словами, робили це з усіма: один учитель на заміні пішов на перерві й так і не повернувся по свою парасольку."
+          }
+        },
+        {
+          "text": "Yusuf thanked her and said nothing about his plan, partly because he was not entirely sure he had one.",
+          "translations": {
+            "uk": "Юсуф подякував і нічого не сказав про свій задум — почасти тому, що й сам не був певен, що він у нього є."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Tuesday the pages came in, and they were extraordinary.",
+          "translations": {
+            "uk": "У вівторок принесли сторінки, і вони були неймовірні."
+          }
+        },
+        {
+          "text": "To write as the person whose name they had taken, the class had been forced to interview one another, and the interviews had plainly gone on for hours.",
+          "translations": {
+            "uk": "Щоб писати від імені людини, чиє ім'я вони взяли, учням довелося розпитувати одне одного, і, вочевидь, ці розпитування тривали годинами."
+          }
+        },
+        {
+          "text": "The large boy wrote, as Viola, that she was afraid of horses and wanted to design bridges.",
+          "translations": {
+            "uk": "Кремезний хлопець написав від імені Віоли, що вона боїться коней і хоче проєктувати мости."
+          }
+        },
+        {
+          "text": "The girl with plaits wrote, as Warren, that he told jokes because silence made him nervous, which Warren, reading it over her shoulder, did not deny.",
+          "translations": {
+            "uk": "Дівчинка з кісками написала від імені Воррена, що він жартує, бо тиша його нервує, і Воррен, читаючи це через її плече, не заперечив."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Yusuf marked each page with scrupulous fairness, addressing his comments to the name at the top.",
+          "translations": {
+            "uk": "Юсуф перевірив кожну сторінку з прискіпливою справедливістю, звертаючись у коментарях до того імені, що стояло вгорі."
+          }
+        },
+        {
+          "text": "On Wednesday he set a debate on a historical question and asked every pupil to argue the position that the owner of their borrowed name would take.",
+          "translations": {
+            "uk": "У середу він влаштував дебати на історичну тему й попросив кожного учня відстоювати позицію, яку зайняв би власник позиченого імені."
+          }
+        },
+        {
+          "text": "The class protested, then argued, then began to correct one another with startling ferocity.",
+          "translations": {
+            "uk": "Клас поскаржився, потім заходився сперечатися, а тоді почав виправляти одне одного з приголомшливим запалом."
+          }
+        },
+        {
+          "text": "\"Yemi would never say that,\" someone shouted at the boy who was being Yemi. \"She thinks kings are basically just landlords.\"",
+          "translations": {
+            "uk": "— Ємі ніколи б такого не сказала! — крикнув хтось хлопцеві, який був Ємі. — Вона вважає, що королі — це, по суті, просто власники нерухомості."
+          }
+        },
+        {
+          "text": "The real Yemi, sitting two rows away under someone else's name, looked quietly delighted.",
+          "translations": {
+            "uk": "Справжня Ємі, яка сиділа за два ряди під чужим іменем, мала тихо задоволений вигляд."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Only Wilf, in the corner, did not take part.",
+          "translations": {
+            "uk": "Лише Вілф у кутку участі не брав."
+          }
+        },
+        {
+          "text": "Nobody had borrowed his name, so nobody had needed to interview him, and he spent the debate bent over his exercise book, drawing.",
+          "translations": {
+            "uk": "Ніхто не позичив його імені, тож нікому не довелося його розпитувати, і всі дебати він просидів, схилившись над зошитом і малюючи."
+          }
+        },
+        {
+          "text": "His \"Who I Am\" page, handed in on time, said only: \"I'm Wilf. That's it really.\"",
+          "translations": {
+            "uk": "На його сторінці «Хто я», зданій вчасно, було тільки: «Я Вілф. Ось, власне, і все»."
+          }
+        },
+        {
+          "text": "Yusuf read it three times and did not mark it.",
+          "translations": {
+            "uk": "Юсуф перечитав її тричі й не поставив оцінки."
+          }
+        },
+        {
+          "text": "Instead, he took out Ms Vale's seating plan again and looked for a long time at the note beside the radiator.",
+          "translations": {
+            "uk": "Натомість він знову дістав план розсадження пані Вейл і довго дивився на примітку біля батареї."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Thursday evening he sat in the empty classroom with the seating plan and Ms Vale's notes, and rewrote Friday's lesson completely.",
+          "translations": {
+            "uk": "У четвер увечері він сидів у порожньому класі з планом розсадження й примітками пані Вейл і повністю переписав п'ятничний урок."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Mrs Whitlock arrived on Friday with a clipboard and sat at the side, where the class could see her taking notes.",
+          "translations": {
+            "uk": "У п'ятницю пані Вітлок прийшла з планшеткою для паперів і сіла збоку, де клас бачив, як вона нотує."
+          }
+        },
+        {
+          "text": "Yusuf greeted every pupil by their borrowed name, and Mrs Whitlock, who knew every one of them, raised an eyebrow so high it nearly left her face.",
+          "translations": {
+            "uk": "Юсуф привітав кожного учня позиченим іменем, і пані Вітлок, яка знала їх усіх, так високо звела брову, що та мало не злетіла з обличчя."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"This week,\" Yusuf said, \"every one of you has been somebody else, and you've done it remarkably well.\"",
+          "translations": {
+            "uk": "— Цього тижня, — сказав Юсуф, — кожен із вас був кимось іншим, і впоралися ви напрочуд добре."
+          }
+        },
+        {
+          "text": "\"Today I'd like you to introduce yourselves to Mrs Whitlock, and as usual, I'll call the names in order.\"",
+          "translations": {
+            "uk": "— Сьогодні я хочу, щоб ви представилися пані Вітлок, і, як завжди, я називатиму імена по черзі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "One after another they stood up and described, in the first person, a classmate they had spent the week studying.",
+          "translations": {
+            "uk": "Один за одним вони вставали й розповідали від першої особи про однокласника, якого вивчали весь тиждень."
+          }
+        },
+        {
+          "text": "It was funny, and occasionally it was startlingly tender.",
+          "translations": {
+            "uk": "Це було смішно, а часом — несподівано зворушливо."
+          }
+        },
+        {
+          "text": "Mrs Whitlock stopped writing after the fourth introduction and simply listened.",
+          "translations": {
+            "uk": "Після четвертого виступу пані Вітлок перестала писати й просто слухала."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then Yusuf said, \"Wilf,\" and nobody stood up.",
+          "translations": {
+            "uk": "А тоді Юсуф сказав: «Вілф», — і ніхто не підвівся."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The silence was different from Monday's.",
+          "translations": {
+            "uk": "Ця тиша була не такою, як у понеділок."
+          }
+        },
+        {
+          "text": "Twenty-six pupils realised at the same moment that they knew the fears and ambitions of everyone in the room except the boy by the radiator, and that it had not occurred to any of them to ask.",
+          "translations": {
+            "uk": "Двадцять шестеро учнів водночас усвідомили, що знають страхи й мрії кожного в класі, крім хлопця біля батареї, і що нікому з них навіть на думку не спало його розпитати."
+          }
+        },
+        {
+          "text": "Warren, for once, did not make a joke.",
+          "translations": {
+            "uk": "Воррен цього разу навіть не пожартував."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Wilf stood up himself, went pink, and said he would rather show them than talk.",
+          "translations": {
+            "uk": "Вілф підвівся сам, почервонів і сказав, що краще покаже, ніж розповідатиме."
+          }
+        },
+        {
+          "text": "He opened his exercise book and turned it round.",
+          "translations": {
+            "uk": "Він розгорнув зошит і повернув його до класу."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The pages were full of portraits.",
+          "translations": {
+            "uk": "Сторінки були заповнені портретами."
+          }
+        },
+        {
+          "text": "There was Viola, the real one, frowning at a bridge she was building out of pencils.",
+          "translations": {
+            "uk": "Ось Віола, справжня, насуплено дивиться на міст, який будує з олівців."
+          }
+        },
+        {
+          "text": "There was Warren, mid-joke, with one anxious eye on the silence around him.",
+          "translations": {
+            "uk": "Ось Воррен посеред жарту, одним стривоженим оком стежить за тишею довкола."
+          }
+        },
+        {
+          "text": "There was Yemi, looking quietly delighted, and every other pupil in the class, each one labelled with their real name in small, careful capitals.",
+          "translations": {
+            "uk": "Ось Ємі з тихо задоволеним виглядом — і всі інші учні класу, кожен підписаний справжнім ім'ям дрібними, старанними друкованими літерами."
+          }
+        },
+        {
+          "text": "He had been drawing them for months.",
+          "translations": {
+            "uk": "Він малював їх уже кілька місяців."
+          }
+        },
+        {
+          "text": "The boy nobody talked to had been the only person in the room who knew who everyone was.",
+          "translations": {
+            "uk": "Хлопець, з яким ніхто не розмовляв, виявився єдиним у класі, хто знав, хто є хто."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Mrs Whitlock offered Yusuf the post that afternoon.",
+          "translations": {
+            "uk": "Того ж дня пані Вітлок запропонувала Юсуфові посаду."
+          }
+        },
+        {
+          "text": "\"I don't think I'd have handled the names that way,\" she admitted, \"but I'll be stealing it.\"",
+          "translations": {
+            "uk": "— Не думаю, що я сама так вчинила б з іменами, — зізналася вона, — але цей прийом я поцуплю."
+          }
+        },
+        {
+          "text": "On her way out, she stopped by the radiator and asked Wilf, very formally, whether he would consider drawing the staff.",
+          "translations": {
+            "uk": "Виходячи, вона зупинилася біля батареї й дуже офіційно спитала Вілфа, чи не погодився б він намалювати вчителів."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Monday morning, his first day as a permanent member of staff, Yusuf opened the register and called out, \"Viola?\"",
+          "translations": {
+            "uk": "У понеділок уранці, у свій перший день як постійний працівник школи, Юсуф розгорнув журнал і гукнув: «Віола?»"
+          }
+        },
+        {
+          "text": "\"Here,\" said the real Viola. \"But today I'm Wilf.\"",
+          "translations": {
+            "uk": "— Тут, — сказала справжня Віола. — Але сьогодні я Вілф."
+          }
+        },
+        {
+          "text": "\"Warren?\"",
+          "translations": {
+            "uk": "— Воррен?"
+          }
+        },
+        {
+          "text": "\"Also Wilf, sir.\"",
+          "translations": {
+            "uk": "— Теж Вілф, сер."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "All twenty-seven of them answered to the same name, the boy by the radiator loudest of all, and Yusuf, who had learnt long ago which jokes to take seriously, marked twenty-seven Wilfs present and began the lesson.",
+          "translations": {
+            "uk": "Усі двадцять семеро озвалися на те саме ім'я, а хлопець біля батареї — найголосніше, і Юсуф, який давно навчився розпізнавати, які жарти треба сприймати серйозно, позначив присутніми двадцять сім Вілфів і почав урок."
+          }
+        }
+      ]
+    }
+  ]
+}

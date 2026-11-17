@@ -1,0 +1,480 @@
+{
+  "id": "text:en-b1-repair-cafe-3",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 5,
+  "format": "serial",
+  "title": "The Repair Café: Not Me",
+  "titleI18n": {
+    "uk": "Кафе ремонту: це не я"
+  },
+  "summaryI18n": {
+    "uk": "Фрея йде до сусіда, який усе знає про тостери. Розмова виходить зовсім не такою, як вона чекала.",
+    "en": "Freya goes to see the neighbour who knows everything about toasters. The conversation is not at all what she expects."
+  },
+  "topics": ["tech", "climate"],
+  "keywords": ["neighbour", "suitcase", "repair", "waste", "laptop", "password", "visitor"],
+  "series": {
+    "id": "series:en-b1-repair-cafe",
+    "episode": 3,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Somebody was leaving broken things outside Freya's repair café, and now they had left a message for Fiona on her own camera.",
+          "translations": {
+            "uk": "Хтось залишав зламані речі під дверима Фреїного кафе ремонту, а тепер ще й передав привіт Фіоні на її власну камеру."
+          }
+        },
+        {
+          "text": "Only one person had seen Fiona at the café: Gordon from across the street.",
+          "translations": {
+            "uk": "Фіону в кафе бачила лише одна людина — Гордон із будинку навпроти."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "That evening, Freya knocked on his door.",
+          "translations": {
+            "uk": "Того вечора Фрея постукала в його двері."
+          }
+        },
+        {
+          "text": "She had practised what she was going to say, but when he opened the door, she forgot all of it.",
+          "translations": {
+            "uk": "Вона прорепетирувала, що скаже, але коли він відчинив, забула все до слова."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Gordon was still wearing his grey coat.",
+          "translations": {
+            "uk": "Гордон досі був у своєму сірому пальті."
+          }
+        },
+        {
+          "text": "Behind him, in the hall, there was a suitcase with a train ticket tied to the handle.",
+          "translations": {
+            "uk": "Позаду нього, у передпокої, стояла валіза з прив'язаним до ручки квитком на поїзд."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“What is it?” he said.",
+          "translations": {
+            "uk": "«Що таке?» — спитав він."
+          }
+        },
+        {
+          "text": "“I've only just come back.",
+          "translations": {
+            "uk": "«Я щойно повернувся."
+          }
+        },
+        {
+          "text": "I've been at my sister's by the sea since Saturday night.”",
+          "translations": {
+            "uk": "Із суботнього вечора я був у сестри біля моря»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Freya looked at the ticket.",
+          "translations": {
+            "uk": "Фрея подивилася на квиток."
+          }
+        },
+        {
+          "text": "Saturday, 19:40.",
+          "translations": {
+            "uk": "Субота, 19:40."
+          }
+        },
+        {
+          "text": "The box had appeared on Monday at ten past five in the morning.",
+          "translations": {
+            "uk": "А коробка з'явилася в понеділок о п'ятій десять ранку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“I'm sorry,” she said.",
+          "translations": {
+            "uk": "«Вибачте, — сказала вона."
+          }
+        },
+        {
+          "text": "“I thought you might know something about the boxes.”",
+          "translations": {
+            "uk": "— Я думала, ви щось знаєте про коробки»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“What boxes?”",
+          "translations": {
+            "uk": "«Які коробки?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She told him.",
+          "translations": {
+            "uk": "Вона розповіла."
+          }
+        },
+        {
+          "text": "Gordon listened with his eyebrows getting higher and higher.",
+          "translations": {
+            "uk": "Гордон слухав, і брови його піднімалися дедалі вище."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“And you thought it was me?” he said.",
+          "translations": {
+            "uk": "«І ви подумали, що це я?» — сказав він."
+          }
+        },
+        {
+          "text": "“I don't repair things.",
+          "translations": {
+            "uk": "«Я нічого не ремонтую."
+          }
+        },
+        {
+          "text": "When something breaks, I buy a new one.",
+          "translations": {
+            "uk": "Коли щось ламається, я купую нове."
+          }
+        },
+        {
+          "text": "That's what shops are for.”",
+          "translations": {
+            "uk": "Для цього й існують магазини»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“And the old one?”",
+          "translations": {
+            "uk": "«А старе?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“It goes in the bin.”",
+          "translations": {
+            "uk": "«Іде на смітник»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Freya couldn't stop herself.",
+          "translations": {
+            "uk": "Фрея не змогла стриматися."
+          }
+        },
+        {
+          "text": "“Do you know how much rubbish that makes?",
+          "translations": {
+            "uk": "«А ви знаєте, скільки від цього сміття?"
+          }
+        },
+        {
+          "text": "Most of the things people throw away only need one small part.",
+          "translations": {
+            "uk": "Більшості речей, які люди викидають, бракує лише однієї дрібної деталі."
+          }
+        },
+        {
+          "text": "A toaster can work for thirty years if somebody looks after it.”",
+          "translations": {
+            "uk": "Тостер може працювати тридцять років, якщо про нього дбати»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Then how did I know about the spring?” said Gordon.",
+          "translations": {
+            "uk": "«А звідки ж я знав про пружину?» — спитав Гордон."
+          }
+        },
+        {
+          "text": "“I'll tell you.",
+          "translations": {
+            "uk": "«Я вам скажу."
+          }
+        },
+        {
+          "text": "I was an engineer for forty years.",
+          "translations": {
+            "uk": "Сорок років я був інженером."
+          }
+        },
+        {
+          "text": "I know how things work.",
+          "translations": {
+            "uk": "Я знаю, як влаштовані речі."
+          }
+        },
+        {
+          "text": "I just don't want to spend my Saturdays repairing them.”",
+          "translations": {
+            "uk": "Просто не хочу витрачати свої суботи на те, щоб їх лагодити»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He closed the door.",
+          "translations": {
+            "uk": "Він зачинив двері."
+          }
+        },
+        {
+          "text": "Freya stood on the step for a moment.",
+          "translations": {
+            "uk": "Фрея ще хвилину постояла на ґанку."
+          }
+        },
+        {
+          "text": "Then she went home, more confused than before.",
+          "translations": {
+            "uk": "Потім пішла додому, ще більш спантеличена, ніж раніше."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "But something else was happening that week.",
+          "translations": {
+            "uk": "Але того тижня відбувалося й дещо інше."
+          }
+        },
+        {
+          "text": "Fiona had shared her photos online with the words “The Mystery Boxes of Garden Lane”.",
+          "translations": {
+            "uk": "Фіона виклала свої фото в мережу з підписом «Таємничі коробки з Ґарден-лейн»."
+          }
+        },
+        {
+          "text": "By Wednesday, people from all over town were sharing them.",
+          "translations": {
+            "uk": "До середи ними ділилися люди з усього міста."
+          }
+        },
+        {
+          "text": "By Friday, the local newspaper had called.",
+          "translations": {
+            "uk": "А в п'ятницю зателефонували з місцевої газети."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Saturday, people started arriving at ten.",
+          "translations": {
+            "uk": "У суботу люди почали сходитися о десятій."
+          }
+        },
+        {
+          "text": "They brought lamps, hairdryers, a guitar with no strings and a child's electric car.",
+          "translations": {
+            "uk": "Вони несли лампи, фени, гітару без струн і дитячий електромобіль."
+          }
+        },
+        {
+          "text": "And they all asked the same question: “Has the mystery person come back?”",
+          "translations": {
+            "uk": "І всі питали одне й те саме: «А таємнича людина знову приходила?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Mrs Gale stood by the door and counted.",
+          "translations": {
+            "uk": "Місіс Гейл стояла біля дверей і рахувала."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Twenty-three,” she said at the end of the day.",
+          "translations": {
+            "uk": "«Двадцять троє», — сказала вона наприкінці дня."
+          }
+        },
+        {
+          "text": "“It's better.",
+          "translations": {
+            "uk": "«Уже краще."
+          }
+        },
+        {
+          "text": "But it isn't fifty.”",
+          "translations": {
+            "uk": "Але це не п'ятдесят»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "When everybody had gone, Freya found the new box outside the door.",
+          "translations": {
+            "uk": "Коли всі розійшлися, Фрея знайшла під дверима нову коробку."
+          }
+        },
+        {
+          "text": "Inside was an old laptop, very heavy and covered in dust.",
+          "translations": {
+            "uk": "У ній був старий ноутбук, дуже важкий і вкритий пилом."
+          }
+        },
+        {
+          "text": "The note on top said: “Look at the photos.”",
+          "translations": {
+            "uk": "У записці згори було: «Подивіться на фото»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Gus was putting on his jacket.",
+          "translations": {
+            "uk": "Гас саме вдягав куртку."
+          }
+        },
+        {
+          "text": "He looked at the laptop and shook his head.",
+          "translations": {
+            "uk": "Він глянув на ноутбук і похитав головою."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“That's too old,” he said.",
+          "translations": {
+            "uk": "«Він застарий, — сказав він."
+          }
+        },
+        {
+          "text": "“It won't even turn on.",
+          "translations": {
+            "uk": "— Він навіть не ввімкнеться."
+          }
+        },
+        {
+          "text": "I'd throw it away.”",
+          "translations": {
+            "uk": "Я б його викинув»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Freya stared at him.",
+          "translations": {
+            "uk": "Фрея витріщилася на нього."
+          }
+        },
+        {
+          "text": "In all their Saturdays together, she had never heard Gus say that about anything.",
+          "translations": {
+            "uk": "За всі їхні спільні суботи вона жодного разу не чула, щоб Гас сказав таке про будь-що."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Fiona was already pressing the button.",
+          "translations": {
+            "uk": "Фіона вже тиснула на кнопку."
+          }
+        },
+        {
+          "text": "After a long minute, the screen turned blue, and a small window appeared.",
+          "translations": {
+            "uk": "Після довгої хвилини екран засвітився синім, і з'явилося маленьке віконце."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It asked for a password.",
+          "translations": {
+            "uk": "Воно вимагало пароль."
+          }
+        },
+        {
+          "text": "Under it, there was a hint: “The year the bell stopped.”",
+          "translations": {
+            "uk": "Під ним була підказка: «Рік, коли замовк дзвін»."
+          }
+        }
+      ]
+    }
+  ]
+}

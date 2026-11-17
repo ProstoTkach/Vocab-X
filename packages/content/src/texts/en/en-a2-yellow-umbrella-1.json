@@ -1,0 +1,228 @@
+{
+  "id": "text:en-a2-yellow-umbrella-1",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Yellow Umbrella: Every Monday",
+  "titleI18n": {
+    "uk": "Жовта парасолька: щопонеділка"
+  },
+  "summaryI18n": {
+    "uk": "У перший день на новій роботі Кемаль помічає в книзі знахідок дивний запис, що повторюється щотижня.",
+    "en": "On his first day at a new job, Kemal finds a strange line in the lost property book that comes back every week."
+  },
+  "topics": ["work", "travel"],
+  "keywords": ["umbrella", "station", "train", "colleague", "owner", "office"],
+  "series": {
+    "id": "series:en-a2-yellow-umbrella",
+    "episode": 1,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Kemal started his new job at the station on a Monday.",
+          "translations": {
+            "uk": "Кемаль вийшов на нову роботу на вокзалі в понеділок."
+          }
+        },
+        {
+          "text": "He worked in the lost property office, a small room with a big window.",
+          "translations": {
+            "uk": "Він працював у бюро знахідок — маленькій кімнаті з великим віконцем."
+          }
+        },
+        {
+          "text": "Passengers often forgot things on trains, and their owners came to collect them.",
+          "translations": {
+            "uk": "Пасажири часто забували речі в потягах, а власники приходили їх забрати."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Rosa, his new colleague, showed him everything.",
+          "translations": {
+            "uk": "Роза, його нова колега, усе йому показала."
+          }
+        },
+        {
+          "text": "“Every bag, every phone, every hat goes in the big book,” she said.",
+          "translations": {
+            "uk": "— Кожна сумка, кожен телефон, кожна шапка записується у велику книгу, — сказала вона."
+          }
+        },
+        {
+          "text": "“The day, the train and the thing.”",
+          "translations": {
+            "uk": "— День, потяг і сама річ."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At ten past nine, a tall man in a green coat came to the window.",
+          "translations": {
+            "uk": "О дев'ятій десять до віконця підійшов високий чоловік у зеленому пальті."
+          }
+        },
+        {
+          "text": "He had a book under his arm and a yellow umbrella in his hand.",
+          "translations": {
+            "uk": "Під пахвою в нього була книжка, а в руці — жовта парасолька."
+          }
+        },
+        {
+          "text": "“I found this on the 8:15 train,” he said.",
+          "translations": {
+            "uk": "— Я знайшов її в потязі о 8:15, — сказав він."
+          }
+        },
+        {
+          "text": "“Under a seat, again.”",
+          "translations": {
+            "uk": "— Під сидінням, знову."
+          }
+        },
+        {
+          "text": "Kemal wanted to ask his name, but the man was already at the door.",
+          "translations": {
+            "uk": "Кемаль хотів спитати, як його звати, але чоловік уже був біля дверей."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Rosa was not at her desk.",
+          "translations": {
+            "uk": "Рози за столом не було."
+          }
+        },
+        {
+          "text": "She was in the kitchen, and she stayed there for a long time.",
+          "translations": {
+            "uk": "Вона пішла на кухню й довго звідти не виходила."
+          }
+        },
+        {
+          "text": "Kemal opened the big book to write about the umbrella.",
+          "translations": {
+            "uk": "Кемаль розгорнув велику книгу, щоб записати парасольку."
+          }
+        },
+        {
+          "text": "Then he stopped.",
+          "translations": {
+            "uk": "І тут зупинився."
+          }
+        },
+        {
+          "text": "On the page before, he saw the same words.",
+          "translations": {
+            "uk": "На попередній сторінці він побачив ті самі слова."
+          }
+        },
+        {
+          "text": "“Monday, 8:15 train, yellow umbrella.”",
+          "translations": {
+            "uk": "«Понеділок, потяг о 8:15, жовта парасолька»."
+          }
+        },
+        {
+          "text": "The umbrella was there every Monday for nine weeks.",
+          "translations": {
+            "uk": "Парасолька з'являлася там щопонеділка дев'ять тижнів поспіль."
+          }
+        },
+        {
+          "text": "And every Friday, there was a short line next to it: “Owner came.”",
+          "translations": {
+            "uk": "А щоп'ятниці поруч був короткий запис: «Власник прийшов»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At lunch, Rosa came back with two cups of tea.",
+          "translations": {
+            "uk": "В обід Роза повернулася з двома чашками чаю."
+          }
+        },
+        {
+          "text": "Her hair was a little wet from the morning rain.",
+          "translations": {
+            "uk": "Її волосся було трохи мокрим від ранкового дощу."
+          }
+        },
+        {
+          "text": "“Rosa, who loses the same umbrella every week?” Kemal asked.",
+          "translations": {
+            "uk": "— Розо, хто губить ту саму парасольку щотижня? — спитав Кемаль."
+          }
+        },
+        {
+          "text": "Rosa looked at the book, then out of the window.",
+          "translations": {
+            "uk": "Роза глянула на книгу, а тоді у вікно."
+          }
+        },
+        {
+          "text": "“Some people aren't very careful,” she said, and she smiled.",
+          "translations": {
+            "uk": "— Деякі люди не дуже уважні, — сказала вона й усміхнулася."
+          }
+        },
+        {
+          "text": "“Just put it on the shelf and write it in the book.”",
+          "translations": {
+            "uk": "— Просто поклади її на полицю й запиши в книгу."
+          }
+        },
+        {
+          "text": "“That's all?”",
+          "translations": {
+            "uk": "— І все?"
+          }
+        },
+        {
+          "text": "“That's all.”",
+          "translations": {
+            "uk": "— І все."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "But all afternoon, Kemal's eyes went back to the strange yellow umbrella.",
+          "translations": {
+            "uk": "Але весь день Кемаль раз у раз поглядав на дивну жовту парасольку."
+          }
+        },
+        {
+          "text": "Who was the owner?",
+          "translations": {
+            "uk": "Хто ж її власник?"
+          }
+        },
+        {
+          "text": "And why did Rosa smile like that?",
+          "translations": {
+            "uk": "І чому Роза так усміхнулася?"
+          }
+        }
+      ]
+    }
+  ]
+}

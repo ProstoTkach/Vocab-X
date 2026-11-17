@@ -1,0 +1,958 @@
+{
+  "id": "text:en-a2-first-lesson",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 8,
+  "format": "dialogue",
+  "title": "The First Lesson",
+  "titleI18n": {
+    "uk": "Перший урок"
+  },
+  "summaryI18n": {
+    "uk": "У п'ятдесят два Фелікс сідає за кермо вперше, а його інструкторка чомусь знає про нього більше, ніж мала б.",
+    "en": "At fifty-two, Felix sits behind the wheel for the first time, and his teacher seems to know more about him than she should."
+  },
+  "topics": ["emotions", "education"],
+  "keywords": ["drive", "lesson", "teacher", "nervous", "mistake", "student", "car"],
+  "deckId": "builtin:en-topic-emotions",
+  "paragraphs": [
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "Good morning!",
+          "translations": {
+            "uk": "Доброго ранку!"
+          }
+        },
+        {
+          "text": "Are you Mr Brandt?",
+          "translations": {
+            "uk": "Ви пан Брандт?"
+          }
+        },
+        {
+          "text": "I'm Nadia, your driving teacher.",
+          "translations": {
+            "uk": "Я Надя, ваша інструкторка з водіння."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "Yes, but please call me Felix.",
+          "translations": {
+            "uk": "Так, але, будь ласка, кличте мене Фелікс."
+          }
+        },
+        {
+          "text": "Sorry, my hands are a bit wet.",
+          "translations": {
+            "uk": "Перепрошую, у мене трохи вологі руки."
+          }
+        },
+        {
+          "text": "I'm very nervous.",
+          "translations": {
+            "uk": "Я дуже хвилююся."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "That's normal.",
+          "translations": {
+            "uk": "Це нормально."
+          }
+        },
+        {
+          "text": "Everybody is nervous on the first day.",
+          "translations": {
+            "uk": "Першого дня всі хвилюються."
+          }
+        },
+        {
+          "text": "Sit down, and don't touch anything yet.",
+          "translations": {
+            "uk": "Сідайте й поки нічого не чіпайте."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "I'm fifty-two.",
+          "translations": {
+            "uk": "Мені п'ятдесят два."
+          }
+        },
+        {
+          "text": "Is that too old?",
+          "translations": {
+            "uk": "Це не запізно?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "My oldest student was eighty-one.",
+          "translations": {
+            "uk": "Моїй найстаршій учениці був вісімдесят один рік."
+          }
+        },
+        {
+          "text": "She drove better than me.",
+          "translations": {
+            "uk": "Вона водила краще за мене."
+          }
+        },
+        {
+          "text": "Why do you want to drive now?",
+          "translations": {
+            "uk": "А чому ви хочете навчитися саме зараз?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "My daughter lives in the country, and the bus goes there twice a day.",
+          "translations": {
+            "uk": "Моя донька живе за містом, а автобус туди ходить двічі на день."
+          }
+        },
+        {
+          "text": "She has a baby now.",
+          "translations": {
+            "uk": "Тепер у неї є малюк."
+          }
+        },
+        {
+          "text": "I want to visit them when I want, not when the bus wants.",
+          "translations": {
+            "uk": "Я хочу їздити до них, коли захочу я, а не коли захоче автобус."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "That's a good reason.",
+          "translations": {
+            "uk": "Це вагома причина."
+          }
+        },
+        {
+          "text": "OK, first the mirrors.",
+          "translations": {
+            "uk": "Гаразд, спершу дзеркала."
+          }
+        },
+        {
+          "text": "Can you see the road behind us?",
+          "translations": {
+            "uk": "Вам видно дорогу позаду?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "I can see a lot of my own face.",
+          "translations": {
+            "uk": "Я бачу переважно власне обличчя."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "Move the mirror a little to the left.",
+          "translations": {
+            "uk": "Поверніть дзеркало трохи ліворуч."
+          }
+        },
+        {
+          "text": "Good.",
+          "translations": {
+            "uk": "Добре."
+          }
+        },
+        {
+          "text": "Now put your right foot on the brake.",
+          "translations": {
+            "uk": "Тепер поставте праву ногу на гальмо."
+          }
+        },
+        {
+          "text": "It's the big one.",
+          "translations": {
+            "uk": "Це велика педаль."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "OK.",
+          "translations": {
+            "uk": "Гаразд."
+          }
+        },
+        {
+          "text": "My heart is going very fast.",
+          "translations": {
+            "uk": "Серце в мене калатає."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "Take a deep breath.",
+          "translations": {
+            "uk": "Глибоко вдихніть."
+          }
+        },
+        {
+          "text": "Stay calm, and look at the road, not at your feet.",
+          "translations": {
+            "uk": "Не хвилюйтеся й дивіться на дорогу, а не на ноги."
+          }
+        },
+        {
+          "text": "Mistakes are just information.",
+          "translations": {
+            "uk": "Помилки — це просто інформація."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "Sorry?",
+          "translations": {
+            "uk": "Перепрошую?"
+          }
+        },
+        {
+          "text": "What did you say?",
+          "translations": {
+            "uk": "Що ви сказали?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "Mistakes are just information.",
+          "translations": {
+            "uk": "Помилки — це просто інформація."
+          }
+        },
+        {
+          "text": "A good teacher told me that once.",
+          "translations": {
+            "uk": "Колись мені так сказав один добрий учитель."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "That's funny.",
+          "translations": {
+            "uk": "Кумедно."
+          }
+        },
+        {
+          "text": "I always said that to my students.",
+          "translations": {
+            "uk": "Я завжди казав це своїм учням."
+          }
+        },
+        {
+          "text": "I taught geography for twenty-five years.",
+          "translations": {
+            "uk": "Я двадцять п'ять років викладав географію."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "Really?",
+          "translations": {
+            "uk": "Справді?"
+          }
+        },
+        {
+          "text": "I'm surprised.",
+          "translations": {
+            "uk": "Ну й несподіванка."
+          }
+        },
+        {
+          "text": "OK, now turn the key.",
+          "translations": {
+            "uk": "Гаразд, тепер поверніть ключ."
+          }
+        },
+        {
+          "text": "We're going to drive to the end of the street, slowly.",
+          "translations": {
+            "uk": "Ми поїдемо до кінця вулиці, повільно."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "We're moving!",
+          "translations": {
+            "uk": "Ми їдемо!"
+          }
+        },
+        {
+          "text": "We're really moving!",
+          "translations": {
+            "uk": "Ми справді їдемо!"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "We are.",
+          "translations": {
+            "uk": "Їдемо."
+          }
+        },
+        {
+          "text": "You're doing well.",
+          "translations": {
+            "uk": "У вас добре виходить."
+          }
+        },
+        {
+          "text": "A little more to the left.",
+          "translations": {
+            "uk": "Трохи лівіше."
+          }
+        },
+        {
+          "text": "Watch the cat.",
+          "translations": {
+            "uk": "Обережно, кіт."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "Where?",
+          "translations": {
+            "uk": "Де?"
+          }
+        },
+        {
+          "text": "Oh no!",
+          "translations": {
+            "uk": "Ой, ні!"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "Brake!",
+          "translations": {
+            "uk": "Гальмуйте!"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "Good.",
+          "translations": {
+            "uk": "Добре."
+          }
+        },
+        {
+          "text": "The cat is fine.",
+          "translations": {
+            "uk": "З котом усе гаразд."
+          }
+        },
+        {
+          "text": "He isn't even scared.",
+          "translations": {
+            "uk": "Він навіть не злякався."
+          }
+        },
+        {
+          "text": "Look, he's sitting in the road and washing his face.",
+          "translations": {
+            "uk": "Гляньте, сидить посеред дороги й умивається."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "Well, I'm scared.",
+          "translations": {
+            "uk": "Зате я злякався."
+          }
+        },
+        {
+          "text": "And I'm so embarrassed.",
+          "translations": {
+            "uk": "І мені так соромно."
+          }
+        },
+        {
+          "text": "Ten metres, and I nearly hit a cat.",
+          "translations": {
+            "uk": "Десять метрів — і я ледь не збив кота."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "You stopped in time.",
+          "translations": {
+            "uk": "Ви вчасно зупинилися."
+          }
+        },
+        {
+          "text": "That's all I want today.",
+          "translations": {
+            "uk": "Більшого я сьогодні й не прошу."
+          }
+        },
+        {
+          "text": "Don't be upset.",
+          "translations": {
+            "uk": "Не засмучуйтеся."
+          }
+        },
+        {
+          "text": "Mistakes are…",
+          "translations": {
+            "uk": "Помилки — це…"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "…just information.",
+          "translations": {
+            "uk": "…просто інформація."
+          }
+        },
+        {
+          "text": "Yes, yes.",
+          "translations": {
+            "uk": "Так-так."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "Now we're going to turn left at the end of the street.",
+          "translations": {
+            "uk": "Тепер ми повернемо ліворуч у кінці вулиці."
+          }
+        },
+        {
+          "text": "Look in the mirror, then look left.",
+          "translations": {
+            "uk": "Подивіться в дзеркало, потім ліворуч."
+          }
+        },
+        {
+          "text": "Good, Mr B.",
+          "translations": {
+            "uk": "Добре, пане Бе."
+          }
+        },
+        {
+          "text": "Very good.",
+          "translations": {
+            "uk": "Дуже добре."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "Mr B?",
+          "translations": {
+            "uk": "Пане Бе?"
+          }
+        },
+        {
+          "text": "Nobody calls me that.",
+          "translations": {
+            "uk": "Мене ніхто так не називає."
+          }
+        },
+        {
+          "text": "Only my old students.",
+          "translations": {
+            "uk": "Лише мої колишні учні."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "Eyes on the road, please.",
+          "translations": {
+            "uk": "Дивіться на дорогу, будь ласка."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "Nadia…",
+          "translations": {
+            "uk": "Надю…"
+          }
+        },
+        {
+          "text": "Nadia Kowalska?",
+          "translations": {
+            "uk": "Надя Ковальська?"
+          }
+        },
+        {
+          "text": "Class 9B?",
+          "translations": {
+            "uk": "Дев'ятий «Б»?"
+          }
+        },
+        {
+          "text": "You sat by the window, and you never did your homework!",
+          "translations": {
+            "uk": "Ви сиділи біля вікна й ніколи не робили домашнього!"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "I did it sometimes.",
+          "translations": {
+            "uk": "Іноді робила."
+          }
+        },
+        {
+          "text": "On the bus, five minutes before your lesson.",
+          "translations": {
+            "uk": "В автобусі, за п'ять хвилин до вашого уроку."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "I don't believe it.",
+          "translations": {
+            "uk": "Не можу повірити."
+          }
+        },
+        {
+          "text": "You were so shy.",
+          "translations": {
+            "uk": "Ви були така сором'язлива."
+          }
+        },
+        {
+          "text": "You never spoke in class.",
+          "translations": {
+            "uk": "Ніколи не говорили на уроках."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "I was shy, and I was bad at geography.",
+          "translations": {
+            "uk": "Я була сором'язлива й погано знала географію."
+          }
+        },
+        {
+          "text": "I failed the big test, and I cried in the corridor.",
+          "translations": {
+            "uk": "Я завалила велику контрольну й плакала в коридорі."
+          }
+        },
+        {
+          "text": "You found me there.",
+          "translations": {
+            "uk": "Ви знайшли мене там."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "I remember now.",
+          "translations": {
+            "uk": "Тепер пригадую."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "You said, “Mistakes are just information.",
+          "translations": {
+            "uk": "Ви сказали: «Помилки — це просто інформація."
+          }
+        },
+        {
+          "text": "Now you know what to learn.”",
+          "translations": {
+            "uk": "Тепер ти знаєш, що треба вивчити»."
+          }
+        },
+        {
+          "text": "I took the test again, and I passed.",
+          "translations": {
+            "uk": "Я перескладала контрольну — і склала."
+          }
+        },
+        {
+          "text": "Then I failed my driving test three times, so I needed those words again.",
+          "translations": {
+            "uk": "Потім я тричі завалила іспит з водіння, тож ці слова мені знову знадобилися."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "And now you teach people to drive.",
+          "translations": {
+            "uk": "А тепер ви самі вчите людей водити."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "Now I teach nervous people to drive.",
+          "translations": {
+            "uk": "Тепер я вчу водити тих, хто хвилюється."
+          }
+        },
+        {
+          "text": "I'm good at it, because I was the most nervous of all.",
+          "translations": {
+            "uk": "У мене це виходить, бо я сама хвилювалася найбільше."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "I'm very proud of you, Nadia.",
+          "translations": {
+            "uk": "Я вами дуже пишаюся, Надю."
+          }
+        },
+        {
+          "text": "Is that strange?",
+          "translations": {
+            "uk": "Це дивно?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "No.",
+          "translations": {
+            "uk": "Ні."
+          }
+        },
+        {
+          "text": "It's nice.",
+          "translations": {
+            "uk": "Це приємно."
+          }
+        },
+        {
+          "text": "But you're still driving, Mr B, and there's a bus behind us.",
+          "translations": {
+            "uk": "Але ви досі за кермом, пане Бе, а позаду нас автобус."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "Oh!",
+          "translations": {
+            "uk": "Ой!"
+          }
+        },
+        {
+          "text": "Sorry!",
+          "translations": {
+            "uk": "Вибачте!"
+          }
+        },
+        {
+          "text": "Is the driver angry?",
+          "translations": {
+            "uk": "Водій сердиться?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "No, he's waving.",
+          "translations": {
+            "uk": "Ні, він махає."
+          }
+        },
+        {
+          "text": "I think he was my student too.",
+          "translations": {
+            "uk": "Здається, він теж у мене вчився."
+          }
+        },
+        {
+          "text": "OK, stop here.",
+          "translations": {
+            "uk": "Гаразд, зупиніться тут."
+          }
+        },
+        {
+          "text": "That's the end of the lesson.",
+          "translations": {
+            "uk": "На цьому урок закінчено."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "Already?",
+          "translations": {
+            "uk": "Уже?"
+          }
+        },
+        {
+          "text": "That was the fastest hour of my life.",
+          "translations": {
+            "uk": "Це була найшвидша година в моєму житті."
+          }
+        },
+        {
+          "text": "How did I do?",
+          "translations": {
+            "uk": "Як я впорався?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "Do you want the truth?",
+          "translations": {
+            "uk": "Хочете правду?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "Always.",
+          "translations": {
+            "uk": "Завжди."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "You were slow, you were nervous, and you nearly hit a cat.",
+          "translations": {
+            "uk": "Ви їхали повільно, хвилювалися й ледь не збили кота."
+          }
+        },
+        {
+          "text": "But you listened, and you stayed calm after your mistake.",
+          "translations": {
+            "uk": "Але ви слухали й не панікували після помилки."
+          }
+        },
+        {
+          "text": "So today you get a C.",
+          "translations": {
+            "uk": "Тож сьогодні у вас трійка."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "A C?",
+          "translations": {
+            "uk": "Трійка?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "You gave me a C in geography, Mr B.",
+          "translations": {
+            "uk": "Ви поставили мені трійку з географії, пане Бе."
+          }
+        },
+        {
+          "text": "I waited twenty years for this.",
+          "translations": {
+            "uk": "Я двадцять років на це чекала."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Felix",
+      "sentences": [
+        {
+          "text": "That's fair.",
+          "translations": {
+            "uk": "Справедливо."
+          }
+        },
+        {
+          "text": "Same time next week?",
+          "translations": {
+            "uk": "Наступного тижня в той самий час?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Nadia",
+      "sentences": [
+        {
+          "text": "Same time.",
+          "translations": {
+            "uk": "У той самий час."
+          }
+        },
+        {
+          "text": "And this time, do your homework.",
+          "translations": {
+            "uk": "І цього разу зробіть домашнє завдання."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+  "id": "text:en-c1-best-man",
+  "lang": "en",
+  "cefr": "C1",
+  "minutes": 5,
+  "format": "dialogue",
+  "title": "Just Check the Grammar",
+  "titleI18n": {
+    "uk": "Тільки перевірте граматику"
+  },
+  "summaryI18n": {
+    "uk": "Шафер перекладав весільну промову машиною й просить перекладачку «лише глянути граматику». Вона читає — і бачить проблему зовсім не в граматиці.",
+    "en": "A best man has run his wedding speech through a machine and asks a translator to \"just check the grammar\". She reads it and finds a problem that has nothing to do with grammar."
+  },
+  "topics": ["ai", "social"],
+  "keywords": ["speech", "wedding", "translation", "translator", "joke", "brother"],
+  "paragraphs": [
+    {
+      "speaker": "Wojtek",
+      "sentences": [
+        {
+          "text": "Thank you for seeing me at such short notice. The wedding is on Saturday, and the speech is basically finished, so I only need you to check the grammar.",
+          "translations": {
+            "uk": "Дякую, що прийняли мене так швидко. Весілля в суботу, промова, по суті, готова, тож мені треба лише, щоб ви перевірили граматику."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Vesna",
+      "sentences": [
+        {
+          "text": "You wrote it in your own language and then put it through a translation app?",
+          "translations": {
+            "uk": "Ви написали її рідною мовою, а потім пропустили через застосунок-перекладач?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Wojtek",
+      "sentences": [
+        {
+          "text": "Yes, and honestly, it did a remarkable job. My brother's fiancée is English, half the guests are English, and I'd like them to laugh in the right places.",
+          "translations": {
+            "uk": "Так, і, чесно кажучи, впорався він чудово. Наречена мого брата англійка, половина гостей — англійці, і я хотів би, щоб вони сміялися в потрібних місцях."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Vesna",
+      "sentences": [
+        {
+          "text": "Let's see. The grammar is flawless, I'll give it that.",
+          "translations": {
+            "uk": "Подивімося. Граматика бездоганна, тут не посперечаєшся."
+          }
+        },
+        {
+          "text": "\"My brother has always been the sun of our family, and I have always been the umbrella.\"",
+          "translations": {
+            "uk": "«Мій брат завжди був сонцем нашої родини, а я завжди був парасолькою»."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Wojtek",
+      "sentences": [
+        {
+          "text": "That's a joke. It means he got all the attention and I stood next to him, providing shade.",
+          "translations": {
+            "uk": "Це жарт. Означає, що вся увага діставалася йому, а я стояв поруч і давав тінь."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Vesna",
+      "sentences": [
+        {
+          "text": "I understood it, but an English audience will think you're complaining about the weather.",
+          "translations": {
+            "uk": "Я зрозуміла, але англійська публіка вирішить, що ви скаржитеся на погоду."
+          }
+        },
+        {
+          "text": "Here's another one: \"When he was seven, he sold my bicycle to buy a goat, and I have never been able to forgive the goat.\"",
+          "translations": {
+            "uk": "Ось іще: «Коли йому було сім, він продав мій велосипед, щоб купити козу, і я так і не зміг пробачити козі»."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Wojtek",
+      "sentences": [
+        {
+          "text": "Everybody at home laughs at that one. It's a family legend.",
+          "translations": {
+            "uk": "Удома з цього сміються всі. Це родинна легенда."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Vesna",
+      "sentences": [
+        {
+          "text": "I believe you. The machine has translated every word correctly, which is precisely the problem.",
+          "translations": {
+            "uk": "Вірю. Машина правильно переклала кожне слово, і саме в цьому проблема."
+          }
+        },
+        {
+          "text": "A joke isn't made of words; it's made of everything the listener already knows.",
+          "translations": {
+            "uk": "Жарт складається не зі слів, а з усього, що слухач уже знає."
+          }
+        },
+        {
+          "text": "Your English guests don't know the goat.",
+          "translations": {
+            "uk": "Ваші англійські гості не знайомі з козою."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Wojtek",
+      "sentences": [
+        {
+          "text": "With respect, I've read that these programs are now almost indistinguishable from professional translators. Isn't your profession rather endangered?",
+          "translations": {
+            "uk": "Даруйте, але я читав, що ці програми вже майже не відрізнити від професійних перекладачів. Хіба ваша професія не під загрозою?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Vesna",
+      "sentences": [
+        {
+          "text": "Possibly. For contracts, manuals and menus the machines are formidable, and I'd be foolish to pretend otherwise.",
+          "translations": {
+            "uk": "Можливо. Із договорами, інструкціями й меню машини справляються блискуче, і вдавати, що це не так, було б нерозумно."
+          }
+        },
+        {
+          "text": "I've watched colleagues lose entire clients overnight.",
+          "translations": {
+            "uk": "Я бачила, як колеги за одну ніч втрачали цілих клієнтів."
+          }
+        },
+        {
+          "text": "But a contract is read by someone who wants to understand it.",
+          "translations": {
+            "uk": "Але договір читає людина, яка хоче його зрозуміти."
+          }
+        },
+        {
+          "text": "A wedding speech is heard once, by slightly tipsy people in uncomfortable shoes, and each joke has about four seconds to land before someone reaches for the wine.",
+          "translations": {
+            "uk": "Весільну промову чують один раз, і слухають її трохи напідпитку люди в незручному взутті, а в кожного жарту є секунди чотири, щоб спрацювати, поки хтось не потягнеться по вино."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Wojtek",
+      "sentences": [
+        {
+          "text": "So the audience is the problem.",
+          "translations": {
+            "uk": "Отже, проблема в публіці."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Vesna",
+      "sentences": [
+        {
+          "text": "The audience is the whole point. A translator's real job is to imagine the listener, and that's the one thing the app was never asked to do.",
+          "translations": {
+            "uk": "Публіка — це взагалі головне. Справжня робота перекладача — уявити слухача, а саме цього застосунок ніхто не просив робити."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Wojtek",
+      "sentences": [
+        {
+          "text": "So I explain the goat first?",
+          "translations": {
+            "uk": "То мені спершу пояснити про козу?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Vesna",
+      "sentences": [
+        {
+          "text": "An explained joke is a lecture. I could adapt it, but before we discuss jokes, may I ask you something slightly impertinent?",
+          "translations": {
+            "uk": "Пояснений жарт — це лекція. Я могла б його адаптувати, але перш ніж говорити про жарти, можна спитати вас про дещо трохи нахабне?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Wojtek",
+      "sentences": [
+        {
+          "text": "That depends on how much you charge for impertinence.",
+          "translations": {
+            "uk": "Залежить від того, скільки ви берете за нахабство."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Vesna",
+      "sentences": [
+        {
+          "text": "The same as for commas. How many times does the bride appear in this speech?",
+          "translations": {
+            "uk": "Стільки ж, скільки за коми. Скільки разів у цій промові згадано наречену?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Wojtek",
+      "sentences": [
+        {
+          "text": "She's in it, of course. Near the end, there's a paragraph welcoming her to the family.",
+          "translations": {
+            "uk": "Звісно, вона там є. Ближче до кінця — абзац, де я вітаю її в родині."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Vesna",
+      "sentences": [
+        {
+          "text": "One paragraph, and it's two sentences long.",
+          "translations": {
+            "uk": "Один абзац, і в ньому два речення."
+          }
+        },
+        {
+          "text": "There are, on the other hand, eleven paragraphs about you: the umbrella, the bicycle, the time he borrowed your car, the year you both supported different football teams.",
+          "translations": {
+            "uk": "Натомість про вас тут одинадцять абзаців: парасолька, велосипед, випадок, коли він позичив вашу машину, рік, коли ви вболівали за різні футбольні команди."
+          }
+        },
+        {
+          "text": "The app hasn't distorted anything.",
+          "translations": {
+            "uk": "Застосунок нічого не перекрутив."
+          }
+        },
+        {
+          "text": "It's simply made the speech clearer than it was in the original.",
+          "translations": {
+            "uk": "Він просто зробив промову зрозумілішою, ніж вона була в оригіналі."
+          }
+        },
+        {
+          "text": "Translation is a ruthless editor: whatever is vague or self-indulgent in the original tends to become conspicuous on the other side.",
+          "translations": {
+            "uk": "Переклад — безжальний редактор: усе розмите чи самозакохане в оригіналі по той бік стає помітним."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Wojtek",
+      "sentences": [
+        {
+          "text": "Self-indulgent. You're remarkably blunt for someone I'm paying by the hour.",
+          "translations": {
+            "uk": "Самозакохане. Як на людину, якій я плачу погодинно, ви напрочуд відверті."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Vesna",
+      "sentences": [
+        {
+          "text": "Bluntness is included in the hourly rate. Tact costs extra.",
+          "translations": {
+            "uk": "Відвертість входить у погодинну ставку. Делікатність — за окрему плату."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Wojtek",
+      "sentences": [
+        {
+          "text": "You're saying the speech is about me.",
+          "translations": {
+            "uk": "Ви хочете сказати, що промова про мене."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Vesna",
+      "sentences": [
+        {
+          "text": "I'm saying a stranger read it in English and that is what she noticed. Your relatives probably noticed it too, but they love you and they know the goat.",
+          "translations": {
+            "uk": "Я кажу, що незнайома людина прочитала її англійською і помітила саме це. Ваші родичі, мабуть, теж помітили б, але вони вас люблять і знають про козу."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Wojtek",
+      "sentences": [
+        {
+          "text": "That's rather a humiliating thing to pay for.",
+          "translations": {
+            "uk": "Платити за таке трохи принизливо."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Vesna",
+      "sentences": [
+        {
+          "text": "I can give you a discount for humiliation. Tell me one thing about your brother that has nothing to do with you.",
+          "translations": {
+            "uk": "Можу зробити знижку за приниження. Розкажіть мені одну річ про вашого брата, яка не має жодного стосунку до вас."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Wojtek",
+      "sentences": [
+        {
+          "text": "Give me a moment.",
+          "translations": {
+            "uk": "Дайте мені хвилинку."
+          }
+        },
+        {
+          "text": "He learnt her language in secret. For a whole year he got up at five to practise before work, because he wanted to propose to her in English without a single mistake.",
+          "translations": {
+            "uk": "Він потай вивчив її мову. Цілий рік вставав о п'ятій, щоб займатися перед роботою, бо хотів освідчитися їй англійською без жодної помилки."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Vesna",
+      "sentences": [
+        {
+          "text": "And did he manage it?",
+          "translations": {
+            "uk": "І йому вдалося?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Wojtek",
+      "sentences": [
+        {
+          "text": "No, he got one word wrong. He asked her to marry him and accidentally called her his lawnmower.",
+          "translations": {
+            "uk": "Ні, він сплутав одне слово. Попросив її вийти за нього й випадково назвав її своєю газонокосаркою."
+          }
+        },
+        {
+          "text": "She laughed so hard that she couldn't answer for several minutes, and he genuinely thought she was refusing him.",
+          "translations": {
+            "uk": "Вона так сміялася, що кілька хвилин не могла відповісти, і він щиро подумав, що вона йому відмовляє."
+          }
+        },
+        {
+          "text": "I've never seen him so mortified, and I've never seen him so happy as when she finally managed to say yes.",
+          "translations": {
+            "uk": "Я ніколи не бачив його таким приголомшеним від сорому — і ніколи не бачив таким щасливим, як тоді, коли вона нарешті змогла сказати «так»."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Vesna",
+      "sentences": [
+        {
+          "text": "That's your opening. No goat, no umbrella. Everyone in the room will understand that, in any language.",
+          "translations": {
+            "uk": "Ось вам і початок. Жодної кози, жодної парасольки. Усі в залі зрозуміють це будь-якою мовою."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Wojtek",
+      "sentences": [
+        {
+          "text": "And the bicycle?",
+          "translations": {
+            "uk": "А велосипед?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Vesna",
+      "sentences": [
+        {
+          "text": "Keep the bicycle for the family dinner, where people deserve it.",
+          "translations": {
+            "uk": "Залиште велосипед для сімейної вечері, де люди на нього заслуговують."
+          }
+        },
+        {
+          "text": "Shall we rewrite it now? I'll translate as we go, and anything the app gets right, we'll keep.",
+          "translations": {
+            "uk": "Перепишемо зараз? Я перекладатиму по ходу, а все, що застосунок зробив правильно, залишимо."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Wojtek",
+      "sentences": [
+        {
+          "text": "One condition. At the very end, I want to say one sentence to him in our language, and I don't want it translated.",
+          "translations": {
+            "uk": "Одна умова. У самому кінці я хочу сказати йому одне речення нашою мовою і не хочу, щоб його перекладали."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Vesna",
+      "sentences": [
+        {
+          "text": "What does it say?",
+          "translations": {
+            "uk": "Що в ньому?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Wojtek",
+      "sentences": [
+        {
+          "text": "That's between me and him.",
+          "translations": {
+            "uk": "Це між мною і ним."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Vesna",
+      "sentences": [
+        {
+          "text": "Good. Then that's the only sentence in the speech I won't charge you for.",
+          "translations": {
+            "uk": "Добре. Тоді це єдине речення в промові, за яке я не візьму з вас грошей."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "id": "text:en-c2-the-good-cry",
+  "lang": "en",
+  "cefr": "C2",
+  "minutes": 5,
+  "format": "story",
+  "title": "The Good Cry",
+  "titleI18n": {
+    "uk": "Добрий плач"
+  },
+  "summaryI18n": {
+    "uk": "Філіппа не плакала тридцять один рік, і сестра купила їй квиток, щоб це виправити.",
+    "en": "Philippa hasn't cried in thirty-one years, and her sister has bought her a ticket to fix it."
+  },
+  "topics": ["emotions", "health"],
+  "keywords": ["cry", "tear", "workshop", "sister", "tissue", "film", "laugh"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Philippa Quarrie had not cried since the age of nine, and she regarded this, privately, as one of her more dependable achievements.",
+          "translations": {
+            "uk": "Філіппа Кворрі не плакала з дев'яти років і в глибині душі вважала це одним зі своїх найнадійніших досягнень."
+          }
+        },
+        {
+          "text": "She was an actuary, which meant that she spent her working days calculating the likelihood of misfortune, and she had found that a person who could put a number on calamity rarely felt the need to weep about it.",
+          "translations": {
+            "uk": "Вона працювала актуарієм, тобто цілими днями обчислювала ймовірність нещасть, і з'ясувала, що людина, яка може приписати лиху число, рідко відчуває потребу через нього плакати."
+          }
+        },
+        {
+          "text": "Her younger sister Odette, who cried at weddings, at adverts for building societies and once, memorably, at a particularly handsome cauliflower, considered it a medical emergency.",
+          "translations": {
+            "uk": "Її молодша сестра Одетт, яка плакала на весіллях, під час реклами ощадних кас і якось, що всім запам'яталося, через особливо показну цвітну капусту, вважала це невідкладним медичним випадком."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "So for Philippa's fortieth birthday Odette gave her a ticket, in an envelope adorned with hand-drawn teardrops, to a Saturday workshop entitled \"The Good Cry\".",
+          "translations": {
+            "uk": "Тож на сорокаріччя Філіппи Одетт подарувала їй квиток — у конверті, прикрашеному намальованими від руки сльозинками, — на суботній майстер-клас під назвою «Добрий плач»."
+          }
+        },
+        {
+          "text": "\"It's scientifically proven,\" Odette said.",
+          "translations": {
+            "uk": "— Це науково доведено, — сказала Одетт."
+          }
+        },
+        {
+          "text": "\"Tears release stress, and you'll feel ten years younger.\"",
+          "translations": {
+            "uk": "— Сльози знімають стрес, і почуватимешся на десять років молодшою."
+          }
+        },
+        {
+          "text": "Philippa enquired which study had proved it, and Odette, who had gleaned the fact from the back of a cereal packet, changed the subject.",
+          "translations": {
+            "uk": "Філіппа поцікавилася, яке саме дослідження це довело, і Одетт, яка вичитала цей факт на звороті пачки пластівців, змінила тему."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The workshop took place in a community hall that smelt of floor polish and elderly radiators.",
+          "translations": {
+            "uk": "Майстер-клас проходив у громадській залі, де пахло мастикою для підлоги й старезними батареями."
+          }
+        },
+        {
+          "text": "Twelve chairs had been arranged in a semicircle facing a television, and beside each chair stood an unopened box of tissues, like a small white promise.",
+          "translations": {
+            "uk": "Дванадцять стільців поставили півколом перед телевізором, і біля кожного стояла нерозпечатана коробка серветок, наче маленька біла обіцянка."
+          }
+        },
+        {
+          "text": "The facilitator, a soft-spoken man called Quincy in a cardigan the colour of porridge, explained that he would show them three short films, each more harrowing than the last, and that there was no right or wrong way to feel.",
+          "translations": {
+            "uk": "Ведучий, тихий чоловік на ім'я Квінсі в кардигані кольору вівсянки, пояснив, що покаже їм три короткі фільми, кожен болючіший за попередній, і що правильного чи неправильного способу відчувати немає."
+          }
+        },
+        {
+          "text": "Philippa, who suspected that there was a wrong way and that she was about to demonstrate it, took out a notebook.",
+          "translations": {
+            "uk": "Філіппа, яка підозрювала, що неправильний спосіб таки є і що вона зараз його продемонструє, дістала записник."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The first film concerned an elderly lighthouse keeper on his final day before retirement.",
+          "translations": {
+            "uk": "Перший фільм був про старого доглядача маяка в його останній день перед пенсією."
+          }
+        },
+        {
+          "text": "He polished the great lamp one last time, fed the gulls one last time and descended the spiral stairs with his faithful dog at his heels, while a piano played something mournful in a minor key.",
+          "translations": {
+            "uk": "Він востаннє відполірував величезний ліхтар, востаннє нагодував чайок і спустився гвинтовими сходами, а за ним ішов вірний пес, і фортепіано грало щось журливе в мінорі."
+          }
+        },
+        {
+          "text": "Within four minutes, nine of the twelve tissue boxes had been opened.",
+          "translations": {
+            "uk": "За чотири хвилини дев'ять із дванадцяти коробок серветок уже було відкрито."
+          }
+        },
+        {
+          "text": "Odette had opened hers during the opening credits, which Philippa felt was somewhat premature.",
+          "translations": {
+            "uk": "Одетт відкрила свою ще на вступних титрах, що, на думку Філіппи, було дещо передчасно."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Philippa watched with the courteous attention she ordinarily reserved for quarterly reports.",
+          "translations": {
+            "uk": "Філіппа дивилася з тією чемною уважністю, яку зазвичай приберігала для квартальних звітів."
+          }
+        },
+        {
+          "text": "She noted that the music swelled whenever the dog appeared, and that the camera lingered on the old man's gnarled hands for precisely as long as it took the audience to notice them.",
+          "translations": {
+            "uk": "Вона відзначила, що музика наростає щоразу, коли з'являється пес, і що камера затримується на вузлуватих руках старого рівно стільки, скільки глядачам треба, щоб їх помітити."
+          }
+        },
+        {
+          "text": "She also noted that the gulls were being fed something that looked suspiciously like a croissant.",
+          "translations": {
+            "uk": "А ще відзначила, що чайок годують чимось підозріло схожим на круасан."
+          }
+        },
+        {
+          "text": "She wrote all of this down in a meticulous column.",
+          "translations": {
+            "uk": "Усе це вона ретельно записала стовпчиком."
+          }
+        },
+        {
+          "text": "Quincy, passing behind her chair, glanced at the notebook and looked faintly wounded.",
+          "translations": {
+            "uk": "Квінсі, проходячи позаду її стільця, зазирнув у записник і мав трохи ображений вигляд."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The second film, about a girl whose kite was snatched by the wind on the last day of a seaside holiday, reduced the man on Philippa's left to such helpless sobs that Quincy had to bring him a glass of water.",
+          "translations": {
+            "uk": "Другий фільм — про дівчинку, повітряного змія якої в останній день відпочинку біля моря вихопив вітер, — довів чоловіка ліворуч від Філіппи до таких безпорадних ридань, що Квінсі довелося принести йому склянку води."
+          }
+        },
+        {
+          "text": "Philippa calculated, from the wind speed implied by the trees in the background, that the kite would have come down within half a mile.",
+          "translations": {
+            "uk": "Філіппа обчислила, виходячи зі швидкості вітру, яку можна було прикинути з дерев на задньому плані, що змій мав би впасти не далі ніж за пів милі."
+          }
+        },
+        {
+          "text": "She was on the point of saying so when Odette, eyes streaming, trod hard on her foot.",
+          "translations": {
+            "uk": "Вона вже збиралася це сказати, коли Одетт, заливаючись сльозами, сильно наступила їй на ногу."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "During the interval, while the others dabbed at their faces and spoke in hushed, grateful voices about catharsis, Philippa stood by the tea urn and tried to recall the last time.",
+          "translations": {
+            "uk": "Під час перерви, поки інші промокали обличчя серветками й тихими, вдячними голосами говорили про катарсис, Філіппа стояла біля титана з окропом і намагалася пригадати, коли це було востаннє."
+          }
+        },
+        {
+          "text": "It had been a Sunday lunch, when their grandfather, carving a chicken with tremendous ceremony, had sent the entire bird skidding off the plate and into the dog's basket.",
+          "translations": {
+            "uk": "Того разу був недільний обід, коли їхній дідусь, з величезною урочистістю розрізаючи курку, послав усю птицю ковзом із тарілки просто в собачий кошик."
+          }
+        },
+        {
+          "text": "She had laughed until the tears ran down her face and had been banished from the table.",
+          "translations": {
+            "uk": "Вона сміялася, аж поки сльози не потекли по обличчю, і її вигнали з-за столу."
+          }
+        },
+        {
+          "text": "Somewhere on the stairs, she supposed, she had decided that tears were more trouble than they were worth.",
+          "translations": {
+            "uk": "Мабуть, десь на сходах вона й вирішила, що сльози не варті клопоту, який завдають."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The third film was the most devastating of all, Quincy promised, and he dimmed the lights as he said it, in case anyone was in doubt.",
+          "translations": {
+            "uk": "Третій фільм, пообіцяв Квінсі, найнищівніший з усіх, і, кажучи це, приглушив світло — на випадок, якщо хтось сумнівався."
+          }
+        },
+        {
+          "text": "It was the lighthouse keeper again, years later, returning to his deserted tower with his faithful dog, which was now, Philippa observed, an entirely different dog.",
+          "translations": {
+            "uk": "Це знову був доглядач маяка, через багато років: він повертався до своєї покинутої вежі з вірним псом, який тепер, як помітила Філіппа, був зовсім іншим псом."
+          }
+        },
+        {
+          "text": "The first had been a small brown terrier.",
+          "translations": {
+            "uk": "Перший був маленьким коричневим тер'єром."
+          }
+        },
+        {
+          "text": "This one was large, grey and extravagantly shaggy, and it gazed up at the old man in total bewilderment, as though it had been hired that morning and nobody had yet explained the plot.",
+          "translations": {
+            "uk": "Цей був великий, сірий і неймовірно кошлатий і дивився на старого в цілковитій розгубленості, ніби його найняли того ранку й ніхто ще не встиг пояснити сюжет."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Philippa pressed her lips together.",
+          "translations": {
+            "uk": "Філіппа стиснула губи."
+          }
+        },
+        {
+          "text": "On screen, the old man knelt and embraced the impostor, whispering \"Old friend, you remembered,\" and the dog, which plainly did not, licked his ear with tremendous enthusiasm.",
+          "translations": {
+            "uk": "На екрані старий опустився на коліна й обійняв самозванця, прошепотівши: «Старий друже, ти пам'ятаєш», — і пес, який явно не пам'ятав, дуже завзято лизнув йому вухо."
+          }
+        },
+        {
+          "text": "Something rose in Philippa's chest that she had not felt since a chicken landed in a dog basket thirty-one years before.",
+          "translations": {
+            "uk": "У грудях Філіппи піднялося щось, чого вона не відчувала відтоді, як тридцять один рік тому курка приземлилася в собачий кошик."
+          }
+        },
+        {
+          "text": "She shook silently; she bit the inside of her cheek; she stared at the ceiling and attempted to recite the compound interest tables.",
+          "translations": {
+            "uk": "Вона беззвучно тряслася, кусала щоку зсередини, дивилася в стелю й намагалася подумки проказати таблиці складних відсотків."
+          }
+        },
+        {
+          "text": "It was futile.",
+          "translations": {
+            "uk": "Марно."
+          }
+        },
+        {
+          "text": "By the time the piano reached its final chord she was laughing so hard that tears were running freely down her face.",
+          "translations": {
+            "uk": "Коли фортепіано дійшло до останнього акорду, вона сміялася так, що сльози вільно котилися обличчям."
+          }
+        },
+        {
+          "text": "Somewhere in the middle of it, without her consent, the laughter turned into something else entirely, something that had evidently been waiting a long time for its turn.",
+          "translations": {
+            "uk": "І десь посередині, без її згоди, сміх перетворився на щось зовсім інше — щось, що, певно, давно чекало своєї черги."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "When the lights came up, the whole room was looking at her.",
+          "translations": {
+            "uk": "Коли ввімкнули світло, на неї дивилася вся зала."
+          }
+        },
+        {
+          "text": "Odette, who had never once in her life been lost for words, silently opened Philippa's box of tissues and handed her the first one.",
+          "translations": {
+            "uk": "Одетт, якій ніколи в житті не бракувало слів, мовчки відкрила Філіппину коробку серветок і подала їй першу."
+          }
+        },
+        {
+          "text": "Quincy said nothing either, but Philippa saw him take a pen from his cardigan pocket and make a small, satisfied tick on his clipboard.",
+          "translations": {
+            "uk": "Квінсі теж нічого не сказав, але Філіппа побачила, як він дістав ручку з кишені кардигана й поставив на своєму планшеті маленьку задоволену позначку."
+          }
+        },
+        {
+          "text": "She would tell him about the dog afterwards, she decided; but not, perhaps, today.",
+          "translations": {
+            "uk": "Про пса вона йому скаже потім, вирішила вона, але, мабуть, не сьогодні."
+          }
+        }
+      ]
+    }
+  ]
+}

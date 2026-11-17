@@ -1,0 +1,527 @@
+{
+  "id": "text:en-a2-tuesdays-and-thursdays",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 8,
+  "format": "diary",
+  "title": "Tuesdays and Thursdays",
+  "titleI18n": {
+    "uk": "По вівторках і четвергах"
+  },
+  "summaryI18n": {
+    "uk": "Донька Естер мріє влітку допливти з мамою до каменя в морі. Естер не вміє плавати — і ніхто про це не знає.",
+    "en": "Esther's daughter wants to swim to a rock in the sea with her this summer. Esther can't swim, and nobody knows."
+  },
+  "topics": ["sport", "health"],
+  "keywords": ["swim", "pool", "sea", "daughter", "lesson", "rock", "secret"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Monday, 2 June",
+          "translations": {
+            "uk": "Понеділок, 2 червня"
+          }
+        },
+        {
+          "text": "Today Dina showed me a photo of the sea.",
+          "translations": {
+            "uk": "Сьогодні Діна показала мені фото моря."
+          }
+        },
+        {
+          "text": "There is a big flat rock not far from the beach.",
+          "translations": {
+            "uk": "Неподалік від пляжу там є великий плаский камінь."
+          }
+        },
+        {
+          "text": "\"In August we can swim to the rock together,\" she said.",
+          "translations": {
+            "uk": "— У серпні ми зможемо разом допливти до каменя, — сказала вона."
+          }
+        },
+        {
+          "text": "She is eight, and she swims like a fish.",
+          "translations": {
+            "uk": "Їй вісім, і вона плаває, як рибка."
+          }
+        },
+        {
+          "text": "I am her mother, and I can't swim at all.",
+          "translations": {
+            "uk": "Я її мама, і я зовсім не вмію плавати."
+          }
+        },
+        {
+          "text": "Nobody knows this, not even Dina.",
+          "translations": {
+            "uk": "Ніхто про це не знає, навіть Діна."
+          }
+        },
+        {
+          "text": "Every summer I sit on the beach with a book.",
+          "translations": {
+            "uk": "Щоліта я сиджу на пляжі з книжкою."
+          }
+        },
+        {
+          "text": "I tell everybody that I don't like cold water.",
+          "translations": {
+            "uk": "І всім кажу, що не люблю холодної води."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Tonight I found a swimming class for adults at the sports centre.",
+          "translations": {
+            "uk": "Сьогодні ввечері я знайшла заняття з плавання для дорослих у спортивному центрі."
+          }
+        },
+        {
+          "text": "Tuesdays and Thursdays, at seven in the morning.",
+          "translations": {
+            "uk": "По вівторках і четвергах, о сьомій ранку."
+          }
+        },
+        {
+          "text": "Ten lessons in five weeks.",
+          "translations": {
+            "uk": "Десять занять за п'ять тижнів."
+          }
+        },
+        {
+          "text": "Our holiday is in nine weeks.",
+          "translations": {
+            "uk": "До нашої відпустки дев'ять тижнів."
+          }
+        },
+        {
+          "text": "I paid before I could change my mind.",
+          "translations": {
+            "uk": "Я заплатила, поки не встигла передумати."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Tuesday, 3 June",
+          "translations": {
+            "uk": "Вівторок, 3 червня"
+          }
+        },
+        {
+          "text": "I was the first person at the pool.",
+          "translations": {
+            "uk": "Я прийшла в басейн першою."
+          }
+        },
+        {
+          "text": "I wore my old black swimming costume and a blue swimming hat.",
+          "translations": {
+            "uk": "Я вдягла старий чорний купальник і синю шапочку для плавання."
+          }
+        },
+        {
+          "text": "There are five of us in the class.",
+          "translations": {
+            "uk": "У групі нас п'ятеро."
+          }
+        },
+        {
+          "text": "There is a taxi driver, two students and a man of seventy.",
+          "translations": {
+            "uk": "Таксист, двоє студентів і сімдесятирічний чоловік."
+          }
+        },
+        {
+          "text": "He wants to swim with his grandchildren, like me with Dina.",
+          "translations": {
+            "uk": "Він хоче плавати з онуками — як я з Діною."
+          }
+        },
+        {
+          "text": "Our teacher, Mrs Dunn, is small and very loud.",
+          "translations": {
+            "uk": "Наша вчителька, пані Данн, маленька й дуже гучна."
+          }
+        },
+        {
+          "text": "We did not swim today.",
+          "translations": {
+            "uk": "Сьогодні ми не плавали."
+          }
+        },
+        {
+          "text": "We stood in the water and put our faces in it.",
+          "translations": {
+            "uk": "Ми стояли у воді й опускали в неї обличчя."
+          }
+        },
+        {
+          "text": "I came up after one second, every time.",
+          "translations": {
+            "uk": "Щоразу я виринала за секунду."
+          }
+        },
+        {
+          "text": "At home I put my wet hat on the heater in the bathroom.",
+          "translations": {
+            "uk": "Удома я повісила мокру шапочку на батарею у ванній."
+          }
+        },
+        {
+          "text": "Dina was still asleep.",
+          "translations": {
+            "uk": "Діна ще спала."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Thursday, 5 June",
+          "translations": {
+            "uk": "Четвер, 5 червня"
+          }
+        },
+        {
+          "text": "Three seconds under the water today.",
+          "translations": {
+            "uk": "Сьогодні три секунди під водою."
+          }
+        },
+        {
+          "text": "Mrs Dunn says that's a start.",
+          "translations": {
+            "uk": "Пані Данн каже, що це вже початок."
+          }
+        },
+        {
+          "text": "The man of seventy stayed under for ten seconds and came up laughing.",
+          "translations": {
+            "uk": "Сімдесятирічний чоловік протримався під водою десять секунд і виринув, сміючись."
+          }
+        },
+        {
+          "text": "\"I can hear my heart down there,\" he said.",
+          "translations": {
+            "uk": "— Там, унизу, чути власне серце, — сказав він."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Tuesday, 17 June",
+          "translations": {
+            "uk": "Вівторок, 17 червня"
+          }
+        },
+        {
+          "text": "Something happened today.",
+          "translations": {
+            "uk": "Сьогодні дещо сталося."
+          }
+        },
+        {
+          "text": "Mrs Dunn held my hands, and I lay on the water like a piece of wood.",
+          "translations": {
+            "uk": "Пані Данн тримала мене за руки, а я лежала на воді, як колода."
+          }
+        },
+        {
+          "text": "Then she let go, but she did not tell me.",
+          "translations": {
+            "uk": "Потім вона відпустила мене, але нічого не сказала."
+          }
+        },
+        {
+          "text": "For five seconds I stayed on top of the water alone.",
+          "translations": {
+            "uk": "П'ять секунд я сама трималася на воді."
+          }
+        },
+        {
+          "text": "Then I saw her hands on the side of the pool.",
+          "translations": {
+            "uk": "Потім я побачила її руки на бортику."
+          }
+        },
+        {
+          "text": "I went down like a stone.",
+          "translations": {
+            "uk": "І пішла на дно, як камінь."
+          }
+        },
+        {
+          "text": "I drank half the pool, but I was so happy.",
+          "translations": {
+            "uk": "Я наковталася пів басейну, але була така щаслива."
+          }
+        },
+        {
+          "text": "In the evening Dina asked why my hair smelled funny.",
+          "translations": {
+            "uk": "Увечері Діна спитала, чому моє волосся дивно пахне."
+          }
+        },
+        {
+          "text": "\"New shampoo,\" I said.",
+          "translations": {
+            "uk": "— Новий шампунь, — сказала я."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Thursday, 26 June",
+          "translations": {
+            "uk": "Четвер, 26 червня"
+          }
+        },
+        {
+          "text": "Bad day.",
+          "translations": {
+            "uk": "Поганий день."
+          }
+        },
+        {
+          "text": "We swam in the deep water for the first time.",
+          "translations": {
+            "uk": "Ми вперше плавали на глибині."
+          }
+        },
+        {
+          "text": "My feet could not find the floor, and my body forgot everything.",
+          "translations": {
+            "uk": "Ноги не знаходили дна, і тіло все забуло."
+          }
+        },
+        {
+          "text": "I held on to the side and cried a little.",
+          "translations": {
+            "uk": "Я трималася за бортик і трохи поплакала."
+          }
+        },
+        {
+          "text": "Nobody saw it, because everybody's face was wet anyway.",
+          "translations": {
+            "uk": "Ніхто не помітив, бо в усіх і так були мокрі обличчя."
+          }
+        },
+        {
+          "text": "The man of seventy swam over to me.",
+          "translations": {
+            "uk": "Сімдесятирічний чоловік підплив до мене."
+          }
+        },
+        {
+          "text": "\"Me too, last week,\" he said.",
+          "translations": {
+            "uk": "— У мене таке було минулого тижня, — сказав він."
+          }
+        },
+        {
+          "text": "\"Next time is a different day.\"",
+          "translations": {
+            "uk": "— Наступного разу буде інший день."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Tuesday, 8 July",
+          "translations": {
+            "uk": "Вівторок, 8 липня"
+          }
+        },
+        {
+          "text": "Twenty metres without stopping!",
+          "translations": {
+            "uk": "Двадцять метрів без зупинки!"
+          }
+        },
+        {
+          "text": "It is not fast, and it is not beautiful.",
+          "translations": {
+            "uk": "Це не швидко і не красиво."
+          }
+        },
+        {
+          "text": "Mrs Dunn says I swim like a tired dog.",
+          "translations": {
+            "uk": "Пані Данн каже, що я плаваю, як утомлений пес."
+          }
+        },
+        {
+          "text": "But my feet don't look for the floor any more, and I am not afraid.",
+          "translations": {
+            "uk": "Але ноги більше не шукають дна, і мені не страшно."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Thursday, 10 July",
+          "translations": {
+            "uk": "Четвер, 10 липня"
+          }
+        },
+        {
+          "text": "Last lesson.",
+          "translations": {
+            "uk": "Останнє заняття."
+          }
+        },
+        {
+          "text": "Each of us swam to the end of the pool and back, and the others clapped.",
+          "translations": {
+            "uk": "Кожен із нас проплив до кінця басейну й назад, а інші плескали."
+          }
+        },
+        {
+          "text": "The man of seventy brought a cake.",
+          "translations": {
+            "uk": "Сімдесятирічний чоловік приніс торт."
+          }
+        },
+        {
+          "text": "Mrs Dunn gave us each a card with a gold fish on it.",
+          "translations": {
+            "uk": "Пані Данн дала кожному листівку із золотою рибкою."
+          }
+        },
+        {
+          "text": "I put mine in my bag, under the swimming costume.",
+          "translations": {
+            "uk": "Свою я поклала в сумку, під купальник."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Saturday, 9 August",
+          "translations": {
+            "uk": "Субота, 9 серпня"
+          }
+        },
+        {
+          "text": "Today we went to the beach early.",
+          "translations": {
+            "uk": "Сьогодні ми рано пішли на пляж."
+          }
+        },
+        {
+          "text": "I did not take my book.",
+          "translations": {
+            "uk": "Книжку я не взяла."
+          }
+        },
+        {
+          "text": "\"Let's swim to the rock,\" I said.",
+          "translations": {
+            "uk": "— Пливімо до каменя, — сказала я."
+          }
+        },
+        {
+          "text": "Dina looked at me for a long time.",
+          "translations": {
+            "uk": "Діна довго на мене дивилася."
+          }
+        },
+        {
+          "text": "Then she took my hand, and we walked into the water.",
+          "translations": {
+            "uk": "Потім узяла мене за руку, і ми зайшли у воду."
+          }
+        },
+        {
+          "text": "It was colder than the pool, and it moved more.",
+          "translations": {
+            "uk": "Вода була холодніша, ніж у басейні, і хвилювалася."
+          }
+        },
+        {
+          "text": "I swam slowly, like a tired dog.",
+          "translations": {
+            "uk": "Я пливла повільно, як утомлений пес."
+          }
+        },
+        {
+          "text": "Dina swam around me in circles and did not say a word.",
+          "translations": {
+            "uk": "Діна плавала довкола мене колами й не казала ні слова."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At the rock we sat in the sun.",
+          "translations": {
+            "uk": "На камені ми сиділи на сонці."
+          }
+        },
+        {
+          "text": "\"Mum,\" Dina said, \"you always put your swimming hat on the heater.\"",
+          "translations": {
+            "uk": "— Мамо, — сказала Діна, — ти завжди вішала свою шапочку на батарею."
+          }
+        },
+        {
+          "text": "\"On Tuesdays and Thursdays it was always wet.\"",
+          "translations": {
+            "uk": "— По вівторках і четвергах вона завжди була мокра."
+          }
+        },
+        {
+          "text": "So she knew.",
+          "translations": {
+            "uk": "Отже, вона знала."
+          }
+        },
+        {
+          "text": "For two months she knew and said nothing.",
+          "translations": {
+            "uk": "Два місяці знала й мовчала."
+          }
+        },
+        {
+          "text": "\"Why didn't you say anything?\" I asked.",
+          "translations": {
+            "uk": "— Чому ж ти нічого не казала? — спитала я."
+          }
+        },
+        {
+          "text": "\"Because it was your secret,\" she said.",
+          "translations": {
+            "uk": "— Бо це був твій секрет, — сказала вона."
+          }
+        },
+        {
+          "text": "\"And because I wanted to see your face here, on the rock.\"",
+          "translations": {
+            "uk": "— А ще я хотіла побачити твоє обличчя ось тут, на камені."
+          }
+        }
+      ]
+    }
+  ]
+}

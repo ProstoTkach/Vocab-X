@@ -1,0 +1,354 @@
+{
+  "id": "text:en-a2-chalk-arrows-1",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 5,
+  "format": "serial",
+  "title": "Chalk Arrows: Eight Weeks",
+  "titleI18n": {
+    "uk": "Стрілки крейдою: вісім тижнів"
+  },
+  "summaryI18n": {
+    "uk": "Ванда сміливо обіцяє пробігти десять кілометрів, хоча не може добігти навіть до автобуса.",
+    "en": "Wanda promises to run ten kilometres, but she can't even run for a bus."
+  },
+  "topics": ["sport", "social"],
+  "keywords": ["race", "run", "park", "brother", "beginner", "arrow"],
+  "series": {
+    "id": "series:en-a2-chalk-arrows",
+    "episode": 1,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Wanda was thirty-four, and she couldn't run for a bus.",
+          "translations": {
+            "uk": "Ванді було тридцять чотири, і вона не могла навіть добігти до автобуса."
+          }
+        },
+        {
+          "text": "Her brother Max knew it very well.",
+          "translations": {
+            "uk": "Її брат Макс чудово це знав."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At his birthday dinner, Max talked about the Riverside Ten, the big race in their town.",
+          "translations": {
+            "uk": "На своєму дні народження Макс розповідав про «Річкову десятку» — великий забіг у їхньому місті."
+          }
+        },
+        {
+          "text": "“Ten kilometres along the river,” he said.",
+          "translations": {
+            "uk": "— Десять кілометрів уздовж річки, — сказав він."
+          }
+        },
+        {
+          "text": "“I'm going to do it in fifty minutes.”",
+          "translations": {
+            "uk": "— Я пробіжу її за п'ятдесят хвилин."
+          }
+        },
+        {
+          "text": "“I'm going to do it too,” said Wanda.",
+          "translations": {
+            "uk": "— Я теж побіжу, — сказала Ванда."
+          }
+        },
+        {
+          "text": "Everybody at the table laughed, and Max laughed the loudest.",
+          "translations": {
+            "uk": "Усі за столом засміялися, а Макс — найголосніше."
+          }
+        },
+        {
+          "text": "“You?” he said.",
+          "translations": {
+            "uk": "— Ти? — перепитав він."
+          }
+        },
+        {
+          "text": "“You take a taxi to the shops!”",
+          "translations": {
+            "uk": "— Ти ж до крамниці на таксі їздиш!"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The race was in eight weeks.",
+          "translations": {
+            "uk": "До забігу лишалося вісім тижнів."
+          }
+        },
+        {
+          "text": "The next day, Wanda saw a small poster at the library.",
+          "translations": {
+            "uk": "Наступного дня Ванда побачила в бібліотеці маленьке оголошення."
+          }
+        },
+        {
+          "text": "“Running for beginners.",
+          "translations": {
+            "uk": "«Біг для початківців."
+          }
+        },
+        {
+          "text": "Elm Park, Saturdays and Wednesdays, 7 am.",
+          "translations": {
+            "uk": "Парк Ельм, суботи й середи, о 7:00."
+          }
+        },
+        {
+          "text": "Everybody is welcome.”",
+          "translations": {
+            "uk": "Запрошуємо всіх»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Saturday morning, it was cold and grey.",
+          "translations": {
+            "uk": "У суботу вранці було холодно й сіро."
+          }
+        },
+        {
+          "text": "Only two people waited by the park gate.",
+          "translations": {
+            "uk": "Біля воріт парку чекали лише двоє."
+          }
+        },
+        {
+          "text": "One was an old man in very short shorts and a big winter hat.",
+          "translations": {
+            "uk": "Один — літній чоловік у дуже коротких шортах і великій зимовій шапці."
+          }
+        },
+        {
+          "text": "“Mr Okoro,” he said, and he shook her hand.",
+          "translations": {
+            "uk": "— Окоро, — назвався він і потис їй руку."
+          }
+        },
+        {
+          "text": "“I'm seventy-one, and my granddaughter says I can't do it.”",
+          "translations": {
+            "uk": "— Мені сімдесят один, і онука каже, що я не зможу."
+          }
+        },
+        {
+          "text": "The other was a girl of about fifteen.",
+          "translations": {
+            "uk": "Друга — дівчина років п'ятнадцяти."
+          }
+        },
+        {
+          "text": "She had a phone in her hand and a very angry face.",
+          "translations": {
+            "uk": "У руці вона тримала телефон, а обличчя мала дуже сердите."
+          }
+        },
+        {
+          "text": "“I'm Jodie,” she said.",
+          "translations": {
+            "uk": "— Я Джоді, — сказала вона."
+          }
+        },
+        {
+          "text": "“My mum made me come.”",
+          "translations": {
+            "uk": "— Мене мама змусила прийти."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They waited for the coach.",
+          "translations": {
+            "uk": "Вони чекали на тренера."
+          }
+        },
+        {
+          "text": "Ten minutes later, there was still no coach.",
+          "translations": {
+            "uk": "Через десять хвилин тренера все ще не було."
+          }
+        },
+        {
+          "text": "“So we teach ourselves,” said Mr Okoro.",
+          "translations": {
+            "uk": "— Значить, навчимося самі, — сказав пан Окоро."
+          }
+        },
+        {
+          "text": "“Let's go!”",
+          "translations": {
+            "uk": "— Уперед!"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Wanda ran for about four hundred metres.",
+          "translations": {
+            "uk": "Ванда пробігла метрів чотириста."
+          }
+        },
+        {
+          "text": "Then her legs went heavy, and her face went hot.",
+          "translations": {
+            "uk": "А тоді ноги в неї стали важкими, а обличчя запалало."
+          }
+        },
+        {
+          "text": "She stopped and held on to a tree.",
+          "translations": {
+            "uk": "Вона зупинилася й ухопилася за дерево."
+          }
+        },
+        {
+          "text": "Mr Okoro walked past her very slowly and waved.",
+          "translations": {
+            "uk": "Повз неї дуже повільно пройшов пан Окоро й помахав рукою."
+          }
+        },
+        {
+          "text": "Jodie sat on a bench and looked at her phone.",
+          "translations": {
+            "uk": "Джоді сіла на лавку й утупилася в телефон."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then a man in a dark green jacket came across the grass.",
+          "translations": {
+            "uk": "Аж тут через газон до них рушив чоловік у темно-зеленій куртці."
+          }
+        },
+        {
+          "text": "He looked after the park, and he didn't look happy.",
+          "translations": {
+            "uk": "Він доглядав парк, і вигляд у нього був невдоволений."
+          }
+        },
+        {
+          "text": "“No running on the grass!” he shouted.",
+          "translations": {
+            "uk": "— По газону не бігати! — закричав він."
+          }
+        },
+        {
+          "text": "“Stay on the path!”",
+          "translations": {
+            "uk": "— Тримайтеся доріжки!"
+          }
+        },
+        {
+          "text": "“We weren't on the grass,” said Jodie.",
+          "translations": {
+            "uk": "— Ми й не бігали по газону, — сказала Джоді."
+          }
+        },
+        {
+          "text": "“You're on it now,” he said, and he walked away.",
+          "translations": {
+            "uk": "— А зараз стоїте на ньому, — відповів він і пішов."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "After forty minutes, they were all tired and a little angry.",
+          "translations": {
+            "uk": "Через сорок хвилин усі були втомлені й трохи сердиті."
+          }
+        },
+        {
+          "text": "“Wednesday?” asked Mr Okoro.",
+          "translations": {
+            "uk": "— У середу? — спитав пан Окоро."
+          }
+        },
+        {
+          "text": "Wanda thought about Max and his loud laugh.",
+          "translations": {
+            "uk": "Ванда згадала Макса і його гучний сміх."
+          }
+        },
+        {
+          "text": "“Wednesday,” she said.",
+          "translations": {
+            "uk": "— У середу, — сказала вона."
+          }
+        },
+        {
+          "text": "Jodie said nothing, but she didn't say no.",
+          "translations": {
+            "uk": "Джоді нічого не сказала, але й не відмовилася."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Wednesday at seven, Wanda came to the park gate first.",
+          "translations": {
+            "uk": "У середу о сьомій Ванда першою прийшла до воріт парку."
+          }
+        },
+        {
+          "text": "On the path in front of her, there was something new.",
+          "translations": {
+            "uk": "На доріжці перед нею з'явилося щось нове."
+          }
+        },
+        {
+          "text": "It was a big white arrow in chalk.",
+          "translations": {
+            "uk": "Це була велика біла стрілка, намальована крейдою."
+          }
+        },
+        {
+          "text": "Next to it, somebody wrote: “1 km this way.”",
+          "translations": {
+            "uk": "Поруч хтось написав: «1 км — сюди»."
+          }
+        },
+        {
+          "text": "The park was empty and quiet.",
+          "translations": {
+            "uk": "Парк був порожній і тихий."
+          }
+        },
+        {
+          "text": "Who drew it?",
+          "translations": {
+            "uk": "Хто її намалював?"
+          }
+        }
+      ]
+    }
+  ]
+}

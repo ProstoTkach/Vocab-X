@@ -1,0 +1,299 @@
+{
+  "id": "text:en-a2-dinosaur-trees",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 5,
+  "format": "story",
+  "title": "Dinosaur Trees",
+  "titleI18n": {
+    "uk": "Дерева динозаврів"
+  },
+  "summaryI18n": {
+    "uk": "Новий шкільний кухар Еміль щодня викидає гору овочів, і в нього лише два тижні, щоб це змінити.",
+    "en": "Emil, the new school cook, throws away a mountain of vegetables every day, and he has two weeks to change it."
+  },
+  "topics": ["work", "health"],
+  "keywords": ["cook", "school", "vegetable", "child", "broccoli", "kitchen", "name"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Emil was the new cook at a small primary school, and the plates came back full.",
+          "translations": {
+            "uk": "Еміль був новим кухарем у маленькій початковій школі, і тарілки поверталися повними."
+          }
+        },
+        {
+          "text": "The children ate the bread and the pasta.",
+          "translations": {
+            "uk": "Діти їли хліб і макарони."
+          }
+        },
+        {
+          "text": "They did not eat anything green.",
+          "translations": {
+            "uk": "А нічого зеленого не їли."
+          }
+        },
+        {
+          "text": "Every day Emil threw away a mountain of vegetables, and every day it hurt a little.",
+          "translations": {
+            "uk": "Щодня Еміль викидав гору овочів, і щодня йому від цього було трохи боляче."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The children liked Emil, but mostly they liked his hair.",
+          "translations": {
+            "uk": "Діти любили Еміля, але найбільше — його волосся."
+          }
+        },
+        {
+          "text": "It was white and very curly, and his cook's hat never stayed on.",
+          "translations": {
+            "uk": "Воно було біле й дуже кучеряве, і кухарський ковпак на ньому ніколи не тримався."
+          }
+        },
+        {
+          "text": "\"Your hair looks like a cloud,\" a small boy told him on the first day.",
+          "translations": {
+            "uk": "— У вас волосся, як хмара, — сказав йому першого ж дня маленький хлопчик."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At the end of the first month, the head teacher, Mrs Drummond, came into the kitchen.",
+          "translations": {
+            "uk": "Наприкінці першого місяця на кухню прийшла директорка, пані Драммонд."
+          }
+        },
+        {
+          "text": "\"The parents are not happy,\" she said.",
+          "translations": {
+            "uk": "— Батьки незадоволені, — сказала вона."
+          }
+        },
+        {
+          "text": "\"Their children come home hungry.",
+          "translations": {
+            "uk": "— Діти приходять додому голодні."
+          }
+        },
+        {
+          "text": "And vegetables are expensive.\"",
+          "translations": {
+            "uk": "А овочі дорогі."
+          }
+        },
+        {
+          "text": "Emil looked at the bin.",
+          "translations": {
+            "uk": "Еміль подивився на смітник."
+          }
+        },
+        {
+          "text": "\"Give me two weeks,\" he said.",
+          "translations": {
+            "uk": "— Дайте мені два тижні, — сказав він."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "That night he did not sleep much.",
+          "translations": {
+            "uk": "Тієї ночі він майже не спав."
+          }
+        },
+        {
+          "text": "He thought about his own grandmother.",
+          "translations": {
+            "uk": "Він думав про свою бабусю."
+          }
+        },
+        {
+          "text": "She never said \"carrots\" or \"peas\" at the table.",
+          "translations": {
+            "uk": "Вона ніколи не казала за столом «морква» чи «горошок»."
+          }
+        },
+        {
+          "text": "She said \"orange coins\" and \"little green balls\", and he always asked for more.",
+          "translations": {
+            "uk": "Вона казала «помаранчеві монетки» й «зелені кульки», і він завжди просив добавки."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The next Monday there was a new board by the kitchen door.",
+          "translations": {
+            "uk": "Наступного понеділка біля дверей кухні з'явилася нова дошка."
+          }
+        },
+        {
+          "text": "It said: \"Today: Dinosaur Trees with Orange Coins.\"",
+          "translations": {
+            "uk": "На ній було написано: «Сьогодні: дерева динозаврів з помаранчевими монетками»."
+          }
+        },
+        {
+          "text": "The children stopped and read it.",
+          "translations": {
+            "uk": "Діти зупинялися й читали."
+          }
+        },
+        {
+          "text": "\"What's a dinosaur tree?\" asked the boy from the first day.",
+          "translations": {
+            "uk": "— А що таке дерево динозаврів? — спитав той самий хлопчик."
+          }
+        },
+        {
+          "text": "Emil showed him a piece of broccoli.",
+          "translations": {
+            "uk": "Еміль показав йому шматочок броколі."
+          }
+        },
+        {
+          "text": "\"Dinosaurs ate them,\" he said.",
+          "translations": {
+            "uk": "— Їх їли динозаври, — сказав він."
+          }
+        },
+        {
+          "text": "\"That's why they were so big.\"",
+          "translations": {
+            "uk": "— Тому вони й були такі великі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "That day some plates came back with only half the broccoli on them.",
+          "translations": {
+            "uk": "Того дня деякі тарілки повернулися лише з половиною броколі."
+          }
+        },
+        {
+          "text": "On Tuesday there was Green Rain soup.",
+          "translations": {
+            "uk": "У вівторок був суп «Зелений дощ»."
+          }
+        },
+        {
+          "text": "On Wednesday there were Moon Potatoes.",
+          "translations": {
+            "uk": "У середу — «Місячна картопля»."
+          }
+        },
+        {
+          "text": "On Thursday the children asked for more Dinosaur Trees.",
+          "translations": {
+            "uk": "У четвер діти попросили ще дерев динозаврів."
+          }
+        },
+        {
+          "text": "A girl came to the kitchen window with an empty plate.",
+          "translations": {
+            "uk": "До віконця кухні підійшла дівчинка з порожньою тарілкою."
+          }
+        },
+        {
+          "text": "\"Can I have the Moon Potatoes at home too?\" she asked.",
+          "translations": {
+            "uk": "— А можна мені місячну картоплю ще й удома? — спитала вона."
+          }
+        },
+        {
+          "text": "\"My mum wants to know how you make them.\"",
+          "translations": {
+            "uk": "— Мама хоче знати, як ви її готуєте."
+          }
+        },
+        {
+          "text": "Emil laughed and wrote it down for her.",
+          "translations": {
+            "uk": "Еміль засміявся й записав їй рецепт."
+          }
+        },
+        {
+          "text": "On Friday Emil left the board empty and gave the children a pen.",
+          "translations": {
+            "uk": "У п'ятницю Еміль залишив дошку порожньою і дав дітям фломастер."
+          }
+        },
+        {
+          "text": "\"You choose the names today,\" he said.",
+          "translations": {
+            "uk": "— Сьогодні назви вигадуєте ви, — сказав він."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At the end of the two weeks, Mrs Drummond came back to the kitchen.",
+          "translations": {
+            "uk": "Через два тижні пані Драммонд знову прийшла на кухню."
+          }
+        },
+        {
+          "text": "The bin was almost empty.",
+          "translations": {
+            "uk": "Смітник був майже порожній."
+          }
+        },
+        {
+          "text": "\"How?\" she asked.",
+          "translations": {
+            "uk": "— Як? — спитала вона."
+          }
+        },
+        {
+          "text": "Emil showed her the board.",
+          "translations": {
+            "uk": "Еміль показав їй дошку."
+          }
+        },
+        {
+          "text": "Under Friday, in a child's big letters, it said: \"Emil's Hair.\"",
+          "translations": {
+            "uk": "Під п'ятницею великими дитячими літерами було написано: «Волосся Еміля»."
+          }
+        },
+        {
+          "text": "\"And what is that?\"",
+          "translations": {
+            "uk": "— А це що таке?"
+          }
+        },
+        {
+          "text": "\"Cauliflower,\" said Emil, and he touched his white curls.",
+          "translations": {
+            "uk": "— Цвітна капуста, — сказав Еміль і торкнувся своїх білих кучерів."
+          }
+        },
+        {
+          "text": "\"Now it's the most popular food in the school.\"",
+          "translations": {
+            "uk": "— Тепер це найпопулярніша страва в школі."
+          }
+        }
+      ]
+    }
+  ]
+}

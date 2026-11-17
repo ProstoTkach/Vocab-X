@@ -1,0 +1,220 @@
+{
+  "id": "text:en-a1-library-notes-1",
+  "lang": "en",
+  "cefr": "A1",
+  "minutes": 3,
+  "format": "serial",
+  "title": "Notes from the Library: A Green Book",
+  "titleI18n": {
+    "uk": "Записки з бібліотеки: Зелена книжка"
+  },
+  "summaryI18n": {
+    "uk": "Лео нікого не знає в новому місті. Аж раптом у бібліотечній книжці на нього чекає записка.",
+    "en": "Leo knows nobody in his new town. Then he finds a note in a library book."
+  },
+  "topics": ["social"],
+  "keywords": ["library", "book", "note", "friend", "town", "café"],
+  "series": {
+    "id": "series:en-a1-library-notes",
+    "episode": 1,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Leo is new in this town.",
+          "translations": {
+            "uk": "Лео в цьому місті новенький."
+          }
+        },
+        {
+          "text": "He has a small flat and a new job.",
+          "translations": {
+            "uk": "У нього є маленька квартира й нова робота."
+          }
+        },
+        {
+          "text": "But he has no friends here.",
+          "translations": {
+            "uk": "Але друзів тут немає."
+          }
+        },
+        {
+          "text": "In the evening, he eats alone.",
+          "translations": {
+            "uk": "Вечеряє він сам."
+          }
+        },
+        {
+          "text": "He wants to talk to someone, but who?",
+          "translations": {
+            "uk": "Йому хочеться з кимось поговорити, але з ким?"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Monday, Leo goes to the library.",
+          "translations": {
+            "uk": "У понеділок Лео йде до бібліотеки."
+          }
+        },
+        {
+          "text": "It is old and very quiet.",
+          "translations": {
+            "uk": "Вона стара й дуже тиха."
+          }
+        },
+        {
+          "text": "There is a woman at the desk.",
+          "translations": {
+            "uk": "За столом сидить жінка."
+          }
+        },
+        {
+          "text": "She has white hair and red glasses.",
+          "translations": {
+            "uk": "У неї біле волосся й червоні окуляри."
+          }
+        },
+        {
+          "text": "“Are you new here?” she asks.",
+          "translations": {
+            "uk": "— Ви тут новенький? — питає вона."
+          }
+        },
+        {
+          "text": "“Yes,” Leo says.",
+          "translations": {
+            "uk": "— Так, — каже Лео."
+          }
+        },
+        {
+          "text": "“How do you know?”",
+          "translations": {
+            "uk": "— А як ви знаєте?"
+          }
+        },
+        {
+          "text": "She smiles.",
+          "translations": {
+            "uk": "Вона всміхається."
+          }
+        },
+        {
+          "text": "“I know everyone in this town.”",
+          "translations": {
+            "uk": "— Я знаю всіх у цьому місті."
+          }
+        },
+        {
+          "text": "She gives him a book with a green cover.",
+          "translations": {
+            "uk": "Вона дає йому книжку в зеленій обкладинці."
+          }
+        },
+        {
+          "text": "“Read this one,” she says.",
+          "translations": {
+            "uk": "— Почитайте цю, — каже вона."
+          }
+        },
+        {
+          "text": "“It is good for new people.”",
+          "translations": {
+            "uk": "— Вона добра для новеньких."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At home, Leo opens the book.",
+          "translations": {
+            "uk": "Удома Лео розгортає книжку."
+          }
+        },
+        {
+          "text": "There is a small piece of paper in it.",
+          "translations": {
+            "uk": "У ній лежить маленький аркушик."
+          }
+        },
+        {
+          "text": "It is a note.",
+          "translations": {
+            "uk": "Це записка."
+          }
+        },
+        {
+          "text": "“Hello, new person.",
+          "translations": {
+            "uk": "«Привіт, новенький."
+          }
+        },
+        {
+          "text": "Do you want a friend?",
+          "translations": {
+            "uk": "Хочеш мати друга?"
+          }
+        },
+        {
+          "text": "Go to the Blue Cup café on Saturday at ten.",
+          "translations": {
+            "uk": "Приходь у кав'ярню «Синя чашка» в суботу о десятій."
+          }
+        },
+        {
+          "text": "Ask for the green tea.”",
+          "translations": {
+            "uk": "Попроси зелений чай»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Leo reads the note again and again.",
+          "translations": {
+            "uk": "Лео перечитує записку знову і знову."
+          }
+        },
+        {
+          "text": "Who is it from?",
+          "translations": {
+            "uk": "Від кого вона?"
+          }
+        },
+        {
+          "text": "Is it a game?",
+          "translations": {
+            "uk": "Це гра?"
+          }
+        },
+        {
+          "text": "Is it a joke?",
+          "translations": {
+            "uk": "Чи жарт?"
+          }
+        },
+        {
+          "text": "He does not know.",
+          "translations": {
+            "uk": "Він не знає."
+          }
+        },
+        {
+          "text": "But on Saturday at ten, he is at the Blue Cup.",
+          "translations": {
+            "uk": "Але в суботу о десятій він уже стоїть біля «Синьої чашки»."
+          }
+        }
+      ]
+    }
+  ]
+}

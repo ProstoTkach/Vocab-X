@@ -19,6 +19,7 @@ const OFFLINE_PAGES = [
   '/decks',
   '/decks/mine',
   '/decks/library',
+  '/reading',
   '/settings',
   '/profile',
   '/league',

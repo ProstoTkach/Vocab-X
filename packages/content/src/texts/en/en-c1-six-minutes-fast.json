@@ -1,0 +1,89 @@
+{
+  "id": "text:en-c1-six-minutes-fast",
+  "lang": "en",
+  "cefr": "C1",
+  "minutes": 1,
+  "format": "story",
+  "title": "Six Minutes Fast",
+  "titleI18n": {
+    "uk": "На шість хвилин уперед"
+  },
+  "summaryI18n": {
+    "uk": "Нова завгоспка університету лагодить годинник, що поспішав десятиліттями, — і одразу шкодує про свою старанність.",
+    "en": "The university's new facilities manager fixes a clock that has been fast for decades, and immediately regrets being so efficient."
+  },
+  "topics": ["education", "work"],
+  "keywords": ["clock", "lecture", "university", "student", "complaint", "minute"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "The clock in Lecture Hall B had been running exactly six minutes fast for as long as anyone at the university could remember.",
+          "translations": {
+            "uk": "Годинник у лекційній аудиторії «Б» поспішав рівно на шість хвилин, відколи в університеті себе пам'ятали."
+          }
+        },
+        {
+          "text": "Vivian, the new facilities manager, who had arrived forty minutes early for her own interview, noticed it on her first morning and corrected it before lunch.",
+          "translations": {
+            "uk": "Вівіан, нова завідувачка господарства, яка на власну співбесіду прийшла на сорок хвилин раніше, помітила це першого ж ранку й виправила ще до обіду."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "By Thursday she had received eleven complaints.",
+          "translations": {
+            "uk": "До четверга вона отримала одинадцять скарг."
+          }
+        },
+        {
+          "text": "Students were now late for lectures, one email explained, because they had always left the café \"by the Hall B clock\".",
+          "translations": {
+            "uk": "Студенти тепер спізнюються на лекції, пояснював один лист, бо завжди виходили з кав'ярні «за годинником в аудиторії Б»."
+          }
+        },
+        {
+          "text": "A professor of medieval history wrote that his entire teaching rhythm had been calibrated to those six phantom minutes.",
+          "translations": {
+            "uk": "Професор середньовічної історії написав, що весь ритм його лекцій налаштований саме на ці шість примарних хвилин."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then an unsigned note appeared under her door.",
+          "translations": {
+            "uk": "А тоді під її дверима з'явилася записка без підпису."
+          }
+        },
+        {
+          "text": "A caretaker had set the clock fast decades ago, it said, so that nervous first-year students would always believe they still had time.",
+          "translations": {
+            "uk": "Колись давно, йшлося в ній, годинник перевів уперед один із доглядачів — щоб знервовані першокурсники завжди вірили, що в них іще є час."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "That evening, alone in the empty hall, Vivian climbed a stepladder and moved the minute hand forward again.",
+          "translations": {
+            "uk": "Того вечора, сама в порожній аудиторії, Вівіан вилізла на драбину й знову перевела хвилинну стрілку вперед."
+          }
+        },
+        {
+          "text": "Seven minutes this time rather than six, because someone who arrives forty minutes early for everything knows exactly what one extra minute is worth.",
+          "translations": {
+            "uk": "Цього разу на сім хвилин, а не на шість, бо людина, яка всюди приходить на сорок хвилин раніше, точно знає ціну однієї зайвої хвилини."
+          }
+        }
+      ]
+    }
+  ]
+}

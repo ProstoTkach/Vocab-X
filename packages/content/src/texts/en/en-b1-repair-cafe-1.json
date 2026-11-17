@@ -1,0 +1,428 @@
+{
+  "id": "text:en-b1-repair-cafe-1",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 5,
+  "format": "serial",
+  "title": "The Repair Café: Fix Me, Please",
+  "titleI18n": {
+    "uk": "Кафе ремонту: полагодьте мене, будь ласка"
+  },
+  "summaryI18n": {
+    "uk": "Фреї лишився місяць, щоб урятувати своє кафе ремонту. І тут під дверима хтось починає залишати зламані речі.",
+    "en": "Freya has one month to save her repair café. Then somebody starts leaving broken things outside the door."
+  },
+  "topics": ["tech", "climate"],
+  "keywords": ["repair", "radio", "note", "box", "wire", "mystery", "visitor"],
+  "series": {
+    "id": "series:en-b1-repair-cafe",
+    "episode": 1,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Every Saturday, Freya opened the doors of the old fire station on Garden Lane and waited for broken things.",
+          "translations": {
+            "uk": "Щосуботи Фрея відчиняла двері старої пожежної частини на Ґарден-лейн і чекала на зламані речі."
+          }
+        },
+        {
+          "text": "Lamps, kettles, bicycles, phones with tired batteries: she believed almost anything could be repaired.",
+          "translations": {
+            "uk": "Лампи, чайники, велосипеди, телефони з виснаженими батареями — вона вірила, що полагодити можна майже все."
+          }
+        },
+        {
+          "text": "Most people in the town did not agree.",
+          "translations": {
+            "uk": "Більшість людей у місті так не вважали."
+          }
+        },
+        {
+          "text": "Last Saturday, only three visitors had come, and one of them had only wanted to use the toilet.",
+          "translations": {
+            "uk": "Минулої суботи прийшло лише троє відвідувачів, і одному з них був потрібен тільки туалет."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Three people, Freya,” said Mrs Gale, who owned the building.",
+          "translations": {
+            "uk": "«Троє людей, Фреє», — сказала місіс Гейл, власниця будівлі."
+          }
+        },
+        {
+          "text": "She was standing in the doorway with her arms crossed.",
+          "translations": {
+            "uk": "Вона стояла у дверях, схрестивши руки."
+          }
+        },
+        {
+          "text": "“A gym wants to rent this place, and they're offering good money.",
+          "translations": {
+            "uk": "«Цю будівлю хоче орендувати спортзал, і вони пропонують добрі гроші."
+          }
+        },
+        {
+          "text": "If you don't have fifty people in here on the last Saturday of the month, I'm saying yes to them.”",
+          "translations": {
+            "uk": "Якщо в останню суботу місяця тут не буде п'ятдесяти людей, я їм погоджуся»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Fifty?”",
+          "translations": {
+            "uk": "«П'ятдесяти?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Fifty.”",
+          "translations": {
+            "uk": "«П'ятдесяти»."
+          }
+        },
+        {
+          "text": "And she left.",
+          "translations": {
+            "uk": "І вона пішла."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Gus looked up from the table where he was sorting screws into old jam jars.",
+          "translations": {
+            "uk": "Гас підвів голову від столу, де розкладав гвинтики по старих банках з-під варення."
+          }
+        },
+        {
+          "text": "He was a retired electrician with a small anchor tattooed on his wrist and a terrible joke for every situation.",
+          "translations": {
+            "uk": "Він був електриком на пенсії, мав на зап'ястку маленький витатуюваний якір і жахливий жарт на будь-який випадок."
+          }
+        },
+        {
+          "text": "He had helped Freya every Saturday since the first one.",
+          "translations": {
+            "uk": "Він допомагав Фреї щосуботи, від найпершої."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Don't worry,” he said.",
+          "translations": {
+            "uk": "«Не хвилюйся, — сказав він."
+          }
+        },
+        {
+          "text": "“Fifty people is just three people, seventeen times.”",
+          "translations": {
+            "uk": "— П'ятдесят людей — це всього лиш троє, сімнадцять разів»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“That's fifty-one, Gus.”",
+          "translations": {
+            "uk": "«Це п'ятдесят одна, Гасе»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Even better.”",
+          "translations": {
+            "uk": "«Ще краще»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Monday morning, Freya walked past the fire station on her way to work.",
+          "translations": {
+            "uk": "У понеділок зранку Фрея проходила повз пожежну частину дорогою на роботу."
+          }
+        },
+        {
+          "text": "She almost didn't see the box.",
+          "translations": {
+            "uk": "Вона мало не проґавила коробку."
+          }
+        },
+        {
+          "text": "It was sitting outside the big red door, small and brown and very neatly closed.",
+          "translations": {
+            "uk": "Коробка стояла біля великих червоних дверей — маленька, коричнева й дуже акуратно заклеєна."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Inside there was an old radio, the kind with a wooden case and two round buttons.",
+          "translations": {
+            "uk": "Усередині було старе радіо — таке, з дерев'яним корпусом і двома круглими ручками."
+          }
+        },
+        {
+          "text": "On top of it lay a note.",
+          "translations": {
+            "uk": "Згори лежала записка."
+          }
+        },
+        {
+          "text": "The handwriting was small and careful.",
+          "translations": {
+            "uk": "Почерк був дрібний і старанний."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Fix me, please.”",
+          "translations": {
+            "uk": "«Полагодьте мене, будь ласка»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "There was no name and no phone number.",
+          "translations": {
+            "uk": "Ні імені, ні номера телефону."
+          }
+        },
+        {
+          "text": "Freya looked up and down the street.",
+          "translations": {
+            "uk": "Фрея роззирнулася вулицею."
+          }
+        },
+        {
+          "text": "It was empty, apart from a man walking a dog and a woman waiting for a bus.",
+          "translations": {
+            "uk": "Там було порожньо, крім чоловіка з собакою й жінки на зупинці."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Saturday she put the radio on the table in front of Gus.",
+          "translations": {
+            "uk": "У суботу вона поставила радіо на стіл перед Гасом."
+          }
+        },
+        {
+          "text": "He had been awake since five, as always, and he was on his third cup of coffee.",
+          "translations": {
+            "uk": "Він, як завжди, не спав від п'ятої й допивав третю чашку кави."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Let's see what's wrong with you,” he said to the radio, and opened the back.",
+          "translations": {
+            "uk": "«Ну, подивімося, що з тобою», — сказав він радіо й відкрив задню кришку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He looked inside for a long time.",
+          "translations": {
+            "uk": "Він довго дивився всередину."
+          }
+        },
+        {
+          "text": "Then he gave a low whistle.",
+          "translations": {
+            "uk": "Потім тихо присвиснув."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“There's nothing wrong with it,” he said.",
+          "translations": {
+            "uk": "«З ним усе гаразд», — сказав він."
+          }
+        },
+        {
+          "text": "“Look.",
+          "translations": {
+            "uk": "«Дивись."
+          }
+        },
+        {
+          "text": "Somebody took this one wire off and put the screw back in.",
+          "translations": {
+            "uk": "Хтось від'єднав оцей один дротик і закрутив гвинтик назад."
+          }
+        },
+        {
+          "text": "They didn't break it.",
+          "translations": {
+            "uk": "Його не зламали."
+          }
+        },
+        {
+          "text": "They opened it, very carefully, and switched it off from the inside.”",
+          "translations": {
+            "uk": "Його дуже обережно відкрили й вимкнули зсередини»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Why would anyone do that?”",
+          "translations": {
+            "uk": "«Навіщо комусь таке робити?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“No idea,” said Gus.",
+          "translations": {
+            "uk": "«Гадки не маю», — сказав Гас."
+          }
+        },
+        {
+          "text": "“But whoever it was knew exactly what they were doing.”",
+          "translations": {
+            "uk": "«Але хто б це не був, він точно знав, що робить»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It took him less than a minute to fix it.",
+          "translations": {
+            "uk": "Полагодити радіо забрало в нього менше хвилини."
+          }
+        },
+        {
+          "text": "When he turned the button, a man's voice filled the hall, reading the weather for the evening.",
+          "translations": {
+            "uk": "Коли він повернув ручку, залу заповнив чоловічий голос, що читав прогноз погоди на вечір."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Freya wrote a note of her own: “Fixed.",
+          "translations": {
+            "uk": "Фрея написала свою записку: «Полагоджено."
+          }
+        },
+        {
+          "text": "No charge.",
+          "translations": {
+            "uk": "Безкоштовно."
+          }
+        },
+        {
+          "text": "Come in next time!”",
+          "translations": {
+            "uk": "Наступного разу заходьте!»"
+          }
+        },
+        {
+          "text": "She put the radio back in its box and left it outside the door when she locked up.",
+          "translations": {
+            "uk": "Вона поклала радіо назад у коробку й, замикаючи двері, залишила її надворі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Sunday morning the radio was gone.",
+          "translations": {
+            "uk": "У неділю вранці радіо вже не було."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "In its place there was a new box, small and brown and very neatly closed.",
+          "translations": {
+            "uk": "На його місці стояла нова коробка — маленька, коричнева й дуже акуратно заклеєна."
+          }
+        },
+        {
+          "text": "Inside it was a toaster, and a note in the same careful handwriting.",
+          "translations": {
+            "uk": "У ній був тостер і записка тим самим старанним почерком."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Thank you.",
+          "translations": {
+            "uk": "«Дякую."
+          }
+        },
+        {
+          "text": "Now this one.”",
+          "translations": {
+            "uk": "А тепер оцей»."
+          }
+        }
+      ]
+    }
+  ]
+}

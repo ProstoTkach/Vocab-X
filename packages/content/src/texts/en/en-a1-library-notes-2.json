@@ -1,0 +1,242 @@
+{
+  "id": "text:en-a1-library-notes-2",
+  "lang": "en",
+  "cefr": "A1",
+  "minutes": 3,
+  "format": "serial",
+  "title": "Notes from the Library: The Blue Cup",
+  "titleI18n": {
+    "uk": "Записки з бібліотеки: «Синя чашка»"
+  },
+  "summaryI18n": {
+    "uk": "Лео приходить у кав'ярню, як велить записка. Офіціант знає більше, ніж каже.",
+    "en": "Leo comes to the café, as the note says. The waiter knows more than he says."
+  },
+  "topics": ["social", "food"],
+  "keywords": ["café", "waiter", "tea", "note", "park", "bench"],
+  "series": {
+    "id": "series:en-a1-library-notes",
+    "episode": 2,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Leo has a note from a library book.",
+          "translations": {
+            "uk": "У Лео є записка з бібліотечної книжки."
+          }
+        },
+        {
+          "text": "It says: “Go to the Blue Cup café on Saturday at ten.”",
+          "translations": {
+            "uk": "У ній написано: «Приходь у кав'ярню «Синя чашка» в суботу о десятій»."
+          }
+        },
+        {
+          "text": "“Ask for the green tea.”",
+          "translations": {
+            "uk": "«Попроси зелений чай»."
+          }
+        },
+        {
+          "text": "Now it is Saturday, and Leo is at the café.",
+          "translations": {
+            "uk": "І ось субота, і Лео в кав'ярні."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The Blue Cup is small and warm.",
+          "translations": {
+            "uk": "«Синя чашка» маленька й затишна."
+          }
+        },
+        {
+          "text": "There are six tables and a lot of plants.",
+          "translations": {
+            "uk": "Там шість столиків і багато рослин."
+          }
+        },
+        {
+          "text": "People are eating cake and talking.",
+          "translations": {
+            "uk": "Люди їдять торт і розмовляють."
+          }
+        },
+        {
+          "text": "Leo sits at a table near the window.",
+          "translations": {
+            "uk": "Лео сідає за столик біля вікна."
+          }
+        },
+        {
+          "text": "He feels a little silly.",
+          "translations": {
+            "uk": "Він почувається трохи безглуздо."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "A young waiter comes to his table.",
+          "translations": {
+            "uk": "До його столика підходить молодий офіціант."
+          }
+        },
+        {
+          "text": "He is tall, and he has red glasses.",
+          "translations": {
+            "uk": "Він високий, і в нього червоні окуляри."
+          }
+        },
+        {
+          "text": "“Good morning!”",
+          "translations": {
+            "uk": "— Доброго ранку!"
+          }
+        },
+        {
+          "text": "“What can I get you?”",
+          "translations": {
+            "uk": "— Що вам принести?"
+          }
+        },
+        {
+          "text": "“Green tea, please,” Leo says.",
+          "translations": {
+            "uk": "— Зелений чай, будь ласка, — каже Лео."
+          }
+        },
+        {
+          "text": "The waiter stops and looks at him.",
+          "translations": {
+            "uk": "Офіціант завмирає й дивиться на нього."
+          }
+        },
+        {
+          "text": "Then he smiles.",
+          "translations": {
+            "uk": "Потім усміхається."
+          }
+        },
+        {
+          "text": "“Ah, the green tea.”",
+          "translations": {
+            "uk": "— А-а, зелений чай."
+          }
+        },
+        {
+          "text": "“Of course.”",
+          "translations": {
+            "uk": "— Звісно."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He comes back with a white cup.",
+          "translations": {
+            "uk": "Він повертається з білою чашкою."
+          }
+        },
+        {
+          "text": "Under the cup, there is a note.",
+          "translations": {
+            "uk": "Під чашкою лежить записка."
+          }
+        },
+        {
+          "text": "“Good, you are here.",
+          "translations": {
+            "uk": "«Добре, ти прийшов."
+          }
+        },
+        {
+          "text": "Now go to the park.",
+          "translations": {
+            "uk": "Тепер іди в парк."
+          }
+        },
+        {
+          "text": "Find the bench with a yellow bird on it.",
+          "translations": {
+            "uk": "Знайди лавку з жовтою пташкою."
+          }
+        },
+        {
+          "text": "Look under it.”",
+          "translations": {
+            "uk": "Зазирни під неї»."
+          }
+        },
+        {
+          "text": "“Who writes these notes?” Leo asks.",
+          "translations": {
+            "uk": "— Хто пише ці записки? — питає Лео."
+          }
+        },
+        {
+          "text": "“Sorry,” the waiter says.",
+          "translations": {
+            "uk": "— Вибачте, — каже офіціант."
+          }
+        },
+        {
+          "text": "“I can't tell you.”",
+          "translations": {
+            "uk": "— Я не можу сказати."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Leo drinks his tea very fast.",
+          "translations": {
+            "uk": "Лео дуже швидко випиває свій чай."
+          }
+        },
+        {
+          "text": "The park is next to the café.",
+          "translations": {
+            "uk": "Парк поруч із кав'ярнею."
+          }
+        },
+        {
+          "text": "The park has a lot of benches.",
+          "translations": {
+            "uk": "У парку багато лавок."
+          }
+        },
+        {
+          "text": "But only one has a yellow bird.",
+          "translations": {
+            "uk": "Але жовта пташка лише на одній."
+          }
+        },
+        {
+          "text": "Leo looks under it.",
+          "translations": {
+            "uk": "Лео зазирає під неї."
+          }
+        },
+        {
+          "text": "There is a small box with a key in it.",
+          "translations": {
+            "uk": "Там маленька коробочка, а в ній ключ."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -69,6 +69,9 @@ export function screenOf(pathname: string): string {
   if (path.startsWith('/decks/library/')) return 'library_deck';
   if (path.startsWith('/decks/')) return 'deck';
   if (path.startsWith('/settings')) return 'settings';
+  if (path === '/reading') return 'reading';
+  if (path === '/reading/new') return 'reading_new';
+  if (path.startsWith('/reading/')) return 'reading_text';
   if (path.startsWith('/league')) return 'league';
   if (path.startsWith('/profile')) return 'profile';
   return 'other';

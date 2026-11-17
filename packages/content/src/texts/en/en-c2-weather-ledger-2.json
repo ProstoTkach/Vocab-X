@@ -1,0 +1,200 @@
+{
+  "id": "text:en-c2-weather-ledger-2",
+  "lang": "en",
+  "cefr": "C2",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Weather Ledger: Notes in the Margin",
+  "titleI18n": {
+    "uk": "Журнал погоди: нотатки на берегах"
+  },
+  "summaryI18n": {
+    "uk": "Поряд із сорока роками цифр тягнеться другий, тихіший запис — і частину його написала інша рука.",
+    "en": "Beside forty years of figures runs a second, quieter record — and part of it is in someone else's hand."
+  },
+  "topics": ["climate", "emotions"],
+  "keywords": ["margin", "swallow", "notebook", "pencil", "handwriting", "pattern", "blossom"],
+  "series": {
+    "id": "series:en-c2-weather-ledger",
+    "episode": 2,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "On Wednesday Petra drove back to Upcombe with an empty box for the ledgers and a message from Quentin on her phone that consisted, in its entirety, of the word \"Friday\".",
+          "translations": {
+            "uk": "У середу Петра знову поїхала до Апкума з порожньою коробкою для журналів і повідомленням від Квентіна в телефоні, яке повністю складалося з одного слова: «П'ятниця»."
+          }
+        },
+        {
+          "text": "She had decommissioned eleven weather stations that year without difficulty, and she did not intend to let an obstinate pensioner with forty green books and an inexplicable week spoil her record.",
+          "translations": {
+            "uk": "Того року вона без труднощів закрила одинадцять метеостанцій і не збиралася дозволити впертому пенсіонерові з сорока зеленими книгами й незбагненним тижнем зіпсувати їй показники."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Mr Urquhart met her at the gatepost as if he had been expecting her, which, she later realised, he had.",
+          "translations": {
+            "uk": "Пан Еркарт зустрів її біля хвіртки так, ніби чекав на неї, — і, як вона згодом зрозуміла, таки чекав."
+          }
+        },
+        {
+          "text": "\"You may take them,\" he said, \"on one condition.",
+          "translations": {
+            "uk": "— Можете їх забрати, — сказав він, — за однієї умови."
+          }
+        },
+        {
+          "text": "You read them first, properly, at my table, and then you tell me honestly that a machine could have written them.\"",
+          "translations": {
+            "uk": "Спершу ви їх прочитаєте, як слід, за моїм столом, а тоді чесно скажете мені, що їх могла написати машина."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It seemed a small price for an easy Friday, so she sat down at his kitchen table, opened the first volume and began, with the brisk efficiency of someone scrutinising a bank statement, to leaf through the pages.",
+          "translations": {
+            "uk": "Це здавалося невеликою ціною за легку п'ятницю, тож вона сіла за його кухонний стіл, розгорнула перший том і з діловитістю людини, що перевіряє банківську виписку, почала гортати сторінки."
+          }
+        },
+        {
+          "text": "Within ten minutes she had slowed down, and within an hour she had stopped leafing altogether.",
+          "translations": {
+            "uk": "За десять хвилин вона сповільнилася, а за годину зовсім перестала гортати."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She had overlooked it on her first visit because she had been preoccupied with the columns.",
+          "translations": {
+            "uk": "Під час першого візиту вона цього не помітила, бо була зосереджена на стовпчиках."
+          }
+        },
+        {
+          "text": "In the margins, beside the figures, ran a second chronicle, jotted in pencil so faint that it seemed almost apologetic.",
+          "translations": {
+            "uk": "На берегах, поряд із цифрами, тягнувся другий літопис, занотований олівцем так ледь помітно, що здавався майже вибачливим."
+          }
+        },
+        {
+          "text": "\"First swallow over the church,\" said one note; \"frogspawn in the far pond,\" said another; \"hawthorn out along the lane\"; \"ice on the horse trough, thick enough to stand a cup on.\"",
+          "translations": {
+            "uk": "«Перша ластівка над церквою», — повідомляла одна нотатка; «жаб'яча ікра в дальньому ставку», — інша; «глід зацвів уздовж стежки»; «лід на кінському коритті — такий товстий, що можна поставити чашку»."
+          }
+        },
+        {
+          "text": "None of this was of the slightest interest to the national meteorological service, which had never requested it and had never seen it, since it received only the figures.",
+          "translations": {
+            "uk": "Нічого з цього не становило для національної метеорологічної служби ані найменшого інтересу: вона цього ніколи не просила й ніколи не бачила, бо отримувала лише цифри."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Petra took out her notebook and, almost without deciding to, began to tally the notes.",
+          "translations": {
+            "uk": "Петра дістала записник і, майже не вирішуючи цього свідомо, почала підраховувати нотатки."
+          }
+        },
+        {
+          "text": "For every year she wrote down the date of the first swallow, the first frogspawn and the first flowering of the hawthorn.",
+          "translations": {
+            "uk": "Для кожного року вона записувала дату першої ластівки, першої ікри й першого цвітіння глоду."
+          }
+        },
+        {
+          "text": "By dusk she had forty rows, and the pattern in them was impossible to ignore.",
+          "translations": {
+            "uk": "Коли настали сутінки, у неї було сорок рядків, і закономірність у них неможливо було не помітити."
+          }
+        },
+        {
+          "text": "The hawthorn now came out almost a fortnight earlier than it had in the first volumes; the swallows arrived sooner; and the ice on the trough, once a fixture of every bleak winter, had not been mentioned at all for the last eight years.",
+          "translations": {
+            "uk": "Глід тепер зацвітав майже на два тижні раніше, ніж у перших томах; ластівки прилітали швидше; а про лід на коритті, колись незмінну прикмету кожної похмурої зими, останні вісім років не згадано жодного разу."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"The sensors measure the temperature,\" she said slowly.",
+          "translations": {
+            "uk": "— Датчики вимірюють температуру, — повільно сказала вона."
+          }
+        },
+        {
+          "text": "\"They don't measure what the temperature does to a village.\"",
+          "translations": {
+            "uk": "— Вони не вимірюють, що температура робить із селом."
+          }
+        },
+        {
+          "text": "Mr Urquhart, who was peeling potatoes at the sink with his back to her, said nothing, but she had the distinct impression that he was smiling wryly.",
+          "translations": {
+            "uk": "Пан Еркарт, який чистив картоплю біля раковини спиною до неї, нічого не сказав, але в неї склалося чітке враження, що він криво всміхається."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It was only as she was putting the first volume back that she noticed something else.",
+          "translations": {
+            "uk": "Лише ставлячи перший том на місце, вона помітила ще дещо."
+          }
+        },
+        {
+          "text": "The figures in the columns were in his small, upright hand, as they were in every book.",
+          "translations": {
+            "uk": "Цифри в стовпчиках були записані його дрібним рівним почерком, як і в кожній книзі."
+          }
+        },
+        {
+          "text": "But the pencil notes in the margins of the earliest volumes were not: they were round and sloping and lavish with their loops, and they belonged, quite conspicuously, to someone else.",
+          "translations": {
+            "uk": "Але олівцеві нотатки на берегах найперших томів — ні: вони були круглі, похилі, з щедрими петлями й, цілком очевидно, належали комусь іншому."
+          }
+        },
+        {
+          "text": "Then, in the third volume, the round hand stopped in the very week of the gap, and when the notes resumed, they were in his.",
+          "translations": {
+            "uk": "А тоді, у третьому томі, круглий почерк уривався саме того тижня, де була прогалина, а коли нотатки поновлювалися, то вже його рукою."
+          }
+        },
+        {
+          "text": "Whoever had been writing them had abandoned the swallows at the very moment Mr Urquhart had abandoned the sky.",
+          "translations": {
+            "uk": "Хто б їх не писав, він перестав стежити за ластівками саме тоді, коли пан Еркарт перестав стежити за небом."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Petra looked at the taciturn man by the sink and, for the first time since she had arrived in Upcombe, did not know what to say.",
+          "translations": {
+            "uk": "Петра подивилася на мовчазного чоловіка біля раковини й уперше відтоді, як приїхала до Апкума, не знала, що сказати."
+          }
+        }
+      ]
+    }
+  ]
+}

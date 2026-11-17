@@ -1,0 +1,109 @@
+{
+  "id": "text:en-a2-weather-question",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 1,
+  "format": "story",
+  "title": "The Weather Question",
+  "titleI18n": {
+    "uk": "Питання про погоду"
+  },
+  "summaryI18n": {
+    "uk": "Волтер щоранку питає розумну колонку про погоду, хоча вранці ніколи не виходить з дому.",
+    "en": "Every morning Walter asks his smart speaker about the weather, but he never goes out in the morning."
+  },
+  "topics": ["tech", "emotions"],
+  "keywords": ["speaker", "weather", "morning", "daughter", "question", "call"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Every morning at seven, Walter asks his speaker about the weather.",
+          "translations": {
+            "uk": "Щоранку о сьомій Волтер питає колонку про погоду."
+          }
+        },
+        {
+          "text": "“Sunny, twelve degrees,” it says.",
+          "translations": {
+            "uk": "— Сонячно, дванадцять градусів, — відповідає вона."
+          }
+        },
+        {
+          "text": "But Walter never goes out before lunch.",
+          "translations": {
+            "uk": "Але Волтер ніколи не виходить з дому до обіду."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "His daughter bought him the speaker.",
+          "translations": {
+            "uk": "Колонку йому купила донька."
+          }
+        },
+        {
+          "text": "One day, she sees his questions on her phone.",
+          "translations": {
+            "uk": "Якось вона бачить його запитання у своєму телефоні."
+          }
+        },
+        {
+          "text": "“Dad, why do you always ask about the weather?”",
+          "translations": {
+            "uk": "— Тату, чому ти завжди питаєш про погоду?"
+          }
+        },
+        {
+          "text": "Walter is quiet for a moment.",
+          "translations": {
+            "uk": "Волтер якусь мить мовчить."
+          }
+        },
+        {
+          "text": "“It says good morning to me,” he says.",
+          "translations": {
+            "uk": "— Вона каже мені «доброго ранку», — відповідає він."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "That evening, his daughter changes something in the settings.",
+          "translations": {
+            "uk": "Того вечора донька щось змінює в налаштуваннях."
+          }
+        },
+        {
+          "text": "The next morning, the speaker has new words.",
+          "translations": {
+            "uk": "Наступного ранку в колонки нові слова."
+          }
+        },
+        {
+          "text": "“Good morning, Walter.",
+          "translations": {
+            "uk": "— Доброго ранку, Волтере."
+          }
+        },
+        {
+          "text": "Your daughter is going to call at eight.”",
+          "translations": {
+            "uk": "О восьмій тобі подзвонить донька."
+          }
+        },
+        {
+          "text": "And she does.",
+          "translations": {
+            "uk": "І вона дзвонить."
+          }
+        }
+      ]
+    }
+  ]
+}

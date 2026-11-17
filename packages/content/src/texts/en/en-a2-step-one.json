@@ -1,0 +1,587 @@
+{
+  "id": "text:en-a2-step-one",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 5,
+  "format": "chat",
+  "title": "Step One",
+  "titleI18n": {
+    "uk": "Крок перший"
+  },
+  "summaryI18n": {
+    "uk": "Елліс уперше сам збирає шафу й пише сестрі за допомогою — і з кожним кроком проблем більшає.",
+    "en": "Ellis is building a wardrobe on his own for the first time and texts his sister for help, but every step brings a new problem."
+  },
+  "topics": ["home"],
+  "keywords": ["wardrobe", "sister", "screw", "furniture", "bedroom", "door", "flat"],
+  "paragraphs": [
+    {
+      "speaker": "Ellis",
+      "sentences": [
+        {
+          "text": "Eva, are you there?",
+          "translations": {
+            "uk": "Ево, ти тут?"
+          }
+        },
+        {
+          "text": "I need help with the wardrobe.",
+          "translations": {
+            "uk": "Мені потрібна допомога з шафою."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Eva",
+      "sentences": [
+        {
+          "text": "Hi!",
+          "translations": {
+            "uk": "Привіт!"
+          }
+        },
+        {
+          "text": "The one in the big box?",
+          "translations": {
+            "uk": "З тієї великої коробки?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Ellis",
+      "sentences": [
+        {
+          "text": "Yes.",
+          "translations": {
+            "uk": "Так."
+          }
+        },
+        {
+          "text": "I'm building it in the living room, because there's more space.",
+          "translations": {
+            "uk": "Я збираю її у вітальні, бо там більше місця."
+          }
+        },
+        {
+          "text": "The book has no words, only pictures of a happy little man.",
+          "translations": {
+            "uk": "В інструкції немає слів, тільки малюнки з веселим чоловічком."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Eva",
+      "sentences": [
+        {
+          "text": "Do what the little man does.",
+          "translations": {
+            "uk": "Роби, як чоловічок."
+          }
+        },
+        {
+          "text": "He knows everything.",
+          "translations": {
+            "uk": "Він усе знає."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Ellis",
+      "sentences": [
+        {
+          "text": "My little man has two screws in his hand.",
+          "translations": {
+            "uk": "У мого чоловічка в руці два шурупи."
+          }
+        },
+        {
+          "text": "I have forty, and they're all different.",
+          "translations": {
+            "uk": "А в мене їх сорок, і всі різні."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Eva",
+      "sentences": [
+        {
+          "text": "Put them on a plate in groups.",
+          "translations": {
+            "uk": "Розклади їх на тарілці купками."
+          }
+        },
+        {
+          "text": "Big ones, small ones, long ones.",
+          "translations": {
+            "uk": "Великі, маленькі, довгі."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Ellis",
+      "sentences": [
+        {
+          "text": "Done.",
+          "translations": {
+            "uk": "Готово."
+          }
+        },
+        {
+          "text": "Is the plate step one?",
+          "translations": {
+            "uk": "Тарілка — це крок перший?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Eva",
+      "sentences": [
+        {
+          "text": "Ha ha.",
+          "translations": {
+            "uk": "Ха-ха."
+          }
+        },
+        {
+          "text": "Step one is the two big sides.",
+          "translations": {
+            "uk": "Крок перший — дві великі бокові стінки."
+          }
+        },
+        {
+          "text": "Send me a photo when they're up.",
+          "translations": {
+            "uk": "Надішли фото, коли їх поставиш."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Ellis",
+      "sentences": [
+        {
+          "text": "Here.",
+          "translations": {
+            "uk": "Ось."
+          }
+        },
+        {
+          "text": "It's standing!",
+          "translations": {
+            "uk": "Стоїть!"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Eva",
+      "sentences": [
+        {
+          "text": "It's standing upside down.",
+          "translations": {
+            "uk": "Стоїть догори дриґом."
+          }
+        },
+        {
+          "text": "Look at the holes for the shelf.",
+          "translations": {
+            "uk": "Подивись на дірки для полиці."
+          }
+        },
+        {
+          "text": "They should be at the top.",
+          "translations": {
+            "uk": "Вони мають бути вгорі."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Ellis",
+      "sentences": [
+        {
+          "text": "Oh no.",
+          "translations": {
+            "uk": "Ой ні."
+          }
+        },
+        {
+          "text": "Okay, wait.",
+          "translations": {
+            "uk": "Гаразд, чекай."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Ellis",
+      "sentences": [
+        {
+          "text": "Better?",
+          "translations": {
+            "uk": "Так краще?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Eva",
+      "sentences": [
+        {
+          "text": "Much better.",
+          "translations": {
+            "uk": "Набагато."
+          }
+        },
+        {
+          "text": "Now the back, then the doors.",
+          "translations": {
+            "uk": "Тепер задня стінка, потім дверцята."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Ellis",
+      "sentences": [
+        {
+          "text": "The back is just a piece of thin wood.",
+          "translations": {
+            "uk": "Задня стінка — це просто тонка дощечка."
+          }
+        },
+        {
+          "text": "Do I really need it?",
+          "translations": {
+            "uk": "Вона справді потрібна?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Eva",
+      "sentences": [
+        {
+          "text": "Yes!",
+          "translations": {
+            "uk": "Так!"
+          }
+        },
+        {
+          "text": "Without the back, the wardrobe falls over when you open the door.",
+          "translations": {
+            "uk": "Без неї шафа впаде, щойно ти відчиниш дверцята."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Ellis",
+      "sentences": [
+        {
+          "text": "Fine.",
+          "translations": {
+            "uk": "Ну добре."
+          }
+        },
+        {
+          "text": "Thirty little nails.",
+          "translations": {
+            "uk": "Тридцять маленьких цвяшків."
+          }
+        },
+        {
+          "text": "My neighbours are going to love me.",
+          "translations": {
+            "uk": "Сусіди мене полюблять."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Eva",
+      "sentences": [
+        {
+          "text": "It's only eight o'clock.",
+          "translations": {
+            "uk": "Ще тільки восьма."
+          }
+        },
+        {
+          "text": "They can live with it.",
+          "translations": {
+            "uk": "Переживуть."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Ellis",
+      "sentences": [
+        {
+          "text": "It's ten o'clock now.",
+          "translations": {
+            "uk": "Уже десята."
+          }
+        },
+        {
+          "text": "The doors are on.",
+          "translations": {
+            "uk": "Дверцята на місці."
+          }
+        },
+        {
+          "text": "But one door only opens halfway.",
+          "translations": {
+            "uk": "Але одні відчиняються лише наполовину."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Eva",
+      "sentences": [
+        {
+          "text": "Is there a small metal thing in the box, like the letter L?",
+          "translations": {
+            "uk": "У коробці є маленька металева штучка, схожа на літеру L?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Ellis",
+      "sentences": [
+        {
+          "text": "Yes, but I didn't use it.",
+          "translations": {
+            "uk": "Є, але я її не брав."
+          }
+        },
+        {
+          "text": "I did everything with a kitchen knife.",
+          "translations": {
+            "uk": "Я все робив кухонним ножем."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Eva",
+      "sentences": [
+        {
+          "text": "Ellis!",
+          "translations": {
+            "uk": "Еллісе!"
+          }
+        },
+        {
+          "text": "That's the key for the screws.",
+          "translations": {
+            "uk": "Це ж ключ для шурупів."
+          }
+        },
+        {
+          "text": "Turn the screws on that door with it.",
+          "translations": {
+            "uk": "Підкрути ним шурупи на тих дверцятах."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Ellis",
+      "sentences": [
+        {
+          "text": "Wow.",
+          "translations": {
+            "uk": "Ого."
+          }
+        },
+        {
+          "text": "It took ten seconds.",
+          "translations": {
+            "uk": "Десять секунд — і все."
+          }
+        },
+        {
+          "text": "The door is perfect.",
+          "translations": {
+            "uk": "Дверцята ідеальні."
+          }
+        },
+        {
+          "text": "My wardrobe is finished!",
+          "translations": {
+            "uk": "Моя шафа готова!"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Eva",
+      "sentences": [
+        {
+          "text": "Well done!",
+          "translations": {
+            "uk": "Молодець!"
+          }
+        },
+        {
+          "text": "Now carry it to the bedroom and put your clothes in.",
+          "translations": {
+            "uk": "Тепер віднеси її в спальню й поклади туди одяг."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Ellis",
+      "sentences": [
+        {
+          "text": "Small problem.",
+          "translations": {
+            "uk": "Є маленька проблема."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Eva",
+      "sentences": [
+        {
+          "text": "What?",
+          "translations": {
+            "uk": "Яка?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Ellis",
+      "sentences": [
+        {
+          "text": "The bedroom door is narrower than the wardrobe.",
+          "translations": {
+            "uk": "Двері в спальню вужчі за шафу."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Eva",
+      "sentences": [
+        {
+          "text": "Oh, Ellis.",
+          "translations": {
+            "uk": "Ох, Еллісе."
+          }
+        },
+        {
+          "text": "Take it apart and build it again in the bedroom.",
+          "translations": {
+            "uk": "Розбери її й збери знову в спальні."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Ellis",
+      "sentences": [
+        {
+          "text": "No way.",
+          "translations": {
+            "uk": "Ні за що."
+          }
+        },
+        {
+          "text": "I have a better idea.",
+          "translations": {
+            "uk": "У мене є краща ідея."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Eva",
+      "sentences": [
+        {
+          "text": "I'm afraid to ask.",
+          "translations": {
+            "uk": "Боюся питати."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Ellis",
+      "sentences": [
+        {
+          "text": "The bedroom is small and dark anyway.",
+          "translations": {
+            "uk": "Спальня все одно маленька й темна."
+          }
+        },
+        {
+          "text": "The living room has a big window.",
+          "translations": {
+            "uk": "А у вітальні велике вікно."
+          }
+        },
+        {
+          "text": "So tonight the bed is moving, not the wardrobe.",
+          "translations": {
+            "uk": "Тож сьогодні переїжджає ліжко, а не шафа."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Eva",
+      "sentences": [
+        {
+          "text": "And the old bedroom?",
+          "translations": {
+            "uk": "А колишня спальня?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Ellis",
+      "sentences": [
+        {
+          "text": "That's my new living room.",
+          "translations": {
+            "uk": "Це тепер моя нова вітальня."
+          }
+        },
+        {
+          "text": "Come for dinner on Saturday.",
+          "translations": {
+            "uk": "Приходь у суботу на вечерю."
+          }
+        },
+        {
+          "text": "You can sit on the floor.",
+          "translations": {
+            "uk": "Сидітимеш на підлозі."
+          }
+        },
+        {
+          "text": "I'm not building a table this month.",
+          "translations": {
+            "uk": "Стіл цього місяця я збирати не буду."
+          }
+        }
+      ]
+    }
+  ]
+}

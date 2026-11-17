@@ -35,7 +35,7 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
   const repos = useRepos();
   const { clock, dayOf } = useClock();
   const pathname = usePathname();
-  const [xp, setXp] = useState<{ earned: number; bonus: number } | null>(null);
+  const [xp, setXp] = useState<{ earned: number; bonus: number; reading: number } | null>(null);
 
   useEffect(() => {
     const ctrl = new AbortController();
@@ -44,7 +44,11 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
       repos.settings.get(),
     ]).then(([stats, settings]) => {
       if (!ctrl.signal.aborted)
-        setXp({ earned: stats.reduce((sum, s) => sum + s.xp, 0), bonus: settings.xpBonus });
+        setXp({
+          earned: stats.reduce((sum, s) => sum + s.xp, 0),
+          bonus: settings.xpBonus,
+          reading: settings.readingXp?.total ?? 0,
+        });
     });
     return () => ctrl.abort();
   }, [repos, clock, dayOf, pathname]);
@@ -52,7 +56,7 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
   const reachLevel = useCallback(
     (level: number) => {
       if (!xp) return;
-      const bonus = Math.max(xp.bonus, xpForLevel(level) - xp.earned);
+      const bonus = Math.max(xp.bonus, xpForLevel(level) - xp.earned - xp.reading);
       setXp({ ...xp, bonus });
       void repos.settings.update({ xpBonus: bonus });
     },
@@ -60,7 +64,7 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
   );
 
   const value = useMemo<PlayerValue>(() => {
-    const total = xp ? xp.earned + xp.bonus : 0;
+    const total = xp ? xp.earned + xp.reading + xp.bonus : 0;
     return { ready: xp !== null, xpTotal: total, reachLevel, ...levelProgress(total) };
   }, [xp, reachLevel]);
   return <PlayerContext value={value}>{children}</PlayerContext>;

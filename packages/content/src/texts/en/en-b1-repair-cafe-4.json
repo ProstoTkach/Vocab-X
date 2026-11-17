@@ -1,0 +1,410 @@
+{
+  "id": "text:en-b1-repair-cafe-4",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 5,
+  "format": "serial",
+  "title": "The Repair Café: The Year the Bell Stopped",
+  "titleI18n": {
+    "uk": "Кафе ремонту: рік, коли замовк дзвін"
+  },
+  "summaryI18n": {
+    "uk": "Щоб відкрити старий ноутбук, треба дізнатися, коли замовк дзвін пожежної частини. На фото — більше, ніж Фрея хотіла побачити.",
+    "en": "To open the old laptop, they must find out when the fire station's bell stopped. The photos show more than Freya wanted to see."
+  },
+  "topics": ["tech", "climate"],
+  "keywords": ["laptop", "password", "photo", "bell", "clock", "firefighter", "tattoo"],
+  "series": {
+    "id": "series:en-b1-repair-cafe",
+    "episode": 4,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "The last mystery box outside Freya's repair café had held an old laptop and a note: “Look at the photos.”",
+          "translations": {
+            "uk": "В останній таємничій коробці під дверима Фреїного кафе ремонту лежав старий ноутбук і записка: «Подивіться на фото»."
+          }
+        },
+        {
+          "text": "But the laptop wanted a password, and the only hint was “The year the bell stopped.”",
+          "translations": {
+            "uk": "Але ноутбук вимагав пароль, а єдиною підказкою було: «Рік, коли замовк дзвін»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“What bell?” asked Fiona.",
+          "translations": {
+            "uk": "«Який дзвін?» — спитала Фіона."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Freya looked up.",
+          "translations": {
+            "uk": "Фрея підвела очі."
+          }
+        },
+        {
+          "text": "High on the wall above the big red door, there were two old holes in the bricks.",
+          "translations": {
+            "uk": "Високо на стіні над великими червоними дверима були дві старі дірки в цеглі."
+          }
+        },
+        {
+          "text": "Between them was a pale round shape where something had once hung.",
+          "translations": {
+            "uk": "Між ними виднілося світле кругле місце, де колись щось висіло."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“This was a fire station,” she said slowly.",
+          "translations": {
+            "uk": "«Тут була пожежна частина, — повільно сказала вона."
+          }
+        },
+        {
+          "text": "“Fire stations had bells.”",
+          "translations": {
+            "uk": "— У пожежних частинах були дзвони»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Monday she phoned Mrs Gale.",
+          "translations": {
+            "uk": "У понеділок вона подзвонила місіс Гейл."
+          }
+        },
+        {
+          "text": "Mrs Gale was surprised by the question, but she knew the answer.",
+          "translations": {
+            "uk": "Місіс Гейл здивувалася питанню, але відповідь знала."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“The fire engines left in 1986,” she said.",
+          "translations": {
+            "uk": "«Пожежні машини поїхали звідси в 1986-му, — сказала вона."
+          }
+        },
+        {
+          "text": "“They moved to the new station by the river.",
+          "translations": {
+            "uk": "— Переїхали до нової частини біля річки."
+          }
+        },
+        {
+          "text": "There was a big clock over the door with a bell inside it, and it rang every hour.",
+          "translations": {
+            "uk": "Над дверима висів великий годинник із дзвоном усередині, і він бив щогодини."
+          }
+        },
+        {
+          "text": "When they took it down, the whole street was quiet for the first time in fifty years.",
+          "translations": {
+            "uk": "Коли його зняли, уся вулиця вперше за п'ятдесят років стала тихою."
+          }
+        },
+        {
+          "text": "Nobody knows what happened to it.”",
+          "translations": {
+            "uk": "Ніхто не знає, що з ним сталося»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "That afternoon, after school, Fiona came to the café with her bag still on her back.",
+          "translations": {
+            "uk": "Того дня після школи Фіона прибігла в кафе, навіть не знявши рюкзака."
+          }
+        },
+        {
+          "text": "Gus had not come in.",
+          "translations": {
+            "uk": "Гас не прийшов."
+          }
+        },
+        {
+          "text": "He had sent a message to say that he was busy in his garage.",
+          "translations": {
+            "uk": "Він написав, що зайнятий у своєму гаражі."
+          }
+        },
+        {
+          "text": "Fiona typed 1986 and held her breath.",
+          "translations": {
+            "uk": "Фіона набрала 1986 і затамувала подих."
+          }
+        },
+        {
+          "text": "The laptop made a slow, old-fashioned sound, and the screen filled with little yellow folders.",
+          "translations": {
+            "uk": "Ноутбук видав повільний старомодний звук, і екран заповнився жовтими теками."
+          }
+        },
+        {
+          "text": "There was only one with photos in it.",
+          "translations": {
+            "uk": "Фото були тільки в одній."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They were scans of old pictures, with brown edges and faded colours.",
+          "translations": {
+            "uk": "Це були скани старих знімків — з брунатними краями й вицвілими кольорами."
+          }
+        },
+        {
+          "text": "In the first one, two red fire engines stood in this same hall.",
+          "translations": {
+            "uk": "На першому дві червоні пожежні машини стояли в цій самій залі."
+          }
+        },
+        {
+          "text": "In the second, a group of firefighters was smiling under the big clock.",
+          "translations": {
+            "uk": "На другому гурт пожежників усміхався під великим годинником."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“It was beautiful,” Freya said quietly.",
+          "translations": {
+            "uk": "«Який він був гарний», — тихо сказала Фрея."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The clock was round and made of brass, with black hands and a white face.",
+          "translations": {
+            "uk": "Годинник був круглий, мідний, з чорними стрілками й білим циферблатом."
+          }
+        },
+        {
+          "text": "In the next photo, a young man was standing on a ladder, cleaning it with a cloth.",
+          "translations": {
+            "uk": "На наступному фото молодий чоловік стояв на драбині й протирав його ганчіркою."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Fiona clicked again.",
+          "translations": {
+            "uk": "Фіона клацнула ще раз."
+          }
+        },
+        {
+          "text": "The same young man was sitting at a table, repairing a radio.",
+          "translations": {
+            "uk": "Той самий хлопець сидів за столом і ремонтував радіо."
+          }
+        },
+        {
+          "text": "It was an old radio with a wooden case and two round buttons.",
+          "translations": {
+            "uk": "Старе радіо з дерев'яним корпусом і двома круглими ручками."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“That's our radio,” said Fiona.",
+          "translations": {
+            "uk": "«Це ж наше радіо!» — сказала Фіона."
+          }
+        },
+        {
+          "text": "“That's the first box!”",
+          "translations": {
+            "uk": "«З першої коробки!»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Freya didn't answer.",
+          "translations": {
+            "uk": "Фрея не відповіла."
+          }
+        },
+        {
+          "text": "She was looking at the table in the photo.",
+          "translations": {
+            "uk": "Вона дивилася на стіл на фото."
+          }
+        },
+        {
+          "text": "It had a long scratch along one side, shaped like a lightning bolt.",
+          "translations": {
+            "uk": "Уздовж краю на ньому була довга подряпина, схожа на блискавку."
+          }
+        },
+        {
+          "text": "She knew that scratch.",
+          "translations": {
+            "uk": "Вона знала цю подряпину."
+          }
+        },
+        {
+          "text": "She had put her coffee on it every Saturday for two years.",
+          "translations": {
+            "uk": "Два роки щосуботи вона ставила на неї свою каву."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It was the table behind her, the one where Gus sorted his screws.",
+          "translations": {
+            "uk": "Це був стіл у неї за спиною — той, на якому Гас сортував свої гвинтики."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "There was one more photo.",
+          "translations": {
+            "uk": "Лишалося ще одне фото."
+          }
+        },
+        {
+          "text": "The young man was standing outside the red door, laughing and waving at the camera.",
+          "translations": {
+            "uk": "Молодий чоловік стояв біля червоних дверей, сміявся й махав у камеру."
+          }
+        },
+        {
+          "text": "His sleeve was rolled up.",
+          "translations": {
+            "uk": "Рукав у нього був закочений."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Fiona made the photo bigger.",
+          "translations": {
+            "uk": "Фіона збільшила знімок."
+          }
+        },
+        {
+          "text": "On his wrist, small and dark, there was an anchor.",
+          "translations": {
+            "uk": "На його зап'ястку виднівся маленький темний якір."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The café was very quiet.",
+          "translations": {
+            "uk": "У кафе стало дуже тихо."
+          }
+        },
+        {
+          "text": "Freya could hear the old laptop working, like a small tired animal.",
+          "translations": {
+            "uk": "Фрея чула, як гуде старий ноутбук, наче маленька втомлена тваринка."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then she heard the door.",
+          "translations": {
+            "uk": "А тоді почула двері."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She turned round.",
+          "translations": {
+            "uk": "Вона обернулася."
+          }
+        },
+        {
+          "text": "Gus was standing in the doorway with a bag of jam jars in one hand.",
+          "translations": {
+            "uk": "У дверях стояв Гас із пакетом банок у руці."
+          }
+        },
+        {
+          "text": "He was looking at the screen.",
+          "translations": {
+            "uk": "Він дивився на екран."
+          }
+        },
+        {
+          "text": "For once, he didn't have a joke.",
+          "translations": {
+            "uk": "Уперше в нього не знайшлося жарту."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“I can explain,” he said.",
+          "translations": {
+            "uk": "«Я можу все пояснити», — сказав він."
+          }
+        }
+      ]
+    }
+  ]
+}

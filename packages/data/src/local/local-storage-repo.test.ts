@@ -93,6 +93,15 @@ describe('LocalStorageRepo', () => {
     expect(s.study.retention).toBe(DEFAULT_SETTINGS.study.retention);
   });
 
+  test('налаштування читання зберігаються й не губляться після перезавантаження', async () => {
+    expect((await repo.settings.get()).reading).toBeUndefined();
+    const reading = { topics: ['food', 'travel'], targetCoverage: 0.9, tint: false };
+    await repo.settings.update({ reading });
+    expect((await new LocalStorageRepo(storage, { catalog }).settings.get()).reading).toEqual(
+      reading,
+    );
+  });
+
   test('вбудовані колоди читаються, але не змінюються', async () => {
     await repo.decks.save(deck('own1'));
     expect((await repo.decks.list()).map((d) => d.id)).toEqual(['b1', 'own1']);
@@ -263,5 +272,41 @@ describe('LocalStorageRepo', () => {
   test('пошкоджене значення не ламає застосунок', async () => {
     storage.setItem(`${KEY_PREFIX}profile`, '{broken');
     expect(await repo.profile.get()).toBeNull();
+  });
+  test('запис читання: зберігається, експортується й повертається імпортом', async () => {
+    expect(await repo.reading.get()).toEqual({});
+    const records = { 'text:en-a1-demo': { sentence: 3, openedAt: 1000, finishedAt: 2000 } };
+    await repo.reading.save(records);
+    const out = await repo.exportAll();
+    expect(out.data['reading']).toEqual(records);
+    const other = new LocalStorageRepo(new MemoryStorage(), { catalog });
+    await other.importAll(out);
+    expect(await other.reading.get()).toEqual(records);
+  });
+
+  test('власні тексти: зберігаються, експортуються, повертаються імпортом, не потрапляють у журнал', async () => {
+    expect(await repo.ownTexts.get()).toEqual({});
+    const texts = {
+      'own-1': { id: 'own-1', lang: 'en', title: 'Мій текст', body: 'Hello there.', createdAt: 5 },
+    };
+    await repo.ownTexts.save(texts);
+    const out = await repo.exportAll();
+    expect(out.data['reading-own']).toEqual(texts);
+    const other = new LocalStorageRepo(new MemoryStorage(), { catalog });
+    await other.importAll(out);
+    expect(await other.ownTexts.get()).toEqual(texts);
+    expect(JSON.stringify(repo.journal)).not.toContain('own-1');
+  });
+
+  test('речення зі слів із бібліотеки текстів зберігає посилання на текст', async () => {
+    const w = {
+      ...word('w1'),
+      examples: [{ text: 'He went home.', from: { textId: 'text:en-a1-demo', sentence: 2 } }],
+    };
+    await repo.words.save(w);
+    expect((await repo.words.get('w1'))?.examples[0]?.from).toEqual({
+      textId: 'text:en-a1-demo',
+      sentence: 2,
+    });
   });
 });

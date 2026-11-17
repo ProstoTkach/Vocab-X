@@ -22,6 +22,10 @@ import {
   type Profile,
   type ProfileRepo,
   type ProgressRepo,
+  type OwnTexts,
+  type OwnTextsRepo,
+  type ReadingRecords,
+  type ReadingRepo,
   type Repos,
   type ReviewEvent,
   type ReviewLogRepo,
@@ -82,6 +86,8 @@ export class LocalStorageRepo implements Repos, DataPort {
   readonly progress: ProgressRepo;
   readonly reviewLog: ReviewLogRepo;
   readonly gamification: GamificationRepo;
+  readonly reading: ReadingRepo;
+  readonly ownTexts: OwnTextsRepo;
   /** What the server has not been told yet (nothing while no account is linked). */
   readonly journal: SyncJournal;
 
@@ -140,6 +146,14 @@ export class LocalStorageRepo implements Repos, DataPort {
         this.store.write(KEYS.gamification, s);
         this.journal.mark('state', 'gamification');
       },
+    };
+    this.reading = {
+      get: () => Promise.resolve(this.store.read<ReadingRecords>(KEYS.reading) ?? {}),
+      save: async (records) => this.store.write(KEYS.reading, records),
+    };
+    this.ownTexts = {
+      get: () => Promise.resolve(this.store.read<OwnTexts>(KEYS.readingOwn) ?? {}),
+      save: async (texts) => this.store.write(KEYS.readingOwn, texts),
     };
   }
 

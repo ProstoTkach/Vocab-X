@@ -168,6 +168,25 @@ export async function seedOnboarded(page: Page, uiLocale = 'uk') {
 }
 
 /**
+ * The reading tab asks for topics on the first visit (it has a test of its own); the other
+ * reading tests start from a learner who has chosen, with the given topics.
+ */
+export async function seedReadingChosen(page: Page, topics: string[] = []) {
+  await page.addInitScript((picked) => {
+    const key = 'vocabx:v1:settings';
+    const settings = JSON.parse(localStorage.getItem(key) ?? '{}') as Record<string, unknown>;
+    if (!settings.reading)
+      localStorage.setItem(
+        key,
+        JSON.stringify({
+          ...settings,
+          reading: { topics: picked, targetCoverage: 0.95, tint: true },
+        }),
+      );
+  }, topics);
+}
+
+/**
  * Goes through onboarding with the given pace and the level test: knows A1 (3 words) and A2 (4),
  * then misses two B1 words, so the English B1 deck (30 words) is added.
  */

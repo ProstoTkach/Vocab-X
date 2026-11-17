@@ -16,7 +16,7 @@ export function BottomNav() {
       data-tour="nav"
       className="glass fixed inset-x-0 bottom-0 z-30 border-t border-line/60 pb-safe md:hidden"
     >
-      <ul className="mx-auto grid max-w-lg grid-cols-5">
+      <ul className="mx-auto grid max-w-lg grid-cols-6">
         {PRIMARY_NAV.map((item) => {
           const active = isActive(pathname, item.href);
           return (
@@ -26,7 +26,7 @@ export function BottomNav() {
                 onClick={() => navigateTo(item.href)}
                 aria-current={active ? 'page' : undefined}
                 className={cx(
-                  'flex h-16 flex-col items-center justify-center gap-1 px-0.5 text-[0.6875rem] leading-tight font-medium tracking-tight touch-manipulation',
+                  'flex h-16 flex-col items-center justify-center gap-1 px-0 text-[0.625rem] leading-tight font-medium tracking-tight touch-manipulation',
                   'text-fg-muted transition-colors motion-fast aria-[current=page]:text-accent',
                 )}
               >
@@ -38,7 +38,7 @@ export function BottomNav() {
                 >
                   <item.icon aria-hidden className="size-5" />
                 </span>
-                <span className="max-w-full text-center break-words">{t(item.key)}</span>
+                <span className="max-w-full text-center">{t(item.key)}</span>
               </Link>
             </li>
           );

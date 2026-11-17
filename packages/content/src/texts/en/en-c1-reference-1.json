@@ -1,0 +1,268 @@
+{
+  "id": "text:en-c1-reference-1",
+  "lang": "en",
+  "cefr": "C1",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Reference: Cream Paper",
+  "titleI18n": {
+    "uk": "Рекомендація: кремовий папір"
+  },
+  "summaryI18n": {
+    "uk": "Троє зовсім різних кандидатів, троє рукописних рекомендацій — і в кожній та сама дивна фраза.",
+    "en": "Three very different candidates, three handwritten references, and the same odd sentence in every one."
+  },
+  "topics": ["career", "work"],
+  "keywords": ["reference", "recruiter", "candidate", "letter", "handwriting", "mystery"],
+  "series": {
+    "id": "series:en-c1-reference",
+    "episode": 1,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Yara had read perhaps four thousand references in her career, and she could usually tell within a paragraph whether the writer meant a word of it.",
+          "translations": {
+            "uk": "Яра за свою кар'єру прочитала, мабуть, тисячі чотири рекомендацій і зазвичай уже з першого абзацу розуміла, чи вірить автор бодай слову з написаного."
+          }
+        },
+        {
+          "text": "This one, she suspected, meant every word, which was precisely what unsettled her.",
+          "translations": {
+            "uk": "Автор цієї, здавалося їй, вірив кожному слову — і саме це її непокоїло."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It was the third letter that month signed by a W. Vance, and the third to praise a candidate for the logistics job in almost identical, faintly old-fashioned terms.",
+          "translations": {
+            "uk": "Це був уже третій за місяць лист за підписом «В. Венс» і третій, що майже тими самими, трохи старомодними словами хвалив кандидата на посаду логіста."
+          }
+        },
+        {
+          "text": "Each one was handwritten in meticulous script on cream paper, each gave a phone number but no employer, and each ended with the same odd compliment: the candidate \"has the rare habit of finishing things\".",
+          "translations": {
+            "uk": "Кожен був старанно написаний від руки на кремовому папері, у кожному був номер телефону, але не було роботодавця, і кожен закінчувався тим самим дивним компліментом: кандидат «має рідкісну звичку доводити справи до кінця»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Yara laid the three letters side by side on her desk, as if they might confess under scrutiny.",
+          "translations": {
+            "uk": "Яра розклала всі три листи поруч на столі, ніби під пильним поглядом вони могли зізнатися."
+          }
+        },
+        {
+          "text": "Her method was simple: a genuine referee answers the phone on the second ring and remembers the candidate's surname, while a bogus one sends an email from an address created the week before.",
+          "translations": {
+            "uk": "Її метод був простим: справжній рекомендатель бере слухавку з другого гудка й пам'ятає прізвище кандидата, а фальшивий надсилає лист з адреси, створеної минулого тижня."
+          }
+        },
+        {
+          "text": "The candidates had nothing obvious in common.",
+          "translations": {
+            "uk": "Кандидати не мали нічого спільного — принаймні на перший погляд."
+          }
+        },
+        {
+          "text": "One was a former bus driver in his fifties, one had spent ten years running a market stall, and the third had left school at sixteen and taught herself accounting from library books.",
+          "translations": {
+            "uk": "Один був колишнім водієм автобуса років п'ятдесяти, друга десять років торгувала на ринку, а третя покинула школу в шістнадцять і вивчила бухгалтерію сама, за бібліотечними книжками."
+          }
+        },
+        {
+          "text": "All three were, on paper, slightly underqualified, and all three had interviewed better than anyone else.",
+          "translations": {
+            "uk": "Усі троє на папері трохи не дотягували до вимог, і всі троє пройшли співбесіду краще за будь-кого."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"Problem?\" asked Walter, leaning in the doorway with his coffee.",
+          "translations": {
+            "uk": "— Проблема? — спитав Волтер, зіпершись на одвірок із кавою в руці."
+          }
+        },
+        {
+          "text": "Walter was her manager, a man who distrusted spreadsheets, open-plan offices and, above all, enthusiasm.",
+          "translations": {
+            "uk": "Волтер був її керівником — чоловіком, який не довіряв таблицям, відкритим офісам і, понад усе, ентузіазму."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"Possibly a fraud,\" Yara said.",
+          "translations": {
+            "uk": "— Можливо, шахрайство, — сказала Яра."
+          }
+        },
+        {
+          "text": "\"Or possibly the most generous referee in the country.\"",
+          "translations": {
+            "uk": "— А можливо, найщедріший рекомендатель у країні."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Walter picked up one letter, read the last line, and put it down rather more carefully than he had picked it up.",
+          "translations": {
+            "uk": "Волтер узяв один лист, прочитав останній рядок і поклав його назад значно обережніше, ніж брав."
+          }
+        },
+        {
+          "text": "\"Check it properly,\" he said on his way out.",
+          "translations": {
+            "uk": "— Перевір як слід, — кинув він, виходячи."
+          }
+        },
+        {
+          "text": "\"You know my rule: I don't hire talent, I hire people who finish things.\"",
+          "translations": {
+            "uk": "— Ти знаєш моє правило: я наймаю не таланти, я наймаю тих, хто доводить справи до кінця."
+          }
+        },
+        {
+          "text": "It was the closest thing he had to a motto, and he repeated it so often that nobody in the department heard it any more.",
+          "translations": {
+            "uk": "Це було щось на зразок його девізу, і він повторював його так часто, що ніхто у відділі вже не звертав на нього уваги."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The internet offered nothing.",
+          "translations": {
+            "uk": "Інтернет нічого не дав."
+          }
+        },
+        {
+          "text": "There was no W. Vance with a professional profile, no company, no school, not even a photograph from a charity fun run.",
+          "translations": {
+            "uk": "Жодного В. Венса з професійною сторінкою, жодної компанії, жодної школи — навіть фото з благодійного забігу."
+          }
+        },
+        {
+          "text": "Yara had met fake referees before, and they were always easy to find, because invented people work very hard at looking real.",
+          "translations": {
+            "uk": "Яра вже стикалася з фальшивими рекомендателями, і їх завжди було легко знайти, бо вигадані люди дуже стараються виглядати справжніми."
+          }
+        },
+        {
+          "text": "W. Vance, by contrast, seemed wholly indifferent to whether anyone believed in them at all.",
+          "translations": {
+            "uk": "А В. Венсу, навпаки, здавалося, було байдуже, чи хтось узагалі в нього вірить."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At half past five, when the office had emptied, she dialled the number on the cream paper.",
+          "translations": {
+            "uk": "О пів на шосту, коли офіс спорожнів, вона набрала номер із кремового паперу."
+          }
+        },
+        {
+          "text": "It rang for a long time.",
+          "translations": {
+            "uk": "Гудки тривали довго."
+          }
+        },
+        {
+          "text": "Then a man answered over a roar that sounded like a small aeroplane taking off.",
+          "translations": {
+            "uk": "Потім відповів чоловік, якого майже заглушав гуркіт, наче поруч злітав невеликий літак."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"Yiannis's Launderette, we close at six.\"",
+          "translations": {
+            "uk": "— Пральня «У Янніса», зачиняємося о шостій."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"I'm sorry, I think I have the wrong number,\" Yara said.",
+          "translations": {
+            "uk": "— Вибачте, здається, я помилилася номером, — сказала Яра."
+          }
+        },
+        {
+          "text": "\"I was looking for W. Vance.\"",
+          "translations": {
+            "uk": "— Я шукала В. Венса."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "There was a pause, and the roar of the machines dropped to a hum.",
+          "translations": {
+            "uk": "Запала пауза, і гуркіт машин стих до гудіння."
+          }
+        },
+        {
+          "text": "\"Winifred?\" the man said, and Yara could hear him smiling.",
+          "translations": {
+            "uk": "— Вініфред? — перепитав чоловік, і Яра почула, що він усміхається."
+          }
+        },
+        {
+          "text": "\"She's not here today. She only comes in on Thursdays.\"",
+          "translations": {
+            "uk": "— Сьогодні її немає. Вона приходить лише по четвергах."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"To do her washing?\"",
+          "translations": {
+            "uk": "— Попрати?"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"No,\" he said. \"To write her letters.\"",
+          "translations": {
+            "uk": "— Ні, — сказав він. — Писати свої листи."
+          }
+        }
+      ]
+    }
+  ]
+}

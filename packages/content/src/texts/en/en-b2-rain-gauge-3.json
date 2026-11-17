@@ -1,0 +1,318 @@
+{
+  "id": "text:en-b2-rain-gauge-3",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 5,
+  "format": "serial",
+  "title": "The Rain Gauge: Four in the Morning",
+  "titleI18n": {
+    "uk": "Дощомір: Четверта ранку"
+  },
+  "summaryI18n": {
+    "uk": "Ріс просиджує ніч за сараєм, щоб побачити, хто приносить у сад дощ. Відповідь його не дивує. Дивує те, що йому кажуть після.",
+    "en": "Rhys spends a night behind the shed to see who brings the rain into the garden. The answer does not surprise him. What he hears afterwards does."
+  },
+  "topics": ["climate", "home"],
+  "keywords": ["night", "shed", "boot", "water", "neighbour", "secret", "breakfast"],
+  "series": {
+    "id": "series:en-b2-rain-gauge",
+    "episode": 3,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Rhys had been looking after Mrs Sutton's rain gauge for ten days.",
+          "translations": {
+            "uk": "Ріс доглядав за дощоміром місіс Саттон уже десять днів."
+          }
+        },
+        {
+          "text": "On three of those days it had been full of rain that nobody else in the village had seen.",
+          "translations": {
+            "uk": "І три з них той був повний дощу, якого більше ніхто в селі не бачив."
+          }
+        },
+        {
+          "text": "He was fairly sure he knew who was responsible.",
+          "translations": {
+            "uk": "Він був майже певен, що знає, хто за цим стоїть."
+          }
+        },
+        {
+          "text": "He wanted to be completely sure before he said a word, because the man he suspected had given him lemonade and talked to him about cricket for forty minutes.",
+          "translations": {
+            "uk": "Але хотів бути цілком певним, перш ніж сказати хоч слово, бо чоловік, якого він підозрював, пригощав його лимонадом і сорок хвилин розповідав про крикет."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "So on Thursday night he told his mother he was going to bed early, which she found so suspicious that she nearly followed him.",
+          "translations": {
+            "uk": "Тож у четвер увечері він сказав мамі, що ляже рано, і це здалося їй таким підозрілим, що вона мало не пішла слідом."
+          }
+        },
+        {
+          "text": "At midnight he climbed out of the kitchen window with a blanket, a packet of biscuits and a bottle of cold tea.",
+          "translations": {
+            "uk": "Опівночі він виліз у кухонне вікно з ковдрою, пачкою печива і пляшкою холодного чаю."
+          }
+        },
+        {
+          "text": "He let himself into Mrs Sutton's garden through the side gate and sat down behind the shed.",
+          "translations": {
+            "uk": "Відчинив своїм ключем бічну хвіртку в сад місіс Саттон і сів за сараєм."
+          }
+        },
+        {
+          "text": "From there he could see the gauge, the water butt and the gap in the hedge.",
+          "translations": {
+            "uk": "Звідти було видно дощомір, бочку для води й шпарину в живоплоті."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Nobody tells you how long a night is when you are waiting for something.",
+          "translations": {
+            "uk": "Ніхто не попереджає, яка довга ніч, коли чогось чекаєш."
+          }
+        },
+        {
+          "text": "At one o'clock an owl landed on the greenhouse roof, looked at him with deep disapproval and left.",
+          "translations": {
+            "uk": "О першій на дах теплиці сіла сова, подивилася на нього з глибоким осудом і полетіла."
+          }
+        },
+        {
+          "text": "At two he ate the last biscuit.",
+          "translations": {
+            "uk": "О другій він з'їв останнє печиво."
+          }
+        },
+        {
+          "text": "At three he was cold, bored and seriously considering a career that did not involve weather.",
+          "translations": {
+            "uk": "О третій йому було холодно, нудно, і він серйозно обмірковував професію, що не має нічого спільного з погодою."
+          }
+        },
+        {
+          "text": "June nights are short, though, and by half past three the sky over the hill had turned the colour of weak tea.",
+          "translations": {
+            "uk": "Але червневі ночі короткі, і о пів на четверту небо над пагорбом уже стало кольору слабкого чаю."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At ten past four, the hedge moved.",
+          "translations": {
+            "uk": "О десятій на п'яту живопліт ворухнувся."
+          }
+        },
+        {
+          "text": "A tall figure pushed through the gap, carrying a watering can in one hand and a small plastic jug in the other.",
+          "translations": {
+            "uk": "Крізь шпарину проліз високий силует із лійкою для поливу в одній руці й маленьким пластиковим глечиком в іншій."
+          }
+        },
+        {
+          "text": "He was wearing striped pyjamas, wellington boots and a cardigan with leather patches on the elbows.",
+          "translations": {
+            "uk": "На ньому була смугаста піжама, гумові чоботи й кардиган зі шкіряними латками на ліктях."
+          }
+        },
+        {
+          "text": "He walked down to the water butt, filled the can, and came back up the garden with the slow, careful steps of a man who had done this before.",
+          "translations": {
+            "uk": "Він спустився до бочки, наповнив лійку і повернувся вгору садом повільними, обережними кроками людини, яка робить це не вперше."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then he did something Rhys had not expected.",
+          "translations": {
+            "uk": "А потім зробив те, чого Ріс не очікував."
+          }
+        },
+        {
+          "text": "He did not simply pour the water into the funnel.",
+          "translations": {
+            "uk": "Він не просто вилив воду в лійку дощоміра."
+          }
+        },
+        {
+          "text": "He filled the little jug, held it up to the light, poured a little back and checked it again.",
+          "translations": {
+            "uk": "Він наповнив глечик, підніс його до світла, трохи відлив і ще раз перевірив."
+          }
+        },
+        {
+          "text": "Only then did he empty it into the gauge, very gently, so that it would look like rain.",
+          "translations": {
+            "uk": "Лише тоді вилив його в дощомір — дуже обережно, щоб це скидалося на дощ."
+          }
+        },
+        {
+          "text": "Finally he took a notebook out of his pyjama pocket and wrote something down.",
+          "translations": {
+            "uk": "Насамкінець дістав із кишені піжами записник і щось занотував."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Rhys stood up.",
+          "translations": {
+            "uk": "Ріс підвівся."
+          }
+        },
+        {
+          "text": "His legs had gone to sleep, and he stood up much less impressively than he had planned.",
+          "translations": {
+            "uk": "Ноги в нього затерпли, і підвівся він далеко не так ефектно, як планував."
+          }
+        },
+        {
+          "text": "\"Good morning, Ronald,\" he said.",
+          "translations": {
+            "uk": "— Доброго ранку, Рональде, — сказав він."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Ronald dropped the jug.",
+          "translations": {
+            "uk": "Рональд упустив глечик."
+          }
+        },
+        {
+          "text": "For a moment the two of them looked at each other across the wet grass, and nobody said anything.",
+          "translations": {
+            "uk": "Якусь мить вони дивилися один на одного через мокру траву, і ніхто не промовив ані слова."
+          }
+        },
+        {
+          "text": "Then Ronald picked the jug up, wiped it on his cardigan and nodded, as if they had met at a bus stop.",
+          "translations": {
+            "uk": "Потім Рональд підняв глечик, витер його об кардиган і кивнув, наче вони зустрілися на автобусній зупинці."
+          }
+        },
+        {
+          "text": "\"Good morning, Rhys.",
+          "translations": {
+            "uk": "— Доброго ранку, Рісе."
+          }
+        },
+        {
+          "text": "I suppose you would like an explanation.\"",
+          "translations": {
+            "uk": "Гадаю, ти хотів би почути пояснення."
+          }
+        },
+        {
+          "text": "\"I'd like a reason not to tell Mrs Sutton.\"",
+          "translations": {
+            "uk": "— Я хотів би почути причину не розповідати місіс Саттон."
+          }
+        },
+        {
+          "text": "\"That,\" said Ronald, \"is the one thing you mustn't do.\"",
+          "translations": {
+            "uk": "— Це, — сказав Рональд, — єдине, чого тобі робити не можна."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He said it so seriously that Rhys forgot to be angry.",
+          "translations": {
+            "uk": "Він сказав це так серйозно, що Ріс забув сердитися."
+          }
+        },
+        {
+          "text": "\"Why not?\"",
+          "translations": {
+            "uk": "— Чому?"
+          }
+        },
+        {
+          "text": "Ronald looked at the gauge, then at the greenhouse, then at the house, as though he were checking that nobody else was listening at four in the morning.",
+          "translations": {
+            "uk": "Рональд глянув на дощомір, потім на теплицю, потім на будинок, ніби перевіряв, чи хтось іще не підслуховує о четвертій ранку."
+          }
+        },
+        {
+          "text": "\"Not here,\" he said.",
+          "translations": {
+            "uk": "— Не тут, — сказав він."
+          }
+        },
+        {
+          "text": "\"Come over for breakfast at eight.",
+          "translations": {
+            "uk": "— Приходь на сніданок о восьмій."
+          }
+        },
+        {
+          "text": "I make very good eggs.",
+          "translations": {
+            "uk": "Я дуже добре готую яйця."
+          }
+        },
+        {
+          "text": "And bring the book with you, because there's something in it that you haven't noticed.\"",
+          "translations": {
+            "uk": "І принеси журнал, бо там є дещо, чого ти не помітив."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He went back through the hedge, leaving Rhys alone in the garden with an empty biscuit packet and the gauge.",
+          "translations": {
+            "uk": "Він пішов назад крізь живопліт, лишивши Ріса самого в саду з порожньою пачкою від печива і дощоміром."
+          }
+        },
+        {
+          "text": "At nine o'clock exactly, Rhys lifted the funnel.",
+          "translations": {
+            "uk": "Рівно о дев'ятій Ріс підняв лійку."
+          }
+        },
+        {
+          "text": "Five millimetres.",
+          "translations": {
+            "uk": "П'ять міліметрів."
+          }
+        },
+        {
+          "text": "He wrote it down, because that was what the gauge said, and then he opened the book at the first page of June and began to read it very carefully.",
+          "translations": {
+            "uk": "Він записав їх, бо саме це показував дощомір, а потім розгорнув журнал на першій сторінці червня і почав дуже уважно читати."
+          }
+        }
+      ]
+    }
+  ]
+}

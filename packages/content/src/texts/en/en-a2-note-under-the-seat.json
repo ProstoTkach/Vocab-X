@@ -1,0 +1,97 @@
+{
+  "id": "text:en-a2-note-under-the-seat",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 1,
+  "format": "letter",
+  "title": "A Note Under the Seat",
+  "titleI18n": {
+    "uk": "Записка під сідлом"
+  },
+  "summaryI18n": {
+    "uk": "Дванадцятирічна Нелл продає свій велосипед і пише новому власникові кілька важливих порад.",
+    "en": "Twelve-year-old Nell sells her bike and writes a few important tips for the new owner."
+  },
+  "topics": ["sport", "social"],
+  "keywords": ["bike", "owner", "bell", "sell", "save", "letter"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Dear new owner,",
+          "translations": {
+            "uk": "Дорогий новий власнику!"
+          }
+        },
+        {
+          "text": "This is Mister Wheels.",
+          "translations": {
+            "uk": "Це Містер Колесо."
+          }
+        },
+        {
+          "text": "He is eight years old, and he is faster than he looks.",
+          "translations": {
+            "uk": "Йому вісім років, і він швидший, ніж здається."
+          }
+        },
+        {
+          "text": "The bell is broken, so you have to sing loudly.",
+          "translations": {
+            "uk": "Дзвоник зламаний, тож доведеться голосно співати."
+          }
+        },
+        {
+          "text": "He turns left better than right.",
+          "translations": {
+            "uk": "Ліворуч він повертає краще, ніж праворуч."
+          }
+        },
+        {
+          "text": "Please keep him dry, because he hates rain.",
+          "translations": {
+            "uk": "Будь ласка, бережи його від дощу — він його ненавидить."
+          }
+        },
+        {
+          "text": "On Saturdays, we always went to the lake, so he knows the way.",
+          "translations": {
+            "uk": "Щосуботи ми їздили до озера, тож дорогу він знає."
+          }
+        },
+        {
+          "text": "I'm selling him because my legs are too long now.",
+          "translations": {
+            "uk": "Я продаю його, бо мої ноги тепер задовгі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Love from Nell, 12 years old",
+          "translations": {
+            "uk": "З любов'ю, Нелл, 12 років"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "P.S. I put all my pocket money in a box now.",
+          "translations": {
+            "uk": "P.S. Тепер я складаю всі кишенькові гроші в скриньку."
+          }
+        },
+        {
+          "text": "Next summer, can I buy him back?",
+          "translations": {
+            "uk": "Можна я наступного літа викуплю його назад?"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "id": "text:en-a2-chalk-arrows-3",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 5,
+  "format": "serial",
+  "title": "Chalk Arrows: Six in the Morning",
+  "titleI18n": {
+    "uk": "Стрілки крейдою: о шостій ранку"
+  },
+  "summaryI18n": {
+    "uk": "Ванда приходить у парк затемна, щоб нарешті побачити, хто малює стрілки.",
+    "en": "Wanda comes to the park before it is light to see, at last, who draws the arrows."
+  },
+  "topics": ["sport", "social"],
+  "keywords": ["arrow", "park", "morning", "chase", "hut", "secret"],
+  "series": {
+    "id": "series:en-a2-chalk-arrows",
+    "episode": 3,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "For three weeks, somebody drew white arrows for the beginners in Elm Park.",
+          "translations": {
+            "uk": "Три тижні хтось малював білі стрілки для початківців у парку Ельм."
+          }
+        },
+        {
+          "text": "The arrows showed the way, and short messages told them not to stop.",
+          "translations": {
+            "uk": "Стрілки показували дорогу, а короткі написи казали не зупинятися."
+          }
+        },
+        {
+          "text": "Then one message had Jodie's name in it.",
+          "translations": {
+            "uk": "А тоді в одному написі з'явилося ім'я Джоді."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Wednesday, Jodie didn't come.",
+          "translations": {
+            "uk": "У середу Джоді не прийшла."
+          }
+        },
+        {
+          "text": "Wanda and Mr Okoro ran alone, and it was not the same.",
+          "translations": {
+            "uk": "Ванда й пан Окоро бігали самі, і це було не те."
+          }
+        },
+        {
+          "text": "“We need to find this person,” said Mr Okoro.",
+          "translations": {
+            "uk": "— Нам треба знайти цю людину, — сказав пан Окоро."
+          }
+        },
+        {
+          "text": "“Or we're going to lose Jodie.”",
+          "translations": {
+            "uk": "— Інакше ми втратимо Джоді."
+          }
+        },
+        {
+          "text": "“I have a plan,” said Wanda.",
+          "translations": {
+            "uk": "— У мене є план, — сказала Ванда."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Saturday, she got up at half past five.",
+          "translations": {
+            "uk": "У суботу вона встала о пів на шосту."
+          }
+        },
+        {
+          "text": "It was still dark when she arrived at the park.",
+          "translations": {
+            "uk": "Коли вона дійшла до парку, було ще темно."
+          }
+        },
+        {
+          "text": "She hid behind the big tree near the gate and waited.",
+          "translations": {
+            "uk": "Вона сховалася за великим деревом біля воріт і чекала."
+          }
+        },
+        {
+          "text": "It was very cold.",
+          "translations": {
+            "uk": "Було дуже холодно."
+          }
+        },
+        {
+          "text": "A bird started to sing, then another.",
+          "translations": {
+            "uk": "Заспівала одна пташка, потім інша."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At twenty past six, somebody came along the path.",
+          "translations": {
+            "uk": "О шостій двадцять доріжкою хтось ішов."
+          }
+        },
+        {
+          "text": "The person wore a long dark coat with a hood.",
+          "translations": {
+            "uk": "Людина була в довгому темному пальті з каптуром."
+          }
+        },
+        {
+          "text": "Every few metres, they stopped, bent down and drew something.",
+          "translations": {
+            "uk": "Через кожні кілька метрів вона зупинялася, нахилялася й щось малювала."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Wanda stepped out from behind the tree.",
+          "translations": {
+            "uk": "Ванда вийшла з-за дерева."
+          }
+        },
+        {
+          "text": "“Hello?” she said.",
+          "translations": {
+            "uk": "— Добрий день? — сказала вона."
+          }
+        },
+        {
+          "text": "The person in the hood jumped, and then they ran.",
+          "translations": {
+            "uk": "Людина в каптурі здригнулася, а тоді кинулася бігти."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Wanda ran after them.",
+          "translations": {
+            "uk": "Ванда побігла слідом."
+          }
+        },
+        {
+          "text": "Three weeks ago, she couldn't run for a bus.",
+          "translations": {
+            "uk": "Три тижні тому вона не могла добігти до автобуса."
+          }
+        },
+        {
+          "text": "Now she ran past the lake and over the old bridge, and she didn't stop.",
+          "translations": {
+            "uk": "А тепер вона пробігла повз озеро, через старий місток — і не зупинилася."
+          }
+        },
+        {
+          "text": "She was nearly behind them.",
+          "translations": {
+            "uk": "Вона майже наздогнала."
+          }
+        },
+        {
+          "text": "But the person in the hood was faster.",
+          "translations": {
+            "uk": "Але людина в каптурі була швидша."
+          }
+        },
+        {
+          "text": "They turned into the trees near Mr Fenwick's hut, and they were gone.",
+          "translations": {
+            "uk": "Вона звернула між дерева біля будки пана Фенвіка — і зникла."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Wanda stopped, breathing hard.",
+          "translations": {
+            "uk": "Ванда зупинилася, важко дихаючи."
+          }
+        },
+        {
+          "text": "On the path, there was a small piece of white chalk.",
+          "translations": {
+            "uk": "На доріжці лежав маленький шматочок білої крейди."
+          }
+        },
+        {
+          "text": "She picked it up.",
+          "translations": {
+            "uk": "Вона підняла його."
+          }
+        },
+        {
+          "text": "There was a light in the window of the hut.",
+          "translations": {
+            "uk": "У вікні будки світилося."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She knocked on the door.",
+          "translations": {
+            "uk": "Вона постукала у двері."
+          }
+        },
+        {
+          "text": "After a long minute, Mr Fenwick opened it.",
+          "translations": {
+            "uk": "Довгу хвилину ніхто не відчиняв, а тоді вийшов пан Фенвік."
+          }
+        },
+        {
+          "text": "He had his green jacket on, and his face was red.",
+          "translations": {
+            "uk": "Він був у своїй зеленій куртці, а обличчя в нього було червоне."
+          }
+        },
+        {
+          "text": "“What?” he said.",
+          "translations": {
+            "uk": "— Що? — спитав він."
+          }
+        },
+        {
+          "text": "“Did somebody run past here?” asked Wanda.",
+          "translations": {
+            "uk": "— Тут хтось пробігав? — спитала Ванда."
+          }
+        },
+        {
+          "text": "“Nobody runs in my park at six in the morning,” he said.",
+          "translations": {
+            "uk": "— О шостій ранку в моєму парку ніхто не бігає, — сказав він."
+          }
+        },
+        {
+          "text": "“Go home.”",
+          "translations": {
+            "uk": "— Ідіть додому."
+          }
+        },
+        {
+          "text": "And he closed the door.",
+          "translations": {
+            "uk": "І зачинив двері."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At seven, Mr Okoro arrived at the gate.",
+          "translations": {
+            "uk": "О сьомій до воріт прийшов пан Окоро."
+          }
+        },
+        {
+          "text": "Five minutes later, a car stopped, and Jodie got out.",
+          "translations": {
+            "uk": "За п'ять хвилин зупинилася машина, і з неї вийшла Джоді."
+          }
+        },
+        {
+          "text": "“My mum says I have to finish what I start,” she said.",
+          "translations": {
+            "uk": "— Мама каже, що я маю доводити почате до кінця, — сказала вона."
+          }
+        },
+        {
+          "text": "But she put her phone in her pocket.",
+          "translations": {
+            "uk": "Але телефон поклала в кишеню."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Wanda told them about the person in the hood.",
+          "translations": {
+            "uk": "Ванда розповіла їм про людину в каптурі."
+          }
+        },
+        {
+          "text": "Then she looked back at the hut.",
+          "translations": {
+            "uk": "Тоді озирнулася на будку."
+          }
+        },
+        {
+          "text": "Mr Fenwick stood at the window and watched them.",
+          "translations": {
+            "uk": "Пан Фенвік стояв біля вікна й дивився на них."
+          }
+        },
+        {
+          "text": "Wanda looked at the chalk in her hand.",
+          "translations": {
+            "uk": "Ванда глянула на крейду в руці."
+          }
+        },
+        {
+          "text": "Then she remembered his white hands.",
+          "translations": {
+            "uk": "І згадала його білі руки."
+          }
+        },
+        {
+          "text": "Was it really paint?",
+          "translations": {
+            "uk": "Чи справді то була фарба?"
+          }
+        }
+      ]
+    }
+  ]
+}

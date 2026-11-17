@@ -1,0 +1,296 @@
+{
+  "id": "text:en-b1-night-bus-6",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Night Bus: Under the Bridge",
+  "titleI18n": {
+    "uk": "Нічний автобус: під мостом"
+  },
+  "summaryI18n": {
+    "uk": "Між щоглою і мостом лишаються лічені секунди. Нора має згадати, що колись придумала дев'ятирічна дівчинка.",
+    "en": "There are only seconds between the mast and the bridge. Nora must remember an idea a nine-year-old girl once had."
+  },
+  "topics": ["travel"],
+  "keywords": ["bridge", "mast", "river", "morning", "boat", "home", "routine"],
+  "series": {
+    "id": "series:en-b1-night-bus",
+    "episode": 6,
+    "of": 6
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "All night Nora had sailed home from Gull Point in her blue boat, with an orange cat at the front.",
+          "translations": {
+            "uk": "Усю ніч Нора пливла додому з Чаячого Мису своїм синім човном, а на носі сиділа руда кішка."
+          }
+        },
+        {
+          "text": "Now the bridge on Mill Road was coming closer, and the mast was too tall to go under it.",
+          "translations": {
+            "uk": "Тепер міст на Мілл-роуд наближався, а щогла була зависока, щоб пройти під ним."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She tried to turn the boat, but the river was too strong.",
+          "translations": {
+            "uk": "Вона спробувала розвернути човен, але течія була надто сильна."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then she remembered her own letter.",
+          "translations": {
+            "uk": "І тут вона згадала свій лист."
+          }
+        },
+        {
+          "text": "“The mast must come down, because the bridge on Mill Road is very low.”",
+          "translations": {
+            "uk": "«Щогла має опускатися, бо міст на Мілл-роуд дуже низький»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Felix,” she said, “please tell me you read the whole thing.”",
+          "translations": {
+            "uk": "«Феліксе, — сказала вона, — скажіть, що ви дочитали до кінця»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At the bottom of the mast she found a metal pin with a small wooden heart tied to it.",
+          "translations": {
+            "uk": "Біля основи щогли вона знайшла металевий штир із прив'язаним до нього дерев'яним серденьком."
+          }
+        },
+        {
+          "text": "She pulled it.",
+          "translations": {
+            "uk": "Вона смикнула його."
+          }
+        },
+        {
+          "text": "The mast fell back slowly, like a tired person lying down, and landed along the boat with a soft sound.",
+          "translations": {
+            "uk": "Щогла повільно відхилилася назад, наче втомлена людина лягає, і з тихим стуком лягла вздовж човна."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Ginger jumped out of the way just in time.",
+          "translations": {
+            "uk": "Джинджер ледь устигла відскочити."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The boat passed under the bridge.",
+          "translations": {
+            "uk": "Човен пройшов під мостом."
+          }
+        },
+        {
+          "text": "For a moment everything was dark and smelled of old stone.",
+          "translations": {
+            "uk": "На мить усе стало темним і запахло старим каменем."
+          }
+        },
+        {
+          "text": "Then they were out in the morning light, on the other side.",
+          "translations": {
+            "uk": "А тоді вони вийшли на ранкове світло з іншого боку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Nora tied the boat to the old steps below Mill Road.",
+          "translations": {
+            "uk": "Нора прив'язала човен до старих сходів під Мілл-роуд."
+          }
+        },
+        {
+          "text": "Her hands were shaking, and her shoes were wet.",
+          "translations": {
+            "uk": "Руки в неї тремтіли, а черевики були мокрі."
+          }
+        },
+        {
+          "text": "It was half past six.",
+          "translations": {
+            "uk": "Була пів на сьому."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Above her, the first 47 bus of the day stopped on the bridge.",
+          "translations": {
+            "uk": "Над нею на мосту зупинився перший за день сорок сьомий."
+          }
+        },
+        {
+          "text": "It was the ordinary bus, with the ordinary driver, who was eating a sandwich and did not look down.",
+          "translations": {
+            "uk": "Звичайний автобус зі звичайним водієм, який їв бутерброд і не дивився вниз."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then her phone found a signal and began to buzz.",
+          "translations": {
+            "uk": "Тоді телефон зловив сигнал і почав вібрувати."
+          }
+        },
+        {
+          "text": "There was one message from a number she didn't know.",
+          "translations": {
+            "uk": "Прийшло одне повідомлення з незнайомого номера."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Did she get home safely? F.”",
+          "translations": {
+            "uk": "«Вона дісталася додому ціла? Ф.»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Nora took a photo of the boat, with Ginger asleep on the folded sail, and sent it.",
+          "translations": {
+            "uk": "Нора сфотографувала човен із Джинджер, що спала на складеному вітрилі, і надіслала."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“She did,” she wrote.",
+          "translations": {
+            "uk": "«Дісталася», — написала вона."
+          }
+        },
+        {
+          "text": "“But I think I've stolen your cat.”",
+          "translations": {
+            "uk": "«Але, здається, я вкрала вашу кішку»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The answer came quickly.",
+          "translations": {
+            "uk": "Відповідь прийшла швидко."
+          }
+        },
+        {
+          "text": "“You didn't steal her.",
+          "translations": {
+            "uk": "«Ви її не вкрали."
+          }
+        },
+        {
+          "text": "She chose you.",
+          "translations": {
+            "uk": "Вона вас вибрала."
+          }
+        },
+        {
+          "text": "She's been waiting twenty years too.”",
+          "translations": {
+            "uk": "Вона теж чекала двадцять років»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Nora sat down on the steps.",
+          "translations": {
+            "uk": "Нора сіла на сходи."
+          }
+        },
+        {
+          "text": "In three years she had never been late for work, not even once.",
+          "translations": {
+            "uk": "За три роки вона жодного разу не запізнилася на роботу."
+          }
+        },
+        {
+          "text": "She opened a new message to her boss and thought about it for a long moment.",
+          "translations": {
+            "uk": "Вона відкрила нове повідомлення начальниці й довго думала."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“I won't be in today,” she typed.",
+          "translations": {
+            "uk": "«Сьогодні мене не буде», — набрала вона."
+          }
+        },
+        {
+          "text": "“I have a boat to look after.”",
+          "translations": {
+            "uk": "«Мені треба доглянути човен»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then she turned off her phone and sat in the sun, next to the cat, and listened to the river.",
+          "translations": {
+            "uk": "Потім вимкнула телефон і сиділа на сонці поруч із кішкою, слухаючи річку."
+          }
+        }
+      ]
+    }
+  ]
+}

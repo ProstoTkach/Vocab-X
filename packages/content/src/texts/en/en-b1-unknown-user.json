@@ -1,0 +1,194 @@
+{
+  "id": "text:en-b1-unknown-user",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 1,
+  "format": "chat",
+  "title": "Unknown User",
+  "titleI18n": {
+    "uk": "Невідомий користувач"
+  },
+  "summaryI18n": {
+    "uk": "Новий розумний замок на вхідних дверях не впізнає Ґейба. А надворі дощ.",
+    "en": "The new smart lock on the front door does not recognise Gabe. And it is raining."
+  },
+  "topics": ["tech"],
+  "keywords": ["lock", "door", "face", "app", "rain", "cat"],
+  "paragraphs": [
+    {
+      "speaker": "Gabe",
+      "sentences": [
+        {
+          "text": "Flora, are you awake?",
+          "translations": {
+            "uk": "Флоро, ти не спиш?"
+          }
+        },
+        {
+          "text": "The new lock doesn't recognise my face.",
+          "translations": {
+            "uk": "Новий замок не впізнає моє обличчя."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Flora",
+      "sentences": [
+        {
+          "text": "Did you try smiling?",
+          "translations": {
+            "uk": "А ти пробував усміхнутися?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gabe",
+      "sentences": [
+        {
+          "text": "I've tried smiling, not smiling and crying a little.",
+          "translations": {
+            "uk": "Я пробував усміхатися, не всміхатися й трохи поплакати."
+          }
+        },
+        {
+          "text": "It's raining.",
+          "translations": {
+            "uk": "Іде дощ."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Flora",
+      "sentences": [
+        {
+          "text": "Wait, I'll open it from the app.",
+          "translations": {
+            "uk": "Чекай, відкрию з застосунку."
+          }
+        },
+        {
+          "text": "Done?",
+          "translations": {
+            "uk": "Готово?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gabe",
+      "sentences": [
+        {
+          "text": "No.",
+          "translations": {
+            "uk": "Ні."
+          }
+        },
+        {
+          "text": "It says “Unknown user”.",
+          "translations": {
+            "uk": "Пише: «Невідомий користувач»."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Flora",
+      "sentences": [
+        {
+          "text": "Strange.",
+          "translations": {
+            "uk": "Дивно."
+          }
+        },
+        {
+          "text": "It let Gizmo in an hour ago.",
+          "translations": {
+            "uk": "Годину тому він впустив Ґізмо."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gabe",
+      "sentences": [
+        {
+          "text": "The cat?",
+          "translations": {
+            "uk": "Кота?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Flora",
+      "sentences": [
+        {
+          "text": "Oh no.",
+          "translations": {
+            "uk": "Ой, ні."
+          }
+        },
+        {
+          "text": "I think when I set it up, I scanned the cat instead of you.",
+          "translations": {
+            "uk": "Здається, коли я його налаштовувала, то відсканувала кота замість тебе."
+          }
+        },
+        {
+          "text": "You were both asleep on the sofa.",
+          "translations": {
+            "uk": "Ви обидва спали на дивані."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gabe",
+      "sentences": [
+        {
+          "text": "So the cat can open our door and I can't.",
+          "translations": {
+            "uk": "Тобто кіт може відчинити наші двері, а я — ні."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Flora",
+      "sentences": [
+        {
+          "text": "Find him and hold him up to the camera.",
+          "translations": {
+            "uk": "Знайди його й підніми до камери."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gabe",
+      "sentences": [
+        {
+          "text": "It worked.",
+          "translations": {
+            "uk": "Спрацювало."
+          }
+        },
+        {
+          "text": "I'm in.",
+          "translations": {
+            "uk": "Я вдома."
+          }
+        },
+        {
+          "text": "He wants dinner as payment.",
+          "translations": {
+            "uk": "Він хоче вечерю як оплату."
+          }
+        }
+      ]
+    }
+  ]
+}

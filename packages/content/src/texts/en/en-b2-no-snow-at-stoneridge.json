@@ -1,0 +1,471 @@
+{
+  "id": "text:en-b2-no-snow-at-stoneridge",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 8,
+  "format": "story",
+  "title": "No Snow at Stoneridge",
+  "titleI18n": {
+    "uk": "Без снігу в Стоунріджі"
+  },
+  "summaryI18n": {
+    "uk": "Найтепліший січень на пам'яті: підйомники стоять, а Сорша мусить цілий тиждень давати лижні уроки родині з шести людей. Без снігу. Дідусь тим часом мовчки дивиться на північний схил.",
+    "en": "It is the warmest January anyone remembers, the lifts are closed, and Sorcha has to give a family of six a week of ski lessons without any snow. Meanwhile the grandfather silently watches the north slope."
+  },
+  "topics": ["climate", "travel"],
+  "keywords": ["ski", "snow", "mountain", "instructor", "winter", "grandfather", "hut", "photo"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "On the first Monday in January it was eleven degrees at the top of the mountain, and the grass on the beginners' slope was green.",
+          "translations": {
+            "uk": "Першого понеділка січня на вершині гори було одинадцять градусів, а трава на схилі для початківців зеленіла."
+          }
+        },
+        {
+          "text": "Sorcha stood at the bottom of the closed lift in her red instructor's jacket and watched a family of six climb out of a minibus with their skis.",
+          "translations": {
+            "uk": "Сорша стояла біля закритого підйомника у своїй червоній інструкторській куртці й дивилася, як із мікроавтобуса з лижами вилазить родина з шести людей."
+          }
+        },
+        {
+          "text": "They were the only guests who had refused to cancel.",
+          "translations": {
+            "uk": "Це були єдині гості, які відмовилися скасувати бронювання."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"Keep them happy,\" her manager had told her that morning.",
+          "translations": {
+            "uk": "— Зроби так, щоб вони були задоволені, — сказав їй того ранку менеджер."
+          }
+        },
+        {
+          "text": "\"If they ask for their money back, we can't pay it, and if we can't pay it, we close in February.\"",
+          "translations": {
+            "uk": "— Якщо вони попросять гроші назад, ми не зможемо їх повернути, а якщо не зможемо — у лютому закриємося."
+          }
+        },
+        {
+          "text": "He did not need to finish the sentence.",
+          "translations": {
+            "uk": "Йому не треба було закінчувати речення."
+          }
+        },
+        {
+          "text": "Sorcha had taught at Stoneridge for eight winters, and three of them had been like this.",
+          "translations": {
+            "uk": "Сорша викладала в Стоунріджі вісім зим, і три з них були такими."
+          }
+        },
+        {
+          "text": "She had an application for an office job in the city on her laptop, filled in and not yet sent.",
+          "translations": {
+            "uk": "У ноутбуці в неї була заява на офісну роботу в місті — заповнена, але ще не надіслана."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The family were called the Reids.",
+          "translations": {
+            "uk": "Родина звалася Рід."
+          }
+        },
+        {
+          "text": "There were two parents who looked tired, two children who looked furious, a teenage cousin who did not look up from his phone, and a grandfather.",
+          "translations": {
+            "uk": "Там були двоє батьків, які мали втомлений вигляд, двоє дітей, які мали лютий вигляд, кузен-підліток, який не відривався від телефона, і дідусь."
+          }
+        },
+        {
+          "text": "The grandfather was called Sebastian.",
+          "translations": {
+            "uk": "Дідуся звали Себастьян."
+          }
+        },
+        {
+          "text": "He was over eighty, very straight and very quiet, and he carried an old wooden walking stick with a leather strap, which he held the way skiers hold a pole.",
+          "translations": {
+            "uk": "Йому було за вісімдесят, він тримався дуже рівно й мовчав, а в руці мав старий дерев'яний ціпок зі шкіряною петлею й тримав його так, як лижники тримають палицю."
+          }
+        },
+        {
+          "text": "While his family complained, he stood a little apart and looked up at the north side of the mountain.",
+          "translations": {
+            "uk": "Поки родина скаржилася, він стояв трохи осторонь і дивився на північний бік гори."
+          }
+        },
+        {
+          "text": "There, in the shadow of the rocks, a thin line of old snow still lay.",
+          "translations": {
+            "uk": "Там, у тіні скель, ще лежала тонка смужка старого снігу."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Sorcha did her best.",
+          "translations": {
+            "uk": "Сорша робила все, що могла."
+          }
+        },
+        {
+          "text": "On Monday she taught the children to ski on the grass, which was possible for about four minutes before they fell over and refused to get up.",
+          "translations": {
+            "uk": "У понеділок вона вчила дітей кататися на лижах по траві, що вдавалося хвилини чотири, а потім вони падали й відмовлялися вставати."
+          }
+        },
+        {
+          "text": "On Tuesday she borrowed plastic sledges from the café and took everyone down the beginners' slope, which was fun until it started to rain.",
+          "translations": {
+            "uk": "У вівторок позичила в кафе пластикові санки й повезла всіх униз схилом для початківців — було весело, аж поки не почався дощ."
+          }
+        },
+        {
+          "text": "On Wednesday the resort switched on its old snow machine to make a small white area by the car park.",
+          "translations": {
+            "uk": "У середу курорт увімкнув свою стару снігову гармату, щоб зробити невеликий білий майданчик біля стоянки."
+          }
+        },
+        {
+          "text": "It produced a pile of wet ice about the size of a bed and then broke down with a sound like a sigh.",
+          "translations": {
+            "uk": "Вона видала купу мокрого льоду завбільшки з ліжко, а потім зламалася зі звуком, схожим на зітхання."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The children wanted to go home.",
+          "translations": {
+            "uk": "Діти хотіли додому."
+          }
+        },
+        {
+          "text": "The parents were too polite to say so, but Sorcha could see them reading the cancellation terms on their phones at dinner.",
+          "translations": {
+            "uk": "Батьки були надто ввічливі, щоб так сказати, але Сорша бачила, як вони за вечерею читають у телефонах умови скасування."
+          }
+        },
+        {
+          "text": "The teenage cousin had discovered that the only place with a signal was the roof of the ski shop, and spent most of his time up there.",
+          "translations": {
+            "uk": "Кузен-підліток з'ясував, що зв'язок є тільки на даху лижної крамниці, і проводив там більшу частину часу."
+          }
+        },
+        {
+          "text": "Only Sebastian seemed content.",
+          "translations": {
+            "uk": "Тільки Себастьян здавався задоволеним."
+          }
+        },
+        {
+          "text": "He watched every failed activity with great patience and said almost nothing, except once, on the sledges, when he told his grandson to lean back on the corners.",
+          "translations": {
+            "uk": "Він дивився на кожну невдалу затію з великим терпінням і майже нічого не казав, хіба що раз, на санках, порадив онукові відхилятися назад на поворотах."
+          }
+        },
+        {
+          "text": "He said it like someone who knew.",
+          "translations": {
+            "uk": "Сказав це як людина, яка знає."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Wednesday evening Sorcha sat in the empty instructors' room and opened the job application.",
+          "translations": {
+            "uk": "У середу ввечері Сорша сіла в порожній інструкторській і відкрила заяву на роботу."
+          }
+        },
+        {
+          "text": "She was about to press send when there was a knock at the door.",
+          "translations": {
+            "uk": "Вона вже збиралася натиснути «надіслати», коли в двері постукали."
+          }
+        },
+        {
+          "text": "It was Sebastian, holding his walking stick.",
+          "translations": {
+            "uk": "Це був Себастьян зі своїм ціпком."
+          }
+        },
+        {
+          "text": "\"I wonder,\" he said, \"whether you know the old hut on the north side, above the rocks.",
+          "translations": {
+            "uk": "— Цікаво, — сказав він, — чи знаєте ви стару хатину на північному боці, над скелями."
+          }
+        },
+        {
+          "text": "The one with the green door.\"",
+          "translations": {
+            "uk": "Ту, що із зеленими дверима."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She knew it.",
+          "translations": {
+            "uk": "Вона знала."
+          }
+        },
+        {
+          "text": "It was a two-hour walk on a steep path, and nobody had used it for years, because the lifts had been built on the other side.",
+          "translations": {
+            "uk": "До неї було дві години крутою стежкою, і нею ніхто роками не ходив, бо підйомники збудували з іншого боку."
+          }
+        },
+        {
+          "text": "She asked whether he was sure he could manage the walk.",
+          "translations": {
+            "uk": "Вона спитала, чи він певен, що подужає дорогу."
+          }
+        },
+        {
+          "text": "\"I managed it rather often,\" said Sebastian, \"a long time ago.\"",
+          "translations": {
+            "uk": "— Колись я долав її доволі часто, — сказав Себастьян, — дуже давно."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They set off on Thursday morning, the whole family, complaining.",
+          "translations": {
+            "uk": "Вони вирушили в четвер уранці, усією родиною, і всі нарікали."
+          }
+        },
+        {
+          "text": "The path climbed through dark pine trees and then out onto open rock, and after an hour the complaints stopped, because everyone needed their breath for walking.",
+          "translations": {
+            "uk": "Стежка піднімалася крізь темні сосни, а потім виходила на відкриту скелю, і за годину нарікання стихли, бо всім забракло дихання на щось, крім ходьби."
+          }
+        },
+        {
+          "text": "Sebastian walked slowly, but he never stopped, and he never had to look for the path.",
+          "translations": {
+            "uk": "Себастьян ішов повільно, але жодного разу не зупинився й жодного разу не мусив шукати стежку."
+          }
+        },
+        {
+          "text": "Twice he pointed at a rock and said something to his grandchildren that made them laugh.",
+          "translations": {
+            "uk": "Двічі він показував на якусь скелю й казав онукам щось таке, від чого вони сміялися."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The hut was smaller than Sorcha remembered, and the green door had faded to grey.",
+          "translations": {
+            "uk": "Хатина була меншою, ніж пам'ятала Сорша, а зелені двері вицвіли до сірого."
+          }
+        },
+        {
+          "text": "Inside it was cold and smelled of old wood.",
+          "translations": {
+            "uk": "Усередині було холодно й пахло старим деревом."
+          }
+        },
+        {
+          "text": "On the wall, behind a cloudy sheet of glass, hung a large black-and-white photograph.",
+          "translations": {
+            "uk": "На стіні, за помутнілим склом, висіла велика чорно-біла фотографія."
+          }
+        },
+        {
+          "text": "About twenty young people in thick jumpers were standing in deep snow with their skis on their shoulders.",
+          "translations": {
+            "uk": "Десь двадцятеро молодих людей у товстих светрах стояли в глибокому снігу з лижами на плечах."
+          }
+        },
+        {
+          "text": "Underneath, in faded ink, someone had written \"Stoneridge Ski School, Instructors\".",
+          "translations": {
+            "uk": "Під нею вицвілим чорнилом хтось написав: «Лижна школа Стоунріджа, інструктори»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Sebastian put his finger on the glass, on a tall young man in the back row who was holding a wooden pole with a leather strap.",
+          "translations": {
+            "uk": "Себастьян приклав палець до скла — до високого юнака в задньому ряду, який тримав дерев'яну палицю зі шкіряною петлею."
+          }
+        },
+        {
+          "text": "Nobody said anything.",
+          "translations": {
+            "uk": "Ніхто нічого не сказав."
+          }
+        },
+        {
+          "text": "The teenage cousin put his phone in his pocket.",
+          "translations": {
+            "uk": "Кузен-підліток сховав телефон у кишеню."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"I taught here for six winters,\" Sebastian said, \"before I went away to work and never came back.",
+          "translations": {
+            "uk": "— Я навчав тут шість зим, — сказав Себастьян, — перш ніж поїхав на роботу й так і не повернувся."
+          }
+        },
+        {
+          "text": "I always told myself I'd bring my family one day.",
+          "translations": {
+            "uk": "Я завжди казав собі, що колись привезу сюди родину."
+          }
+        },
+        {
+          "text": "I wanted them to see it.\"",
+          "translations": {
+            "uk": "Хотів, щоб вони це побачили."
+          }
+        },
+        {
+          "text": "He looked out of the small window at the bare grey rocks below, where in the photograph there had been nothing but white.",
+          "translations": {
+            "uk": "Він визирнув у маленьке віконце на голі сірі скелі внизу, де на фотографії не було нічого, крім білого."
+          }
+        },
+        {
+          "text": "\"I didn't come for the skiing,\" he added.",
+          "translations": {
+            "uk": "— Я приїхав не заради лиж, — додав він."
+          }
+        },
+        {
+          "text": "\"I came for this.",
+          "translations": {
+            "uk": "— Я приїхав заради цього."
+          }
+        },
+        {
+          "text": "But I didn't think there would be quite so little snow.\"",
+          "translations": {
+            "uk": "Хоча й не думав, що снігу буде аж так мало."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They stayed in the hut for two hours.",
+          "translations": {
+            "uk": "Вони пробули в хатині дві години."
+          }
+        },
+        {
+          "text": "Sebastian told stories about the ski school.",
+          "translations": {
+            "uk": "Себастьян розповідав історії про лижну школу."
+          }
+        },
+        {
+          "text": "There was a cook who made soup out of anything, and a winter so heavy that the door was buried.",
+          "translations": {
+            "uk": "Про кухаря, який варив суп із будь-чого, і про таку сніжну зиму, що двері замело."
+          }
+        },
+        {
+          "text": "There was the day he had first met his wife, who had been his worst student.",
+          "translations": {
+            "uk": "І про день, коли він уперше зустрів свою дружину, — вона була його найгіршою ученицею."
+          }
+        },
+        {
+          "text": "The children asked question after question.",
+          "translations": {
+            "uk": "Діти ставили питання за питанням."
+          }
+        },
+        {
+          "text": "The cousin took a photograph of the photograph and, for the first time all week, did not post it anywhere.",
+          "translations": {
+            "uk": "Кузен сфотографував фотографію і вперше за тиждень нікуди її не виклав."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On the way down, the father walked next to Sorcha and asked, a little shyly, whether the resort did this kind of thing in summer too.",
+          "translations": {
+            "uk": "Дорогою вниз батько йшов поруч із Соршею й трохи сором'язливо спитав, чи курорт робить щось подібне й улітку."
+          }
+        },
+        {
+          "text": "Walks to the old places, with someone who knew the stories.",
+          "translations": {
+            "uk": "Прогулянки до старих місць, із кимось, хто знає історії."
+          }
+        },
+        {
+          "text": "He said he knew a lot of families who would pay for a week like this, and that most of them did not ski either.",
+          "translations": {
+            "uk": "Сказав, що знає багато родин, які заплатили б за такий тиждень, і що більшість із них теж не катається на лижах."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "That evening Sorcha opened her laptop again.",
+          "translations": {
+            "uk": "Того вечора Сорша знову відкрила ноутбук."
+          }
+        },
+        {
+          "text": "She read the job application through once, from beginning to end, and then she deleted it.",
+          "translations": {
+            "uk": "Вона прочитала заяву від початку до кінця один раз, а тоді видалила її."
+          }
+        },
+        {
+          "text": "She opened a new document and typed a title: \"Stoneridge in Summer: Walks and Stories\".",
+          "translations": {
+            "uk": "Відкрила новий документ і надрукувала заголовок: «Стоунрідж улітку: прогулянки та історії»."
+          }
+        },
+        {
+          "text": "Then she went to find Sebastian, because she had a great many questions, and she suspected he had a great many stories.",
+          "translations": {
+            "uk": "А тоді пішла шукати Себастьяна, бо мала дуже багато запитань і підозрювала, що в нього дуже багато історій."
+          }
+        }
+      ]
+    }
+  ]
+}

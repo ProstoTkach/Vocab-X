@@ -1,0 +1,15 @@
+{
+  "name": "@vocabx/reading-validate",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Checks the library texts against their level and writes the manifest; builds the word data (lexicon) from its sources.",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@vocabx/content": "workspace:*",
+    "@vocabx/core": "workspace:*",
+    "zod": "^4.6.7"
+  }
+}

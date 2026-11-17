@@ -1,0 +1,198 @@
+{
+  "id": "text:en-b2-transition-2",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 3,
+  "format": "serial",
+  "title": "A Period of Transition: Three Candidates",
+  "titleI18n": {
+    "uk": "Перехідний період: три кандидати"
+  },
+  "summaryI18n": {
+    "uk": "Імоджен проводить співбесіди на власну посаду й ставить оцінки не зовсім чесно. Аж поки не приходить третій кандидат.",
+    "en": "Imogen interviews people for her own job and scores them not quite honestly. Then the third candidate walks in."
+  },
+  "topics": ["career", "work"],
+  "keywords": ["interview", "candidate", "weakness", "score", "question", "position"],
+  "series": {
+    "id": "series:en-b2-transition",
+    "episode": 2,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Imogen Hale had been asked to hire a new head of operations, and the job she was recruiting for was her own.",
+          "translations": {
+            "uk": "Імоджен Гейл доручили найняти нового керівника операційного відділу, і посада, на яку вона шукала людину, була її власною."
+          }
+        },
+        {
+          "text": "Her boss, Mr Hartley, had explained nothing, except that she would finally get her evenings back.",
+          "translations": {
+            "uk": "Її начальник, пан Гартлі, нічого не пояснив, лише сказав, що вона нарешті матиме вільні вечори."
+          }
+        },
+        {
+          "text": "Forty people applied, and she chose three to interview with a care that was not entirely honest.",
+          "translations": {
+            "uk": "Подалося сорок людей, і вона відібрала трьох на співбесіду з ретельністю, яка була не зовсім чесною."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The first candidate arrived twenty minutes late and asked whether the company paid for parking.",
+          "translations": {
+            "uk": "Перший кандидат запізнився на двадцять хвилин і запитав, чи компанія оплачує паркування."
+          }
+        },
+        {
+          "text": "He called her \"my dear\" twice and described his greatest weakness as \"caring too much about results\".",
+          "translations": {
+            "uk": "Він двічі назвав її «люба моя», а своєю найбільшою слабкістю назвав «надмірну турботу про результати»."
+          }
+        },
+        {
+          "text": "When she asked how he would handle a delayed delivery, he said he would \"escalate it to the relevant people\".",
+          "translations": {
+            "uk": "Коли вона запитала, що б він робив у разі затримки поставки, він відповів, що «передав би питання відповідним людям»."
+          }
+        },
+        {
+          "text": "\"I am the relevant people,\" Imogen said, and he laughed as if she had made a joke.",
+          "translations": {
+            "uk": "«Відповідні люди — це я», — сказала Імоджен, і він засміявся, ніби вона пожартувала."
+          }
+        },
+        {
+          "text": "She gave him seven out of ten, which was generous and, she felt, strategically useful.",
+          "translations": {
+            "uk": "Вона поставила йому сім із десяти — щедро і, як їй здавалося, стратегічно корисно."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The second candidate had memorised the company website.",
+          "translations": {
+            "uk": "Друга кандидатка вивчила сайт компанії напам'ять."
+          }
+        },
+        {
+          "text": "Every answer she gave began with \"As your values page says\", and by the fourth answer Imogen was quietly counting.",
+          "translations": {
+            "uk": "Кожна її відповідь починалася словами «Як сказано на вашій сторінці про цінності», і з четвертої відповіді Імоджен уже тихо рахувала."
+          }
+        },
+        {
+          "text": "She was polite, well prepared and impossible to imagine in a warehouse at six in the morning.",
+          "translations": {
+            "uk": "Вона була ввічлива, добре підготовлена, і її неможливо було уявити на складі о шостій ранку."
+          }
+        },
+        {
+          "text": "Imogen gave her eight, because she would at least be no threat.",
+          "translations": {
+            "uk": "Імоджен поставила їй вісім, бо вона принаймні не становила загрози."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The third candidate was a quiet man called Hamid Idris, who had brought a notebook and a pencil instead of a laptop.",
+          "translations": {
+            "uk": "Третім кандидатом був тихий чоловік на ім'я Хамід Ідріс, який приніс блокнот і олівець замість ноутбука."
+          }
+        },
+        {
+          "text": "He had spent eight years managing deliveries for a hospital, and he talked about problems the way some people talk about crossword puzzles.",
+          "translations": {
+            "uk": "Він вісім років керував поставками для лікарні й говорив про проблеми так, як дехто говорить про кросворди."
+          }
+        },
+        {
+          "text": "When she described the delayed school desks, he asked three questions, and the third was the one she had only thought of a week later.",
+          "translations": {
+            "uk": "Коли вона розповіла про затримку з партами для школи, він поставив три запитання, і до третього вона сама додумалася лише через тиждень."
+          }
+        },
+        {
+          "text": "He was, Imogen realised with growing alarm, extremely good.",
+          "translations": {
+            "uk": "Він був, як із дедалі більшою тривогою зрозуміла Імоджен, надзвичайно хорошим."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At the end, she asked whether he had any questions for her.",
+          "translations": {
+            "uk": "Наприкінці вона запитала, чи є в нього запитання до неї."
+          }
+        },
+        {
+          "text": "\"Just one,\" Hamid said, putting down his pencil.",
+          "translations": {
+            "uk": "«Лише одне», — сказав Хамід, відклавши олівець."
+          }
+        },
+        {
+          "text": "\"Why is this position open?\"",
+          "translations": {
+            "uk": "«Чому ця посада вакантна?»"
+          }
+        },
+        {
+          "text": "Nobody had asked her that, not even herself, and for a moment she simply looked at him.",
+          "translations": {
+            "uk": "Ніхто її про це не питав, навіть вона сама, і якусь мить вона просто дивилася на нього."
+          }
+        },
+        {
+          "text": "\"It's a period of transition,\" she said finally, which was the phrase from the advert and meant nothing at all.",
+          "translations": {
+            "uk": "«Зараз перехідний період», — нарешті сказала вона; це була фраза з оголошення, яка нічого не означала."
+          }
+        },
+        {
+          "text": "He wrote it down anyway.",
+          "translations": {
+            "uk": "Він однаково це записав."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "That afternoon, Mr Hartley sent her a short message: \"Heard the interviews went well, so a recommendation by Friday, please.\"",
+          "translations": {
+            "uk": "Того дня пан Гартлі надіслав їй коротке повідомлення: «Чув, що співбесіди пройшли добре, тож чекаю рекомендацію до п'ятниці»."
+          }
+        },
+        {
+          "text": "Imogen looked at her three scores: seven, eight and a number she had not yet written down.",
+          "translations": {
+            "uk": "Імоджен подивилася на свої три оцінки: сім, вісім і число, яке вона ще не записала."
+          }
+        },
+        {
+          "text": "Then she picked up her pen and, very slowly, wrote a six.",
+          "translations": {
+            "uk": "Потім вона взяла ручку й дуже повільно написала шістку."
+          }
+        }
+      ]
+    }
+  ]
+}

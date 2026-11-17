@@ -1,0 +1,250 @@
+{
+  "id": "text:en-a2-yellow-umbrella-4",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Yellow Umbrella: Five Minutes",
+  "titleI18n": {
+    "uk": "Жовта парасолька: п'ять хвилин"
+  },
+  "summaryI18n": {
+    "uk": "Артур розповідає Кемалеві, звідки взялася жовта парасолька, а Кемаль вирішує трохи допомогти.",
+    "en": "Arthur tells Kemal how the yellow umbrella story began, and Kemal decides to help a little."
+  },
+  "topics": ["work", "emotions"],
+  "keywords": ["umbrella", "shy", "coffee", "card", "plan", "book"],
+  "series": {
+    "id": "series:en-a2-yellow-umbrella",
+    "episode": 4,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Every Monday, Rosa left her yellow umbrella under a seat on the 8:15 train.",
+          "translations": {
+            "uk": "Щопонеділка Роза залишала свою жовту парасольку під сидінням у потязі о 8:15."
+          }
+        },
+        {
+          "text": "And every Monday, Arthur found it and brought it to the lost property office.",
+          "translations": {
+            "uk": "І щопонеділка Артур знаходив її й приносив до бюро знахідок."
+          }
+        },
+        {
+          "text": "Now Kemal knew, and Arthur knew that he knew.",
+          "translations": {
+            "uk": "Тепер Кемаль це знав, і Артур знав, що він знає."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They walked from the train to the office together.",
+          "translations": {
+            "uk": "Від потяга до бюро вони йшли разом."
+          }
+        },
+        {
+          "text": "“The first time was in July,” Arthur said.",
+          "translations": {
+            "uk": "— Уперше це було в липні, — сказав Артур."
+          }
+        },
+        {
+          "text": "“I really found it.",
+          "translations": {
+            "uk": "— Я справді її знайшов."
+          }
+        },
+        {
+          "text": "I brought it to the window, and Rosa saw my book.",
+          "translations": {
+            "uk": "Я приніс її до віконця, і Роза побачила мою книжку."
+          }
+        },
+        {
+          "text": "It was her favourite book.",
+          "translations": {
+            "uk": "Це була її улюблена книжка."
+          }
+        },
+        {
+          "text": "We talked about it for twenty minutes.”",
+          "translations": {
+            "uk": "Ми говорили про неї двадцять хвилин."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He stopped at a crossing and waited for the green light.",
+          "translations": {
+            "uk": "Він зупинився на переході й чекав на зелене світло."
+          }
+        },
+        {
+          "text": "“The next Monday, the umbrella was under the same seat.",
+          "translations": {
+            "uk": "— Наступного понеділка парасолька лежала під тим самим сидінням."
+          }
+        },
+        {
+          "text": "And the next.",
+          "translations": {
+            "uk": "І наступного."
+          }
+        },
+        {
+          "text": "I'm not stupid, Kemal.",
+          "translations": {
+            "uk": "Я не дурний, Кемалю."
+          }
+        },
+        {
+          "text": "I understood.”",
+          "translations": {
+            "uk": "Я все зрозумів."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“So why don't you just talk to her?”",
+          "translations": {
+            "uk": "— То чому ви просто з нею не поговорите?"
+          }
+        },
+        {
+          "text": "“I do!",
+          "translations": {
+            "uk": "— Я говорю!"
+          }
+        },
+        {
+          "text": "Five minutes every Monday, at the window.",
+          "translations": {
+            "uk": "П'ять хвилин щопонеділка, біля віконця."
+          }
+        },
+        {
+          "text": "We talk about books and the weather.",
+          "translations": {
+            "uk": "Ми говоримо про книжки й погоду."
+          }
+        },
+        {
+          "text": "But last month I asked about her weekend, and she ran into the kitchen.",
+          "translations": {
+            "uk": "Але минулого місяця я спитав, як минули її вихідні, і вона втекла на кухню."
+          }
+        },
+        {
+          "text": "I think she's shy too.”",
+          "translations": {
+            "uk": "Думаю, вона теж сором'язлива."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“You need to ask her for a coffee,” said Kemal.",
+          "translations": {
+            "uk": "— Вам треба запросити її на каву, — сказав Кемаль."
+          }
+        },
+        {
+          "text": "Arthur shook his head.",
+          "translations": {
+            "uk": "Артур похитав головою."
+          }
+        },
+        {
+          "text": "“Maybe she's going to say no.",
+          "translations": {
+            "uk": "— А раптом вона скаже «ні»."
+          }
+        },
+        {
+          "text": "Then the umbrella stops, and the five minutes stop too.”",
+          "translations": {
+            "uk": "Тоді парасолька зникне, а з нею й ці п'ять хвилин."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At the office, Arthur gave Kemal the umbrella and left quickly.",
+          "translations": {
+            "uk": "У бюро Артур віддав Кемалеві парасольку й швидко пішов."
+          }
+        },
+        {
+          "text": "Rosa wasn't there yet.",
+          "translations": {
+            "uk": "Рози ще не було."
+          }
+        },
+        {
+          "text": "Kemal took a small card and wrote on it: “Coffee? Friday, 5 pm, the station café. A.”",
+          "translations": {
+            "uk": "Кемаль узяв маленьку картку й написав: «Кава? У п'ятницю о 17:00, кав'ярня на вокзалі. А.»"
+          }
+        },
+        {
+          "text": "He put the card inside the umbrella and put the umbrella on the shelf.",
+          "translations": {
+            "uk": "Він поклав картку всередину парасольки, а парасольку — на полицю."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then he heard a quiet voice behind him.",
+          "translations": {
+            "uk": "І тут почув позаду тихий голос."
+          }
+        },
+        {
+          "text": "Rosa was at the door.",
+          "translations": {
+            "uk": "Роза стояла у дверях."
+          }
+        },
+        {
+          "text": "She looked at the umbrella, then at Kemal.",
+          "translations": {
+            "uk": "Вона глянула на парасольку, тоді на Кемаля."
+          }
+        },
+        {
+          "text": "“Kemal,” she said.",
+          "translations": {
+            "uk": "— Кемалю, — сказала вона."
+          }
+        },
+        {
+          "text": "“What did you put in my umbrella?”",
+          "translations": {
+            "uk": "— Що ти поклав у мою парасольку?"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "id": "text:en-b1-night-bus-2",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Night Bus: Gull Point",
+  "titleI18n": {
+    "uk": "Нічний автобус: Чаячий Мис"
+  },
+  "summaryI18n": {
+    "uk": "Зупинка, якої немає на мапі, виявляється містечком біля моря. І там на Нору справді хтось чекає.",
+    "en": "The stop that is not on the map turns out to be a town by the sea. And somebody there really is waiting for Nora."
+  },
+  "topics": ["travel"],
+  "keywords": ["bus", "sea", "harbour", "boat", "town", "midnight", "name"],
+  "series": {
+    "id": "series:en-b1-night-bus",
+    "episode": 2,
+    "of": 6
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Nora stood at the open door of the bus and did not move.",
+          "translations": {
+            "uk": "Нора стояла біля відчинених дверей автобуса й не рухалася."
+          }
+        },
+        {
+          "text": "Ten minutes ago she had been on her usual way home to Mill Road.",
+          "translations": {
+            "uk": "Десять хвилин тому вона, як завжди, їхала додому на Мілл-роуд."
+          }
+        },
+        {
+          "text": "Now there was a stop that was not on any map, and an old man who knew her name.",
+          "translations": {
+            "uk": "А тепер була зупинка, якої немає на жодній мапі, і старий, який знав її ім'я."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Are you getting off or not?” the driver asked.",
+          "translations": {
+            "uk": "«Ви виходите чи ні?» — спитала водійка."
+          }
+        },
+        {
+          "text": "“The engine is getting cold.”",
+          "translations": {
+            "uk": "«Двигун холоне»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Nora stepped down.",
+          "translations": {
+            "uk": "Нора зійшла."
+          }
+        },
+        {
+          "text": "The old man followed her, holding his hat with one hand because of the wind.",
+          "translations": {
+            "uk": "Старий вийшов за нею, притримуючи капелюха рукою, бо дув вітер."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They were standing next to a wooden sign.",
+          "translations": {
+            "uk": "Вони стояли біля дерев'яної вивіски."
+          }
+        },
+        {
+          "text": "Somebody had painted the words “Gull Point” on it in careful white letters.",
+          "translations": {
+            "uk": "Хтось акуратними білими літерами вивів на ній: «Чаячий Мис»."
+          }
+        },
+        {
+          "text": "Below the sign, a narrow road went down a hill, and at the bottom of the hill was the sea.",
+          "translations": {
+            "uk": "Під вивіскою вузька дорога збігала з пагорба, а внизу було море."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It was a real sea, with real waves and a small harbour full of boats.",
+          "translations": {
+            "uk": "Справжнє море, зі справжніми хвилями і маленькою гаванню, повною човнів."
+          }
+        },
+        {
+          "text": "It was midnight, but every window in the little town was bright.",
+          "translations": {
+            "uk": "Була північ, але в містечку світилося кожне вікно."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Does nobody sleep here?” Nora asked.",
+          "translations": {
+            "uk": "«Тут що, ніхто не спить?» — спитала Нора."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Not on a night like this,” the old man said.",
+          "translations": {
+            "uk": "«Не в таку ніч», — сказав старий."
+          }
+        },
+        {
+          "text": "“My name is Felix, by the way.",
+          "translations": {
+            "uk": "«До речі, мене звати Фелікс."
+          }
+        },
+        {
+          "text": "I'm sorry I frightened you on the bus.",
+          "translations": {
+            "uk": "Вибачте, що налякав вас в автобусі."
+          }
+        },
+        {
+          "text": "I practised that sentence for weeks, and it came out much more dramatic than I wanted.”",
+          "translations": {
+            "uk": "Я тижнями репетирував ту фразу, а вийшло куди драматичніше, ніж я хотів»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Behind them, the bus doors closed.",
+          "translations": {
+            "uk": "Позаду зачинилися двері автобуса."
+          }
+        },
+        {
+          "text": "Nora turned round quickly, but the bus did not leave.",
+          "translations": {
+            "uk": "Нора швидко обернулася, але автобус не поїхав."
+          }
+        },
+        {
+          "text": "The driver switched off the lights and opened a newspaper.",
+          "translations": {
+            "uk": "Водійка вимкнула світло й розгорнула газету."
+          }
+        },
+        {
+          "text": "The teenager with headphones got off too and walked past them down the hill, as if he did this every night.",
+          "translations": {
+            "uk": "Підліток у навушниках теж вийшов і пройшов повз них униз, наче робив це щоночі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Is she going to wait for us?” Nora asked.",
+          "translations": {
+            "uk": "«Вона нас чекатиме?» — спитала Нора."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Gwen always waits,” Felix said.",
+          "translations": {
+            "uk": "«Гвен завжди чекає», — сказав Фелікс."
+          }
+        },
+        {
+          "text": "“She's my daughter.",
+          "translations": {
+            "uk": "«Це моя донька."
+          }
+        },
+        {
+          "text": "She has never been late in her life, and she has never left anyone behind.”",
+          "translations": {
+            "uk": "Вона ніколи в житті не запізнювалася і ще нікого не залишила»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They walked down to the harbour.",
+          "translations": {
+            "uk": "Вони спустилися до гавані."
+          }
+        },
+        {
+          "text": "The air tasted of salt, and somewhere a radio was playing an old song.",
+          "translations": {
+            "uk": "Повітря було солоне на смак, і десь по радіо грала стара пісня."
+          }
+        },
+        {
+          "text": "Felix stopped at the end of a wooden pier, next to a small boat with a blue body and a white sail.",
+          "translations": {
+            "uk": "Фелікс зупинився в кінці дерев'яного причалу, біля невеликого синього човна з білим вітрилом."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Here she is,” he said.",
+          "translations": {
+            "uk": "«Ось і вона», — сказав він."
+          }
+        },
+        {
+          "text": "“She has been waiting for you for twenty years.”",
+          "translations": {
+            "uk": "«Вона чекає на вас двадцять років»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Nora looked at the boat.",
+          "translations": {
+            "uk": "Нора подивилася на човен."
+          }
+        },
+        {
+          "text": "Then she looked at the name on its side, painted in the same careful white letters as the sign.",
+          "translations": {
+            "uk": "Потім — на назву на його борту, виведену такими самими акуратними білими літерами, як на вивісці."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The name was Nora.",
+          "translations": {
+            "uk": "Човен називався «Нора»."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": "text:en-b2-a-night-in-the-hut",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 3,
+  "format": "howto",
+  "title": "How to Survive a Night in a Mountain Hut",
+  "titleI18n": {
+    "uk": "Як пережити ніч у гірській хатині"
+  },
+  "summaryI18n": {
+    "uk": "Тридцять незнайомців, одна кімната, суворий наглядач на ім'я Руне і правило, якого ніхто не пояснює: черевики лишати внизу.",
+    "en": "Thirty strangers, one room, a strict warden called Rune, and a rule that nobody explains: boots stay downstairs."
+  },
+  "topics": ["travel"],
+  "keywords": ["hut", "mountain", "warden", "boot", "sunrise", "stranger", "walk"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Arrive before five, even if your legs are begging you to stop for one more photograph.",
+          "translations": {
+            "uk": "Приходь до п'ятої, навіть якщо ноги благають зупинитися ще для однієї фотографії."
+          }
+        },
+        {
+          "text": "The warden, a tall, silent man called Rune, gives the last beds to whoever comes first, and late arrivals sleep on the dining-room floor.",
+          "translations": {
+            "uk": "Наглядач, високий мовчазний чоловік на ім'я Руне, віддає останні ліжка тим, хто прийшов першим, а ті, хто запізнився, сплять на підлозі в їдальні."
+          }
+        },
+        {
+          "text": "He will not smile at you.",
+          "translations": {
+            "uk": "Він тобі не всміхнеться."
+          }
+        },
+        {
+          "text": "This is not personal.",
+          "translations": {
+            "uk": "Це нічого особистого."
+          }
+        },
+        {
+          "text": "Rune has not smiled at anyone since the hut was built.",
+          "translations": {
+            "uk": "Руне ні до кого не всміхався відтоді, як збудували хатину."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Take your boots off at the door and leave them on the wooden shelves downstairs.",
+          "translations": {
+            "uk": "Зніми черевики біля дверей і лиши їх на дерев'яних полицях унизу."
+          }
+        },
+        {
+          "text": "Nobody will explain this rule, and you will be tempted to ignore it, because your boots are expensive and the shelves look crowded.",
+          "translations": {
+            "uk": "Ніхто не пояснить тобі цього правила, і тобі захочеться його порушити, бо черевики в тебе дорогі, а полиці здаються переповненими."
+          }
+        },
+        {
+          "text": "Do not ignore it.",
+          "translations": {
+            "uk": "Не порушуй."
+          }
+        },
+        {
+          "text": "Rune can see a muddy footprint on the stairs from the other end of the building.",
+          "translations": {
+            "uk": "Руне бачить брудний слід на сходах з іншого кінця будинку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Dinner is at seven, and there is one choice: soup, followed by more soup.",
+          "translations": {
+            "uk": "Вечеря о сьомій, і вибір один: суп, а після нього ще суп."
+          }
+        },
+        {
+          "text": "Sit wherever there is space, and ask the people next to you where they have walked from.",
+          "translations": {
+            "uk": "Сідай, де є місце, і спитай сусідів, звідки вони прийшли."
+          }
+        },
+        {
+          "text": "You will find yourself sharing a table with two retired teachers and a family with small children.",
+          "translations": {
+            "uk": "Ти опинишся за одним столом із двома вчителями на пенсії та родиною з маленькими дітьми."
+          }
+        },
+        {
+          "text": "There will also be a woman who has crossed the whole mountain range alone and does not think it is worth mentioning.",
+          "translations": {
+            "uk": "А ще там буде жінка, яка сама перейшла весь гірський хребет і не вважає, що про це варто згадувати."
+          }
+        },
+        {
+          "text": "By the end of the second bowl you will know more about them than about some of your colleagues.",
+          "translations": {
+            "uk": "До кінця другої тарілки ти знатимеш про них більше, ніж про деяких своїх колег."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The bedroom is one long room with thirty mattresses side by side.",
+          "translations": {
+            "uk": "Спальня — це одна довга кімната з тридцятьма матрацами впритул."
+          }
+        },
+        {
+          "text": "Bring earplugs.",
+          "translations": {
+            "uk": "Візьми беруші."
+          }
+        },
+        {
+          "text": "Someone will snore, someone will talk in their sleep, and someone will spend twenty minutes looking for something in a plastic bag.",
+          "translations": {
+            "uk": "Хтось хропітиме, хтось розмовлятиме уві сні, а хтось двадцять хвилин шукатиме щось у пластиковому пакеті."
+          }
+        },
+        {
+          "text": "At some point in the night you will lie awake and wonder why you did not book a hotel in the valley.",
+          "translations": {
+            "uk": "Десь посеред ночі ти лежатимеш без сну й думатимеш, чому не забронював готель у долині."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At half past four, the lights will come on.",
+          "translations": {
+            "uk": "О пів на п'яту засвітиться світло."
+          }
+        },
+        {
+          "text": "Rune will be standing in the doorway, and he will say one word: \"Outside.\"",
+          "translations": {
+            "uk": "У дверях стоятиме Руне й скаже одне слово: «Надвір»."
+          }
+        },
+        {
+          "text": "Do not argue.",
+          "translations": {
+            "uk": "Не сперечайся."
+          }
+        },
+        {
+          "text": "Put your coat on over your pyjamas, go downstairs, find your boots on the shelf exactly where you left them, and follow everyone out into the cold.",
+          "translations": {
+            "uk": "Накинь куртку просто на піжаму, спустися, знайди свої черевики на полиці рівно там, де їх лишив, і вийди за всіма на холод."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The sky will be turning from black to deep blue, and below you the valley will be full of cloud, like a bowl of milk.",
+          "translations": {
+            "uk": "Небо саме ставатиме з чорного глибоко-синім, а під тобою вся долина буде повна хмар, як миска молока."
+          }
+        },
+        {
+          "text": "Thirty strangers will stand on the rocks in silence and watch the sun come up over the far peaks.",
+          "translations": {
+            "uk": "Тридцятеро незнайомців стоятимуть на скелях у тиші й дивитимуться, як сонце сходить над далекими вершинами."
+          }
+        },
+        {
+          "text": "Then you will understand why the boots stay downstairs: so that nobody, at half past four in the morning, wastes a single minute looking for them.",
+          "translations": {
+            "uk": "І тоді ти зрозумієш, чому черевики лишають унизу: щоб ніхто о пів на п'яту ранку не змарнував жодної хвилини на їхні пошуки."
+          }
+        },
+        {
+          "text": "And if you look at Rune at exactly that moment, you may see something that nobody back home will ever believe.",
+          "translations": {
+            "uk": "А якщо глянеш на Руне саме в цю мить, то, можливо, побачиш те, у що вдома ніхто ніколи не повірить."
+          }
+        }
+      ]
+    }
+  ]
+}

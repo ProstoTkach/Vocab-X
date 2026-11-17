@@ -1,0 +1,329 @@
+{
+  "id": "text:en-a2-all-ages-welcome",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 5,
+  "format": "story",
+  "title": "All Ages Welcome",
+  "titleI18n": {
+    "uk": "Для будь-якого віку"
+  },
+  "summaryI18n": {
+    "uk": "Лікарка каже Елсі більше рухатися, і та записується на танці — але не на ті, які уявляла.",
+    "en": "Elsie's doctor tells her to move more, so she goes to a dance class — just not the one she imagined."
+  },
+  "topics": ["health", "sport"],
+  "keywords": ["dance", "class", "teenager", "doctor", "music", "show", "spoon"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Elsie's doctor gave her a piece of paper with three words on it: \"Move more, please.\"",
+          "translations": {
+            "uk": "Лікарка дала Елсі папірець із трьома словами: «Більше рухайтеся, будь ласка»."
+          }
+        },
+        {
+          "text": "Elsie was seventy-one, and she did not like gyms.",
+          "translations": {
+            "uk": "Елсі було сімдесят один, і спортзалів вона не любила."
+          }
+        },
+        {
+          "text": "She did not like running either, or swimming in cold water.",
+          "translations": {
+            "uk": "Бігати чи плавати в холодній воді вона теж не любила."
+          }
+        },
+        {
+          "text": "But she loved music.",
+          "translations": {
+            "uk": "Зате вона любила музику."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At the sports centre she saw a poster on the wall.",
+          "translations": {
+            "uk": "У спортивному центрі вона побачила на стіні оголошення."
+          }
+        },
+        {
+          "text": "\"Dance class.",
+          "translations": {
+            "uk": "«Танці."
+          }
+        },
+        {
+          "text": "Thursdays at six.",
+          "translations": {
+            "uk": "Щочетверга о шостій."
+          }
+        },
+        {
+          "text": "All ages welcome.\"",
+          "translations": {
+            "uk": "Запрошуємо людей будь-якого віку»."
+          }
+        },
+        {
+          "text": "Elsie thought of slow music and soft shoes.",
+          "translations": {
+            "uk": "Елсі уявила повільну музику й м'які туфлі."
+          }
+        },
+        {
+          "text": "She bought new shoes the same day.",
+          "translations": {
+            "uk": "Того ж дня вона купила нові туфлі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Thursday she opened the door of Room 3 and stopped.",
+          "translations": {
+            "uk": "У четвер вона відчинила двері третьої зали й завмерла."
+          }
+        },
+        {
+          "text": "Twenty teenagers looked at her.",
+          "translations": {
+            "uk": "На неї дивилися двадцятеро підлітків."
+          }
+        },
+        {
+          "text": "They wore big trousers and caps, and the music was very loud.",
+          "translations": {
+            "uk": "Вони були в широких штанях і кепках, а музика гриміла."
+          }
+        },
+        {
+          "text": "The teacher was a young man called Drew, with a red cap and a big smile.",
+          "translations": {
+            "uk": "Учитель, молодий хлопець на ім'я Дрю, був у червоній кепці й широко всміхався."
+          }
+        },
+        {
+          "text": "\"Are you here for the class?\" he asked.",
+          "translations": {
+            "uk": "— Ви на заняття? — спитав він."
+          }
+        },
+        {
+          "text": "Elsie looked at the teenagers, then at her new shoes.",
+          "translations": {
+            "uk": "Елсі подивилася на підлітків, потім на свої нові туфлі."
+          }
+        },
+        {
+          "text": "\"Yes,\" she said.",
+          "translations": {
+            "uk": "— Так, — сказала вона."
+          }
+        },
+        {
+          "text": "\"I am.\"",
+          "translations": {
+            "uk": "— На заняття."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The first hour was terrible.",
+          "translations": {
+            "uk": "Перша година була жахлива."
+          }
+        },
+        {
+          "text": "Her feet went left when everybody's feet went right.",
+          "translations": {
+            "uk": "Її ноги йшли ліворуч, коли в усіх ноги йшли праворуч."
+          }
+        },
+        {
+          "text": "She was always two steps late.",
+          "translations": {
+            "uk": "Вона завжди відставала на два кроки."
+          }
+        },
+        {
+          "text": "At the end she was hot, red and very tired.",
+          "translations": {
+            "uk": "Наприкінці їй було жарко, вона почервоніла й дуже втомилася."
+          }
+        },
+        {
+          "text": "A girl with green hair gave her a bottle of water.",
+          "translations": {
+            "uk": "Дівчина із зеленим волоссям дала їй пляшку води."
+          }
+        },
+        {
+          "text": "\"You're brave,\" the girl said.",
+          "translations": {
+            "uk": "— Ви смілива, — сказала дівчина."
+          }
+        },
+        {
+          "text": "\"My gran never leaves her house.\"",
+          "translations": {
+            "uk": "— Моя бабуся взагалі з дому не виходить."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Elsie came back the next Thursday, and the Thursday after that.",
+          "translations": {
+            "uk": "Елсі прийшла й наступного четверга, і ще наступного."
+          }
+        },
+        {
+          "text": "At home she practised in the kitchen with the radio on.",
+          "translations": {
+            "uk": "Удома вона тренувалася на кухні під радіо."
+          }
+        },
+        {
+          "text": "She had a wooden spoon in her hand, like a singer with a microphone.",
+          "translations": {
+            "uk": "У руці вона тримала дерев'яну ложку, як співачка мікрофон."
+          }
+        },
+        {
+          "text": "Her neighbour heard the music through the wall and asked about the noise.",
+          "translations": {
+            "uk": "Сусід почув музику крізь стіну й спитав, що це за шум."
+          }
+        },
+        {
+          "text": "\"Exercise,\" said Elsie.",
+          "translations": {
+            "uk": "— Фізкультура, — сказала Елсі."
+          }
+        },
+        {
+          "text": "\"The doctor's idea.\"",
+          "translations": {
+            "uk": "— Лікарка звеліла."
+          }
+        },
+        {
+          "text": "Slowly her feet started to listen to the music.",
+          "translations": {
+            "uk": "Поволі її ноги почали слухатися музики."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "In December the class had a show for families.",
+          "translations": {
+            "uk": "У грудні група влаштувала виступ для родин."
+          }
+        },
+        {
+          "text": "Drew gave everybody a short part to dance alone.",
+          "translations": {
+            "uk": "Дрю дав кожному коротку сольну партію."
+          }
+        },
+        {
+          "text": "Elsie's part was ten seconds long.",
+          "translations": {
+            "uk": "Партія Елсі тривала десять секунд."
+          }
+        },
+        {
+          "text": "She was more nervous than at her own wedding.",
+          "translations": {
+            "uk": "Вона хвилювалася більше, ніж на власному весіллі."
+          }
+        },
+        {
+          "text": "For luck, she had the wooden spoon in her pocket.",
+          "translations": {
+            "uk": "На щастя вона поклала в кишеню дерев'яну ложку."
+          }
+        },
+        {
+          "text": "When the music started, her head was empty.",
+          "translations": {
+            "uk": "Коли заграла музика, у голові стало порожньо."
+          }
+        },
+        {
+          "text": "So she took out the spoon and danced like in her kitchen.",
+          "translations": {
+            "uk": "Тож вона дістала ложку й затанцювала, як у себе на кухні."
+          }
+        },
+        {
+          "text": "The room went quiet for a second.",
+          "translations": {
+            "uk": "На секунду в залі стало тихо."
+          }
+        },
+        {
+          "text": "Then the teenagers shouted and clapped louder than the music.",
+          "translations": {
+            "uk": "А тоді підлітки закричали й заплескали голосніше за музику."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "After the show the girl with green hair came over with an old woman.",
+          "translations": {
+            "uk": "Після виступу дівчина із зеленим волоссям підійшла до неї зі старенькою."
+          }
+        },
+        {
+          "text": "\"This is my gran,\" she said.",
+          "translations": {
+            "uk": "— Це моя бабуся, — сказала вона."
+          }
+        },
+        {
+          "text": "The old woman looked at Elsie's spoon, then at Elsie.",
+          "translations": {
+            "uk": "Старенька подивилася на ложку Елсі, потім на саму Елсі."
+          }
+        },
+        {
+          "text": "\"Is this class really for all ages?\" she asked.",
+          "translations": {
+            "uk": "— Ці заняття справді для будь-якого віку? — спитала вона."
+          }
+        },
+        {
+          "text": "\"Thursdays at six,\" said Elsie.",
+          "translations": {
+            "uk": "— Щочетверга о шостій, — сказала Елсі."
+          }
+        },
+        {
+          "text": "\"Bring a spoon.\"",
+          "translations": {
+            "uk": "— Візьміть ложку."
+          }
+        }
+      ]
+    }
+  ]
+}

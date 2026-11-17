@@ -1,0 +1,89 @@
+{
+  "id": "text:en-c2-sleep-score",
+  "lang": "en",
+  "cefr": "C2",
+  "minutes": 1,
+  "format": "story",
+  "title": "Sleep Score",
+  "titleI18n": {
+    "uk": "Оцінка сну"
+  },
+  "summaryI18n": {
+    "uk": "Каблучка Орли точно знає, як погано та спить. Але жодного разу не спитала, як вона почувається.",
+    "en": "Orla's ring knows exactly how badly she sleeps. It has never once asked how she feels."
+  },
+  "topics": ["health", "emotions"],
+  "keywords": ["sleep", "ring", "score", "morning", "drawer", "tired"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "For three months Orla Penrose had slept wearing a ring that measured, with relentless precision, how badly she was sleeping.",
+          "translations": {
+            "uk": "Три місяці Орла Пенроуз спала з каблучкою, яка з невблаганною точністю вимірювала, наскільки погано вона спить."
+          }
+        },
+        {
+          "text": "Each morning it delivered its verdict to her phone — restless, fragmented, a score of fifty-eight — and each morning, on reading it, she felt appreciably more exhausted than she had a moment before.",
+          "translations": {
+            "uk": "Щоранку та надсилала на телефон свій вирок — неспокійний, уривчастий сон, оцінка п'ятдесят вісім, — і щоранку, прочитавши його, Орла почувалася помітно виснаженішою, ніж хвилину тому."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She bought blackout curtains, renounced coffee after noon and began retiring at an hour her grandmother would have considered excessively prudent.",
+          "translations": {
+            "uk": "Вона купила світлонепроникні штори, зреклася кави після полудня й почала лягати о такій годині, яку її бабуся визнала б надмірно розважливою."
+          }
+        },
+        {
+          "text": "Her score crept up to sixty-one.",
+          "translations": {
+            "uk": "Її оцінка доповзла до шістдесяти одного."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then, one Thursday, she left the ring charging in the bathroom and forgot it entirely.",
+          "translations": {
+            "uk": "А тоді одного четверга вона залишила каблучку заряджатися у ванній і геть про неї забула."
+          }
+        },
+        {
+          "text": "She woke to sunlight and birdsong and a curious sensation that she eventually identified, with some astonishment, as feeling rested.",
+          "translations": {
+            "uk": "Вона прокинулася від сонця й пташиного співу з дивним відчуттям, яке зрештою, не без подиву, упізнала як відчуття, що виспалася."
+          }
+        },
+        {
+          "text": "With no number to contradict her, she simply believed it.",
+          "translations": {
+            "uk": "Без цифри, що могла б їй заперечити, вона просто в це повірила."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The ring now languishes in a drawer alongside her other instruments of self-improvement: a pedometer, a posture alarm and a meditation app that once congratulated her, unprompted, on forty consecutive days of serenity.",
+          "translations": {
+            "uk": "Тепер каблучка нудиться в шухляді поряд з іншими її знаряддями самовдосконалення: крокоміром, сигналізатором постави й застосунком для медитації, який якось без жодного приводу привітав її з сорока днями безтурботності поспіль."
+          }
+        },
+        {
+          "text": "Orla sleeps soundly, as far as she knows, and has concluded that this is as far as she needs to know.",
+          "translations": {
+            "uk": "Орла спить міцно — наскільки їй відомо, — і дійшла висновку, що більшого знати їй і не треба."
+          }
+        }
+      ]
+    }
+  ]
+}

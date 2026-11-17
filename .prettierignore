@@ -1,2 +1,4 @@
 reference/
 pnpm-lock.yaml
+# Word data: one minified line, built by `pnpm lexicon:build`.
+packages/content/src/lexicon/*.json

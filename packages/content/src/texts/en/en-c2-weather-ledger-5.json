@@ -1,0 +1,202 @@
+{
+  "id": "text:en-c2-weather-ledger-5",
+  "lang": "en",
+  "cefr": "C2",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Weather Ledger: The Missing Week",
+  "titleI18n": {
+    "uk": "Журнал погоди: загублений тиждень"
+  },
+  "summaryI18n": {
+    "uk": "Петрі треба написати звіт, пережити співбесіду й повернути на місце один тиждень погоди.",
+    "en": "Petra has a report to write, an interview to survive and one week of weather still to return."
+  },
+  "topics": ["climate", "emotions"],
+  "keywords": ["report", "interview", "gate", "swallow", "page", "volunteer", "sibling"],
+  "series": {
+    "id": "series:en-c2-weather-ledger",
+    "episode": 5,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Petra did her interview by video from Ottilie's kitchen table, with the blue ledger propped at her elbow, and it went, by any reasonable standard, disastrously.",
+          "translations": {
+            "uk": "Петра пройшла співбесіду відеозв'язком за кухонним столом Оттілі, із синім журналом під ліктем, і минула вона, за будь-якими розумними мірками, катастрофічно."
+          }
+        },
+        {
+          "text": "Asked how she would improve the accuracy of seven-day forecasts, she found herself expounding at some length on the fact that a hawthorn in Upcombe now flowered a fortnight earlier than it used to, and that no sensor in the country had noticed.",
+          "translations": {
+            "uk": "Коли її спитали, як би вона підвищила точність семиденних прогнозів, вона раптом заходилася доволі довго пояснювати, що глід в Апкумі тепер цвіте на два тижні раніше, ніж колись, і що жоден датчик у країні цього не помітив."
+          }
+        },
+        {
+          "text": "The panel thanked her with immaculate politeness, in the manner of people who had already decided.",
+          "translations": {
+            "uk": "Комісія бездоганно ввічливо подякувала їй із виглядом людей, які вже все вирішили."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On the drive home she composed a report instead of the feeble excuses she would need on Monday.",
+          "translations": {
+            "uk": "Дорогою додому вона замість жалюгідних виправдань, які знадобляться в понеділок, склала звіт."
+          }
+        },
+        {
+          "text": "It said that Upcombe and Quillan Head held two unbroken forty-year records, one inland and one on the coast, kept by the same painstaking method, with the same pencilled annotations on swallows and ice and blossom beside the figures.",
+          "translations": {
+            "uk": "У ньому йшлося про те, що Апкум і Квіллан-Гед зберігають два безперервні сорокарічні ряди спостережень — один у глибині суходолу, другий на узбережжі, — зібрані тим самим копітким методом і з тими самими олівцевими примітками про ластівок, лід і цвіт поряд із цифрами."
+          }
+        },
+        {
+          "text": "It argued that such records were rarer than any instrument, and that decommissioning either station would be the scientific equivalent of tearing the last chapter out of a book because the print was old-fashioned.",
+          "translations": {
+            "uk": "У ньому доводилося, що такі записи рідкісніші за будь-який прилад і що закрити котрусь із цих станцій — з наукового погляду те саме, що вирвати з книжки останній розділ через старомодний шрифт."
+          }
+        },
+        {
+          "text": "She sent it to Quentin at midnight and switched her phone off before remorse could set in.",
+          "translations": {
+            "uk": "Вона надіслала його Квентіну опівночі й вимкнула телефон, перш ніж її охопило каяття."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "His reply was waiting in the morning, and it was, by his laconic standards, a novel.",
+          "translations": {
+            "uk": "Його відповідь чекала на неї зранку і була, як на його лаконічні мірки, цілим романом."
+          }
+        },
+        {
+          "text": "\"Both stations stay, with volunteer status, expenses paid and data to the archive every month,\" it read.",
+          "translations": {
+            "uk": "«Обидві станції лишаються: статус волонтерських, витрати компенсуємо, дані — до архіву щомісяця», — було там написано."
+          }
+        },
+        {
+          "text": "\"The forecasting job has gone to someone else.",
+          "translations": {
+            "uk": "«Посаду прогнозиста віддали комусь іншому."
+          }
+        },
+        {
+          "text": "Come and see me about building a network of these, but not on a Friday.\"",
+          "translations": {
+            "uk": "Зайдіть до мене поговорити про те, щоб збудувати мережу таких станцій, тільки не в п'ятницю»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She went to Upcombe first, because there was one thing left that she could not put in a report.",
+          "translations": {
+            "uk": "Спершу вона поїхала до Апкума, бо лишалася одна річ, якої не вкладеш у звіт."
+          }
+        },
+        {
+          "text": "Ottilie had been adamant that she would not come, then asked what time Petra was leaving, then appeared at the car with a battered suitcase and an expression that forbade any comment whatsoever.",
+          "translations": {
+            "uk": "Оттілі рішуче заявила, що не поїде, потім спитала, о котрій Петра вирушає, а потім з'явилася біля машини з пошарпаною валізою й таким виразом обличчя, що забороняв будь-які коментарі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They reached the garden gate at five to nine.",
+          "translations": {
+            "uk": "До садової хвіртки вони під'їхали за п'ять хвилин дев'ята."
+          }
+        },
+        {
+          "text": "Owen Urquhart was already at the slatted cupboard, notebook in hand, and he did not turn round, though he could hardly have failed to hear the car.",
+          "translations": {
+            "uk": "Оуен Еркарт уже стояв біля шпаристої шафки з записником у руці й не обернувся, хоч навряд чи міг не почути машину."
+          }
+        },
+        {
+          "text": "Ottilie walked up the path, stopped beside him and scrutinised the thermometer for a long moment, as though it were the thing she had come all this way to see.",
+          "translations": {
+            "uk": "Оттілі пройшла стежкою, зупинилася поруч і довго вдивлялася в термометр, ніби саме заради нього проїхала таку відстань."
+          }
+        },
+        {
+          "text": "\"You're reading it wrong,\" she said; \"you always held your head too high.\"",
+          "translations": {
+            "uk": "— Ти неправильно знімаєш показники, — сказала вона, — завжди тримав голову зависоко."
+          }
+        },
+        {
+          "text": "\"And you always arrived late,\" said Owen, without looking at her, \"though forty years is a lot, even for you.\"",
+          "translations": {
+            "uk": "— А ти завжди запізнювалася, — сказав Оуен, не дивлячись на неї, — хоча сорок років — це забагато навіть для тебе."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Petra stayed by the car, which seemed the only discreet place to be.",
+          "translations": {
+            "uk": "Петра лишилася біля машини: це здавалося єдиним тактовним місцем."
+          }
+        },
+        {
+          "text": "She watched Ottilie take the blue ledger from her bag, tear out, very neatly, the page that held the missing week, and lay it in the open green book on the table beneath the gnarled apple tree.",
+          "translations": {
+            "uk": "Вона дивилася, як Оттілі дістає із сумки синій журнал, дуже акуратно вириває сторінку з відсутнім тижнем і кладе її в розгорнуту зелену книгу на столі під вузлуватою яблунею."
+          }
+        },
+        {
+          "text": "Owen looked at it for a while, then took the pencil from behind his sister's ear, since she had two, and wrote the morning's figures in the column, as he had done for forty years.",
+          "translations": {
+            "uk": "Оуен якийсь час на неї дивився, потім узяв олівець у сестри з-за вуха — вона ж мала два — і записав у стовпчик ранкові цифри, як робив це сорок років."
+          }
+        },
+        {
+          "text": "Then he handed the pencil back and waited with unaccustomed patience.",
+          "translations": {
+            "uk": "Тоді він повернув олівець і став чекати з незвичним для себе терпінням."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Something dark and swift skimmed low over the church roof in a precarious arc.",
+          "translations": {
+            "uk": "Щось темне й стрімке промайнуло низько над дахом церкви ризикованою дугою."
+          }
+        },
+        {
+          "text": "Ottilie looked up, then down at the margin, and wrote, in round, sloping, generous letters, the first note in her own hand that the green books had held for forty years.",
+          "translations": {
+            "uk": "Оттілі підвела очі, потім опустила їх на берег сторінки й круглими, похилими, щедрими літерами написала першу за сорок років нотатку своєю рукою в зелених книгах."
+          }
+        },
+        {
+          "text": "Petra did not need to see it to know what it said; she had already written it in her own notebook, with the date, which was eleven days earlier than the first swallow in the first volume.",
+          "translations": {
+            "uk": "Петрі не треба було її бачити, щоб знати, що там написано: вона вже занотувала це у своєму записнику, з датою — на одинадцять днів раніше за першу ластівку в першому томі."
+          }
+        }
+      ]
+    }
+  ]
+}

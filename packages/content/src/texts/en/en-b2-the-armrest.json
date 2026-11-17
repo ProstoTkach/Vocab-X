@@ -1,0 +1,93 @@
+{
+  "id": "text:en-b2-the-armrest",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 1,
+  "format": "story",
+  "title": "The Armrest",
+  "titleI18n": {
+    "uk": "Підлокітник"
+  },
+  "summaryI18n": {
+    "uk": "Симона боїться літати, а її сусід у кріслі 14B, здається, знає про літаки все. Майже все.",
+    "en": "Simone is terrified of flying, and the man in seat 14B seems to know everything about planes. Almost everything."
+  },
+  "topics": ["travel", "emotions"],
+  "keywords": ["flight", "fear", "seat", "engine", "stranger", "landing"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Simone held the armrest so hard during take-off that her fingers went white.",
+          "translations": {
+            "uk": "Під час зльоту Симона так міцно стискала підлокітник, що в неї побіліли пальці."
+          }
+        },
+        {
+          "text": "The man in the next seat, a grey-haired man called Ross, noticed and began to talk in a low, steady voice.",
+          "translations": {
+            "uk": "Чоловік у сусідньому кріслі, сивий Росс, помітив це й заговорив тихим, рівним голосом."
+          }
+        },
+        {
+          "text": "That noise was the wheels going up, he said.",
+          "translations": {
+            "uk": "Цей звук — це прибираються шасі, сказав він."
+          }
+        },
+        {
+          "text": "That bump was turbulence, just warm air rising from the fields, perfectly normal, like a car going over a small hole in the road.",
+          "translations": {
+            "uk": "А цей поштовх — турбулентність, просто тепле повітря, що піднімається з полів, цілком нормально, як машина, що наїхала на невелику ямку на дорозі."
+          }
+        },
+        {
+          "text": "For two hours he explained every sound in the same reassuring tone, and for two hours Simone remembered to breathe.",
+          "translations": {
+            "uk": "Дві години він тим самим заспокійливим тоном пояснював кожен звук, і дві години Симона не забувала дихати."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "When they landed, she thanked him and asked whether he was a pilot.",
+          "translations": {
+            "uk": "Коли вони приземлилися, вона подякувала й спитала, чи він пілот."
+          }
+        },
+        {
+          "text": "Ross laughed and showed her his phone.",
+          "translations": {
+            "uk": "Росс засміявся й показав їй свій телефон."
+          }
+        },
+        {
+          "text": "It was full of videos with titles like \"Plane noises explained for nervous beginners\".",
+          "translations": {
+            "uk": "Він був повний відео з назвами на кшталт «Звуки літака: пояснення для знервованих новачків»."
+          }
+        },
+        {
+          "text": "\"I watched them all last night,\" he said.",
+          "translations": {
+            "uk": "— Я переглянув їх усі вчора ввечері, — сказав він."
+          }
+        },
+        {
+          "text": "\"It's my first flight.",
+          "translations": {
+            "uk": "— Це мій перший політ."
+          }
+        },
+        {
+          "text": "Talking to you was the only thing keeping me in my seat.\"",
+          "translations": {
+            "uk": "Тільки розмова з вами й утримувала мене в кріслі."
+          }
+        }
+      ]
+    }
+  ]
+}

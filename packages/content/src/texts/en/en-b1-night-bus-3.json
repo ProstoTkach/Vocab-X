@@ -1,0 +1,320 @@
+{
+  "id": "text:en-b1-night-bus-3",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Night Bus: A Letter in a Bottle",
+  "titleI18n": {
+    "uk": "Нічний автобус: лист у пляшці"
+  },
+  "summaryI18n": {
+    "uk": "Фелікс показує Норі старий лист, написаний дитячою рукою. Тепер у неї є човен — і жодного способу довезти його додому.",
+    "en": "Felix shows Nora an old letter in a child's handwriting. Now she has a boat and no way to take it home."
+  },
+  "topics": ["travel"],
+  "keywords": ["letter", "bottle", "boat", "river", "café", "childhood", "promise"],
+  "series": {
+    "id": "series:en-b1-night-bus",
+    "episode": 3,
+    "of": 6
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "The night bus had brought Nora to Gull Point, a town by the sea that was not on any map.",
+          "translations": {
+            "uk": "Нічний автобус привіз Нору до Чаячого Мису — містечка біля моря, якого немає на жодній мапі."
+          }
+        },
+        {
+          "text": "Now she was standing on a pier, looking at a small blue boat with her own name on it.",
+          "translations": {
+            "uk": "Тепер вона стояла на причалі й дивилася на маленький синій човен зі своїм ім'ям на борту."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Is this a joke?” she asked.",
+          "translations": {
+            "uk": "«Це жарт?» — спитала вона."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Come and have some tea,” said Felix.",
+          "translations": {
+            "uk": "«Ходімо вип'ємо чаю», — сказав Фелікс."
+          }
+        },
+        {
+          "text": "“It's a long story, but I'll tell you the short version.”",
+          "translations": {
+            "uk": "«Історія довга, але я розповім коротко»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The café on the harbour was warm and smelled of toast.",
+          "translations": {
+            "uk": "У кав'ярні біля гавані було тепло й пахло тостами."
+          }
+        },
+        {
+          "text": "The teenager from the bus was behind the counter now, with his headphones around his neck.",
+          "translations": {
+            "uk": "Підліток з автобуса тепер стояв за прилавком, з навушниками на шиї."
+          }
+        },
+        {
+          "text": "A big orange cat was asleep next to the cash register.",
+          "translations": {
+            "uk": "Біля каси спала велика руда кішка."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“That's Finn, my grandson,” Felix said.",
+          "translations": {
+            "uk": "«Це Фінн, мій онук», — сказав Фелікс."
+          }
+        },
+        {
+          "text": "“And that's Ginger.",
+          "translations": {
+            "uk": "«А це Джинджер."
+          }
+        },
+        {
+          "text": "She doesn't work here, but she thinks she does.”",
+          "translations": {
+            "uk": "Вона тут не працює, але вважає, що працює»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He sat down and took an old glass bottle out of his coat.",
+          "translations": {
+            "uk": "Він сів і дістав з пальта стару скляну пляшку."
+          }
+        },
+        {
+          "text": "There was a piece of paper inside it.",
+          "translations": {
+            "uk": "Усередині був аркуш паперу."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“I found this on the beach twenty years ago,” he said.",
+          "translations": {
+            "uk": "«Я знайшов її на пляжі двадцять років тому», — сказав він."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Nora pulled out the paper and opened it.",
+          "translations": {
+            "uk": "Нора витягла папірець і розгорнула його."
+          }
+        },
+        {
+          "text": "The handwriting was big and round, and at the bottom there was a drawing of a cat.",
+          "translations": {
+            "uk": "Почерк був великий і круглий, а внизу був намальований кіт."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Dear person who finds this,” she read.",
+          "translations": {
+            "uk": "«Дорогий той, хто це знайде, — прочитала вона."
+          }
+        },
+        {
+          "text": "“Please build me a boat.",
+          "translations": {
+            "uk": "Будь ласка, збудуй мені човен."
+          }
+        },
+        {
+          "text": "It must be blue, and it must have a place for a cat.",
+          "translations": {
+            "uk": "Він має бути синій, і в ньому має бути місце для кота."
+          }
+        },
+        {
+          "text": "The mast must come down, because the bridge on Mill Road is very low.",
+          "translations": {
+            "uk": "Щогла має опускатися, бо міст на Мілл-роуд дуже низький."
+          }
+        },
+        {
+          "text": "I will come and get it when I am grown up.",
+          "translations": {
+            "uk": "Я приїду по нього, коли виросту."
+          }
+        },
+        {
+          "text": "Nora, age nine.”",
+          "translations": {
+            "uk": "Нора, дев'ять років»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Suddenly she remembered.",
+          "translations": {
+            "uk": "Раптом вона згадала."
+          }
+        },
+        {
+          "text": "A summer evening, her father's hand, the bottle falling from the bridge into the river.",
+          "translations": {
+            "uk": "Літній вечір, батькова рука, пляшка, що падає з мосту в річку."
+          }
+        },
+        {
+          "text": "“Rivers always find the sea,” her father had said.",
+          "translations": {
+            "uk": "«Річки завжди знаходять море», — сказав тоді батько."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“I forgot all about it,” she said quietly.",
+          "translations": {
+            "uk": "«Я зовсім про це забула», — тихо сказала вона."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“I didn't,” said Felix.",
+          "translations": {
+            "uk": "«А я ні», — сказав Фелікс."
+          }
+        },
+        {
+          "text": "“I'm a slow builder, so the boat took me twelve years.",
+          "translations": {
+            "uk": "«Я повільно будую, тож човен забрав у мене дванадцять років."
+          }
+        },
+        {
+          "text": "Finding you took eight more.”",
+          "translations": {
+            "uk": "Ще вісім — пошуки вас»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The door opened, and the driver came in.",
+          "translations": {
+            "uk": "Двері відчинилися, і зайшла водійка."
+          }
+        },
+        {
+          "text": "She looked at the clock above the counter.",
+          "translations": {
+            "uk": "Вона глянула на годинник над прилавком."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“The bus leaves at four,” Gwen said.",
+          "translations": {
+            "uk": "«Автобус від'їжджає о четвертій», — сказала Гвен."
+          }
+        },
+        {
+          "text": "“After that, there won't be an extra stop for a very long time.”",
+          "translations": {
+            "uk": "«Після цього додаткової зупинки не буде дуже довго»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“But I can't take a boat on a bus,” said Nora.",
+          "translations": {
+            "uk": "«Але я не можу везти човен в автобусі», — сказала Нора."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“No,” Gwen agreed.",
+          "translations": {
+            "uk": "«Не можете», — погодилася Гвен."
+          }
+        },
+        {
+          "text": "“You'll have to sail her home.”",
+          "translations": {
+            "uk": "«Вам доведеться дістатися додому на ньому»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Nora put down her cup.",
+          "translations": {
+            "uk": "Нора поставила чашку."
+          }
+        },
+        {
+          "text": "She had never sailed anything in her life.",
+          "translations": {
+            "uk": "Вона ніколи в житті нічим не керувала під вітрилом."
+          }
+        }
+      ]
+    }
+  ]
+}

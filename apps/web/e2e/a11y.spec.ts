@@ -12,6 +12,8 @@ const SCREENS = [
   '/uk/decks/mine',
   '/uk/decks/library',
   '/uk/decks/import',
+  '/uk/reading',
+  '/uk/reading/new',
   '/uk/league',
   '/uk/profile',
   '/uk/settings',

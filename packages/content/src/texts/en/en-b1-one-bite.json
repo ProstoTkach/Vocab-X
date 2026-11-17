@@ -1,0 +1,364 @@
+{
+  "id": "text:en-b1-one-bite",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 5,
+  "format": "story",
+  "title": "One Bite",
+  "titleI18n": {
+    "uk": "Один шматочок"
+  },
+  "summaryI18n": {
+    "uk": "Щоп'ятниці о третій старий чоловік замовляє вишневий пиріг, відкушує раз і йде. Нова офіціантка Карина хоче знати чому.",
+    "en": "Every Friday at three, an old man orders the cherry cake, takes one bite and leaves. Karina, the new waiter, wants to know why."
+  },
+  "topics": ["food"],
+  "keywords": ["waiter", "cake", "cherry", "cook", "customer", "note", "sugar"],
+  "deckId": "builtin:en-topic-food",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Every Friday at three o'clock, the same old man came into the restaurant and sat at the table by the window.",
+          "translations": {
+            "uk": "Щоп'ятниці о третій той самий старий чоловік заходив у ресторан і сідав за столик біля вікна."
+          }
+        },
+        {
+          "text": "He never looked at the menu.",
+          "translations": {
+            "uk": "Він ніколи не дивився в меню."
+          }
+        },
+        {
+          "text": "He ordered a piece of cherry cake and a glass of water, and he asked for a clean knife.",
+          "translations": {
+            "uk": "Він замовляв шматок вишневого пирога й склянку води і просив чистий ніж."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Karina had been a waiter there for three weeks, and she had already noticed the strange part.",
+          "translations": {
+            "uk": "Карина працювала там офіціанткою три тижні й уже помітила дивне."
+          }
+        },
+        {
+          "text": "The old man did not eat the cake.",
+          "translations": {
+            "uk": "Старий не їв пирога."
+          }
+        },
+        {
+          "text": "He cut it carefully through the middle and looked inside, the way some people look at a watch.",
+          "translations": {
+            "uk": "Він обережно розрізав його посередині й дивився всередину — так, як дехто розглядає годинник."
+          }
+        },
+        {
+          "text": "Then he ate one bite, slowly, with his eyes closed.",
+          "translations": {
+            "uk": "Тоді з'їдав один шматочок, повільно, із заплющеними очима."
+          }
+        },
+        {
+          "text": "After that, he paid, left a large tip and walked out.",
+          "translations": {
+            "uk": "Після цього платив, лишав щедрі чайові й виходив."
+          }
+        },
+        {
+          "text": "The rest of the cake stayed on the plate.",
+          "translations": {
+            "uk": "Решта пирога лишалася на тарілці."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“His name is Mr Jessop,” said Kofi, the cook, when she brought the plate back to the kitchen.",
+          "translations": {
+            "uk": "«Його звати містер Джессоп», — сказав кухар Кофі, коли вона принесла тарілку назад на кухню."
+          }
+        },
+        {
+          "text": "Kofi was young and quiet and baked everything himself, from the bread to the desserts.",
+          "translations": {
+            "uk": "Кофі був молодий і мовчазний і все пік сам — від хліба до десертів."
+          }
+        },
+        {
+          "text": "He looked at the cake on the plate as if it had insulted him.",
+          "translations": {
+            "uk": "Він дивився на пиріг на тарілці так, ніби той його образив."
+          }
+        },
+        {
+          "text": "“Every Friday for two years,” he said. “One bite. What's wrong with my cake?”",
+          "translations": {
+            "uk": "«Щоп'ятниці вже два роки, — сказав він. — Один шматочок. Що не так із моїм пирогом?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Nothing was wrong with it, as far as Karina could tell.",
+          "translations": {
+            "uk": "Наскільки Карина могла судити, з ним усе було гаразд."
+          }
+        },
+        {
+          "text": "She had tried it on her first day.",
+          "translations": {
+            "uk": "Вона скуштувала його першого ж дня."
+          }
+        },
+        {
+          "text": "It was sweet and soft, with sour cherries that made the sweetness more interesting.",
+          "translations": {
+            "uk": "Він був солодкий і м'який, із кислими вишнями, через які солодкість ставала цікавішою."
+          }
+        },
+        {
+          "text": "It was the most popular dessert on the menu.",
+          "translations": {
+            "uk": "Це був найпопулярніший десерт у меню."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The next Friday, she brought Mr Jessop his cake and stayed by the table.",
+          "translations": {
+            "uk": "Наступної п'ятниці вона принесла містерові Джессопу пиріг і залишилася біля столика."
+          }
+        },
+        {
+          "text": "“Is everything all right with the cake?” she asked.",
+          "translations": {
+            "uk": "«Із пирогом усе гаразд?» — спитала вона."
+          }
+        },
+        {
+          "text": "“It's very tasty,” said Mr Jessop.",
+          "translations": {
+            "uk": "«Дуже смачний», — сказав містер Джессоп."
+          }
+        },
+        {
+          "text": "“But you only eat one bite.”",
+          "translations": {
+            "uk": "«Але ви з'їдаєте лише шматочок»."
+          }
+        },
+        {
+          "text": "“One bite is enough,” he said, and smiled, and paid.",
+          "translations": {
+            "uk": "«Шматочка досить», — сказав він, усміхнувся й заплатив."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Kofi did not like this answer.",
+          "translations": {
+            "uk": "Ця відповідь Кофі не сподобалася."
+          }
+        },
+        {
+          "text": "That week, he changed the recipe.",
+          "translations": {
+            "uk": "Того тижня він змінив рецепт."
+          }
+        },
+        {
+          "text": "He added more sugar and more butter, and he used a finer flour.",
+          "translations": {
+            "uk": "Він додав більше цукру й масла і взяв борошно тоншого помелу."
+          }
+        },
+        {
+          "text": "“Now he'll finish it,” he said.",
+          "translations": {
+            "uk": "«Тепер він доїсть», — сказав він."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Friday, Mr Jessop cut the new cake through the middle and looked inside for a long time.",
+          "translations": {
+            "uk": "У п'ятницю містер Джессоп розрізав новий пиріг посередині й довго дивився всередину."
+          }
+        },
+        {
+          "text": "He took one bite.",
+          "translations": {
+            "uk": "Він відкусив один раз."
+          }
+        },
+        {
+          "text": "Then, for the first time, he put down his fork before he had finished chewing.",
+          "translations": {
+            "uk": "А тоді вперше поклав виделку, ще не дожувавши."
+          }
+        },
+        {
+          "text": "He wrote something on a napkin, folded it and gave it to Karina with his money.",
+          "translations": {
+            "uk": "Він щось написав на серветці, склав її й віддав Карині разом із грішми."
+          }
+        },
+        {
+          "text": "“For the cook,” he said.",
+          "translations": {
+            "uk": "«Для кухаря», — сказав він."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Kofi unfolded the napkin in the kitchen, between a pan of spicy soup and two vegetarian meals for table three.",
+          "translations": {
+            "uk": "Кофі розгорнув серветку на кухні, між каструлею гострого супу й двома вегетаріанськими стравами для третього столика."
+          }
+        },
+        {
+          "text": "“Too sweet,” it said. “You have hidden the cherries. Lesson one: never hide your best ingredient.”",
+          "translations": {
+            "uk": "«Занадто солодкий, — було там написано. — Ти сховав вишні. Урок перший: ніколи не ховай свій найкращий інгредієнт»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Kofi went very white, and then very red.",
+          "translations": {
+            "uk": "Кофі дуже зблід, а тоді дуже почервонів."
+          }
+        },
+        {
+          "text": "“Lesson one,” he said quietly.",
+          "translations": {
+            "uk": "«Урок перший», — тихо промовив він."
+          }
+        },
+        {
+          "text": "He told Karina that twelve years ago he had studied at a cookery school in the city.",
+          "translations": {
+            "uk": "Він розповів Карині, що дванадцять років тому вчився в кулінарній школі в місті."
+          }
+        },
+        {
+          "text": "His teacher there had been a famous baker, and very strict.",
+          "translations": {
+            "uk": "Його викладач був відомим пекарем і дуже суворим."
+          }
+        },
+        {
+          "text": "At the final exam, Kofi had made a cherry cake, too sweet, with the cherries hidden.",
+          "translations": {
+            "uk": "На випускному іспиті Кофі спік вишневий пиріг — занадто солодкий, із захованими вишнями."
+          }
+        },
+        {
+          "text": "The teacher had cut it through the middle, taken one bite and failed him.",
+          "translations": {
+            "uk": "Викладач розрізав його посередині, відкусив один шматочок і не зарахував іспит."
+          }
+        },
+        {
+          "text": "Kofi had never gone back.",
+          "translations": {
+            "uk": "Кофі туди так і не повернувся."
+          }
+        },
+        {
+          "text": "“I didn't recognise him without his white hat,” he said.",
+          "translations": {
+            "uk": "«Я не впізнав його без білого ковпака», — сказав він."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The next Friday, the cake was back to the old recipe, with one change.",
+          "translations": {
+            "uk": "Наступної п'ятниці пиріг знову був за старим рецептом, з однією зміною."
+          }
+        },
+        {
+          "text": "There were twice as many cherries, and they were right on top, where everyone could see them.",
+          "translations": {
+            "uk": "Вишень було вдвічі більше, і лежали вони просто згори, де їх усі бачили."
+          }
+        },
+        {
+          "text": "Kofi carried it out to the table himself.",
+          "translations": {
+            "uk": "Кофі сам виніс його до столика."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Mr Jessop cut it, looked inside and took one bite.",
+          "translations": {
+            "uk": "Містер Джессоп розрізав його, зазирнув усередину й відкусив шматочок."
+          }
+        },
+        {
+          "text": "Then he took another, and another, until the plate was empty.",
+          "translations": {
+            "uk": "А тоді ще один, і ще, поки тарілка не спорожніла."
+          }
+        },
+        {
+          "text": "He wiped his mouth and looked up at Kofi.",
+          "translations": {
+            "uk": "Він витер рота й подивився на Кофі."
+          }
+        },
+        {
+          "text": "“Pass,” he said.",
+          "translations": {
+            "uk": "«Зараховано», — сказав він."
+          }
+        },
+        {
+          "text": "“Twelve years late,” said Kofi.",
+          "translations": {
+            "uk": "«Із запізненням на дванадцять років», — сказав Кофі."
+          }
+        },
+        {
+          "text": "“Good bakers are patient,” said Mr Jessop, and asked for a second piece.",
+          "translations": {
+            "uk": "«Добрі пекарі терплячі», — сказав містер Джессоп і попросив другий шматок."
+          }
+        }
+      ]
+    }
+  ]
+}

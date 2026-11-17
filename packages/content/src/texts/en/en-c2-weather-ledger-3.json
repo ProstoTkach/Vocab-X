@@ -1,0 +1,220 @@
+{
+  "id": "text:en-c2-weather-ledger-3",
+  "lang": "en",
+  "cefr": "C2",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Weather Ledger: Two Hands",
+  "titleI18n": {
+    "uk": "Журнал погоди: два почерки"
+  },
+  "summaryI18n": {
+    "uk": "У сільській крамниці знають, чий це почерк і чому він урвався того самого тижня, що й цифри.",
+    "en": "The village shop knows whose writing it is, and why it stopped in the same week as the figures."
+  },
+  "topics": ["climate", "emotions"],
+  "keywords": ["sister", "shop", "quarrel", "card", "coast", "bird", "interview"],
+  "series": {
+    "id": "series:en-c2-weather-ledger",
+    "episode": 3,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "The round handwriting in the margins of Mr Urquhart's weather ledgers kept Petra awake for most of the night, which was absurd.",
+          "translations": {
+            "uk": "Круглий почерк на берегах метеожурналів пана Еркарта не давав Петрі заснути майже всю ніч, що було безглуздо."
+          }
+        },
+        {
+          "text": "It belonged to a stranger, it had nothing whatever to do with decommissioning a station, and she found it more haunting than any forecast she had ever read.",
+          "translations": {
+            "uk": "Він належав незнайомій людині, не мав жодного стосунку до закриття станції, і все ж не йшов їй із голови сильніше, ніж будь-який прогноз, який вона будь-коли читала."
+          }
+        },
+        {
+          "text": "On Thursday morning she phoned Quentin to plead for another week.",
+          "translations": {
+            "uk": "У четвер зранку вона зателефонувала Квентіну благати ще тиждень."
+          }
+        },
+        {
+          "text": "He replied, with the curt economy of a man who composed all his emails on his phone, that the ledgers were to be in the archive by Friday and Petra at her interview at three.",
+          "translations": {
+            "uk": "Він із сухою ощадливістю людини, що пише всі листи з телефона, відповів, що журнали мають бути в архіві до п'ятниці, а Петра — на співбесіді о третій."
+          }
+        },
+        {
+          "text": "She drove to Upcombe regardless.",
+          "translations": {
+            "uk": "Вона однаково поїхала до Апкума."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Mr Urquhart, when she asked him about the notes, was courteous, evasive and entirely unhelpful.",
+          "translations": {
+            "uk": "Пан Еркарт, коли вона спитала його про нотатки, був чемним, ухильним і абсолютно некорисним."
+          }
+        },
+        {
+          "text": "\"Somebody had to watch the birds,\" he said, \"while I watched the thermometer,\" and then he went out to mend the gate, which did not need mending, and lingered there for an hour.",
+          "translations": {
+            "uk": "— Хтось мав стежити за птахами, — сказав він, — поки я стежив за термометром, — і пішов лагодити хвіртку, яка лагодження не потребувала, і пробарився там годину."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "So Petra did what anyone who has lived in a village knows to do, and went to the shop.",
+          "translations": {
+            "uk": "Тож Петра зробила те, що знає кожен, хто жив у селі, — пішла до крамниці."
+          }
+        },
+        {
+          "text": "It was run by a shrewd woman called Una, who sold newspapers, firewood and stamps, and who appeared to know the convoluted history of every household within five miles, including several that had not yet happened.",
+          "translations": {
+            "uk": "Її тримала кмітлива жінка на ім'я Уна, яка продавала газети, дрова й марки і, здавалося, знала заплутану історію кожного дому на п'ять миль довкола, зокрема й кілька історій, що ще не сталися."
+          }
+        },
+        {
+          "text": "\"Round writing?\" said Una, weighing a bag of onions for no discernible customer.",
+          "translations": {
+            "uk": "— Круглий почерк? — перепитала Уна, зважуючи пакет цибулі для якогось невидимого покупця."
+          }
+        },
+        {
+          "text": "\"That'll be Ottilie, his sister.",
+          "translations": {
+            "uk": "— Це, мабуть, Оттілі, його сестра."
+          }
+        },
+        {
+          "text": "They took the station over together from the old schoolmaster when they were barely out of school themselves.",
+          "translations": {
+            "uk": "Вони разом перейняли станцію від старого вчителя, коли самі ледве закінчили школу."
+          }
+        },
+        {
+          "text": "He did the numbers and she did the living things, and the whole parish thought them the most sensible pair of siblings in the county.\"",
+          "translations": {
+            "uk": "Він вів цифри, а вона — усе живе, і вся парафія вважала їх найрозсудливішими братом і сестрою в усьому графстві."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"What happened?\"",
+          "translations": {
+            "uk": "— І що сталося?"
+          }
+        },
+        {
+          "text": "\"She was offered a job on the coast, counting seabirds for a research station, and she wanted to take it.",
+          "translations": {
+            "uk": "— Їй запропонували роботу на узбережжі — рахувати морських птахів для дослідницької станції, — і вона хотіла погодитися."
+          }
+        },
+        {
+          "text": "He told her the station here needed both of them, which was true, and that she would be wretched by the sea, which was not.",
+          "translations": {
+            "uk": "Він сказав їй, що тутешній станції потрібні вони обоє, — і це була правда, — і що біля моря вона буде нещасна, — а це правдою не було."
+          }
+        },
+        {
+          "text": "She went anyway, and a few days later he went after her to bring her home.\"",
+          "translations": {
+            "uk": "Вона однаково поїхала, і за кілька днів він вирушив за нею, щоб повернути додому."
+          }
+        },
+        {
+          "text": "Una set the onions down with a solemnity they scarcely deserved.",
+          "translations": {
+            "uk": "Уна поставила цибулю з урочистістю, на яку та навряд чи заслуговувала."
+          }
+        },
+        {
+          "text": "\"He was gone seven days, and when he came back, he came back alone and went out to the garden at nine the next morning as if he'd never left.",
+          "translations": {
+            "uk": "— Його не було сім днів, а коли він повернувся, то повернувся сам і наступного ранку о дев'ятій вийшов у сад, ніби нікуди й не їздив."
+          }
+        },
+        {
+          "text": "As far as I know, the rift has never healed, and they haven't spoken since.\"",
+          "translations": {
+            "uk": "Наскільки я знаю, той розлам так і не загоївся, і відтоді вони не розмовляли."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Petra thought of the seven empty rows, and of the pencil notes that had changed hands in the very same week, and felt something she had not expected to feel about a set of weather records, which was a kind of melancholy.",
+          "translations": {
+            "uk": "Петра подумала про сім порожніх рядків і про олівцеві нотатки, що того самого тижня перейшли в інші руки, і відчула те, чого не сподівалася відчути щодо метеорологічних записів, — щось схоже на меланхолію."
+          }
+        },
+        {
+          "text": "\"Does anyone know where she is now?\"",
+          "translations": {
+            "uk": "— А хтось знає, де вона тепер?"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Una vanished into the back of the shop and returned, after a good deal of rummaging, with a Christmas card that she had evidently kept for reasons of her own.",
+          "translations": {
+            "uk": "Уна зникла в підсобці й після тривалого порпання повернулася з різдвяною листівкою, яку, вочевидь, зберігала з якихось власних міркувань."
+          }
+        },
+        {
+          "text": "It depicted a lighthouse in the snow, and inside, in round, sloping, generous writing, it said: \"Still counting. If he asks, the terns came early. He won't ask.\"",
+          "translations": {
+            "uk": "На ній був маяк у снігу, а всередині круглим, похилим, щедрим почерком було написано: «Досі рахую. Якщо спитає — крячки прилетіли рано. Він не спитає»."
+          }
+        },
+        {
+          "text": "The card was nine years old, and Una admitted that none had come since.",
+          "translations": {
+            "uk": "Листівці було дев'ять років, і Уна визнала, що відтоді жодної не приходило."
+          }
+        },
+        {
+          "text": "On the back was an address at a place called Quillan Head, four hours' drive away.",
+          "translations": {
+            "uk": "На звороті була адреса в місцевості під назвою Квіллан-Гед, за чотири години їзди звідси."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Petra looked at the card, and then at her watch, and then, for considerably longer, at the lane that led out of the village in the opposite direction from the city.",
+          "translations": {
+            "uk": "Петра подивилася на листівку, потім на годинник, а потім, значно довше, на дорогу, що вела із села в протилежний від міста бік."
+          }
+        },
+        {
+          "text": "Her interview was in twenty-eight hours.",
+          "translations": {
+            "uk": "Її співбесіда була за двадцять вісім годин."
+          }
+        }
+      ]
+    }
+  ]
+}

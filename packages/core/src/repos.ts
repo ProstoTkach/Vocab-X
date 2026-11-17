@@ -12,6 +12,8 @@ import type {
   ReviewEvent,
   Word,
 } from './model';
+import type { OwnTexts } from './reading/own';
+import type { ReadingRecords } from './reading/record';
 
 export interface ProfileRepo {
   get(): Promise<Profile | null>;
@@ -72,6 +74,18 @@ export interface GamificationRepo {
   save(state: GamificationState): Promise<void>;
 }
 
+/** Where the learner stopped in each library text; local to the device, not synced. */
+export interface ReadingRepo {
+  get(): Promise<ReadingRecords>;
+  save(records: ReadingRecords): Promise<void>;
+}
+
+/** The learner's own texts (pasted, a file, shared in); local to the device, not synced. */
+export interface OwnTextsRepo {
+  get(): Promise<OwnTexts>;
+  save(texts: OwnTexts): Promise<void>;
+}
+
 export interface Repos {
   profile: ProfileRepo;
   settings: SettingsRepo;
@@ -80,6 +94,8 @@ export interface Repos {
   progress: ProgressRepo;
   reviewLog: ReviewLogRepo;
   gamification: GamificationRepo;
+  reading: ReadingRepo;
+  ownTexts: OwnTextsRepo;
 }
 
 /** Whole-dataset operations: export/import to a JSON file and reset. */

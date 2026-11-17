@@ -10,8 +10,8 @@ const FULL_BLEED = ['/review'];
 const WIDE_PREFIXES = ['/decks/library'];
 /** Two columns side by side (the pasted list and its cards), each up to max-w-3xl. */
 const TWO_COLUMNS = ['/decks/import'];
-/** Home: the character with a column on each side. */
-const MEDIUM = ['/'];
+/** Home: the character with a column on each side; the reading tab: shelves and result columns. */
+const MEDIUM = ['/', '/reading'];
 
 export function ShellContent({ children }: { children: ReactNode }) {
   const pathname = usePathname();

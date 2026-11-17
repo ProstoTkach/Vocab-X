@@ -1,0 +1,102 @@
+{
+  "id": "text:en-b2-ivos-sauce-2",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 1,
+  "format": "serial",
+  "title": "Ivo's Sauce: A Third of the Money",
+  "titleI18n": {
+    "uk": "Соус Іво: третина грошей"
+  },
+  "summaryI18n": {
+    "uk": "Іво пообіцяв двісті банок соусу, не зробивши жодних підрахунків. Тепер йому потрібна допомога — і вона має свою ціну.",
+    "en": "Ivo has promised two hundred jars of sauce without doing the maths. Now he needs help, and help has a price."
+  },
+  "topics": ["money", "work"],
+  "keywords": ["partner", "deal", "pot", "chilli", "kitchen", "help"],
+  "series": {
+    "id": "series:en-b2-ivos-sauce",
+    "episode": 2,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Two hundred jars in three weeks meant almost ten jars a day, and Ivo's kitchen was the size of a wardrobe.",
+          "translations": {
+            "uk": "Двісті банок за три тижні — це майже десять банок на день, а кухня Іво була завбільшки з шафу."
+          }
+        },
+        {
+          "text": "He had promised them to his manager, Mrs Haddad, without doing the maths, which was humiliating for an accountant.",
+          "translations": {
+            "uk": "Він пообіцяв їх своїй керівниці, пані Хаддад, нічого не порахувавши, а для бухгалтера це було соромно."
+          }
+        },
+        {
+          "text": "That evening he did the maths, and it was worse than he had thought.",
+          "translations": {
+            "uk": "Того вечора він усе порахував, і вийшло гірше, ніж він думав."
+          }
+        },
+        {
+          "text": "He needed a bigger pot, a box of chillies every week and a reliable assistant.",
+          "translations": {
+            "uk": "Йому потрібні були більша каструля, ящик перцю щотижня й надійний помічник."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "His flatmate, Hiro, cooked in a restaurant kitchen and spent his days off horizontal on the sofa.",
+          "translations": {
+            "uk": "Його сусід по квартирі, Хіро, працював кухарем у ресторані, а вихідні проводив, сплячи на дивані."
+          }
+        },
+        {
+          "text": "\"I'll help,\" Hiro said, without opening his eyes, \"for a third of the money.\"",
+          "translations": {
+            "uk": "«Я допоможу, — сказав Хіро, не розплющуючи очей, — за третину грошей»."
+          }
+        },
+        {
+          "text": "\"A quarter,\" Ivo said, attempting to negotiate.",
+          "translations": {
+            "uk": "«За чверть», — спробував поторгуватися Іво."
+          }
+        },
+        {
+          "text": "\"A third, and I choose the chillies.\"",
+          "translations": {
+            "uk": "«За третину, і перець вибираю я»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They shook hands and started cooking at nine.",
+          "translations": {
+            "uk": "Вони потисли руки й о дев'ятій узялися до готування."
+          }
+        },
+        {
+          "text": "By midnight the whole building smelled of chilli, and both of them were crying into the steam.",
+          "translations": {
+            "uk": "Опівночі весь будинок пахнув перцем, а обидва плакали над парою."
+          }
+        },
+        {
+          "text": "Then someone knocked on the door, slowly and with great determination.",
+          "translations": {
+            "uk": "І тут хтось постукав у двері — повільно й дуже наполегливо."
+          }
+        }
+      ]
+    }
+  ]
+}

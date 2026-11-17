@@ -1,0 +1,280 @@
+{
+  "id": "text:en-b2-a-reference-for-helen",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 5,
+  "format": "letter",
+  "title": "A Reference for Helen",
+  "titleI18n": {
+    "uk": "Рекомендація для Гелен"
+  },
+  "summaryI18n": {
+    "uk": "Директор друкарні пише рекомендацію для п'ятдесятивосьмирічної кандидатки на стажування. Це вже одинадцята спроба, і він пояснює чому.",
+    "en": "The director of a printing company writes a reference for a fifty-eight-year-old intern. It is his eleventh attempt, and he explains why."
+  },
+  "topics": ["career", "work"],
+  "keywords": ["reference", "internship", "candidate", "boss", "strength", "weakness", "career"],
+  "deckId": "builtin:en-topic-career",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Dear Ms Hayward,",
+          "translations": {
+            "uk": "Шановна пані Гейворд!"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "I have written perhaps two hundred references in my career, and this is the first one I have started eleven times.",
+          "translations": {
+            "uk": "За свою кар'єру я написав, мабуть, двісті рекомендацій, і цю я починав одинадцять разів."
+          }
+        },
+        {
+          "text": "You asked me to describe Helen Ives as a candidate for the internship at your design studio, and the difficulty is not that I have too little to say.",
+          "translations": {
+            "uk": "Ви попросили мене охарактеризувати Гелен Айвз як кандидатку на стажування у вашій дизайн-студії, і складність не в тому, що мені мало що сказати."
+          }
+        },
+        {
+          "text": "The difficulty is that I have known her for twenty-two years, and for most of them she was my boss.",
+          "translations": {
+            "uk": "Складність у тому, що я знаю її двадцять два роки, і більшість із них вона була моєю начальницею."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "I understand from her application that she is fifty-eight, that she spent three decades running a printing company, and that she now wants to start again at the bottom.",
+          "translations": {
+            "uk": "З її заяви я розумію, що їй п'ятдесят вісім, що три десятиліття вона керувала друкарнею і що тепер хоче почати з самого низу."
+          }
+        },
+        {
+          "text": "I imagine this is not the usual profile of your interns.",
+          "translations": {
+            "uk": "Гадаю, це не типовий портрет ваших стажистів."
+          }
+        },
+        {
+          "text": "I also imagine that some of your colleagues have asked whether a person with her experience will be able to take instructions from someone half her age.",
+          "translations": {
+            "uk": "Також гадаю, що хтось із ваших колег уже запитав, чи зможе людина з її досвідом виконувати вказівки того, хто вдвічі молодший."
+          }
+        },
+        {
+          "text": "I would like to answer that question, because I was once that younger person, on the other side of the desk.",
+          "translations": {
+            "uk": "Я хотів би відповісти на це запитання, бо колись сам був тим молодшим — тільки по інший бік столу."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "When I was nineteen, I applied for an internship at her company with no qualifications, a borrowed suit and a portfolio of birthday cards.",
+          "translations": {
+            "uk": "Коли мені було дев'ятнадцять, я подався на стажування в її компанію без жодної кваліфікації, у позиченому костюмі й з портфоліо з листівок до днів народження."
+          }
+        },
+        {
+          "text": "Four other companies had already rejected me, two of them politely.",
+          "translations": {
+            "uk": "Чотири інші компанії мені вже відмовили, дві з них — увічливо."
+          }
+        },
+        {
+          "text": "Ms Ives interviewed me for an hour, asked about the cards rather than the qualifications, and hired me the same afternoon.",
+          "translations": {
+            "uk": "Пані Айвз проводила зі мною співбесіду годину, розпитувала про листівки, а не про кваліфікацію, і того ж дня взяла мене на роботу."
+          }
+        },
+        {
+          "text": "I later learned that she had argued with her own director to create the position, because it had not existed before I walked in.",
+          "translations": {
+            "uk": "Згодом я дізнався, що вона посперечалася з власним директором, щоб створити цю посаду, бо до моєї появи її не існувало."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Let me give you one example of how she works.",
+          "translations": {
+            "uk": "Наведу один приклад того, як вона працює."
+          }
+        },
+        {
+          "text": "In my second week, I printed four thousand wedding invitations with the wrong date.",
+          "translations": {
+            "uk": "На другому тижні я надрукував чотири тисячі весільних запрошень із неправильною датою."
+          }
+        },
+        {
+          "text": "Ms Ives did not shout.",
+          "translations": {
+            "uk": "Пані Айвз не кричала."
+          }
+        },
+        {
+          "text": "She drove to the bride's house with me, apologised, and stayed until the bride was laughing.",
+          "translations": {
+            "uk": "Вона поїхала зі мною до нареченої, перепросила й лишилася, поки та не засміялася."
+          }
+        },
+        {
+          "text": "Then she taught me how to check a proof, and I have checked every proof since.",
+          "translations": {
+            "uk": "А потім навчила мене перевіряти коректуру, і відтоді я перевіряю кожну."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "You will want to know her strengths, so here they are, briefly.",
+          "translations": {
+            "uk": "Ви, певно, хочете знати її сильні сторони, тож ось вони, коротко."
+          }
+        },
+        {
+          "text": "She notices everything, including the things other people would prefer her not to notice.",
+          "translations": {
+            "uk": "Вона помічає все, зокрема те, чого інші воліли б, щоб вона не помічала."
+          }
+        },
+        {
+          "text": "She can calm an angry client in four minutes and an angry printer in six.",
+          "translations": {
+            "uk": "Вона може заспокоїти розлюченого клієнта за чотири хвилини, а розлюченого друкаря — за шість."
+          }
+        },
+        {
+          "text": "She is the only manager I have worked with who regularly asked junior staff what she was doing wrong, and then actually changed it.",
+          "translations": {
+            "uk": "Це єдина керівниця, з якою я працював, яка регулярно питала молодших співробітників, що вона робить не так, і справді це змінювала."
+          }
+        },
+        {
+          "text": "And she has the kind of eye for colour that cannot be taught, which is why, I suspect, she is applying to you.",
+          "translations": {
+            "uk": "І в неї таке чуття кольору, якого не навчиш, — підозрюю, саме тому вона подається до вас."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "You will also want a weakness, and to be fair, she has one.",
+          "translations": {
+            "uk": "Вам також потрібна слабка сторона, і, чесно кажучи, вона в неї є."
+          }
+        },
+        {
+          "text": "She will correct your spelling.",
+          "translations": {
+            "uk": "Вона виправлятиме вашу орфографію."
+          }
+        },
+        {
+          "text": "She will also tell you, kindly, what she thinks of your fonts.",
+          "translations": {
+            "uk": "А ще вона доброзичливо скаже вам, що думає про ваші шрифти."
+          }
+        },
+        {
+          "text": "She will do it kindly, in pencil, on every document she is given, including the contract you ask her to sign.",
+          "translations": {
+            "uk": "Робитиме це доброзичливо, олівцем, на кожному документі, який їй дадуть, зокрема на договорі, який ви попросите її підписати."
+          }
+        },
+        {
+          "text": "I failed for twenty years to make her stop, and my company benefited enormously from my failure.",
+          "translations": {
+            "uk": "Двадцять років мені не вдавалося її відучити, і моя компанія неабияк виграла від цієї невдачі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "I should explain why she has not been my boss for the last few years.",
+          "translations": {
+            "uk": "Мушу пояснити, чому останні кілька років вона не є моєю начальницею."
+          }
+        },
+        {
+          "text": "When she sold the printing company, she recommended me to the new owners as director, and then left to work freelance, painting shop signs.",
+          "translations": {
+            "uk": "Коли вона продала друкарню, то порекомендувала мене новим власникам на посаду директора, а сама пішла працювати на фрилансі — малювати вивіски для крамниць."
+          }
+        },
+        {
+          "text": "She told me she had been ambitious for long enough and wanted to be curious instead.",
+          "translations": {
+            "uk": "Вона сказала, що досить побула амбітною і тепер хоче бути допитливою."
+          }
+        },
+        {
+          "text": "I believe your internship is the next step towards that goal, and I would be grateful if you gave her the chance she once gave me.",
+          "translations": {
+            "uk": "Я вважаю, що ваше стажування — наступний крок до цієї мети, і буду вдячний, якщо ви дасте їй той шанс, який колись вона дала мені."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "One more thing, which I hope you will forgive.",
+          "translations": {
+            "uk": "І ще одне — сподіваюся, ви мені це пробачите."
+          }
+        },
+        {
+          "text": "If, after the interview, you decide not to offer her the place, please tell me before you tell anyone else.",
+          "translations": {
+            "uk": "Якщо після співбесіди ви вирішите не пропонувати їй місця, будь ласка, повідомте мене раніше за будь-кого."
+          }
+        },
+        {
+          "text": "I have been trying to hire her back for three years, and I would very much like a fourth attempt.",
+          "translations": {
+            "uk": "Я три роки намагаюся знову взяти її на роботу, і дуже хотів би зробити четверту спробу."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Yours sincerely, Ibrahim Hussain",
+          "translations": {
+            "uk": "З повагою, Ібрагім Гусейн"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "P.S. If you find a small pencil correction on this letter, it is not mine.",
+          "translations": {
+            "uk": "P.S. Якщо ви знайдете в цьому листі маленьке виправлення олівцем, то воно не моє."
+          }
+        }
+      ]
+    }
+  ]
+}

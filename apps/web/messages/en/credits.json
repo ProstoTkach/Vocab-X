@@ -1,6 +1,6 @@
 {
   "title": "Credits",
-  "updated": "Updated 12 November 2026",
+  "updated": "Updated 17 November 2026",
   "intro": "VocabX stands on other people's work: dictionaries, sentence collections, fonts and open-source libraries. Here they are.",
   "sections": {
     "translations": {
@@ -14,6 +14,10 @@
     "definitions": {
       "title": "Definitions and translations",
       "text": "Wiktionary (CC BY-SA 4.0 licence) through the Free Dictionary API."
+    },
+    "words": {
+      "title": "Word lists",
+      "text": "Word levels and frequencies for the reading texts: CEFR-J Wordlist 1.5 (Tono Laboratory, Tokyo University of Foreign Studies); Octanove Vocabulary Profile C1/C2 1.0 (Octanove Labs, CC BY-SA 4.0); FrequencyWords by Hermit Dave, built from OpenSubtitles 2018 (CC BY-SA 4.0); AGID by Kevin Atkinson, with part-of-speech data from WordNet 1.6 (Princeton University). The word list combined from them is published under CC BY-SA 4.0."
     },
     "fonts": {
       "title": "Fonts",

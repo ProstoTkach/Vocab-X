@@ -1,0 +1,236 @@
+{
+  "id": "text:en-a1-library-notes-3",
+  "lang": "en",
+  "cefr": "A1",
+  "minutes": 3,
+  "format": "serial",
+  "title": "Notes from the Library: The Green Door",
+  "titleI18n": {
+    "uk": "Записки з бібліотеки: Зелені двері"
+  },
+  "summaryI18n": {
+    "uk": "Ключ із парку веде Лео до старого будинку. Але біля дверей він не сам.",
+    "en": "A key from the park takes Leo to an old house. But he is not alone at the door."
+  },
+  "topics": ["social", "home"],
+  "keywords": ["key", "door", "house", "street", "note", "dog"],
+  "series": {
+    "id": "series:en-a1-library-notes",
+    "episode": 3,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Leo is new in town, and somebody is writing him notes.",
+          "translations": {
+            "uk": "Лео новенький у місті, і хтось пише йому записки."
+          }
+        },
+        {
+          "text": "The first note is in a library book.",
+          "translations": {
+            "uk": "Перша записка лежить у бібліотечній книжці."
+          }
+        },
+        {
+          "text": "The second note is under a cup in a café.",
+          "translations": {
+            "uk": "Друга — під чашкою в кав'ярні."
+          }
+        },
+        {
+          "text": "Now he has a key from the park.",
+          "translations": {
+            "uk": "А тепер у нього є ключ із парку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The key is old and heavy.",
+          "translations": {
+            "uk": "Ключ старий і важкий."
+          }
+        },
+        {
+          "text": "There are words on it: “14 Hill Street, the green door.”",
+          "translations": {
+            "uk": "На ньому написано: «Вулиця Гілл, 14, зелені двері»."
+          }
+        },
+        {
+          "text": "Leo looks at his phone.",
+          "translations": {
+            "uk": "Лео дивиться в телефон."
+          }
+        },
+        {
+          "text": "Hill Street is not far.",
+          "translations": {
+            "uk": "Вулиця Гілл недалеко."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Number 14 is a small old house with a garden.",
+          "translations": {
+            "uk": "Номер 14 — це маленький старий будинок із садком."
+          }
+        },
+        {
+          "text": "The door is green.",
+          "translations": {
+            "uk": "Двері зелені."
+          }
+        },
+        {
+          "text": "There are no lights in the windows.",
+          "translations": {
+            "uk": "У вікнах не горить світло."
+          }
+        },
+        {
+          "text": "Leo stands at the door with the key in his hand.",
+          "translations": {
+            "uk": "Лео стоїть біля дверей із ключем у руці."
+          }
+        },
+        {
+          "text": "Can he open it?",
+          "translations": {
+            "uk": "Чи можна йому відчинити?"
+          }
+        },
+        {
+          "text": "Is this his house?",
+          "translations": {
+            "uk": "Хіба це його дім?"
+          }
+        },
+        {
+          "text": "No.",
+          "translations": {
+            "uk": "Ні."
+          }
+        },
+        {
+          "text": "He knocks.",
+          "translations": {
+            "uk": "Він стукає."
+          }
+        },
+        {
+          "text": "Nobody comes.",
+          "translations": {
+            "uk": "Ніхто не виходить."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Is that a key from the park?”",
+          "translations": {
+            "uk": "— Це у вас ключ із парку?"
+          }
+        },
+        {
+          "text": "Leo turns.",
+          "translations": {
+            "uk": "Лео обертається."
+          }
+        },
+        {
+          "text": "There is a woman at the gate with a small brown dog.",
+          "translations": {
+            "uk": "Біля хвіртки стоїть жінка з маленьким коричневим собакою."
+          }
+        },
+        {
+          "text": "She has a book in her hand.",
+          "translations": {
+            "uk": "У руці в неї книжка."
+          }
+        },
+        {
+          "text": "It has a green cover.",
+          "translations": {
+            "uk": "У зеленій обкладинці."
+          }
+        },
+        {
+          "text": "“I'm Ava,” she says.",
+          "translations": {
+            "uk": "— Я Ава, — каже вона."
+          }
+        },
+        {
+          "text": "“I'm new in this town.”",
+          "translations": {
+            "uk": "— Я в цьому місті новенька."
+          }
+        },
+        {
+          "text": "“Me too,” Leo says.",
+          "translations": {
+            "uk": "— Я теж, — каже Лео."
+          }
+        },
+        {
+          "text": "“Do you have a note?”",
+          "translations": {
+            "uk": "— У вас є записка?"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Ava gives him a piece of paper.",
+          "translations": {
+            "uk": "Ава дає йому аркушик."
+          }
+        },
+        {
+          "text": "The writing is the same.",
+          "translations": {
+            "uk": "Почерк той самий."
+          }
+        },
+        {
+          "text": "But the words are not.",
+          "translations": {
+            "uk": "Але слова інші."
+          }
+        },
+        {
+          "text": "Leo reads them, and his face goes white.",
+          "translations": {
+            "uk": "Лео читає їх, і його обличчя біліє."
+          }
+        },
+        {
+          "text": "“Wait for Leo.",
+          "translations": {
+            "uk": "«Почекай на Лео."
+          }
+        },
+        {
+          "text": "Don't open the door without him.”",
+          "translations": {
+            "uk": "Не відчиняй двері без нього»."
+          }
+        }
+      ]
+    }
+  ]
+}

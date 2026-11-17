@@ -1,0 +1,607 @@
+{
+  "id": "text:en-b1-the-proposal",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 8,
+  "format": "story",
+  "title": "The Proposal",
+  "titleI18n": {
+    "uk": "Пропозиція"
+  },
+  "summaryI18n": {
+    "uk": "Кезія вирішила, що п'ять фунтів на тиждень — це скандал. У неї є графік, помічник і недільна родинна нарада.",
+    "en": "Kezia has decided that five pounds a week is a scandal. She has a graph, an assistant and a Sunday family meeting."
+  },
+  "topics": ["money"],
+  "keywords": ["money", "budget", "shopping", "receipt", "brother", "father", "deal"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Kezia had been getting five pounds a week since she was nine.",
+          "translations": {
+            "uk": "Кезія отримувала п'ять фунтів на тиждень відтоді, як їй було дев'ять."
+          }
+        },
+        {
+          "text": "She was now twelve, and she had decided that this was a scandal.",
+          "translations": {
+            "uk": "Тепер їй було дванадцять, і вона вирішила, що це скандал."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She did not shout about it, because shouting never worked in her family.",
+          "translations": {
+            "uk": "Вона не кричала про це, бо в її родині крики ніколи не допомагали."
+          }
+        },
+        {
+          "text": "Her father was an accountant.",
+          "translations": {
+            "uk": "Її батько був бухгалтером."
+          }
+        },
+        {
+          "text": "He only listened to numbers.",
+          "translations": {
+            "uk": "Він слухав лише цифри."
+          }
+        },
+        {
+          "text": "So Kezia decided to give him numbers.",
+          "translations": {
+            "uk": "Тож Кезія вирішила дати йому цифри."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "For two weeks, she did her research.",
+          "translations": {
+            "uk": "Два тижні вона збирала дані."
+          }
+        },
+        {
+          "text": "She asked eleven friends how much pocket money they got and wrote the answers in a notebook.",
+          "translations": {
+            "uk": "Вона спитала одинадцять друзів, скільки кишенькових грошей вони отримують, і записала відповіді в зошит."
+          }
+        },
+        {
+          "text": "She found an old price list from the shop at the end of their road and compared it with the prices today.",
+          "translations": {
+            "uk": "Вона знайшла старий цінник із крамниці в кінці їхньої вулиці й порівняла його з сьогоднішніми цінами."
+          }
+        },
+        {
+          "text": "She made a list of every job she did at home, from feeding the cat to emptying the dishwasher.",
+          "translations": {
+            "uk": "Вона склала список усіх своїх хатніх обов'язків — від годування кота до розвантаження посудомийки."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Her brother Jonty, who was seven, helped her.",
+          "translations": {
+            "uk": "Їй допомагав брат Джонті, якому було сім."
+          }
+        },
+        {
+          "text": "She paid him two sweets a day.",
+          "translations": {
+            "uk": "Вона платила йому дві цукерки на день."
+          }
+        },
+        {
+          "text": "His job was to hold the stapler and say “Wow” at the right moments.",
+          "translations": {
+            "uk": "Його робота полягала в тому, щоб тримати степлер і казати «Ого» у потрібні моменти."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Sunday, after lunch, Kezia asked for a family meeting.",
+          "translations": {
+            "uk": "У неділю після обіду Кезія попросила скликати родинну нараду."
+          }
+        },
+        {
+          "text": "Her mother, Kath, looked at her father, Jerome.",
+          "translations": {
+            "uk": "Її мама, Кет, подивилася на тата, Джерома."
+          }
+        },
+        {
+          "text": "“A meeting,” said Jerome. “That sounds serious.”",
+          "translations": {
+            "uk": "«Нарада, — сказав Джером. — Звучить серйозно»."
+          }
+        },
+        {
+          "text": "“It is,” said Kezia, and she turned on his old laptop.",
+          "translations": {
+            "uk": "«Так і є», — сказала Кезія й увімкнула його старий ноутбук."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The first page said: “A Fair Deal for Kezia.”",
+          "translations": {
+            "uk": "На першій сторінці було написано: «Чесна угода для Кезії»."
+          }
+        },
+        {
+          "text": "Jonty said, “Wow.”",
+          "translations": {
+            "uk": "Джонті сказав: «Ого»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She showed them a graph of her friends' pocket money.",
+          "translations": {
+            "uk": "Вона показала їм графік кишенькових грошей своїх друзів."
+          }
+        },
+        {
+          "text": "Her own line was the lowest, and she had coloured it red.",
+          "translations": {
+            "uk": "Її власна лінія була найнижчою, і вона розфарбувала її червоним."
+          }
+        },
+        {
+          "text": "She showed them how much more a magazine cost than three years ago.",
+          "translations": {
+            "uk": "Вона показала, наскільки дорожчим став журнал порівняно з тим, що було три роки тому."
+          }
+        },
+        {
+          "text": "She showed them the list of her jobs, which was very long, because she had included “being nice to Jonty”.",
+          "translations": {
+            "uk": "Вона показала список своїх обов'язків — дуже довгий, бо туди увійшло «бути милою з Джонті»."
+          }
+        },
+        {
+          "text": "“Wow,” said Jonty, but he looked less sure this time.",
+          "translations": {
+            "uk": "«Ого», — сказав Джонті, але цього разу вже не так упевнено."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At the end, she put up the last page.",
+          "translations": {
+            "uk": "Наприкінці вона показала останню сторінку."
+          }
+        },
+        {
+          "text": "“Proposal,” it said. “Ten pounds a week, starting today.”",
+          "translations": {
+            "uk": "«Пропозиція, — було там написано. — Десять фунтів на тиждень, починаючи від сьогодні»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Her mother was trying very hard not to laugh.",
+          "translations": {
+            "uk": "Мама щосили намагалася не засміятися."
+          }
+        },
+        {
+          "text": "Her father was not laughing at all.",
+          "translations": {
+            "uk": "Тато зовсім не сміявся."
+          }
+        },
+        {
+          "text": "He was looking at the graph with the face he used for work.",
+          "translations": {
+            "uk": "Він дивився на графік із тим виразом обличчя, з яким працював."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Good research,” he said. “One question. What do you spend your five pounds on now?”",
+          "translations": {
+            "uk": "«Добре дослідження, — сказав він. — Одне питання. На що ти зараз витрачаєш свої п'ять фунтів?»"
+          }
+        },
+        {
+          "text": "Kezia opened her mouth and closed it again.",
+          "translations": {
+            "uk": "Кезія відкрила рота й знову закрила."
+          }
+        },
+        {
+          "text": "“Things,” she said.",
+          "translations": {
+            "uk": "«На всяке», — сказала вона."
+          }
+        },
+        {
+          "text": "“Which things?”",
+          "translations": {
+            "uk": "«На що саме?»"
+          }
+        },
+        {
+          "text": "“Different things.”",
+          "translations": {
+            "uk": "«На різне»."
+          }
+        },
+        {
+          "text": "“Do you have a budget?”",
+          "translations": {
+            "uk": "«А бюджет у тебе є?»"
+          }
+        },
+        {
+          "text": "She did not.",
+          "translations": {
+            "uk": "Бюджету в неї не було."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Jerome thought for a moment.",
+          "translations": {
+            "uk": "Джером хвилину подумав."
+          }
+        },
+        {
+          "text": "Then he made a counter-offer.",
+          "translations": {
+            "uk": "Тоді він висунув зустрічну пропозицію."
+          }
+        },
+        {
+          "text": "Next week, Kezia would do the family's food shopping.",
+          "translations": {
+            "uk": "Наступного тижня Кезія сама купуватиме продукти на всю родину."
+          }
+        },
+        {
+          "text": "She would get the normal weekly money, which was sixty pounds, and the shopping list.",
+          "translations": {
+            "uk": "Вона отримає звичайні гроші на тиждень — шістдесят фунтів — і список покупок."
+          }
+        },
+        {
+          "text": "If any money was left at the end of the week, she could keep half of it.",
+          "translations": {
+            "uk": "Якщо наприкінці тижня щось залишиться, половину вона зможе забрати собі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“And the ten pounds?” asked Kezia.",
+          "translations": {
+            "uk": "«А десять фунтів?» — спитала Кезія."
+          }
+        },
+        {
+          "text": "“We'll talk about that after the shopping,” said Jerome.",
+          "translations": {
+            "uk": "«Поговоримо про це після покупок», — сказав Джером."
+          }
+        },
+        {
+          "text": "They shook hands.",
+          "translations": {
+            "uk": "Вони потисли руки."
+          }
+        },
+        {
+          "text": "Kath had to leave the room.",
+          "translations": {
+            "uk": "Кет довелося вийти з кімнати."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Monday, Kezia went to the supermarket with the list and a pencil.",
+          "translations": {
+            "uk": "У понеділок Кезія пішла в супермаркет зі списком і олівцем."
+          }
+        },
+        {
+          "text": "Before she bought anything, she walked around the shop and wrote down every price.",
+          "translations": {
+            "uk": "Перш ніж щось купувати, вона обійшла магазин і записала всі ціни."
+          }
+        },
+        {
+          "text": "She was sure that at least half of the money would be left.",
+          "translations": {
+            "uk": "Вона була певна, що залишиться щонайменше половина грошей."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She came home with nothing but a page of numbers.",
+          "translations": {
+            "uk": "Вона повернулася додому лише зі сторінкою цифр."
+          }
+        },
+        {
+          "text": "The list cost fifty-five pounds and eighty pence.",
+          "translations": {
+            "uk": "Список коштував п'ятдесят п'ять фунтів вісімдесят пенсів."
+          }
+        },
+        {
+          "text": "She sat at the kitchen table and looked at the page for a long time.",
+          "translations": {
+            "uk": "Вона сіла за кухонний стіл і довго дивилася на сторінку."
+          }
+        },
+        {
+          "text": "“Bread is how much?” she said. “Cheese is how much?”",
+          "translations": {
+            "uk": "«Скільки коштує хліб? — сказала вона. — Скільки коштує сир?»"
+          }
+        },
+        {
+          "text": "“Welcome to the club,” said her mother.",
+          "translations": {
+            "uk": "«Ласкаво просимо до клубу», — сказала мама."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The next day, Kezia changed her plan.",
+          "translations": {
+            "uk": "Наступного дня Кезія змінила план."
+          }
+        },
+        {
+          "text": "She looked in the cupboards before she wrote the list, and she found three bags of pasta that nobody knew about.",
+          "translations": {
+            "uk": "Перш ніж писати список, вона зазирнула в шафки й знайшла три пачки макаронів, про які ніхто не знав."
+          }
+        },
+        {
+          "text": "She planned the dinners for every day, so that nothing was thrown away.",
+          "translations": {
+            "uk": "Вона розписала вечері на кожен день, щоб нічого не викидати."
+          }
+        },
+        {
+          "text": "She bought the big bag of rice instead of the small one, and the shop's own biscuits instead of the famous ones.",
+          "translations": {
+            "uk": "Вона купила великий пакет рису замість маленького й печиво власної марки магазину замість відомого."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then she found the coffee.",
+          "translations": {
+            "uk": "А тоді вона знайшла каву."
+          }
+        },
+        {
+          "text": "Her father's coffee came in a small black packet with gold letters.",
+          "translations": {
+            "uk": "Татова кава була в маленькій чорній пачці із золотими літерами."
+          }
+        },
+        {
+          "text": "It cost more than all of Jonty's yoghurts together.",
+          "translations": {
+            "uk": "Вона коштувала більше, ніж усі йогурти Джонті разом."
+          }
+        },
+        {
+          "text": "Kezia stood in front of the shelf for a long time.",
+          "translations": {
+            "uk": "Кезія довго стояла перед полицею."
+          }
+        },
+        {
+          "text": "Then she bought the cheapest coffee in the shop.",
+          "translations": {
+            "uk": "Тоді вона купила найдешевшу каву в магазині."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Wednesday morning, Jerome tasted his coffee and put the cup down slowly.",
+          "translations": {
+            "uk": "У середу вранці Джером скуштував каву й повільно поставив чашку."
+          }
+        },
+        {
+          "text": "“Is something wrong with the machine?” he asked.",
+          "translations": {
+            "uk": "«Щось не так із кавоваркою?» — спитав він."
+          }
+        },
+        {
+          "text": "“No,” said Kezia. “Something is right with the budget.”",
+          "translations": {
+            "uk": "«Ні, — сказала Кезія. — Просто з бюджетом усе так»."
+          }
+        },
+        {
+          "text": "Jerome looked at her for a moment and then, to everyone's surprise, drank the whole cup.",
+          "translations": {
+            "uk": "Джером якусь мить дивився на неї, а тоді, на загальний подив, випив усю чашку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Sunday, they had another family meeting.",
+          "translations": {
+            "uk": "У неділю відбулася ще одна родинна нарада."
+          }
+        },
+        {
+          "text": "This time Kezia did not need the laptop.",
+          "translations": {
+            "uk": "Цього разу ноутбук Кезії не знадобився."
+          }
+        },
+        {
+          "text": "She put a pile of receipts on the table and a small bag of coins on top.",
+          "translations": {
+            "uk": "Вона поклала на стіл стос чеків, а зверху — маленький мішечок монет."
+          }
+        },
+        {
+          "text": "“Fourteen pounds and sixty pence,” she said. “Half is mine.”",
+          "translations": {
+            "uk": "«Чотирнадцять фунтів шістдесят пенсів, — сказала вона. — Половина моя»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Jerome counted it twice.",
+          "translations": {
+            "uk": "Джером перерахував двічі."
+          }
+        },
+        {
+          "text": "“So,” he said, “do you still want ten pounds a week?”",
+          "translations": {
+            "uk": "«Ну то що, — сказав він, — ти ще хочеш десять фунтів на тиждень?»"
+          }
+        },
+        {
+          "text": "Kezia thought about it.",
+          "translations": {
+            "uk": "Кезія подумала."
+          }
+        },
+        {
+          "text": "“No,” she said. “I want the job. Every week. Half of what I save.”",
+          "translations": {
+            "uk": "«Ні, — сказала вона. — Я хочу цю роботу. Щотижня. Половину від того, що зекономлю»."
+          }
+        },
+        {
+          "text": "“A quarter,” said Jerome.",
+          "translations": {
+            "uk": "«Чверть», — сказав Джером."
+          }
+        },
+        {
+          "text": "“A third,” said Kezia, “and you can have your gold coffee on Sundays.”",
+          "translations": {
+            "uk": "«Третину, — сказала Кезія, — і по неділях можеш пити свою золоту каву»."
+          }
+        },
+        {
+          "text": "They shook hands again.",
+          "translations": {
+            "uk": "Вони знову потисли руки."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "That evening, there was a knock on Kezia's bedroom door.",
+          "translations": {
+            "uk": "Того вечора хтось постукав у двері Кезиної кімнати."
+          }
+        },
+        {
+          "text": "It was Jonty.",
+          "translations": {
+            "uk": "Це був Джонті."
+          }
+        },
+        {
+          "text": "He was holding a piece of paper with a drawing of a very sad boy and a very small coin.",
+          "translations": {
+            "uk": "Він тримав аркуш із малюнком дуже сумного хлопчика й дуже маленької монетки."
+          }
+        },
+        {
+          "text": "“I want a family meeting,” he said. “About my sweets.”",
+          "translations": {
+            "uk": "«Я хочу родинну нараду, — сказав він. — Щодо моїх цукерок»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Kezia looked at the drawing.",
+          "translations": {
+            "uk": "Кезія подивилася на малюнок."
+          }
+        },
+        {
+          "text": "Then she looked at her brother with the face her father used for work.",
+          "translations": {
+            "uk": "Тоді подивилася на брата з тим виразом обличчя, з яким працював тато."
+          }
+        },
+        {
+          "text": "“Good research,” she said. “One question. Do you have a budget?”",
+          "translations": {
+            "uk": "«Добре дослідження, — сказала вона. — Одне питання. А бюджет у тебе є?»"
+          }
+        }
+      ]
+    }
+  ]
+}

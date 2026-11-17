@@ -67,6 +67,8 @@ const RULES = [
   [/^apps\/web\/e2e\/(.+)\.spec\.ts$/, (m) => [`${m[1]}.spec.ts`]],
   // Logic shared by the review, the decks and onboarding (unit tests check it in detail).
   [/^packages\/core\/src\/placement/, ['onboarding']],
+  [/^packages\/core\/src\/reading\/.*\.test\.ts$/, []],
+  [/^packages\/core\/src\/reading\//, ['reading']],
   [
     /^packages\/core\/src\/(quiz|scheduler|session|study|xp|grades?)/,
     ['review', 'quiz', 'sentences', 'study-settings'],
@@ -83,6 +85,7 @@ const RULES = [
   [/^apps\/web\/src\/components\/(decks|library|words)\//, ['decks']],
   [/^apps\/web\/src\/components\/settings\//, ['study-settings', 'shell']],
   [/^apps\/web\/src\/components\/analytics\//, ['analytics']],
+  [/^apps\/web\/src\/(components\/reading\/|lib\/reading\/)/, ['reading']],
   [/^apps\/web\/src\/components\/shell\//, ['shell', 'tour']],
   [/^apps\/web\/src\/components\/character\//, ['review', 'tour']],
   [/^apps\/web\/src\/components\/feedback\//, ['quiz', 'sentences', 'shell']],

@@ -1,8 +1,8 @@
-import { House, Layers, type LucideIcon, Repeat2, Trophy, User } from 'lucide-react';
+import { BookOpen, House, Layers, type LucideIcon, Repeat2, Trophy, User } from 'lucide-react';
 
 export interface NavItem {
   /** Key in the `nav` messages namespace. */
-  key: 'home' | 'review' | 'decks' | 'league' | 'profile';
+  key: 'home' | 'review' | 'decks' | 'reading' | 'league' | 'profile';
   href: string;
   icon: LucideIcon;
 }
@@ -12,6 +12,7 @@ export const PRIMARY_NAV: readonly NavItem[] = [
   { key: 'home', href: '/', icon: House },
   { key: 'review', href: '/review', icon: Repeat2 },
   { key: 'decks', href: '/decks', icon: Layers },
+  { key: 'reading', href: '/reading', icon: BookOpen },
   { key: 'league', href: '/league', icon: Trophy },
   { key: 'profile', href: '/profile', icon: User },
 ];

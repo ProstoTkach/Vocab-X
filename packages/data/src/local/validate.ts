@@ -6,6 +6,7 @@ import {
   deckSchema,
   gamificationSchema,
   ImportError,
+  OWN_LIMITS,
   profileSchema,
   settingsPatchSchema,
   wordSchema,
@@ -42,6 +43,25 @@ const FIXED: Record<string, z.ZodType> = {
   [KEYS.log]: z.array(packedEventSchema),
   [KEYS.stats]: z.record(z.string(), dailyStatsSchema),
   [KEYS.gamification]: gamificationSchema.partial(),
+  [KEYS.readingOwn]: z.record(
+    z.string().max(40),
+    z.object({
+      id: z.string().max(40),
+      lang: z.string().max(16),
+      title: z.string().max(200),
+      body: z.string().max(OWN_LIMITS.chars),
+      createdAt: z.number().nonnegative(),
+    }),
+  ),
+  [KEYS.reading]: z.record(
+    z.string().max(100),
+    z.object({
+      sentence: z.number().int().nonnegative(),
+      openedAt: z.number().nonnegative(),
+      finishedAt: z.number().nonnegative().optional(),
+      quizAt: z.number().nonnegative().optional(),
+    }),
+  ),
 };
 const PROGRESS = /^progress:[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$/;
 

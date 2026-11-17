@@ -1,0 +1,462 @@
+{
+  "id": "text:en-b2-cheese-of-the-day",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 8,
+  "format": "story",
+  "title": "Cheese of the Day",
+  "titleI18n": {
+    "uk": "Сир дня"
+  },
+  "summaryI18n": {
+    "uk": "Гарві щоранку пише жарт на дошці біля сирної крамниці, щоб розсмішити дівчину на зупинці навпроти. Одного дня його дошку бачить увесь інтернет.",
+    "en": "Every morning Harvey writes a joke on the board outside a cheese shop, hoping to make the girl at the bus stop smile. Then the whole internet sees it."
+  },
+  "topics": ["social", "work"],
+  "keywords": ["board", "joke", "cheese", "viral", "account", "follower", "privacy"],
+  "deckId": "builtin:en-topic-social",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Every morning at half past seven, Harvey Ince wrote a joke on the chalkboard outside the cheese shop.",
+          "translations": {
+            "uk": "Щоранку о пів на восьму Гарві Інс писав жарт на крейдяній дошці біля сирної крамниці."
+          }
+        },
+        {
+          "text": "And every morning, the woman at the bus stop across the road read it and did not laugh.",
+          "translations": {
+            "uk": "І щоранку жінка на зупинці через дорогу читала його й не сміялася."
+          }
+        },
+        {
+          "text": "The jokes were terrible, and Harvey knew it.",
+          "translations": {
+            "uk": "Жарти були жахливі, і Гарві це знав."
+          }
+        },
+        {
+          "text": "On Monday the board said: \"Our blue cheese is so strong it carries its own shopping home.\"",
+          "translations": {
+            "uk": "У понеділок на дошці було написано: «Наш блакитний сир такий міцний, що сам носить покупки додому»."
+          }
+        },
+        {
+          "text": "On Tuesday it said: \"Cheese of the day: the same as yesterday, but more confident.\"",
+          "translations": {
+            "uk": "У вівторок: «Сир дня — той самий, що й учора, але впевненіший у собі»."
+          }
+        },
+        {
+          "text": "Harvey was sixty-one, had worked in the shop for twenty years, and had one small ambition: to make that woman smile before her bus came.",
+          "translations": {
+            "uk": "Гарві було шістдесят один, він двадцять років працював у крамниці й мав одну маленьку мрію — розсмішити ту жінку до того, як приїде її автобус."
+          }
+        },
+        {
+          "text": "She was perhaps twenty, wore a yellow scarf, and always held her phone up towards the shop for a moment, as if checking the time.",
+          "translations": {
+            "uk": "Їй було, може, років двадцять, вона носила жовтий шарф і щоразу на мить піднімала телефон у бік крамниці, ніби перевіряла, котра година."
+          }
+        },
+        {
+          "text": "Then she looked back down at the screen with a completely serious face.",
+          "translations": {
+            "uk": "А тоді знову дивилася в екран із цілком серйозним обличчям."
+          }
+        },
+        {
+          "text": "Harvey wrote a new joke every morning anyway, because one day, he was sure, it would work.",
+          "translations": {
+            "uk": "Гарві однаково щоранку писав новий жарт, бо був певен, що колись це спрацює."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The shop belonged to Mrs Iqbal, who had a sharp eye for money and had never understood the chalkboard.",
+          "translations": {
+            "uk": "Крамниця належала пані Ікбал, яка добре зналася на грошах і ніколи не розуміла тієї дошки."
+          }
+        },
+        {
+          "text": "\"Write the prices,\" she said every week.",
+          "translations": {
+            "uk": "«Пиши ціни», — казала вона щотижня."
+          }
+        },
+        {
+          "text": "\"Nobody buys cheese because of a joke.\"",
+          "translations": {
+            "uk": "«Ніхто не купує сир через жарт»."
+          }
+        },
+        {
+          "text": "Harvey kept writing jokes, and Mrs Iqbal kept sighing, and for years that arrangement suited them both.",
+          "translations": {
+            "uk": "Гарві й далі писав жарти, пані Ікбал і далі зітхала, і роками така домовленість влаштовувала обох."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then one Thursday in spring, a queue appeared outside the shop before it had even opened.",
+          "translations": {
+            "uk": "А тоді одного весняного четверга під крамницею ще до відкриття вишикувалася черга."
+          }
+        },
+        {
+          "text": "They were mostly young people, and most of them were taking photos of the chalkboard.",
+          "translations": {
+            "uk": "Це були переважно молоді люди, і більшість фотографувала дошку."
+          }
+        },
+        {
+          "text": "A boy in headphones asked Harvey whether he was \"the cheese guy\".",
+          "translations": {
+            "uk": "Хлопець у навушниках запитав Гарві, чи це він «той сирний дядько»."
+          }
+        },
+        {
+          "text": "Harvey said he supposed he was.",
+          "translations": {
+            "uk": "Гарві відповів, що, мабуть, так."
+          }
+        },
+        {
+          "text": "Harvey, who owned a phone mainly for emergencies, asked to see it again.",
+          "translations": {
+            "uk": "Гарві, який тримав телефон переважно на крайній випадок, попросив показати ще раз."
+          }
+        },
+        {
+          "text": "The boy held up his phone, and there was the chalkboard, on someone's profile, with a hashtag underneath and forty thousand likes.",
+          "translations": {
+            "uk": "Хлопець показав телефон — а там була дошка, у чийомусь профілі, з хештегом унизу й сорока тисячами вподобайок."
+          }
+        },
+        {
+          "text": "\"You've gone viral,\" the boy explained, as if Harvey had won a prize or caught a cold.",
+          "translations": {
+            "uk": "«Ви стали вірусним», — пояснив хлопець таким тоном, ніби Гарві виграв приз або підхопив застуду."
+          }
+        },
+        {
+          "text": "Someone had been posting a photo of his board every day for a year, under the name \"Today's Cheese\".",
+          "translations": {
+            "uk": "Хтось цілий рік щодня публікував фото його дошки під назвою «Сир дня»."
+          }
+        },
+        {
+          "text": "The account had more followers than the town had people.",
+          "translations": {
+            "uk": "В акаунта було більше підписників, ніж мешканців у місті."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Mrs Iqbal, who had never understood the chalkboard, understood the queue immediately.",
+          "translations": {
+            "uk": "Пані Ікбал, яка ніколи не розуміла дошки, чергу зрозуміла одразу."
+          }
+        },
+        {
+          "text": "By lunchtime they had sold every piece of blue cheese in the shop.",
+          "translations": {
+            "uk": "До обіду вони продали весь блакитний сир у крамниці."
+          }
+        },
+        {
+          "text": "By the end of the week, she had ordered a second chalkboard, a ring light and a stand for her phone.",
+          "translations": {
+            "uk": "До кінця тижня вона замовила другу дошку, кільцеву лампу й тримач для телефона."
+          }
+        },
+        {
+          "text": "\"We need our own account,\" she announced.",
+          "translations": {
+            "uk": "«Нам потрібен власний акаунт», — оголосила вона."
+          }
+        },
+        {
+          "text": "\"You can stream yourself writing the jokes, and people will subscribe, and we'll be influencers.\"",
+          "translations": {
+            "uk": "«Ти транслюватимеш, як пишеш жарти, люди підписуватимуться, і ми станемо інфлюенсерами»."
+          }
+        },
+        {
+          "text": "She said the word \"influencers\" the way other people say \"holiday\".",
+          "translations": {
+            "uk": "Слово «інфлюенсери» вона вимовляла так, як інші кажуть «відпустка»."
+          }
+        },
+        {
+          "text": "Harvey said he would rather be locked in the cold room with the cheddar.",
+          "translations": {
+            "uk": "Гарві сказав, що радше дасть замкнути себе в холодильній камері разом із чедером."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Over the next fortnight, things got steadily worse.",
+          "translations": {
+            "uk": "Наступні два тижні все ставало дедалі гірше."
+          }
+        },
+        {
+          "text": "People began to comment on the jokes before Harvey had finished writing them, and some of them suggested improvements.",
+          "translations": {
+            "uk": "Люди почали коментувати жарти ще до того, як Гарві їх дописував, і дехто пропонував, як їх покращити."
+          }
+        },
+        {
+          "text": "Customers asked him to write their names on the board, or their dog's name, or their boyfriend's.",
+          "translations": {
+            "uk": "Покупці просили написати на дошці їхнє ім'я, або ім'я їхнього собаки, або хлопця."
+          }
+        },
+        {
+          "text": "A man from a radio station rang the shop twice.",
+          "translations": {
+            "uk": "Чоловік із радіостанції двічі телефонував у крамницю."
+          }
+        },
+        {
+          "text": "Worst of all, a fake account appeared, using his name and selling T-shirts with his jokes on them, spelled wrongly.",
+          "translations": {
+            "uk": "Найгірше — з'явився фейковий акаунт, який використовував його ім'я й продавав футболки з його жартами, написаними з помилками."
+          }
+        },
+        {
+          "text": "Mrs Iqbal reported it and blocked it, and a new one appeared the next morning.",
+          "translations": {
+            "uk": "Пані Ікбал поскаржилася на нього й заблокувала, а наступного ранку з'явився новий."
+          }
+        },
+        {
+          "text": "And every morning there was now a crowd in front of the shop, so thick that Harvey could no longer see the bus stop.",
+          "translations": {
+            "uk": "А щоранку перед крамницею тепер стояв такий щільний натовп, що Гарві більше не бачив зупинки."
+          }
+        },
+        {
+          "text": "He realised, with some surprise, that this was the part he minded most.",
+          "translations": {
+            "uk": "Він не без здивування зрозумів, що саме це засмучує його найбільше."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On the third Monday, he did not write a joke at all.",
+          "translations": {
+            "uk": "Третього понеділка він не написав жодного жарту."
+          }
+        },
+        {
+          "text": "The board said, in his neat capitals: \"No joke today. The cheese is shy.\"",
+          "translations": {
+            "uk": "На дошці його акуратними великими літерами було написано: «Сьогодні без жарту. Сир соромиться»."
+          }
+        },
+        {
+          "text": "The crowd took photos of that too and went away disappointed, and by eight o'clock the pavement was empty for the first time in weeks.",
+          "translations": {
+            "uk": "Натовп сфотографував і це й розійшовся розчарованим, і о восьмій тротуар уперше за кілька тижнів був порожній."
+          }
+        },
+        {
+          "text": "Harvey felt guilty and relieved at the same time, like someone who has cancelled a party.",
+          "translations": {
+            "uk": "Гарві почувався водночас винним і полегшеним, як людина, що скасувала вечірку."
+          }
+        },
+        {
+          "text": "Across the road, the woman in the yellow scarf was standing at the bus stop, staring at the board.",
+          "translations": {
+            "uk": "Через дорогу на зупинці стояла жінка в жовтому шарфі й дивилася на дошку."
+          }
+        },
+        {
+          "text": "She did not lift her phone.",
+          "translations": {
+            "uk": "Вона не піднімала телефон."
+          }
+        },
+        {
+          "text": "Instead, she crossed the road.",
+          "translations": {
+            "uk": "Натомість вона перейшла дорогу."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Up close, she looked even younger, and very nervous.",
+          "translations": {
+            "uk": "Зблизька вона здавалася ще молодшою і дуже знервованою."
+          }
+        },
+        {
+          "text": "\"I'm Hana,\" she said.",
+          "translations": {
+            "uk": "«Я Хана», — сказала вона."
+          }
+        },
+        {
+          "text": "\"I think I owe you an apology.\"",
+          "translations": {
+            "uk": "«Здається, я маю перед вами вибачитися»."
+          }
+        },
+        {
+          "text": "She showed him her phone, and Harvey saw the account called \"Today's Cheese\", with a year of his chalkboard in neat little squares.",
+          "translations": {
+            "uk": "Вона показала йому телефон, і Гарві побачив акаунт «Сир дня» з цілим роком його дошки в акуратних квадратиках."
+          }
+        },
+        {
+          "text": "She had taken every photo from the bus stop, at half past seven, while pretending to check the time.",
+          "translations": {
+            "uk": "Кожне фото вона зробила із зупинки о пів на восьму, вдаючи, що дивиться, котра година."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"I started it in my first year at university,\" she said.",
+          "translations": {
+            "uk": "«Я завела його на першому курсі університету», — сказала вона."
+          }
+        },
+        {
+          "text": "\"I didn't know anyone in this town, I hated my course, and your board was the only thing every day that was just kind.\"",
+          "translations": {
+            "uk": "«Я нікого в цьому місті не знала, ненавиділа свою спеціальність, і ваша дошка була єдиним, що щодня було просто доброзичливим»."
+          }
+        },
+        {
+          "text": "\"I posted it for my mum at first, so she would stop worrying.\"",
+          "translations": {
+            "uk": "«Спершу я викладала це для мами, щоб вона перестала хвилюватися»."
+          }
+        },
+        {
+          "text": "\"Then other people started following, and I never thought it would turn into all this.\"",
+          "translations": {
+            "uk": "«Потім почали підписуватися інші люди, і я ніколи не думала, що з цього вийде таке»."
+          }
+        },
+        {
+          "text": "\"But you never laughed,\" said Harvey, which was not what he had meant to say.",
+          "translations": {
+            "uk": "«Але ж ви ніколи не сміялися», — сказав Гарві, хоча збирався сказати зовсім не це."
+          }
+        },
+        {
+          "text": "Hana looked surprised.",
+          "translations": {
+            "uk": "Хана здивувалася."
+          }
+        },
+        {
+          "text": "\"I laugh on the bus,\" she said.",
+          "translations": {
+            "uk": "«Я сміюся в автобусі», — сказала вона."
+          }
+        },
+        {
+          "text": "\"If I laughed at the bus stop, people would think I was strange.\"",
+          "translations": {
+            "uk": "«Якби я сміялася на зупинці, люди подумали б, що я дивна»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She offered to delete the account that evening, to protect his privacy, and to tell everyone who she was.",
+          "translations": {
+            "uk": "Вона запропонувала того ж вечора видалити акаунт, щоб захистити його приватність, і розповісти всім, хто вона."
+          }
+        },
+        {
+          "text": "Harvey thought about Mrs Iqbal's ring light, and about the crowd, and about the fake T-shirts.",
+          "translations": {
+            "uk": "Гарві подумав про кільцеву лампу пані Ікбал, про натовп і про фейкові футболки."
+          }
+        },
+        {
+          "text": "Then he thought about a nervous girl in a strange town, reading his worst jokes on a bus and laughing where nobody could see.",
+          "translations": {
+            "uk": "А тоді подумав про знервовану дівчину в чужому місті, яка читала його найгірші жарти в автобусі й сміялася там, де ніхто не бачив."
+          }
+        },
+        {
+          "text": "\"Don't delete it,\" he said.",
+          "translations": {
+            "uk": "«Не видаляйте», — сказав він."
+          }
+        },
+        {
+          "text": "\"Just stop sharing it for a while, and leave the rest to me.\"",
+          "translations": {
+            "uk": "«Просто на якийсь час перестаньте ним ділитися, а решту залиште мені»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The next morning there were two chalkboards outside the cheese shop.",
+          "translations": {
+            "uk": "Наступного ранку біля сирної крамниці стояли дві дошки."
+          }
+        },
+        {
+          "text": "The first, facing the pavement, showed the prices in large, clear numbers, which made Mrs Iqbal extremely happy.",
+          "translations": {
+            "uk": "Перша, повернута до тротуару, показувала ціни великими чіткими цифрами, і пані Ікбал була страшенно задоволена."
+          }
+        },
+        {
+          "text": "The second was small, and it faced the bus stop.",
+          "translations": {
+            "uk": "Друга була маленька й повернута до зупинки."
+          }
+        },
+        {
+          "text": "\"This cheese has been on social media,\" it said, \"and now it needs a quiet lie-down.\"",
+          "translations": {
+            "uk": "«Цей сир побував у соцмережах, — було написано на ній, — і тепер йому треба тихенько полежати»."
+          }
+        },
+        {
+          "text": "Across the road, at half past seven, the woman in the yellow scarf read it and laughed out loud, right there at the bus stop, where anyone could see.",
+          "translations": {
+            "uk": "Через дорогу о пів на восьму жінка в жовтому шарфі прочитала це й засміялася вголос — просто на зупинці, де всі могли бачити."
+          }
+        }
+      ]
+    }
+  ]
+}

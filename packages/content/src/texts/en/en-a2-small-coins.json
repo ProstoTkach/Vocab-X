@@ -1,0 +1,97 @@
+{
+  "id": "text:en-a2-small-coins",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 1,
+  "format": "story",
+  "title": "Small Coins",
+  "titleI18n": {
+    "uk": "Дрібні монети"
+  },
+  "summaryI18n": {
+    "uk": "Щоранку той самий дідусь платить у пекарні дрібними монетами, і черга за ним росте.",
+    "en": "Every morning the same old man pays at the bakery in small coins, and the queue behind him grows."
+  },
+  "topics": ["work", "food"],
+  "keywords": ["bakery", "coin", "customer", "owner", "job", "bread"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Every morning at seven, an old man bought his bread with a lot of small coins.",
+          "translations": {
+            "uk": "Щоранку о сьомій старий чоловік купував хліб і розплачувався купою дрібних монеток."
+          }
+        },
+        {
+          "text": "Elif was new at the bakery.",
+          "translations": {
+            "uk": "Еліф щойно почала працювати в пекарні."
+          }
+        },
+        {
+          "text": "She counted the coins slowly, and the people behind him waited.",
+          "translations": {
+            "uk": "Вона повільно рахувала монетки, а люди за ним чекали."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Friday he came with his coins again, but this time he smiled.",
+          "translations": {
+            "uk": "У п'ятницю він знову прийшов зі своїми монетками, але цього разу всміхнувся."
+          }
+        },
+        {
+          "text": "\"You never get angry,\" he said.",
+          "translations": {
+            "uk": "— Ви ніколи не сердитеся, — сказав він."
+          }
+        },
+        {
+          "text": "\"Good.\"",
+          "translations": {
+            "uk": "— Це добре."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "After he left, the owner came out of the kitchen.",
+          "translations": {
+            "uk": "Коли він пішов, із кухні вийшла власниця."
+          }
+        },
+        {
+          "text": "\"That's my dad,\" she said.",
+          "translations": {
+            "uk": "— Це мій тато, — сказала вона."
+          }
+        },
+        {
+          "text": "\"He opened this bakery fifty years ago.",
+          "translations": {
+            "uk": "— Він відкрив цю пекарню п'ятдесят років тому."
+          }
+        },
+        {
+          "text": "He tests every new person with his coins.\"",
+          "translations": {
+            "uk": "Він перевіряє кожного новенького своїми монетками."
+          }
+        },
+        {
+          "text": "She gave Elif a key to the front door.",
+          "translations": {
+            "uk": "Потім вона дала Еліф ключ від вхідних дверей."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "id": "text:en-c2-chopsticks",
+  "lang": "en",
+  "cefr": "C2",
+  "minutes": 5,
+  "format": "letter",
+  "title": "Chopsticks",
+  "titleI18n": {
+    "uk": "«Собачий вальс»"
+  },
+  "summaryI18n": {
+    "uk": "Учителька на пенсії пише незнайомцеві, який через її скаргу перестав грати на піаніно на площі, — і просить про щось доволі несподіване.",
+    "en": "A retired teacher writes to the stranger her complaint drove away from the piano in the square — to ask for something rather unexpected."
+  },
+  "topics": ["society", "emotions"],
+  "keywords": ["piano", "square", "complaint", "council", "silence", "apology", "lesson"],
+  "deckId": "builtin:en-c2-mastery",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Dear Mr Quaye,",
+          "translations": {
+            "uk": "Шановний пане Квей!"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "You do not know me, but you may remember my handiwork: the laminated notice that appeared on the piano in Market Square in March.",
+          "translations": {
+            "uk": "Ви мене не знаєте, але, можливо, пам'ятаєте мою роботу: заламіноване оголошення, що в березні з'явилося на піаніно на Ринковій площі."
+          }
+        },
+        {
+          "text": "It informed the public that the piano might be played \"between ten in the morning and six in the evening only, by order of the council\".",
+          "translations": {
+            "uk": "Воно повідомляло, що грати на піаніно можна «лише з десятої ранку до шостої вечора, за розпорядженням ради»."
+          }
+        },
+        {
+          "text": "The council issued it, but I am afraid the complaint behind it was mine.",
+          "translations": {
+            "uk": "Видала його рада, але скарга, що за ним стояла, боюся, була моя."
+          }
+        },
+        {
+          "text": "I am writing, somewhat to my own astonishment, to retract it, and I shall try to be scrupulous in explaining why.",
+          "translations": {
+            "uk": "Я пишу — сама цьому трохи дивуючись, — щоб забрати її назад, і спробую сумлінно пояснити чому."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "I should say at the outset that I am not, by temperament, a magnanimous person; I once held a grudge against a bus for a fortnight because it left thirty seconds early.",
+          "translations": {
+            "uk": "Мушу одразу сказати, що від природи я не великодушна: якось я два тижні тримала образу на автобус за те, що він рушив на тридцять секунд раніше."
+          }
+        },
+        {
+          "text": "I am as fastidious about noise as other people are about dust, and after thirty years of teaching in a primary school I had come to regard silence as the one luxury retirement had promised me.",
+          "translations": {
+            "uk": "Щодо шуму я така ж прискіплива, як інші — щодо пилу, і після тридцяти років учителювання в початковій школі почала вважати тишу єдиною розкішшю, яку мені обіцяла пенсія."
+          }
+        },
+        {
+          "text": "My flat is directly above the square.",
+          "translations": {
+            "uk": "Моя квартира — просто над площею."
+          }
+        },
+        {
+          "text": "So when the council installed a battered upright piano beneath my window last winter, and a man in a bus driver's jacket began to play it every evening at seven, I did not receive it with equanimity.",
+          "translations": {
+            "uk": "Тож коли минулої зими рада поставила під моїм вікном пошарпане піаніно, а чоловік у куртці водія автобуса почав щовечора о сьомій на ньому грати, я не сприйняла цього з незворушністю."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "You will forgive me for saying that, in those early weeks, it was not music.",
+          "translations": {
+            "uk": "Даруйте, що скажу, але в ті перші тижні це не була музика."
+          }
+        },
+        {
+          "text": "It was a cacophony of wrong chords, abandoned scales and long silences in which you appeared to be searching the keyboard for something you had dropped.",
+          "translations": {
+            "uk": "Це була какофонія фальшивих акордів, покинутих гам і довгих пауз, під час яких ви, здавалося, шукали на клавіатурі щось, що впустили."
+          }
+        },
+        {
+          "text": "My cat, a recalcitrant animal who has ignored every instruction I have given him for eleven years, obeyed the piano instantly, by leaving the room.",
+          "translations": {
+            "uk": "Мій кіт — непокірний звір, який одинадцять років ігнорує кожну мою вказівку, — піаніно послухався негайно: вийшов із кімнати."
+          }
+        },
+        {
+          "text": "My email to the council, I am now ashamed to admit, was written in about forty seconds and signed with a perfunctory \"Regards\", which, as any teacher will tell you, is how one signs a letter when one intends no regard whatsoever.",
+          "translations": {
+            "uk": "Мого листа до ради, як мені тепер соромно визнати, написано секунд за сорок і підписано побіжним «З повагою», а так, як підтвердить будь-який учитель, підписують листа, коли жодної поваги не мають на увазі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Your reply, written in biro on the corner of the notice the morning after it appeared, was a model of the laconic style.",
+          "translations": {
+            "uk": "Ваша відповідь, написана кульковою ручкою на розі оголошення наступного ранку після того, як воно з'явилося, була взірцем лаконічного стилю."
+          }
+        },
+        {
+          "text": "\"Understood. R. Quaye,\" it said, and underneath, in smaller letters: \"P.S. Chopsticks is harder than it looks.\"",
+          "translations": {
+            "uk": "«Зрозумів. Р. Квей», — було там, а нижче, дрібнішими літерами: «P.S. \"Собачий вальс\" складніший, ніж здається»."
+          }
+        },
+        {
+          "text": "After that, you stopped coming.",
+          "translations": {
+            "uk": "Після цього ви перестали приходити."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "I relished the first week enormously.",
+          "translations": {
+            "uk": "Перший тиждень я неймовірно смакувала."
+          }
+        },
+        {
+          "text": "I read in the evenings, the cat returned to the sofa, and I congratulated myself on having dealt with the matter in a firm but civilised manner.",
+          "translations": {
+            "uk": "Вечорами я читала, кіт повернувся на диван, і я вітала себе з тим, що розв'язала питання твердо, але цивілізовано."
+          }
+        },
+        {
+          "text": "By the third week, however, I had noticed something insidious about the quiet.",
+          "translations": {
+            "uk": "Проте до третього тижня я помітила в тиші щось підступне."
+          }
+        },
+        {
+          "text": "It did not announce itself, as your playing had, but crept in by degrees, until I found myself at five to seven every evening sitting very still and listening for a sound that did not come.",
+          "translations": {
+            "uk": "Вона не заявляла про себе, як ваша гра, а прокрадалася поступово, аж поки я не спіймала себе на тому, що щовечора за п'ять сьома сиджу нерухомо й прислухаюся до звуку, який не лунав."
+          }
+        },
+        {
+          "text": "I had grown accustomed, I realised, to the idiosyncrasies of your practice: the scale that always faltered on the seventh note and the capricious burst of a dance tune on Fridays.",
+          "translations": {
+            "uk": "Я зрозуміла, що звикла до особливостей ваших занять: до гами, яка завжди спотикалася на сьомій ноті, і до примхливого спалаху танцювальної мелодії по п'ятницях."
+          }
+        },
+        {
+          "text": "Above all, I missed the long, defiant chord with which you ended every evening, as if closing a door.",
+          "translations": {
+            "uk": "А понад усе мені бракувало довгого, зухвалого акорду, яким ви завершували кожен вечір, ніби зачиняючи двері."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "I told myself it was habit.",
+          "translations": {
+            "uk": "Я казала собі, що це звичка."
+          }
+        },
+        {
+          "text": "Then Mrs Okonedo, who runs the café on the corner, mentioned that you had driven the number forty bus for thirty-five years and had never touched a piano until the week you retired.",
+          "translations": {
+            "uk": "А потім пані Оконедо, яка тримає кав'ярню на розі, згадала, що ви тридцять п'ять років водили сороковий автобус і до того тижня, коли вийшли на пенсію, ні разу не торкалися піаніно."
+          }
+        },
+        {
+          "text": "You had been teaching yourself, she said, to play at your granddaughter's wedding in the summer, and the square was the only piano you had.",
+          "translations": {
+            "uk": "Ви вчилися самі, сказала вона, щоб зіграти на весіллі внучки цього літа, і піаніно на площі було єдиним, яке ви мали."
+          }
+        },
+        {
+          "text": "She said it without a trace of malice, which somehow made it worse.",
+          "translations": {
+            "uk": "Вона сказала це без тіні злості, і від того чомусь стало ще гірше."
+          }
+        },
+        {
+          "text": "Worse still, the council has since written to inform me that, as the piano is \"no longer in regular use\", it will be removed at the end of the month.",
+          "translations": {
+            "uk": "Ще гірше те, що відтоді рада повідомила мені листом: оскільки піаніно «більше регулярно не використовується», наприкінці місяця його приберуть."
+          }
+        },
+        {
+          "text": "I was left with a conundrum I had never faced in thirty years of teaching: how to persuade someone to start making a noise again.",
+          "translations": {
+            "uk": "Переді мною постала головоломка, з якою я ніколи не стикалася за тридцять років учителювання: як переконати когось знову почати шуміти."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "I considered several approaches.",
+          "translations": {
+            "uk": "Я обміркувала кілька підходів."
+          }
+        },
+        {
+          "text": "A second email to the council seemed inadequate, and an apology delivered in person seemed likely only to exacerbate matters, since I am told I apologise in the tone of someone confiscating a mobile phone.",
+          "translations": {
+            "uk": "Другий лист до ради здавався недостатнім, а вибачення особисто, найпевніше, лише погіршило б справу, бо, кажуть, я вибачаюся тоном людини, яка конфіскує мобільний телефон."
+          }
+        },
+        {
+          "text": "In the end, serendipity made the decision for me.",
+          "translations": {
+            "uk": "Зрештою рішення за мене ухвалив щасливий випадок."
+          }
+        },
+        {
+          "text": "Last Tuesday, unable to sleep, I went down to the square at six in the morning, when nobody could possibly complain, lifted the lid and tried to pick out the only tune I know.",
+          "translations": {
+            "uk": "Минулого вівторка, не в змозі заснути, я о шостій ранку спустилася на площу, коли вже ніхто ніяк не міг би поскаржитися, підняла кришку й спробувала підібрати єдину мелодію, яку знаю."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "I am writing to tell you, Mr Quaye, that you were right.",
+          "translations": {
+            "uk": "Я пишу, щоб сказати вам, пане Квей, що ви мали рацію."
+          }
+        },
+        {
+          "text": "Chopsticks is very much harder than it looks.",
+          "translations": {
+            "uk": "«Собачий вальс» набагато складніший, ніж здається."
+          }
+        },
+        {
+          "text": "I have been tenacious about it, going down every morning before the café opens, and after six days I can play the first half without stopping.",
+          "translations": {
+            "uk": "Я вперто працюю над ним, спускаюся щоранку до відкриття кав'ярні, і за шість днів навчилася грати першу половину без зупинок."
+          }
+        },
+        {
+          "text": "The pigeons, who are my only audience, have not yet expressed an opinion.",
+          "translations": {
+            "uk": "Голуби, мої єдині слухачі, своєї думки поки не висловили."
+          }
+        },
+        {
+          "text": "My respect for what you were attempting down there every evening has grown in exact proportion to my embarrassment.",
+          "translations": {
+            "uk": "Моя повага до того, що ви щовечора намагалися там робити, зросла рівно настільки, наскільки й мій сором."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "So I have two requests, and you are entirely at liberty to refuse both.",
+          "translations": {
+            "uk": "Тож у мене два прохання, і ви цілком вільні відмовити в обох."
+          }
+        },
+        {
+          "text": "The first is that you come back, at seven or at any other hour you choose, so that the council can see the piano in regular use.",
+          "translations": {
+            "uk": "Перше — щоб ви повернулися, о сьомій чи о будь-якій іншій годині, яку оберете, аби рада побачила, що піаніно регулярно використовують."
+          }
+        },
+        {
+          "text": "I have already withdrawn my complaint, in writing and without a single \"Regards\".",
+          "translations": {
+            "uk": "Свою скаргу я вже відкликала — письмово й без жодного «З повагою»."
+          }
+        },
+        {
+          "text": "The second is more presumptuous, and I make it with all the circumspection a retired teacher can muster.",
+          "translations": {
+            "uk": "Друге — зухваліше, і я висловлюю його з усією обачністю, на яку здатна вчителька на пенсії."
+          }
+        },
+        {
+          "text": "I wonder whether you might be persuaded to teach me the second half.",
+          "translations": {
+            "uk": "Чи не погодилися б ви навчити мене другої половини?"
+          }
+        },
+        {
+          "text": "I can offer in return excellent shortbread, a complete absence of complaints and a solemn promise to keep to the hours on the notice, which I intend to take down myself.",
+          "translations": {
+            "uk": "Натомість можу запропонувати чудове пісочне печиво, цілковиту відсутність скарг і урочисту обіцянку дотримуватися годин, зазначених в оголошенні, яке я збираюся власноруч зняти."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "With genuine regards this time,",
+          "translations": {
+            "uk": "Цього разу — зі щирою повагою,"
+          }
+        },
+        {
+          "text": "Ursula Oakes (the window above the café)",
+          "translations": {
+            "uk": "Урсула Оукс (вікно над кав'ярнею)"
+          }
+        }
+      ]
+    }
+  ]
+}

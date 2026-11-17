@@ -1,0 +1,322 @@
+{
+  "id": "text:en-a2-chalk-arrows-2",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 5,
+  "format": "serial",
+  "title": "Chalk Arrows: Slow Is Fine",
+  "titleI18n": {
+    "uk": "Стрілки крейдою: повільно — це нормально"
+  },
+  "summaryI18n": {
+    "uk": "Хтось щоранку малює на доріжці стрілки для трьох найповільніших бігунів парку, а одного дня пише ім'я.",
+    "en": "Every morning somebody draws arrows for the three slowest runners in the park, and one day the message has a name in it."
+  },
+  "topics": ["sport", "social"],
+  "keywords": ["run", "arrow", "message", "park", "guess", "fast"],
+  "series": {
+    "id": "series:en-a2-chalk-arrows",
+    "episode": 2,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Wanda, Mr Okoro and Jodie were the slowest runners in Elm Park.",
+          "translations": {
+            "uk": "Ванда, пан Окоро й Джоді були найповільнішими бігунами в парку Ельм."
+          }
+        },
+        {
+          "text": "They trained together for the Riverside Ten, the big race in seven weeks.",
+          "translations": {
+            "uk": "Вони разом тренувалися до «Річкової десятки» — великого забігу, до якого лишалося сім тижнів."
+          }
+        },
+        {
+          "text": "And somebody helped them, but they didn't know who.",
+          "translations": {
+            "uk": "І хтось їм допомагав, але вони не знали, хто."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Every morning, there were new white arrows on the path.",
+          "translations": {
+            "uk": "Щоранку на доріжці з'являлися нові білі стрілки."
+          }
+        },
+        {
+          "text": "They went all the way round the park, past the lake and the old bridge.",
+          "translations": {
+            "uk": "Вони вели довкола всього парку, повз озеро й старий місток."
+          }
+        },
+        {
+          "text": "Every five hundred metres, there was a number: “0.5 km”, “1 km”, “1.5 km”.",
+          "translations": {
+            "uk": "Через кожні п'ятсот метрів стояло число: «0,5 км», «1 км», «1,5 км»."
+          }
+        },
+        {
+          "text": "At the end of the first week, there were words too.",
+          "translations": {
+            "uk": "Наприкінці першого тижня з'явилися й слова."
+          }
+        },
+        {
+          "text": "“Slow is fine.",
+          "translations": {
+            "uk": "«Повільно — це нормально."
+          }
+        },
+        {
+          "text": "Don't stop.”",
+          "translations": {
+            "uk": "Не зупиняйся»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“It's a bit scary,” said Jodie.",
+          "translations": {
+            "uk": "— Трохи моторошно, — сказала Джоді."
+          }
+        },
+        {
+          "text": "“Somebody watches us.”",
+          "translations": {
+            "uk": "— Хтось за нами стежить."
+          }
+        },
+        {
+          "text": "“I think it's kind,” said Mr Okoro.",
+          "translations": {
+            "uk": "— А як на мене, це мило, — сказав пан Окоро."
+          }
+        },
+        {
+          "text": "“Scary people don't write ‘slow is fine’.”",
+          "translations": {
+            "uk": "— Моторошні люди не пишуть «повільно — це нормально»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They tried to guess.",
+          "translations": {
+            "uk": "Вони пробували вгадати."
+          }
+        },
+        {
+          "text": "Maybe it was the coach from the poster.",
+          "translations": {
+            "uk": "Може, це тренер з оголошення."
+          }
+        },
+        {
+          "text": "Maybe it was somebody from the running club by the river.",
+          "translations": {
+            "uk": "Може, хтось із бігового клубу біля річки."
+          }
+        },
+        {
+          "text": "Mr Okoro thought of his granddaughter, but she lived two hours away.",
+          "translations": {
+            "uk": "Пан Окоро подумав про онуку, але вона жила за дві години їзди."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Only one other person came to the park at seven.",
+          "translations": {
+            "uk": "О сьомій до парку приходила лише одна людина."
+          }
+        },
+        {
+          "text": "It was the man in the green jacket.",
+          "translations": {
+            "uk": "Чоловік у зеленій куртці."
+          }
+        },
+        {
+          "text": "His name, Mr Fenwick, was on the door of a small wooden hut by the lake.",
+          "translations": {
+            "uk": "Його ім'я, пан Фенвік, було написано на дверях дерев'яної будки біля озера."
+          }
+        },
+        {
+          "text": "Every morning, he shouted the same thing.",
+          "translations": {
+            "uk": "Щоранку він кричав одне й те саме."
+          }
+        },
+        {
+          "text": "“Stay off my grass!”",
+          "translations": {
+            "uk": "— Геть із мого газону!"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "One Wednesday, Wanda stopped near his hut to breathe.",
+          "translations": {
+            "uk": "Однієї середи Ванда зупинилася біля його будки перевести подих."
+          }
+        },
+        {
+          "text": "Mr Fenwick's hands were white, like a baker's hands.",
+          "translations": {
+            "uk": "Руки в пана Фенвіка були білі, як у пекаря."
+          }
+        },
+        {
+          "text": "“Paint,” he said when he saw her face.",
+          "translations": {
+            "uk": "— Фарба, — сказав він, побачивши її погляд."
+          }
+        },
+        {
+          "text": "“For the benches.”",
+          "translations": {
+            "uk": "— Для лавок."
+          }
+        },
+        {
+          "text": "Then he went inside and closed the door.",
+          "translations": {
+            "uk": "А тоді зайшов досередини й зачинив двері."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Week by week, they got a little faster.",
+          "translations": {
+            "uk": "Щотижня вони бігали трохи швидше."
+          }
+        },
+        {
+          "text": "Mr Okoro walked less and ran more.",
+          "translations": {
+            "uk": "Пан Окоро менше йшов і більше біг."
+          }
+        },
+        {
+          "text": "Wanda ran two kilometres without stopping, then three.",
+          "translations": {
+            "uk": "Ванда пробігла два кілометри без зупинки, потім три."
+          }
+        },
+        {
+          "text": "She sent a photo of her watch to Max.",
+          "translations": {
+            "uk": "Вона надіслала Максові фото свого годинника."
+          }
+        },
+        {
+          "text": "He sent back a laughing face.",
+          "translations": {
+            "uk": "Він відповів смайликом, що регоче."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Jodie still came with an angry face, but she came every time.",
+          "translations": {
+            "uk": "Джоді й далі приходила з сердитим обличчям, але приходила щоразу."
+          }
+        },
+        {
+          "text": "Her mum always stopped the car at the gate and shouted something from the window.",
+          "translations": {
+            "uk": "Її мама завжди зупиняла машину біля воріт і щось гукала з вікна."
+          }
+        },
+        {
+          "text": "And Jodie was faster than both of them, with her phone in her hand.",
+          "translations": {
+            "uk": "І Джоді бігала швидше за них обох — з телефоном у руці."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then, one Saturday, the message on the path was different.",
+          "translations": {
+            "uk": "А тоді, однієї суботи, напис на доріжці був інакший."
+          }
+        },
+        {
+          "text": "It was only for one person.",
+          "translations": {
+            "uk": "Він був лише для однієї людини."
+          }
+        },
+        {
+          "text": "“Jodie, put your phone away.",
+          "translations": {
+            "uk": "«Джоді, сховай телефон."
+          }
+        },
+        {
+          "text": "Run with your arms too.”",
+          "translations": {
+            "uk": "І допомагай собі руками»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Jodie stopped and looked at the words for a long time.",
+          "translations": {
+            "uk": "Джоді зупинилася й довго дивилася на ці слова."
+          }
+        },
+        {
+          "text": "Her face went white.",
+          "translations": {
+            "uk": "Вона зблідла."
+          }
+        },
+        {
+          "text": "“How does somebody know my name?” she said quietly.",
+          "translations": {
+            "uk": "— Звідки хтось знає, як мене звати? — тихо спитала вона."
+          }
+        },
+        {
+          "text": "“Only you two know it.”",
+          "translations": {
+            "uk": "— Його знаєте тільки ви двоє."
+          }
+        }
+      ]
+    }
+  ]
+}

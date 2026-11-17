@@ -36,6 +36,31 @@ for (const vp of VIEWPORTS) {
       await page.screenshot({ path: `screenshots/review-back-${vp.name}.png` });
     });
 
+    test('reading', async ({ page }) => {
+      await seedOnboarded(page);
+      // The first visit: the topic choice, then the shelves with a topic of their own.
+      await page.goto('/uk/reading');
+      await expect(page.getByTestId('topic-picker')).toBeVisible();
+      await page.screenshot({ path: `screenshots/reading-topics-${vp.name}.png` });
+      await page.getByTestId('topic-picker').getByRole('button', { name: 'Подорожі' }).click();
+      await page.getByTestId('topic-picker-done').click();
+      const list = page.getByTestId('reading-list');
+      await expect(list).toBeVisible();
+      await page.screenshot({ path: `screenshots/reading-list-${vp.name}.png` });
+      await list.getByRole('link').first().click();
+      await expect(page.getByTestId('reader')).toBeVisible();
+      await page.getByRole('switch', { name: 'Переклад речень' }).click();
+      await page.getByTestId('reader').locator('button[data-known="new"]').first().click();
+      await expect(page.getByTestId('word-panel')).toBeVisible();
+      await page.waitForTimeout(400);
+      await page.screenshot({ path: `screenshots/reading-reader-${vp.name}.png` });
+      // The warm-up: the new words of the text one by one.
+      await page.keyboard.press('Escape');
+      await page.getByTestId('reader-warmup').getByRole('button').click();
+      await expect(page.getByTestId('text-pick-card').getByRole('textbox')).toHaveValue(/.+/);
+      await page.screenshot({ path: `screenshots/reading-pick-${vp.name}.png` });
+    });
+
     test('decks', async ({ page }) => {
       test.setTimeout(90_000);
       await onboard(page);

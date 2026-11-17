@@ -1,0 +1,138 @@
+{
+  "id": "text:en-b2-twenty-four-degrees",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 1,
+  "format": "chat",
+  "title": "Twenty-Four Degrees",
+  "titleI18n": {
+    "uk": "Двадцять чотири градуси"
+  },
+  "summaryI18n": {
+    "uk": "Батьки на круїзі, а розумний термостат у їхньому порожньому будинку показує +24 уже п'ятий день. Рія відправляє брата перевірити.",
+    "en": "Their parents are on a cruise, but the smart thermostat in the empty house has been at twenty-four degrees for five days. Rhea sends her brother to check."
+  },
+  "topics": ["home", "climate"],
+  "keywords": ["heating", "thermostat", "house", "parent", "brother", "grandmother"],
+  "paragraphs": [
+    {
+      "speaker": "Rhea",
+      "sentences": [
+        {
+          "text": "Mum's heating app has been sending me alerts all week, because I'm the emergency contact.",
+          "translations": {
+            "uk": "Мамин застосунок для опалення весь тиждень надсилає мені сповіщення, бо я контактна особа на екстрений випадок."
+          }
+        },
+        {
+          "text": "Their house has been at twenty-four degrees since Saturday, and they're on a ship somewhere near Norway.",
+          "translations": {
+            "uk": "У їхньому будинку з суботи двадцять чотири градуси, а вони на кораблі десь біля Норвегії."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Sami",
+      "sentences": [
+        {
+          "text": "Maybe the app is broken.",
+          "translations": {
+            "uk": "Може, застосунок зламався."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Rhea",
+      "sentences": [
+        {
+          "text": "It also says somebody turned it up at seven this morning.",
+          "translations": {
+            "uk": "Ще він пише, що хтось підкрутив його сьогодні о сьомій ранку."
+          }
+        },
+        {
+          "text": "You live ten minutes away, so please go and look before I ring the police.",
+          "translations": {
+            "uk": "Ти живеш за десять хвилин звідти, тож, будь ласка, піди глянь, поки я не подзвонила в поліцію."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Sami",
+      "sentences": [
+        {
+          "text": "On my way.",
+          "translations": {
+            "uk": "Уже йду."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Sami",
+      "sentences": [
+        {
+          "text": "The lights are on and I can hear the television.",
+          "translations": {
+            "uk": "Світло горить, і чути телевізор."
+          }
+        },
+        {
+          "text": "It's a quiz show.",
+          "translations": {
+            "uk": "Там вікторина."
+          }
+        },
+        {
+          "text": "Somebody is shouting the answers.",
+          "translations": {
+            "uk": "Хтось вигукує відповіді."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Rhea",
+      "sentences": [
+        {
+          "text": "Sami, be careful!",
+          "translations": {
+            "uk": "Самі, обережно!"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Sami",
+      "sentences": [
+        {
+          "text": "It's Gran.",
+          "translations": {
+            "uk": "Це бабуся."
+          }
+        },
+        {
+          "text": "Her boiler broke on Friday, and she didn't want to bother anybody, so she let herself in with the spare key.",
+          "translations": {
+            "uk": "У п'ятницю в неї зламався котел, і вона не хотіла нікого турбувати, тож відчинила своїм запасним ключем."
+          }
+        },
+        {
+          "text": "She says the big television is wonderful and she'd like to stay until the cruise is over.",
+          "translations": {
+            "uk": "Каже, що великий телевізор чудовий і вона хотіла б пожити тут, поки не закінчиться круїз."
+          }
+        },
+        {
+          "text": "She's asking if you know the capital of Peru.",
+          "translations": {
+            "uk": "Питає, чи ти знаєш столицю Перу."
+          }
+        }
+      ]
+    }
+  ]
+}

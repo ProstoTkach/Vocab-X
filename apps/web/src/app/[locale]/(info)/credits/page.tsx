@@ -20,6 +20,7 @@ const SECTIONS = [
   'translations',
   'sentences',
   'definitions',
+  'words',
   'fonts',
   'icons',
   'art',

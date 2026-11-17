@@ -1,0 +1,340 @@
+{
+  "id": "text:en-a2-chalk-arrows-4",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 5,
+  "format": "serial",
+  "title": "Chalk Arrows: The Photo on the Wall",
+  "titleI18n": {
+    "uk": "Стрілки крейдою: фото на стіні"
+  },
+  "summaryI18n": {
+    "uk": "Дощ змиває всі стрілки, бігуни губляться в парку й опиняються там, куди їх ніхто не кликав.",
+    "en": "The rain washes the arrows away, the runners get lost, and they end up somewhere nobody invited them."
+  },
+  "topics": ["sport", "social"],
+  "keywords": ["rain", "hut", "photo", "tea", "race", "notebook"],
+  "series": {
+    "id": "series:en-a2-chalk-arrows",
+    "episode": 4,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Wanda, Mr Okoro and Jodie trained in Elm Park for the Riverside Ten.",
+          "translations": {
+            "uk": "Ванда, пан Окоро й Джоді тренувалися в парку Ельм до «Річкової десятки»."
+          }
+        },
+        {
+          "text": "Somebody drew white arrows for them on the path every morning.",
+          "translations": {
+            "uk": "Щоранку хтось малював для них на доріжці білі стрілки."
+          }
+        },
+        {
+          "text": "Wanda thought she knew who, but she had no proof.",
+          "translations": {
+            "uk": "Ванда думала, що знає хто, але доказів у неї не було."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The week before the race, it rained for three days.",
+          "translations": {
+            "uk": "За тиждень до забігу три дні лив дощ."
+          }
+        },
+        {
+          "text": "On Saturday morning, the path was clean.",
+          "translations": {
+            "uk": "У суботу вранці доріжка була чиста."
+          }
+        },
+        {
+          "text": "There were no arrows and no numbers.",
+          "translations": {
+            "uk": "Ні стрілок, ні чисел."
+          }
+        },
+        {
+          "text": "“We can find the way,” said Mr Okoro.",
+          "translations": {
+            "uk": "— Ми й самі знайдемо дорогу, — сказав пан Окоро."
+          }
+        },
+        {
+          "text": "“We know this park.”",
+          "translations": {
+            "uk": "— Ми знаємо цей парк."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They didn't.",
+          "translations": {
+            "uk": "Не знали."
+          }
+        },
+        {
+          "text": "After twenty minutes, they were lost among tall trees and deep mud.",
+          "translations": {
+            "uk": "За двадцять хвилин вони заблукали між високими деревами в глибокій багнюці."
+          }
+        },
+        {
+          "text": "Mr Okoro's shoe stayed in the mud, and he stood on one foot.",
+          "translations": {
+            "uk": "Черевик пана Окоро застряг у багнюці, і він стояв на одній нозі."
+          }
+        },
+        {
+          "text": "Jodie laughed for the first time in five weeks.",
+          "translations": {
+            "uk": "Джоді засміялася вперше за п'ять тижнів."
+          }
+        },
+        {
+          "text": "Then the rain started again, harder than before.",
+          "translations": {
+            "uk": "А тоді знову пішов дощ, ще сильніший."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Through the trees, Wanda saw a small light.",
+          "translations": {
+            "uk": "Між деревами Ванда побачила вогник."
+          }
+        },
+        {
+          "text": "It was the hut.",
+          "translations": {
+            "uk": "Це була будка."
+          }
+        },
+        {
+          "text": "She knocked, and Mr Fenwick opened the door.",
+          "translations": {
+            "uk": "Вона постукала, і пан Фенвік відчинив двері."
+          }
+        },
+        {
+          "text": "He looked at three wet, muddy people and one shoe in Mr Okoro's hand.",
+          "translations": {
+            "uk": "Він оглянув трьох мокрих, забрьоханих людей і черевик у руці пана Окоро."
+          }
+        },
+        {
+          "text": "“Not on my floor with those feet,” he said.",
+          "translations": {
+            "uk": "— Не на мою підлогу з такими ногами, — сказав він."
+          }
+        },
+        {
+          "text": "But he gave them towels, and then he made tea.",
+          "translations": {
+            "uk": "Але дав їм рушники, а тоді заварив чаю."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The hut was small and warm.",
+          "translations": {
+            "uk": "У будці було тісно й тепло."
+          }
+        },
+        {
+          "text": "On the wall, there was an old photo of a young man at a finish line.",
+          "translations": {
+            "uk": "На стіні висіло старе фото молодого чоловіка на фініші."
+          }
+        },
+        {
+          "text": "Behind him, there was a sign: “Riverside Ten”.",
+          "translations": {
+            "uk": "За ним видніявся напис: «Річкова десятка»."
+          }
+        },
+        {
+          "text": "His arms were up, and he was the first.",
+          "translations": {
+            "uk": "Руки в нього були підняті вгору — він прибіг першим."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Is that you?” asked Jodie.",
+          "translations": {
+            "uk": "— Це ви? — спитала Джоді."
+          }
+        },
+        {
+          "text": "Mr Fenwick didn't answer.",
+          "translations": {
+            "uk": "Пан Фенвік не відповів."
+          }
+        },
+        {
+          "text": "But on the table, next to his cup, there was a box of white chalk.",
+          "translations": {
+            "uk": "Але на столі, поруч із його чашкою, стояла коробка білої крейди."
+          }
+        },
+        {
+          "text": "And next to the box, there was a notebook.",
+          "translations": {
+            "uk": "А поруч із коробкою лежав зошит."
+          }
+        },
+        {
+          "text": "Wanda saw her own name in it, and numbers.",
+          "translations": {
+            "uk": "Ванда побачила в ньому своє ім'я і числа."
+          }
+        },
+        {
+          "text": "“Wanda: 3 km, 24 minutes.”",
+          "translations": {
+            "uk": "«Ванда: 3 км, 24 хвилини»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“It's you,” she said.",
+          "translations": {
+            "uk": "— Це ви, — сказала вона."
+          }
+        },
+        {
+          "text": "Mr Fenwick put down his cup.",
+          "translations": {
+            "uk": "Пан Фенвік поставив чашку."
+          }
+        },
+        {
+          "text": "“I watch the park from this window every morning,” he said.",
+          "translations": {
+            "uk": "— Я щоранку дивлюся на парк із цього вікна, — сказав він."
+          }
+        },
+        {
+          "text": "“You were the worst runners in the world.",
+          "translations": {
+            "uk": "— Ви були найгіршими бігунами на світі."
+          }
+        },
+        {
+          "text": "Somebody needed to help you.”",
+          "translations": {
+            "uk": "Хтось мусив вам допомогти."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“But how did you know my name?” asked Jodie.",
+          "translations": {
+            "uk": "— Але звідки ви знали, як мене звати? — спитала Джоді."
+          }
+        },
+        {
+          "text": "“Your mum shouts it from the car every morning.",
+          "translations": {
+            "uk": "— Ваша мама щоранку гукає його з машини."
+          }
+        },
+        {
+          "text": "‘Jodie, put that phone away!’”",
+          "translations": {
+            "uk": "«Джоді, сховай телефон!»"
+          }
+        },
+        {
+          "text": "Jodie's face went red, and Mr Okoro laughed into his tea.",
+          "translations": {
+            "uk": "Джоді почервоніла, а пан Окоро засміявся у свій чай."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Why don't you run with us?” asked Wanda.",
+          "translations": {
+            "uk": "— Чому ви не бігаєте з нами? — спитала Ванда."
+          }
+        },
+        {
+          "text": "“My knees are older than I am,” he said.",
+          "translations": {
+            "uk": "— Мої коліна старші за мене, — сказав він."
+          }
+        },
+        {
+          "text": "“Then come to the race,” said Jodie.",
+          "translations": {
+            "uk": "— Тоді приходьте на забіг, — сказала Джоді."
+          }
+        },
+        {
+          "text": "“I'm busy on Saturday.”",
+          "translations": {
+            "uk": "— У суботу я зайнятий."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "When they left, the rain stopped.",
+          "translations": {
+            "uk": "Коли вони вийшли, дощ ущух."
+          }
+        },
+        {
+          "text": "Wanda looked back at the hut.",
+          "translations": {
+            "uk": "Ванда озирнулася на будку."
+          }
+        },
+        {
+          "text": "Mr Fenwick stood at the window with the old photo in his hands.",
+          "translations": {
+            "uk": "Пан Фенвік стояв біля вікна зі старим фото в руках."
+          }
+        },
+        {
+          "text": "Was he really busy?",
+          "translations": {
+            "uk": "Невже він справді буде зайнятий?"
+          }
+        }
+      ]
+    }
+  ]
+}

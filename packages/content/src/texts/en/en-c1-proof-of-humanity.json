@@ -1,0 +1,89 @@
+{
+  "id": "text:en-c1-proof-of-humanity",
+  "lang": "en",
+  "cefr": "C1",
+  "minutes": 1,
+  "format": "story",
+  "title": "Proof of Humanity",
+  "titleI18n": {
+    "uk": "Доказ людяності"
+  },
+  "summaryI18n": {
+    "uk": "Читачі переконані, що кросворди Вілли складає машина, і вона придумує, як довести протилежне.",
+    "en": "Readers are convinced that Willa's crosswords are written by a machine, and she works out how to prove otherwise."
+  },
+  "topics": ["ai", "career"],
+  "keywords": ["crossword", "clue", "reader", "complaint", "mistake", "machine"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Willa had set the crossword for a small weekly paper for twenty-two years, and in all that time only one reader had ever written to complain.",
+          "translations": {
+            "uk": "Вілла складала кросворди для невеликої щотижневої газети двадцять два роки, і за весь цей час поскаржився лише один читач."
+          }
+        },
+        {
+          "text": "Now there were forty of them, and they all made the same accusation: no human being could produce clues this ingenious every single week.",
+          "translations": {
+            "uk": "Тепер скаржників було сорок, і всі звинувачували її в одному: жодна людина не здатна щотижня вигадувати такі дотепні визначення."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"They think you're a machine,\" said Vaughan, her editor, who sounded faintly impressed.",
+          "translations": {
+            "uk": "— Вони думають, що ти машина, — сказав Вон, її редактор, і в голосі його вчувалося легке захоплення."
+          }
+        },
+        {
+          "text": "Willa was seventy-three, wrote in pencil on the backs of envelopes and had never knowingly used anything cleverer than a toaster.",
+          "translations": {
+            "uk": "Віллі було сімдесят три, вона писала олівцем на звороті конвертів і свідомо ніколи не користувалася нічим розумнішим за тостер."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She drafted several dignified replies and rejected every one of them.",
+          "translations": {
+            "uk": "Вона склала кілька гідних відповідей і всі їх відкинула."
+          }
+        },
+        {
+          "text": "The following Saturday, the puzzle contained a deliberate and glaring blunder: seven across was misspelt, and the answer to twelve down existed in no dictionary at all.",
+          "translations": {
+            "uk": "Наступної суботи в кросворді була навмисна й кричуща помилка: сім по горизонталі було написано з помилкою, а відповіді на дванадцять по вертикалі не було в жодному словнику."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The complaints stopped at once.",
+          "translations": {
+            "uk": "Скарги одразу припинилися."
+          }
+        },
+        {
+          "text": "Instead, a single envelope arrived, addressed in shaky capitals.",
+          "translations": {
+            "uk": "Натомість надійшов один-єдиний конверт, підписаний тремтячими друкованими літерами."
+          }
+        },
+        {
+          "text": "Inside were the corrected grid, a cheerful note and the signature of the reader who had complained twenty-two years earlier: \"Welcome back to the human race. I always knew you had it in you.\"",
+          "translations": {
+            "uk": "Усередині була виправлена сітка, весела записка й підпис того самого читача, який поскаржився двадцять два роки тому: «Ласкаво просимо назад до людства. Я завжди знав, що ти на це здатна»."
+          }
+        }
+      ]
+    }
+  ]
+}

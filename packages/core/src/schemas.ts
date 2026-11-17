@@ -26,6 +26,9 @@ export const posSchema = z.enum([
 
 export const exampleSchema = z.object({
   text: z.string().max(1000),
+  from: z
+    .object({ textId: z.string().max(100), sentence: z.number().int().nonnegative() })
+    .optional(),
   credit: z
     .object({
       id: z.number().int().nonnegative(),
@@ -64,6 +67,7 @@ export const deckSchema = z.object({
   wordIds: z.array(id).max(100_000),
   origin: z.enum(['own', 'builtin']),
   builtinId: id.optional(),
+  textId: z.string().max(100).optional(),
   skippedIds: z.array(id).max(100_000).optional(),
   pickSummary: z
     .object({
@@ -120,6 +124,22 @@ export const settingsPatchSchema = z.object({
   tipsSeen: z.array(z.string().max(64)).max(100).optional(),
   levelSeen: z.number().int().min(1).optional(),
   xpBonus: z.number().int().nonnegative().optional(),
+  readingXp: z
+    .object({
+      total: z.number().int().nonnegative(),
+      day: z.string().max(10),
+      today: z.number().int().nonnegative(),
+    })
+    .optional(),
+  reading: z
+    .object({
+      topics: z.array(z.string().max(32)).max(40),
+      targetCoverage: z.number().min(0.5).max(1),
+      tint: z.boolean(),
+      voice: z.string().max(16).optional(),
+      rate: z.number().min(0.5).max(1.5).optional(),
+    })
+    .optional(),
 });
 
 export const cardStateSchema = z.object({

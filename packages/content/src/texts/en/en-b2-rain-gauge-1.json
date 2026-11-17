@@ -1,0 +1,306 @@
+{
+  "id": "text:en-b2-rain-gauge-1",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 5,
+  "format": "serial",
+  "title": "The Rain Gauge: Nine O'Clock",
+  "titleI18n": {
+    "uk": "Дощомір: Рівно о дев'ятій"
+  },
+  "summaryI18n": {
+    "uk": "Ріс за сорок фунтів на тиждень доглядає за старим дощоміром сусідки. Найсухіший червень за багато років — і раптом у пляшці дванадцять міліметрів води.",
+    "en": "For forty pounds a week, Rhys looks after his neighbour's old rain gauge. It is the driest June in years, and then one morning the bottle holds twelve millimetres of water."
+  },
+  "topics": ["climate", "home"],
+  "keywords": ["rain", "weather", "record", "neighbour", "garden", "morning", "mystery"],
+  "series": {
+    "id": "series:en-b2-rain-gauge",
+    "episode": 1,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "When Mrs Sutton offered Rhys forty pounds a week to \"look after the weather\", he assumed she meant her garden.",
+          "translations": {
+            "uk": "Коли місіс Саттон запропонувала Рісу сорок фунтів на тиждень, щоб він «доглядав за погодою», він вирішив, що йдеться про її сад."
+          }
+        },
+        {
+          "text": "He was sixteen, he needed three hundred pounds for a second-hand bike, and he would have looked after a crocodile for that money.",
+          "translations": {
+            "uk": "Йому було шістнадцять, на вживаний велосипед бракувало трьохсот фунтів, і за такі гроші він доглядав би навіть за крокодилом."
+          }
+        },
+        {
+          "text": "The job turned out to be stranger than a crocodile.",
+          "translations": {
+            "uk": "Робота виявилася дивнішою за крокодила."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Behind her cottage, on a square of short grass, stood a small white box on legs and, next to it, a metal cylinder about the height of his knee.",
+          "translations": {
+            "uk": "За її будиночком, на квадраті низько підстриженої трави, стояла маленька біла скринька на ніжках, а поруч — металевий циліндр йому до коліна."
+          }
+        },
+        {
+          "text": "\"This is the rain gauge,\" she said, with the kind of pride other people keep for their grandchildren.",
+          "translations": {
+            "uk": "— Це дощомір, — сказала вона з такою гордістю, з якою інші говорять про онуків."
+          }
+        },
+        {
+          "text": "\"Rain falls into the funnel at the top and collects in a bottle underneath.",
+          "translations": {
+            "uk": "— Дощ падає в лійку зверху і збирається в пляшці під нею."
+          }
+        },
+        {
+          "text": "Every morning at nine you pour it into this glass tube, read the number and write it in the book.",
+          "translations": {
+            "uk": "Щоранку о дев'ятій ти переливаєш воду в цю скляну трубку, дивишся на число й записуєш його в журнал."
+          }
+        },
+        {
+          "text": "Not at ten past nine, Rhys.",
+          "translations": {
+            "uk": "Не о десятій хвилині на десяту, Рісе."
+          }
+        },
+        {
+          "text": "At nine.\"",
+          "translations": {
+            "uk": "О дев'ятій."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The book was as thick as a dictionary, and it was the fourth one.",
+          "translations": {
+            "uk": "Журнал був товстий, як словник, і це був уже четвертий."
+          }
+        },
+        {
+          "text": "The first three lived on a shelf in her kitchen.",
+          "translations": {
+            "uk": "Перші три стояли на полиці в неї на кухні."
+          }
+        },
+        {
+          "text": "Her father had started the record before she was born, she had continued it, and in more than seventy years nobody had missed a single morning.",
+          "translations": {
+            "uk": "Записи почав її батько ще до її народження, вона їх продовжила, і за понад сімдесят років ніхто не пропустив жодного ранку."
+          }
+        },
+        {
+          "text": "\"The numbers go to the weather service at the end of every month,\" she said.",
+          "translations": {
+            "uk": "— Наприкінці кожного місяця цифри йдуть до метеослужби, — сказала вона."
+          }
+        },
+        {
+          "text": "\"Scientists use them.",
+          "translations": {
+            "uk": "— Ними користуються науковці."
+          }
+        },
+        {
+          "text": "When people argue about whether our summers are getting drier, some of the evidence is in this book.\"",
+          "translations": {
+            "uk": "Коли люди сперечаються, чи стає наше літо посушливішим, частина доказів — у цьому журналі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She was flying to New Zealand on Saturday to spend a month with her sister, whom she had not seen for nine years.",
+          "translations": {
+            "uk": "У суботу вона летіла до Нової Зеландії, щоб провести місяць із сестрою, якої не бачила дев'ять років."
+          }
+        },
+        {
+          "text": "Rhys asked what had happened in other years, when she went on holiday.",
+          "translations": {
+            "uk": "Ріс спитав, що відбувалося в інші роки, коли вона їздила у відпустку."
+          }
+        },
+        {
+          "text": "\"I didn't go on holiday,\" she said, as if that were obvious.",
+          "translations": {
+            "uk": "— Я не їздила у відпустку, — відповіла вона так, ніби це було очевидно."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She gave him a pencil, because ink runs when it gets wet, and a key to the side gate.",
+          "translations": {
+            "uk": "Вона дала йому олівець, бо чорнило розпливається, коли намокає, і ключ від бічної хвіртки."
+          }
+        },
+        {
+          "text": "Then she pointed at the old greenhouse at the bottom of the garden.",
+          "translations": {
+            "uk": "Потім показала на стару теплицю в кінці саду."
+          }
+        },
+        {
+          "text": "\"You won't need to go in there.",
+          "translations": {
+            "uk": "— Туди тобі заходити не треба."
+          }
+        },
+        {
+          "text": "The door sticks, and there's nothing inside but tomatoes and spiders.\"",
+          "translations": {
+            "uk": "Двері заїдають, а всередині нічого, крім помідорів і павуків."
+          }
+        },
+        {
+          "text": "Rhys, who did not like spiders, was happy to agree.",
+          "translations": {
+            "uk": "Ріс, який не любив павуків, охоче погодився."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The first week was easy and slightly boring.",
+          "translations": {
+            "uk": "Перший тиждень був легким і трохи нудним."
+          }
+        },
+        {
+          "text": "It was the driest start to June that anyone in the village could remember, and every morning the bottle was empty.",
+          "translations": {
+            "uk": "Такого сухого початку червня ніхто в селі не пам'ятав, і щоранку пляшка була порожня."
+          }
+        },
+        {
+          "text": "Rhys wrote a neat zero in the book, sent Mrs Sutton a photo of the page, and received a thumbs-up from the other side of the world.",
+          "translations": {
+            "uk": "Ріс виводив у журналі акуратний нуль, надсилав місіс Саттон фото сторінки й отримував у відповідь великий палець з іншого кінця світу."
+          }
+        },
+        {
+          "text": "His mother said it was the easiest money anyone in the family had ever earned.",
+          "translations": {
+            "uk": "Мама казала, що легших грошей ніхто в їхній родині ще не заробляв."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On the eighth morning, he lifted the funnel and stopped.",
+          "translations": {
+            "uk": "На восьмий ранок він підняв лійку й завмер."
+          }
+        },
+        {
+          "text": "The bottle was heavy.",
+          "translations": {
+            "uk": "Пляшка була важка."
+          }
+        },
+        {
+          "text": "He poured the water into the glass tube, and it rose past the first line, past the fifth, and stopped at twelve millimetres.",
+          "translations": {
+            "uk": "Він перелив воду в скляну трубку, і вона піднялася вище першої позначки, вище п'ятої й зупинилася на дванадцяти міліметрах."
+          }
+        },
+        {
+          "text": "He looked up at the sky, which was exactly as blue as it had been all week.",
+          "translations": {
+            "uk": "Він глянув на небо — таке саме блакитне, як увесь тиждень."
+          }
+        },
+        {
+          "text": "The grass under his trainers was dry, and so were the flowerpots by the back door.",
+          "translations": {
+            "uk": "Трава під його кросівками була суха, і вазони біля задніх дверей теж."
+          }
+        },
+        {
+          "text": "Even the dog next door, who drank from a bowl in the yard, looked thirsty.",
+          "translations": {
+            "uk": "Навіть сусідський собака, що пив із миски на подвір'ї, мав спраглий вигляд."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Rhys checked the weather app on his phone.",
+          "translations": {
+            "uk": "Ріс перевірив погодний застосунок у телефоні."
+          }
+        },
+        {
+          "text": "No rain overnight, it said, and none expected for the rest of the week.",
+          "translations": {
+            "uk": "Уночі дощу не було, повідомляв той, і до кінця тижня не очікується."
+          }
+        },
+        {
+          "text": "He smelled the water, which smelled of nothing, and wondered whether a bird could have done it, though he could not imagine a bird that size.",
+          "translations": {
+            "uk": "Він понюхав воду — вона нічим не пахла — і подумав, чи не міг це зробити птах, хоча не уявляв собі птаха такого розміру."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He held the pencil over the book for a long time.",
+          "translations": {
+            "uk": "Він довго тримав олівець над журналом."
+          }
+        },
+        {
+          "text": "Twelve was what the gauge said, and Mrs Sutton had been very clear: you write what the gauge says, not what you think it ought to say.",
+          "translations": {
+            "uk": "Дощомір показував дванадцять, а місіс Саттон висловилася дуже чітко: записуєш те, що показує дощомір, а не те, що він, на твою думку, мав би показати."
+          }
+        },
+        {
+          "text": "But nobody had told him what to do when the gauge was obviously lying.",
+          "translations": {
+            "uk": "Але ніхто не сказав йому, що робити, коли дощомір відверто бреше."
+          }
+        },
+        {
+          "text": "In the end, he wrote \"12\" in small, careful numbers, and next to it a question mark.",
+          "translations": {
+            "uk": "Зрештою він записав «12» дрібними старанними цифрами, а поруч поставив знак питання."
+          }
+        },
+        {
+          "text": "Then he looked across the lane at the house opposite, where a curtain had just moved.",
+          "translations": {
+            "uk": "Потім глянув через провулок на будинок навпроти, де щойно ворухнулася фіранка."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "id": "text:en-b1-repair-cafe-2",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 5,
+  "format": "serial",
+  "title": "The Repair Café: Good Morning, Fiona",
+  "titleI18n": {
+    "uk": "Кафе ремонту: доброго ранку, Фіоно"
+  },
+  "summaryI18n": {
+    "uk": "Таємничі коробки з'являються щоночі, а підозрюваний сам приходить у кафе. Фіона вирішує поставити камеру.",
+    "en": "The mystery boxes keep coming, and a suspect walks right into the café. Fiona decides to set up a camera."
+  },
+  "topics": ["tech", "climate"],
+  "keywords": ["toaster", "camera", "phone", "screen", "neighbour", "suspect", "battery"],
+  "series": {
+    "id": "series:en-b1-repair-cafe",
+    "episode": 2,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "For a week, somebody had been leaving broken things outside Freya's repair café, each one in a small brown box with a note.",
+          "translations": {
+            "uk": "Уже тиждень хтось залишав під дверима Фреїного кафе ремонту зламані речі, кожну в маленькій коричневій коробці із запискою."
+          }
+        },
+        {
+          "text": "First it was a radio.",
+          "translations": {
+            "uk": "Спершу це було радіо."
+          }
+        },
+        {
+          "text": "Now it was a toaster.",
+          "translations": {
+            "uk": "Тепер — тостер."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Gus turned the toaster upside down and shook it.",
+          "translations": {
+            "uk": "Гас перевернув тостер догори дриґом і потрусив."
+          }
+        },
+        {
+          "text": "Nothing fell out.",
+          "translations": {
+            "uk": "Нічого не випало."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“A part is missing,” he said.",
+          "translations": {
+            "uk": "«Бракує деталі, — сказав він."
+          }
+        },
+        {
+          "text": "“The little spring that pushes the bread up.”",
+          "translations": {
+            "uk": "— Маленької пружини, яка виштовхує хліб»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“So we can't fix it?”",
+          "translations": {
+            "uk": "«То ми не зможемо його полагодити?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Gus looked into the box again.",
+          "translations": {
+            "uk": "Гас знову зазирнув у коробку."
+          }
+        },
+        {
+          "text": "Taped to the bottom, there was a tiny paper bag.",
+          "translations": {
+            "uk": "На дні було приклеєно скотчем крихітний паперовий пакетик."
+          }
+        },
+        {
+          "text": "Inside the bag was the spring, and a second note.",
+          "translations": {
+            "uk": "У пакетику лежала пружина і ще одна записка."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“You'll need this.”",
+          "translations": {
+            "uk": "«Вам це знадобиться»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Freya laughed, though she didn't really want to.",
+          "translations": {
+            "uk": "Фрея засміялася, хоча насправді їй не хотілося."
+          }
+        },
+        {
+          "text": "“Somebody is playing games with us.”",
+          "translations": {
+            "uk": "«Хтось із нами грається»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Somebody with very good taste in toasters,” said Gus.",
+          "translations": {
+            "uk": "«Хтось із дуже добрим смаком щодо тостерів», — сказав Гас."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At ten o'clock, the door opened and a girl of about fifteen came in.",
+          "translations": {
+            "uk": "О десятій двері відчинилися, і зайшла дівчина років п'ятнадцяти."
+          }
+        },
+        {
+          "text": "She had green hair and a phone with a screen that looked like a map of a city.",
+          "translations": {
+            "uk": "Вона мала зелене волосся й телефон, екран якого скидався на мапу міста."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“I saw your poster,” she said.",
+          "translations": {
+            "uk": "«Я бачила ваш плакат, — сказала вона."
+          }
+        },
+        {
+          "text": "“Is it true that you repair things for free?”",
+          "translations": {
+            "uk": "— Це правда, що ви ремонтуєте речі безкоштовно?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“It's true,” said Freya.",
+          "translations": {
+            "uk": "«Правда», — сказала Фрея."
+          }
+        },
+        {
+          "text": "“What's your name?”",
+          "translations": {
+            "uk": "«Як тебе звати?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Fiona.”",
+          "translations": {
+            "uk": "«Фіона»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "While Gus worked on her phone, Freya told Fiona about the boxes.",
+          "translations": {
+            "uk": "Поки Гас лагодив її телефон, Фрея розповіла Фіоні про коробки."
+          }
+        },
+        {
+          "text": "Fiona's eyes got bigger and bigger.",
+          "translations": {
+            "uk": "Очі Фіони ставали дедалі більшими."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“This is the best thing I've ever heard,” she said.",
+          "translations": {
+            "uk": "«Нічого кращого я в житті не чула, — сказала вона."
+          }
+        },
+        {
+          "text": "“Can I take photos?",
+          "translations": {
+            "uk": "— Можна я пофотографую?"
+          }
+        },
+        {
+          "text": "People love a mystery.”",
+          "translations": {
+            "uk": "Люди обожнюють таємниці»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Before Freya could answer, Fiona was taking pictures of the toaster, the notes and the empty paper bag.",
+          "translations": {
+            "uk": "Не встигла Фрея відповісти, як Фіона вже фотографувала тостер, записки й порожній пакетик."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Just then the door opened again.",
+          "translations": {
+            "uk": "Аж тут двері знову відчинилися."
+          }
+        },
+        {
+          "text": "A tall old man in a grey coat stood there.",
+          "translations": {
+            "uk": "На порозі стояв високий старий у сірому пальті."
+          }
+        },
+        {
+          "text": "It was Gordon, who lived across the street and complained about the café every Saturday.",
+          "translations": {
+            "uk": "Це був Гордон, який жив через дорогу й щосуботи скаржився на кафе."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Your radio,” he said.",
+          "translations": {
+            "uk": "«Ваше радіо, — сказав він."
+          }
+        },
+        {
+          "text": "“Last week.",
+          "translations": {
+            "uk": "— Минулого тижня."
+          }
+        },
+        {
+          "text": "It was much too loud.”",
+          "translations": {
+            "uk": "Воно було надто гучне»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“I'm sorry,” said Freya.",
+          "translations": {
+            "uk": "«Перепрошую», — сказала Фрея."
+          }
+        },
+        {
+          "text": "“We were only testing it.”",
+          "translations": {
+            "uk": "«Ми тільки перевіряли його»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Gordon looked at the table.",
+          "translations": {
+            "uk": "Гордон подивився на стіл."
+          }
+        },
+        {
+          "text": "He looked at the toaster and the spring that Gus was holding.",
+          "translations": {
+            "uk": "Подивився на тостер і на пружину, яку тримав Гас."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“That goes the other way round,” he said.",
+          "translations": {
+            "uk": "«Її треба вставляти навпаки», — сказав він."
+          }
+        },
+        {
+          "text": "Then he turned and left without another word.",
+          "translations": {
+            "uk": "А тоді розвернувся й пішов, не сказавши більше ні слова."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Freya and Fiona looked at each other.",
+          "translations": {
+            "uk": "Фрея й Фіона перезирнулися."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“How did he know that?” Fiona whispered.",
+          "translations": {
+            "uk": "«Звідки він це знає?» — прошепотіла Фіона."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Gus turned the spring over, put it in, and pushed down the handle.",
+          "translations": {
+            "uk": "Гас перевернув пружину, вставив її й натиснув на важілець."
+          }
+        },
+        {
+          "text": "The toaster made a happy little click.",
+          "translations": {
+            "uk": "Тостер радісно клацнув."
+          }
+        },
+        {
+          "text": "Gordon was right.",
+          "translations": {
+            "uk": "Гордон мав рацію."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“We need a camera,” said Fiona.",
+          "translations": {
+            "uk": "«Нам потрібна камера», — сказала Фіона."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She had an old phone in her bag.",
+          "translations": {
+            "uk": "У сумці в неї був старий телефон."
+          }
+        },
+        {
+          "text": "The battery was weak, but she found a charger under the table and a long cable.",
+          "translations": {
+            "uk": "Батарея була слабка, але під столом вона знайшла зарядку й довгий кабель."
+          }
+        },
+        {
+          "text": "She put the phone on the window, facing the big red door, and set it to record all night.",
+          "translations": {
+            "uk": "Вона поставила телефон на підвіконня навпроти великих червоних дверей і ввімкнула запис на всю ніч."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Monday morning, before school, Fiona ran into the café with the phone in her hand.",
+          "translations": {
+            "uk": "У понеділок уранці, перед школою, Фіона забігла в кафе з телефоном у руці."
+          }
+        },
+        {
+          "text": "Freya had come early to wait for her.",
+          "translations": {
+            "uk": "Фрея прийшла раніше, щоб її дочекатися."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Look,” said Fiona.",
+          "translations": {
+            "uk": "«Дивіться», — сказала Фіона."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On the screen, the street was dark and empty.",
+          "translations": {
+            "uk": "На екрані вулиця була темна й порожня."
+          }
+        },
+        {
+          "text": "At ten past five, a person in a long dark coat and a hat walked into the picture.",
+          "translations": {
+            "uk": "О п'ятій десять у кадрі з'явилася людина в довгому темному пальті й капелюсі."
+          }
+        },
+        {
+          "text": "They put a small brown box down outside the door.",
+          "translations": {
+            "uk": "Вона поставила біля дверей маленьку коричневу коробку."
+          }
+        },
+        {
+          "text": "Then they looked straight at the camera.",
+          "translations": {
+            "uk": "А тоді подивилася просто в камеру."
+          }
+        },
+        {
+          "text": "Their face was hidden under the hat.",
+          "translations": {
+            "uk": "Обличчя ховалося під капелюхом."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Slowly, the person took a piece of paper out of their pocket and held it up to the window.",
+          "translations": {
+            "uk": "Людина повільно дістала з кишені аркуш паперу й підняла його до вікна."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "There were three words on it, in small, careful handwriting.",
+          "translations": {
+            "uk": "На ньому були три слова, написані дрібним старанним почерком."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Good morning, Fiona.”",
+          "translations": {
+            "uk": "«Доброго ранку, Фіоно»."
+          }
+        }
+      ]
+    }
+  ]
+}

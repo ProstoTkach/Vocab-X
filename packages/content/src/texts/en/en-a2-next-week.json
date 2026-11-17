@@ -1,0 +1,230 @@
+{
+  "id": "text:en-a2-next-week",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 3,
+  "format": "story",
+  "title": "Next Week",
+  "titleI18n": {
+    "uk": "Наступного тижня"
+  },
+  "summaryI18n": {
+    "uk": "У новій квартирі Делли ламається все, а орендодавець на кожне прохання відповідає: «Наступного тижня».",
+    "en": "Everything in Della's new flat breaks, and her landlord answers every call with \"Next week\"."
+  },
+  "topics": ["home"],
+  "keywords": ["flat", "landlord", "repair", "shelf", "deposit", "stair", "balcony"],
+  "deckId": "builtin:en-topic-home",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Della's new flat was cheap, and soon she knew why.",
+          "translations": {
+            "uk": "Нова квартира Делли була дешевою, і скоро вона зрозуміла чому."
+          }
+        },
+        {
+          "text": "The shelf in the kitchen fell down on the first night.",
+          "translations": {
+            "uk": "Першої ж ночі в кухні впала полиця."
+          }
+        },
+        {
+          "text": "The heating made a noise like an angry cat.",
+          "translations": {
+            "uk": "Опалення гарчало, як сердитий кіт."
+          }
+        },
+        {
+          "text": "The flat was on the fifth floor, and the building had no lift.",
+          "translations": {
+            "uk": "Квартира була на п'ятому поверсі, а ліфта в будинку не було."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She called the landlord, Mr Dobbs.",
+          "translations": {
+            "uk": "Вона подзвонила орендодавцеві, панові Доббсу."
+          }
+        },
+        {
+          "text": "\"Next week,\" he said.",
+          "translations": {
+            "uk": "— Наступного тижня, — сказав він."
+          }
+        },
+        {
+          "text": "He said the same about the carpet in the bedroom and the balcony door.",
+          "translations": {
+            "uk": "Те саме він сказав про килим у спальні й про двері на балкон."
+          }
+        },
+        {
+          "text": "Next week never came.",
+          "translations": {
+            "uk": "Наступний тиждень так і не настав."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "So Della watched videos and did the repairs herself.",
+          "translations": {
+            "uk": "Тож Делла дивилася відео й ремонтувала все сама."
+          }
+        },
+        {
+          "text": "She put the shelf back up with four new screws.",
+          "translations": {
+            "uk": "Вона повісила полицю назад на чотири нові шурупи."
+          }
+        },
+        {
+          "text": "She pulled up the old carpet and found a beautiful wooden floor under it.",
+          "translations": {
+            "uk": "Вона зняла старий килим і знайшла під ним гарну дерев'яну підлогу."
+          }
+        },
+        {
+          "text": "She painted the old furniture yellow.",
+          "translations": {
+            "uk": "Вона пофарбувала старі меблі в жовтий колір."
+          }
+        },
+        {
+          "text": "By spring the heating was quiet and the balcony was full of flowers.",
+          "translations": {
+            "uk": "До весни опалення затихло, а балкон був повний квітів."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "In June she found a job in another city and had to move.",
+          "translations": {
+            "uk": "У червні вона знайшла роботу в іншому місті, і треба було переїжджати."
+          }
+        },
+        {
+          "text": "She was worried about her deposit.",
+          "translations": {
+            "uk": "Вона хвилювалася за заставу."
+          }
+        },
+        {
+          "text": "The flat did not look like the flat in the photos any more.",
+          "translations": {
+            "uk": "Квартира вже не була схожа на ту, що на фотографіях."
+          }
+        },
+        {
+          "text": "She made everything very tidy and waited for Mr Dobbs.",
+          "translations": {
+            "uk": "Вона навела ідеальний порядок і чекала на пана Доббса."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He came up the stairs very slowly.",
+          "translations": {
+            "uk": "Він піднімався сходами дуже повільно."
+          }
+        },
+        {
+          "text": "He stopped on every floor.",
+          "translations": {
+            "uk": "Він зупинявся на кожному поверсі."
+          }
+        },
+        {
+          "text": "At the door he was red in the face and held the wall.",
+          "translations": {
+            "uk": "Біля дверей він був червоний і тримався за стіну."
+          }
+        },
+        {
+          "text": "Then he looked at the floor, the shelf and the yellow chairs.",
+          "translations": {
+            "uk": "Потім він подивився на підлогу, полицю й жовті стільці."
+          }
+        },
+        {
+          "text": "\"Did you do all this?\" he asked.",
+          "translations": {
+            "uk": "— Це все ви зробили? — спитав він."
+          }
+        },
+        {
+          "text": "\"I'm sorry,\" Della said.",
+          "translations": {
+            "uk": "— Вибачте, — сказала Делла."
+          }
+        },
+        {
+          "text": "\"I couldn't wait for next week.\"",
+          "translations": {
+            "uk": "— Я не могла чекати наступного тижня."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Mr Dobbs laughed.",
+          "translations": {
+            "uk": "Пан Доббс засміявся."
+          }
+        },
+        {
+          "text": "\"I'm seventy-nine, and there are five floors,\" he said.",
+          "translations": {
+            "uk": "— Мені сімдесят дев'ять, а поверхів тут п'ять, — сказав він."
+          }
+        },
+        {
+          "text": "He gave her the whole deposit back.",
+          "translations": {
+            "uk": "Він повернув їй усю заставу."
+          }
+        },
+        {
+          "text": "Then he took a key out of his pocket.",
+          "translations": {
+            "uk": "Потім дістав із кишені ключ."
+          }
+        },
+        {
+          "text": "\"I have another flat in your new city.",
+          "translations": {
+            "uk": "— У мене є ще одна квартира у вашому новому місті."
+          }
+        },
+        {
+          "text": "The shelf there is broken too.",
+          "translations": {
+            "uk": "Там полиця теж зламана."
+          }
+        },
+        {
+          "text": "Half the rent?\"",
+          "translations": {
+            "uk": "За пів ціни?"
+          }
+        }
+      ]
+    }
+  ]
+}

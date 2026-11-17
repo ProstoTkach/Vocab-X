@@ -1,0 +1,280 @@
+{
+  "id": "text:en-c1-reference-4",
+  "lang": "en",
+  "cefr": "C1",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Reference: An Exam Between the Dryers",
+  "titleI18n": {
+    "uk": "Рекомендація: іспит між сушарками"
+  },
+  "summaryI18n": {
+    "uk": "Ясмін складає іспит, якого ніхто не складав багато років, а Вініфред несподівано впізнає одне ім'я.",
+    "en": "Yasmin sits an exam nobody has taken for years, and Winifred unexpectedly recognises a name."
+  },
+  "topics": ["education", "career"],
+  "keywords": ["exam", "question", "pencil", "mistake", "reference", "policy"],
+  "series": {
+    "id": "series:en-c1-reference",
+    "episode": 4,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "The exam took place on Thursday morning at the folding table in Yiannis's Launderette, where Winifred Vance had been writing references since her evening college closed.",
+          "translations": {
+            "uk": "Іспит відбувся в четвер уранці за розкладним столиком у пральні «У Янніса», де Вініфред Венс писала рекомендації відтоді, як закрили її вечірній коледж."
+          }
+        },
+        {
+          "text": "Yasmin, who had forged one of those references, arrived ten minutes early with four pencils, which Winifred noted with approval.",
+          "translations": {
+            "uk": "Ясмін, яка підробила одну з цих рекомендацій, прийшла на десять хвилин раніше з чотирма олівцями, і Вініфред схвально це зауважила."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The paper itself was typed, yellowed and slightly scorched at one corner.",
+          "translations": {
+            "uk": "Сам екзаменаційний аркуш був надрукований на машинці, пожовклий і трохи обпалений з одного кутка."
+          }
+        },
+        {
+          "text": "\"The final examination of my bookkeeping course,\" Winifred said, sliding it across.",
+          "translations": {
+            "uk": "— Підсумковий іспит мого курсу бухобліку, — сказала Вініфред, підсуваючи його."
+          }
+        },
+        {
+          "text": "\"Nobody has sat it since the building was sold. You have one hour.\"",
+          "translations": {
+            "uk": "— Відколи продали будівлю, його ніхто не складав. У вас година."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Yiannis appointed himself invigilator.",
+          "translations": {
+            "uk": "Янніс призначив себе наглядачем."
+          }
+        },
+        {
+          "text": "He set the large dryer by the door to sixty minutes, folded his arms and watched Yasmin with such ferocious solemnity that two customers left without collecting their towels.",
+          "translations": {
+            "uk": "Він увімкнув велику сушарку біля дверей на шістдесят хвилин, схрестив руки й так грізно та урочисто стежив за Ясмін, що двоє клієнтів пішли, не забравши своїх рушників."
+          }
+        },
+        {
+          "text": "Yara sat on a plastic chair, pretending to read her emails and actually reading the same subject line from Walter again and again: \"Decision by Friday, please.\"",
+          "translations": {
+            "uk": "Яра сиділа на пластиковому стільці, вдаючи, що читає пошту, а насправді знову й знову перечитувала ту саму тему листа від Волтера: «Рішення до п'ятниці, будь ласка»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Yasmin put down her pencil when the dryer still had twenty-two minutes to run.",
+          "translations": {
+            "uk": "Ясмін поклала олівець, коли сушарці лишалося ще двадцять дві хвилини."
+          }
+        },
+        {
+          "text": "She had not looked up once, not even when a washing machine behind her began to walk across the floor on its own.",
+          "translations": {
+            "uk": "Вона жодного разу не підвела очей, навіть коли пральна машина позаду неї почала сама повзти підлогою."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Winifred marked the paper in green ink, murmuring to herself.",
+          "translations": {
+            "uk": "Вініфред перевіряла роботу зеленим чорнилом, щось бурмочучи собі під ніс."
+          }
+        },
+        {
+          "text": "Near the end she made a decisive little cross.",
+          "translations": {
+            "uk": "Ближче до кінця вона поставила рішучий маленький хрестик."
+          }
+        },
+        {
+          "text": "\"Question nine,\" she said. \"Close, but wrong.\"",
+          "translations": {
+            "uk": "— Дев'яте питання, — сказала вона. — Майже, але неправильно."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Yasmin leaned over, frowned, and then did something that Yara would not have dared to do.",
+          "translations": {
+            "uk": "Ясмін нахилилася, насупилася, а тоді зробила те, на що Яра ніколи б не наважилася."
+          }
+        },
+        {
+          "text": "\"With respect, Mrs Vance, the question is wrong, not the answer.\"",
+          "translations": {
+            "uk": "— З усією повагою, пані Венс, неправильне питання, а не відповідь."
+          }
+        },
+        {
+          "text": "\"The figures in the second column don't add up, so there's no way to reach the total you've printed.\"",
+          "translations": {
+            "uk": "— Цифри в другій колонці не сходяться, тож отримати надруковану вами суму неможливо."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Winifred checked, checked again, and then laughed so loudly that Yiannis turned round in alarm.",
+          "translations": {
+            "uk": "Вініфред перевірила, ще раз перевірила, а тоді засміялася так голосно, що Янніс стривожено обернувся."
+          }
+        },
+        {
+          "text": "\"Thirty-one years,\" she said, wiping her eyes.",
+          "translations": {
+            "uk": "— Тридцять один рік, — сказала вона, витираючи очі."
+          }
+        },
+        {
+          "text": "\"Hundreds of students, and not one of them noticed that I had made a typing error in my own exam.\"",
+          "translations": {
+            "uk": "— Сотні студентів, і жоден не помітив, що в моєму власному іспиті я зробила друкарську помилку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then she uncapped her fountain pen and wrote a reference on a fresh sheet of cream paper.",
+          "translations": {
+            "uk": "Потім вона відкрила свою авторучку й написала рекомендацію на чистому аркуші кремового паперу."
+          }
+        },
+        {
+          "text": "It was scrupulously honest.",
+          "translations": {
+            "uk": "Рекомендація була бездоганно чесною."
+          }
+        },
+        {
+          "text": "It mentioned the forgery, the exam and question nine, and its final line read: \"She once copied my signature, and did it rather better than I do it myself.\"",
+          "translations": {
+            "uk": "У ній ішлося і про підробку, і про іспит, і про дев'яте питання, а останній рядок звучав так: «Колись вона скопіювала мій підпис — і зробила це помітно краще за мене саму»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Yara folded the letter into her bag, then hesitated.",
+          "translations": {
+            "uk": "Яра поклала лист у сумку, а тоді завагалася."
+          }
+        },
+        {
+          "text": "\"I should warn you that it might not help,\" she said.",
+          "translations": {
+            "uk": "— Мушу попередити, що це може не допомогти, — сказала вона."
+          }
+        },
+        {
+          "text": "\"My manager wants references from employers only. It's about to become official policy.\"",
+          "translations": {
+            "uk": "— Мій керівник хоче лише рекомендацій від роботодавців. Невдовзі це стане офіційним правилом."
+          }
+        },
+        {
+          "text": "She held out her phone so Winifred could see the email.",
+          "translations": {
+            "uk": "Вона простягнула телефон, щоб Вініфред побачила лист."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Winifred put her glasses back on and read the signature at the bottom: Walter Wyatt, Head of Recruitment.",
+          "translations": {
+            "uk": "Вініфред знову надягла окуляри й прочитала підпис унизу: Волтер Вайетт, керівник відділу добору персоналу."
+          }
+        },
+        {
+          "text": "For a moment she was entirely still.",
+          "translations": {
+            "uk": "На мить вона зовсім завмерла."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"Walter Wyatt,\" she repeated slowly.",
+          "translations": {
+            "uk": "— Волтер Вайетт, — повільно повторила вона."
+          }
+        },
+        {
+          "text": "\"Tell me, does he still go around saying that he hires people who finish things?\"",
+          "translations": {
+            "uk": "— Скажіть, а він досі всім повторює, що наймає тих, хто доводить справи до кінця?"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Yara stared at her, the phone still held out between them.",
+          "translations": {
+            "uk": "Яра втупилася в неї, досі тримаючи телефон у простягнутій руці."
+          }
+        },
+        {
+          "text": "Somewhere behind them a dryer buzzed to announce that its cycle was complete, and nobody moved to open it.",
+          "translations": {
+            "uk": "Десь позаду задзижчала сушарка, сповіщаючи, що цикл завершено, але ніхто не рушив її відчиняти."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"Then please give him a message from me,\" Winifred said.",
+          "translations": {
+            "uk": "— Тоді, будь ласка, передайте йому дещо від мене, — сказала Вініфред."
+          }
+        },
+        {
+          "text": "\"Tell him Mrs Vance would like her pen back.\"",
+          "translations": {
+            "uk": "— Скажіть, що пані Венс хотіла б отримати назад свою ручку."
+          }
+        }
+      ]
+    }
+  ]
+}

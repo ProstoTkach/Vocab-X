@@ -187,3 +187,166 @@ export const DEFAULT_EVENT_VALIDATION_PARAMS: EventValidationParams = {
   // the late ones nearly worthless, this only ends the arithmetic for a script.
   maxEventsPerDay: 2000,
 };
+
+/**
+ * Level criteria of library texts (docs/READING_PLAN.md, "Level criteria"). Shares are counted on
+ * the tokens of a text after lemmatization, names and numbers left out. A word's band is its CEFR
+ * tag, or with no tag the first level whose `fallbackRank` covers its frequency rank.
+ */
+export interface ReadingLevelCriteria {
+  /** An untagged lemma with a rank up to this is at this level (or an easier one). */
+  fallbackRank: number;
+  /** Minimum share of tokens at this level or below; null: not checked. */
+  minAtOrBelow: number | null;
+  /** Tokens of band `hardFrom` and up are "hard"; their share may not exceed `maxHard`. */
+  hardFrom: number;
+  maxHard: number;
+  /**
+   * Minimum share of unique lemmas of band `atOrAboveFrom` or harder (off the list included):
+   * keeps a text from being too easy for its level. null: not checked.
+   */
+  minAtOrAbove: number | null;
+  atOrAboveFrom: number;
+  /** Mean words a sentence: above `max` fails, below `min` only warns. */
+  meanSentence: { min: number; max: number };
+  /** Words in the longest sentence. */
+  longestSentence: number;
+  /** Reading rate: words of a text = minutes × this. */
+  wordsPerMinute: number;
+}
+
+/** Calibrated on the six pilot texts in session R1 (2026-11-17); see docs/WORKLOG.md. */
+export const READING_LEVELS = {
+  A1: {
+    fallbackRank: 1000,
+    minAtOrBelow: 0.95,
+    hardFrom: 3,
+    maxHard: 0.02,
+    minAtOrAbove: null,
+    atOrAboveFrom: 1,
+    meanSentence: { min: 5, max: 8 },
+    longestSentence: 12,
+    wordsPerMinute: 60,
+  },
+  A2: {
+    fallbackRank: 2000,
+    minAtOrBelow: 0.95,
+    hardFrom: 4,
+    maxHard: 0.02,
+    minAtOrAbove: 0.05,
+    atOrAboveFrom: 2,
+    meanSentence: { min: 7, max: 10 },
+    longestSentence: 16,
+    wordsPerMinute: 80,
+  },
+  B1: {
+    fallbackRank: 3500,
+    minAtOrBelow: 0.95,
+    hardFrom: 5,
+    maxHard: 0.02,
+    minAtOrAbove: 0.03,
+    atOrAboveFrom: 3,
+    meanSentence: { min: 8, max: 13 },
+    longestSentence: 23,
+    wordsPerMinute: 110,
+  },
+  B2: {
+    fallbackRank: 6000,
+    minAtOrBelow: 0.95,
+    hardFrom: 6,
+    maxHard: 0.03,
+    minAtOrAbove: 0.025,
+    atOrAboveFrom: 4,
+    meanSentence: { min: 12, max: 17 },
+    longestSentence: 30,
+    wordsPerMinute: 140,
+  },
+  C1: {
+    fallbackRank: 10_000,
+    minAtOrBelow: 0.95,
+    hardFrom: 7,
+    maxHard: 0.03,
+    minAtOrAbove: 0.03,
+    atOrAboveFrom: 5,
+    meanSentence: { min: 14, max: 21 },
+    longestSentence: 40,
+    wordsPerMinute: 170,
+  },
+  C2: {
+    fallbackRank: 20_000,
+    minAtOrBelow: null,
+    hardFrom: 7,
+    maxHard: 0.04,
+    minAtOrAbove: 0.08,
+    atOrAboveFrom: 5,
+    meanSentence: { min: 15, max: 24 },
+    longestSentence: 45,
+    wordsPerMinute: 190,
+  },
+} as const satisfies Record<'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2', ReadingLevelCriteria>;
+
+export const READING_PARAMS = {
+  /** Lemmas in the frequency list; a lemma ranked beyond it (or not at all) is "off the list". */
+  listSize: 20_000,
+  /** The length of a text may differ from minutes × rate by this share either way. */
+  lengthTolerance: 0.15,
+  /** In `dialogue` and `chat` short lines are the format: the lower bound of the mean × this. */
+  spokenMeanFactor: 0.6,
+  /** Reading times a text may promise. */
+  minutes: [1, 3, 5, 8],
+  /** Coverage of a text the shelves aim at by default (share of its words the learner knows). */
+  targetCoverage: 0.95,
+  /** Targets the learner can pick in the reading settings (harder, balanced, easier). */
+  coverageTargets: [0.9, 0.95, 0.98],
+  /** Texts on one shelf of the reading tab. */
+  shelfSize: 8,
+  /** The "short" shelf holds texts of up to this many minutes. */
+  quickMinutes: 3,
+} as const;
+
+/** XP for finishing a library text (core/reading/xp.ts): once per text, with a cap per day. */
+export const READING_XP = {
+  /** XP per minute of reading time the text promises. */
+  perMinute: 10,
+  /** Reading XP one (local) day can bring; a text over the rest pays only the rest. */
+  dailyCap: 60,
+  /** A finish sooner than this share of the promised time earns nothing (a tap-through). */
+  minTimeShare: 0.25,
+} as const;
+
+export type ReadingRankWeight =
+  | 'coverage'
+  | 'coverageSpread'
+  | 'coverageTail'
+  | 'due'
+  | 'dueSaturation'
+  | 'topic'
+  | 'unread'
+  | 'finished'
+  | 'nextEpisode'
+  | 'jitter';
+
+/** Weights of the shelf score of a text (core/reading/rank.ts); each part is in [0, 1]. */
+export const READING_RANK_WEIGHTS: Readonly<Record<ReadingRankWeight, number>> = {
+  /** Coverage close to the target; falls to 0 at `coverageSpread` away from it. */
+  coverage: 3,
+  coverageSpread: 0.1,
+  /**
+   * Beyond the spread the part turns negative at this slope (floor -1), so for a learner far from
+   * every text the nearest ones still come first instead of all tying at 0.
+   */
+  coverageTail: 0.3,
+  /** Learner's due words in the text, saturating at `dueSaturation`. */
+  due: 1,
+  dueSaturation: 5,
+  /** One of the learner's topics. */
+  topic: 1,
+  /** Not opened yet. */
+  unread: 1,
+  /** Finished: pushed down. */
+  finished: -3,
+  /** The next episode of a series the learner has started: first on the shelf. */
+  nextEpisode: 10,
+  /** Random spread among texts with close scores (the shelf changes from day to day). */
+  jitter: 0.2,
+};

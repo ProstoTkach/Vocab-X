@@ -2,6 +2,7 @@
 
 import {
   addWord,
+  deckToTsv,
   editWord,
   markWordLearned,
   dueOrder,
@@ -14,7 +15,7 @@ import {
   type Profile,
   type Word,
 } from '@vocabx/core';
-import { Copy, ListPlus, Play, Plus, Search } from 'lucide-react';
+import { Copy, Download, ListPlus, Play, Plus, Search } from 'lucide-react';
 import { useLocale, useTranslations } from 'next-intl';
 import { useEffect, useState } from 'react';
 import { Button, buttonClass } from '@/components/ui/button';
@@ -23,6 +24,7 @@ import { Dialog, DialogClose, DialogContent } from '@/components/ui/dialog';
 import { inputClass } from '@/components/ui/field';
 import { useToast } from '@/components/ui/toast';
 import { Link } from '@/i18n/navigation';
+import { downloadText, fileNameOf } from '@/lib/download';
 import { useClock } from '@/lib/clock';
 import { cx } from '@/lib/cx';
 import { newId } from '@/lib/ids';
@@ -165,6 +167,19 @@ export function DeckDetail({ deckId }: { deckId: string }) {
     }
   };
 
+  // The deck as a TSV file (word, translations, example, its translation) for a spreadsheet
+  // or Anki, in study order.
+  const exportTsv = () => {
+    try {
+      downloadText(
+        fileNameOf(deckTitle(deck, locale), 'tsv'),
+        deckToTsv(deck, data.words, profile.nativeLang),
+      );
+    } catch {
+      toast({ title: t('exportFailed'), tone: 'danger' });
+    }
+  };
+
   const learn = async (word: Word) => {
     track('word_learned', { source: 'deck' });
     const learned = await markWordLearned(repos, word, words('learnedDeck'), {
@@ -236,6 +251,15 @@ export function DeckDetail({ deckId }: { deckId: string }) {
           >
             <Copy aria-hidden className="size-4" />
             {t('copyText')}
+          </Button>
+          <Button
+            variant="secondary"
+            disabled={ordered.length === 0}
+            onClick={exportTsv}
+            data-testid="deck-export"
+          >
+            <Download aria-hidden className="size-4" />
+            {t('exportTsv')}
           </Button>
         </div>
       </header>

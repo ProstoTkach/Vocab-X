@@ -1,0 +1,341 @@
+{
+  "id": "text:en-a1-robot-waiter",
+  "lang": "en",
+  "cefr": "A1",
+  "minutes": 5,
+  "format": "story",
+  "title": "The Robot Waiter",
+  "titleI18n": {
+    "uk": "Робот-офіціант"
+  },
+  "summaryI18n": {
+    "uk": "В Ади немає грошей на нового офіціанта, тож у її кав'ярні працює робот. Він дуже добрий — аж занадто.",
+    "en": "Ada has no money for a new waiter, so a robot works in her café. It is very good. Too good."
+  },
+  "topics": ["tech", "food"],
+  "keywords": ["robot", "café", "waiter", "son", "soup", "camera"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Ada has a small café on a busy street.",
+          "translations": {
+            "uk": "В Ади маленька кав'ярня на жвавій вулиці."
+          }
+        },
+        {
+          "text": "She makes very good soup, but she has a problem.",
+          "translations": {
+            "uk": "Вона варить дуже смачний суп, але має проблему."
+          }
+        },
+        {
+          "text": "Her waiter is leaving for a new job.",
+          "translations": {
+            "uk": "Її офіціант іде на нову роботу."
+          }
+        },
+        {
+          "text": "And Ada has no money for a new waiter.",
+          "translations": {
+            "uk": "А грошей на нового офіціанта в Ади немає."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "So today, there is a robot in the café.",
+          "translations": {
+            "uk": "Тож сьогодні в кав'ярні робот."
+          }
+        },
+        {
+          "text": "Its face is a screen with two big blue eyes.",
+          "translations": {
+            "uk": "Замість обличчя в нього екран із двома великими синіми очима."
+          }
+        },
+        {
+          "text": "Ada's son, Theo, is eleven, and there is no school today.",
+          "translations": {
+            "uk": "Синові Ади, Тео, одинадцять, і сьогодні він не йде до школи."
+          }
+        },
+        {
+          "text": "“Can I help in the café, Mum?” he asks.",
+          "translations": {
+            "uk": "— Мамо, можна я допомагатиму в кав'ярні? — питає він."
+          }
+        },
+        {
+          "text": "“No,” Ada says.",
+          "translations": {
+            "uk": "— Ні, — каже Ада."
+          }
+        },
+        {
+          "text": "“Sit in the kitchen and do your homework.”",
+          "translations": {
+            "uk": "— Сиди на кухні й роби домашнє завдання."
+          }
+        },
+        {
+          "text": "Theo goes into the kitchen with his phone.",
+          "translations": {
+            "uk": "Тео йде на кухню зі своїм телефоном."
+          }
+        },
+        {
+          "text": "He is very quiet all morning.",
+          "translations": {
+            "uk": "Увесь ранок його не чути."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At nine, the café opens.",
+          "translations": {
+            "uk": "О дев'ятій кав'ярня відчиняється."
+          }
+        },
+        {
+          "text": "The first visitor is Mr Bell.",
+          "translations": {
+            "uk": "Перший відвідувач — пан Белл."
+          }
+        },
+        {
+          "text": "He always has tomato soup and black coffee.",
+          "translations": {
+            "uk": "І завжди бере томатний суп і чорну каву."
+          }
+        },
+        {
+          "text": "The robot goes to his table.",
+          "translations": {
+            "uk": "Робот під'їжджає до його столика."
+          }
+        },
+        {
+          "text": "“Good morning, Mr Bell!” it says.",
+          "translations": {
+            "uk": "— Доброго ранку, пане Белл! — каже він."
+          }
+        },
+        {
+          "text": "“Tomato soup and black coffee?”",
+          "translations": {
+            "uk": "— Томатний суп і чорна кава?"
+          }
+        },
+        {
+          "text": "Mr Bell looks at Ada.",
+          "translations": {
+            "uk": "Пан Белл дивиться на Аду."
+          }
+        },
+        {
+          "text": "“How does it know my name?”",
+          "translations": {
+            "uk": "— Звідки він знає, як мене звати?"
+          }
+        },
+        {
+          "text": "Ada does not know.",
+          "translations": {
+            "uk": "Ада не знає."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "All day, the new waiter is very good at its job.",
+          "translations": {
+            "uk": "Цілий день новий офіціант чудово справляється."
+          }
+        },
+        {
+          "text": "It brings the right food to every table.",
+          "translations": {
+            "uk": "Він приносить кожному столику саме те, що треба."
+          }
+        },
+        {
+          "text": "It says funny things.",
+          "translations": {
+            "uk": "Він каже кумедні речі."
+          }
+        },
+        {
+          "text": "It sings “Happy Birthday” to a little girl at table four.",
+          "translations": {
+            "uk": "Він співає «З днем народження» маленькій дівчинці за четвертим столиком."
+          }
+        },
+        {
+          "text": "At one o'clock, there are no free tables.",
+          "translations": {
+            "uk": "О першій вільних столиків немає."
+          }
+        },
+        {
+          "text": "Ada is happy, but she is also a little afraid.",
+          "translations": {
+            "uk": "Ада щаслива, але їй трохи лячно."
+          }
+        },
+        {
+          "text": "This waiter is too good.",
+          "translations": {
+            "uk": "Цей офіціант аж надто добрий."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then, in the middle of the café, it stops.",
+          "translations": {
+            "uk": "І тут посеред кав'ярні він зупиняється."
+          }
+        },
+        {
+          "text": "Its blue eyes look at Ada.",
+          "translations": {
+            "uk": "Його сині очі дивляться на Аду."
+          }
+        },
+        {
+          "text": "“Mum,” it says, “can I have pizza for lunch?”",
+          "translations": {
+            "uk": "— Мамо, — каже він, — можна мені на обід піцу?"
+          }
+        },
+        {
+          "text": "Everybody in the café is quiet.",
+          "translations": {
+            "uk": "У кав'ярні запала тиша."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Ada walks into the kitchen.",
+          "translations": {
+            "uk": "Ада йде на кухню."
+          }
+        },
+        {
+          "text": "Theo is at the table with his phone.",
+          "translations": {
+            "uk": "Тео сидить за столом із телефоном."
+          }
+        },
+        {
+          "text": "On the phone, she can see the café and Mr Bell.",
+          "translations": {
+            "uk": "У телефоні їй видно кав'ярню й пана Белла."
+          }
+        },
+        {
+          "text": "“Theo!”",
+          "translations": {
+            "uk": "— Тео!"
+          }
+        },
+        {
+          "text": "Theo smiles.",
+          "translations": {
+            "uk": "Тео всміхається."
+          }
+        },
+        {
+          "text": "“It can't think, Mum.",
+          "translations": {
+            "uk": "— Він не вміє думати, мамо."
+          }
+        },
+        {
+          "text": "It is a box with a camera.",
+          "translations": {
+            "uk": "Це просто коробка з камерою."
+          }
+        },
+        {
+          "text": "I can see and speak through it.”",
+          "translations": {
+            "uk": "Я бачу й говорю через неї."
+          }
+        },
+        {
+          "text": "“All day?”",
+          "translations": {
+            "uk": "— Цілий день?"
+          }
+        },
+        {
+          "text": "“All day.",
+          "translations": {
+            "uk": "— Цілий день."
+          }
+        },
+        {
+          "text": "I know everybody here.",
+          "translations": {
+            "uk": "Я тут усіх знаю."
+          }
+        },
+        {
+          "text": "Mr Bell always has tomato soup.”",
+          "translations": {
+            "uk": "Пан Белл завжди бере томатний суп."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Ada looks at her son for a long time.",
+          "translations": {
+            "uk": "Ада довго дивиться на сина."
+          }
+        },
+        {
+          "text": "Then she starts to laugh.",
+          "translations": {
+            "uk": "Потім починає сміятися."
+          }
+        },
+        {
+          "text": "She makes a big pizza and gives it to him.",
+          "translations": {
+            "uk": "Вона робить велику піцу й дає йому."
+          }
+        },
+        {
+          "text": "“Here you are,” she says.",
+          "translations": {
+            "uk": "— Тримай, — каже вона."
+          }
+        },
+        {
+          "text": "“This is your money for today, waiter.”",
+          "translations": {
+            "uk": "— Це твоя платня за сьогодні, офіціанте."
+          }
+        }
+      ]
+    }
+  ]
+}

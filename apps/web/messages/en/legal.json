@@ -31,6 +31,7 @@
           "li4": "answers of online dictionaries for words you looked up on this device (so they are not asked twice): Google translations for up to 15 days, other dictionaries for up to 30 days;",
           "li5": "the app's pages and files for offline use, and a short reminder text (how many words are waiting, without the words);",
           "li6": "service flags: which changes are not synced yet, which tips you have seen, the last league table shown.",
+          "li7": "reading: which library texts you opened, the sentence you reached and when you finished (up to 200 texts), your own texts (up to 30, in full) and the XP total for reading; all of it stays on this device only and is not synced to the server.",
           "p2": "Cookies: being signed in (an encrypted token with your account id and e-mail, 30 days), protection of the sign-in forms, temporary values for Google sign-in (15 minutes), confirming a registration in the same browser (24 hours, no address in clear text) and the interface language. All of them are needed for the site to work; there are no advertising or third-party cookies.",
           "p3": "This data stays on the device until you reset data in the app or clear your browser. Anyone with access to your device and browser can see it."
         }
@@ -56,7 +57,7 @@
         "title": "Anonymous statistics",
         "blocks": {
           "p1": "We send statistics only after you tap \"OK, I agree\". They help us see what in the app works well and what does not.",
-          "p2": "What is sent: which screens you open, onboarding steps, the grade and time of answers, study mode, device type, interface language, days since the first visit, and a random id of the browser and of the session.",
+          "p2": "What is sent: which screens you open, which reading texts you open and finish (only the library text's id; never your own texts), onboarding steps, the grade and time of answers, study mode, device type, interface language, days since the first visit, and a random id of the browser and of the session.",
           "p3": "What is never sent: name, e-mail, IP address, browser details (user agent), the words themselves and the account id. The random id is made in your browser and is never linked to an account.",
           "p4": "Even before you answer, the app keeps a random id, the date of the first visit and session counters on the device, but sends nothing without consent.",
           "p5": "Statistics are kept in a separate Neon database (USA) that is not linked to the account: individual events for 14 days, session summaries for 90 days, daily totals (counters only, no individual events) for 12 months. For a short time, no longer than a day, the events also sit in the author's Google Sheets spreadsheet, from where they are moved to the database every night. You can change your choice at any time in Settings → Data. After you decline, nothing is sent."

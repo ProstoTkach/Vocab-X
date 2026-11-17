@@ -1,0 +1,370 @@
+{
+  "id": "text:en-a2-street-party-soup",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 5,
+  "format": "story",
+  "title": "The Street Party Soup",
+  "titleI18n": {
+    "uk": "Суп для вуличного свята"
+  },
+  "summaryI18n": {
+    "uk": "Сусідка Луки їде у відпустку й доручає йому свій знаменитий суп — разом із конвертом, який не можна відкривати до п'ятниці.",
+    "en": "Luca's neighbour goes on holiday and leaves him her famous soup to make, with an envelope he can't open before Friday."
+  },
+  "topics": ["food", "home"],
+  "keywords": ["neighbour", "soup", "recipe", "party", "envelope", "secret", "street"],
+  "deckId": "builtin:en-a2-everyday",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Every June, Mrs Varga made bean soup for the street party.",
+          "translations": {
+            "uk": "Щочервня пані Варґа варила квасолевий суп для вуличного свята."
+          }
+        },
+        {
+          "text": "Everybody on Linden Street said it was the best soup in the world.",
+          "translations": {
+            "uk": "Усі на Ліповій вулиці казали, що це найкращий суп у світі."
+          }
+        },
+        {
+          "text": "People asked her for the recipe every year.",
+          "translations": {
+            "uk": "Люди щороку просили в неї рецепт."
+          }
+        },
+        {
+          "text": "She always smiled and said, “It's a family secret.”",
+          "translations": {
+            "uk": "Вона завжди всміхалася й казала: «Це сімейна таємниця»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Luca lived in the flat above her.",
+          "translations": {
+            "uk": "Лука жив у квартирі над нею."
+          }
+        },
+        {
+          "text": "He carried her shopping, and she gave him cake.",
+          "translations": {
+            "uk": "Він носив їй покупки, а вона пригощала його пирогом."
+          }
+        },
+        {
+          "text": "Every year, on the day before the party, her shopping bag was very heavy.",
+          "translations": {
+            "uk": "Щороку напередодні свята її сумка з покупками була дуже важкою."
+          }
+        },
+        {
+          "text": "He never asked why.",
+          "translations": {
+            "uk": "Він ніколи не питав чому."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "This year, Mrs Varga decided to visit her sister by the sea.",
+          "translations": {
+            "uk": "Цього року пані Варґа вирішила поїхати до сестри на море."
+          }
+        },
+        {
+          "text": "“Two weeks of holiday!” she said.",
+          "translations": {
+            "uk": "— Два тижні відпустки! — сказала вона."
+          }
+        },
+        {
+          "text": "“But the party is on Saturday.",
+          "translations": {
+            "uk": "— Але свято в суботу."
+          }
+        },
+        {
+          "text": "Luca, can you make the soup?”",
+          "translations": {
+            "uk": "Луко, зможеш зварити суп?"
+          }
+        },
+        {
+          "text": "Luca nearly dropped his cup.",
+          "translations": {
+            "uk": "Лука ледь не впустив чашку."
+          }
+        },
+        {
+          "text": "“Me?”",
+          "translations": {
+            "uk": "— Я?"
+          }
+        },
+        {
+          "text": "“You.”",
+          "translations": {
+            "uk": "— Ти."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "She gave him an envelope and the key to her flat.",
+          "translations": {
+            "uk": "Вона дала йому конверт і ключ від своєї квартири."
+          }
+        },
+        {
+          "text": "“Everything you need is in here,” she said.",
+          "translations": {
+            "uk": "— Тут усе, що тобі треба, — сказала вона."
+          }
+        },
+        {
+          "text": "“But don't open it before Friday.”",
+          "translations": {
+            "uk": "— Але не відкривай до п'ятниці."
+          }
+        },
+        {
+          "text": "Then a taxi arrived, and she was gone.",
+          "translations": {
+            "uk": "Тоді приїхало таксі, і вона поїхала."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "All week, Luca looked at the envelope on his table.",
+          "translations": {
+            "uk": "Цілий тиждень Лука дивився на конверт у себе на столі."
+          }
+        },
+        {
+          "text": "He was nervous.",
+          "translations": {
+            "uk": "Він хвилювався."
+          }
+        },
+        {
+          "text": "He couldn't really cook.",
+          "translations": {
+            "uk": "Готувати він, правду кажучи, не вмів."
+          }
+        },
+        {
+          "text": "He bought an expensive book about soup and read it in bed.",
+          "translations": {
+            "uk": "Він купив дорогу книжку про супи й читав її в ліжку."
+          }
+        },
+        {
+          "text": "He borrowed a big spoon from a neighbour.",
+          "translations": {
+            "uk": "Позичив у сусіда велику ложку."
+          }
+        },
+        {
+          "text": "He invited his mum to help, but she was busy.",
+          "translations": {
+            "uk": "Покликав маму на допомогу, але вона була зайнята."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Friday morning, he opened the envelope carefully.",
+          "translations": {
+            "uk": "У п'ятницю вранці він обережно розкрив конверт."
+          }
+        },
+        {
+          "text": "Inside, there was a card in Mrs Varga's big round letters.",
+          "translations": {
+            "uk": "Усередині була картка, списана великими круглими літерами пані Варґи."
+          }
+        },
+        {
+          "text": "“The Famous Soup,” it said.",
+          "translations": {
+            "uk": "«Знаменитий суп», — було написано на ній."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“1. Go to the little shop next to the station.",
+          "translations": {
+            "uk": "«1. Піди до крамнички біля вокзалу."
+          }
+        },
+        {
+          "text": "2. Buy six big tins of bean soup.",
+          "translations": {
+            "uk": "2. Купи шість великих бляшанок квасолевого супу."
+          }
+        },
+        {
+          "text": "3. Put them in my big red pot.",
+          "translations": {
+            "uk": "3. Вилий їх у мою велику червону каструлю."
+          }
+        },
+        {
+          "text": "Add salt, pepper and a lot of love.",
+          "translations": {
+            "uk": "Додай солі, перцю й багато любові."
+          }
+        },
+        {
+          "text": "4. Don't tell anybody.”",
+          "translations": {
+            "uk": "4. Нікому не кажи»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "There was something else in the envelope.",
+          "translations": {
+            "uk": "У конверті було ще дещо."
+          }
+        },
+        {
+          "text": "It was an old receipt from the little shop.",
+          "translations": {
+            "uk": "Старий чек із тієї крамнички."
+          }
+        },
+        {
+          "text": "“6 x bean soup.”",
+          "translations": {
+            "uk": "«6 х квасолевий суп»."
+          }
+        },
+        {
+          "text": "The date on it was from last June.",
+          "translations": {
+            "uk": "Дата на ньому — червень минулого року."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Luca laughed so hard that he had to sit down.",
+          "translations": {
+            "uk": "Лука так засміявся, що мусив сісти."
+          }
+        },
+        {
+          "text": "Then he looked at his expensive soup book.",
+          "translations": {
+            "uk": "А тоді глянув на свою дорогу книжку про супи."
+          }
+        },
+        {
+          "text": "He looked at the big spoon.",
+          "translations": {
+            "uk": "Глянув на велику ложку."
+          }
+        },
+        {
+          "text": "And suddenly he had another idea.",
+          "translations": {
+            "uk": "І раптом йому спала на думку інша ідея."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Saturday, there were two pots on the long table in the street.",
+          "translations": {
+            "uk": "У суботу на довгому столі посеред вулиці стояли дві каструлі."
+          }
+        },
+        {
+          "text": "The big red one had a card: “Mrs Varga's Famous Soup.”",
+          "translations": {
+            "uk": "На великій червоній була картка: «Знаменитий суп пані Варґи»."
+          }
+        },
+        {
+          "text": "The small one had another card: “Luca's First Soup.”",
+          "translations": {
+            "uk": "На маленькій — інша: «Перший суп Луки»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The red pot was empty in an hour.",
+          "translations": {
+            "uk": "Червона каструля спорожніла за годину."
+          }
+        },
+        {
+          "text": "The small pot was empty in two.",
+          "translations": {
+            "uk": "Маленька — за дві."
+          }
+        },
+        {
+          "text": "An old man from number nine came back for more of Luca's soup three times.",
+          "translations": {
+            "uk": "Літній чоловік із дев'ятого номера тричі повертався по добавку супу Луки."
+          }
+        },
+        {
+          "text": "“Who taught you?” he asked.",
+          "translations": {
+            "uk": "— Хто тебе навчив? — спитав він."
+          }
+        },
+        {
+          "text": "Luca thought about the tins, the book and the borrowed spoon.",
+          "translations": {
+            "uk": "Лука згадав бляшанки, книжку й позичену ложку."
+          }
+        },
+        {
+          "text": "“Mrs Varga,” he said.",
+          "translations": {
+            "uk": "— Пані Варґа, — сказав він."
+          }
+        },
+        {
+          "text": "“It's a family secret.”",
+          "translations": {
+            "uk": "— Це сімейна таємниця."
+          }
+        }
+      ]
+    }
+  ]
+}

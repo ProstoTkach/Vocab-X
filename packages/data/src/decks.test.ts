@@ -10,6 +10,9 @@ import {
   memoryOrder,
   skipBuiltinWords,
   ensurePersonalDeck,
+  ensureTextDeck,
+  deckToTsv,
+  textDeckOf,
   mastery,
   wordReviewStats,
   createDeck,
@@ -324,6 +327,46 @@ describe('deck management', () => {
     expect(b.id).toBe(a.id);
     expect(a).toMatchObject({ personal: true, title: 'Мої слова', lang: 'en' });
     expect((await ensurePersonalDeck(repo, 'de', 'Meine Wörter', ctx)).id).not.toBe(a.id);
+  });
+
+  test('the deck of a text is made once per text; a copy of it is an ordinary deck', async () => {
+    const text = { id: 'text:en-a1-demo', title: 'Demo', lang: 'en', cefr: 'A1' } as const;
+    const a = await ensureTextDeck(repo, text, ctx);
+    const b = await ensureTextDeck(repo, text, ctx);
+    expect(b.id).toBe(a.id);
+    expect(a).toMatchObject({ textId: text.id, origin: 'own', title: 'Demo', cefr: 'A1' });
+    expect(textDeckOf(await repo.decks.list({}), text.id)?.id).toBe(a.id);
+    expect((await ensureTextDeck(repo, { ...text, id: 'text:en-a1-other' }, ctx)).id).not.toBe(
+      a.id,
+    );
+    expect((await duplicateDeck(repo, a, 'Copy', ctx)).textId).toBeUndefined();
+  });
+
+  test('deckToTsv: one line a word in study order, tabs and breaks inside fields are spaces', () => {
+    const w = (id: string, term: string, tr: string[], ex?: { text: string; own: string }) =>
+      ({
+        id,
+        term,
+        translations: { uk: tr },
+        examples: ex ? [{ text: ex.text, translations: { uk: ex.own } }] : [],
+      }) as never;
+    const words = new Map([
+      [
+        'a',
+        w('a', 'tenant', ['орендар', 'квартирант'], {
+          text: 'The tenant\tpaid.\nOn time.',
+          own: 'Орендар заплатив.',
+        }),
+      ],
+      ['b', w('b', 'sock', ['шкарпетка'])],
+    ]);
+    expect(deckToTsv({ wordIds: ['b', 'missing', 'a'] }, words, 'uk')).toBe(
+      [
+        'sock\tшкарпетка\t\t',
+        'tenant\tорендар; квартирант\tThe tenant paid. On time.\tОрендар заплатив.',
+      ].join('\n'),
+    );
+    expect(deckToTsv({ wordIds: [] }, words, 'uk')).toBe('');
   });
 
   test('review stats and mastery', () => {

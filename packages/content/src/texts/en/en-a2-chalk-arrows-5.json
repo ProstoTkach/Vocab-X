@@ -1,0 +1,358 @@
+{
+  "id": "text:en-a2-chalk-arrows-5",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 5,
+  "format": "serial",
+  "title": "Chalk Arrows: The Riverside Ten",
+  "titleI18n": {
+    "uk": "Стрілки крейдою: «Річкова десятка»"
+  },
+  "summaryI18n": {
+    "uk": "Настає день забігу: Макс чекає на сестру з усмішкою, а будка в парку зачинена.",
+    "en": "Race day comes: Max waits for his sister with a smile, and the hut in the park is closed."
+  },
+  "topics": ["sport", "social"],
+  "keywords": ["race", "finish", "river", "crowd", "arrow", "brother"],
+  "series": {
+    "id": "series:en-a2-chalk-arrows",
+    "episode": 5,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "For eight weeks, Wanda, Mr Okoro and Jodie trained in Elm Park.",
+          "translations": {
+            "uk": "Вісім тижнів Ванда, пан Окоро й Джоді тренувалися в парку Ельм."
+          }
+        },
+        {
+          "text": "Mr Fenwick, the grumpy man from the hut, drew arrows for them every morning.",
+          "translations": {
+            "uk": "Пан Фенвік, буркотливий чоловік із будки, щоранку малював для них стрілки."
+          }
+        },
+        {
+          "text": "Now it was Saturday, and it was the day of the Riverside Ten.",
+          "translations": {
+            "uk": "І ось настала субота — день «Річкової десятки»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "There were six hundred runners by the river.",
+          "translations": {
+            "uk": "Біля річки зібралося шістсот бігунів."
+          }
+        },
+        {
+          "text": "Music played, and people with flags stood along the road.",
+          "translations": {
+            "uk": "Грала музика, а вздовж дороги стояли люди з прапорцями."
+          }
+        },
+        {
+          "text": "Max was there in new expensive shoes.",
+          "translations": {
+            "uk": "Макс прийшов у нових дорогих кросівках."
+          }
+        },
+        {
+          "text": "“I can call you a taxi at five kilometres,” he said.",
+          "translations": {
+            "uk": "— Можу викликати тобі таксі на п'ятому кілометрі, — сказав він."
+          }
+        },
+        {
+          "text": "Wanda didn't answer.",
+          "translations": {
+            "uk": "Ванда не відповіла."
+          }
+        },
+        {
+          "text": "She looked for a green jacket in the crowd, but she didn't see one.",
+          "translations": {
+            "uk": "Вона шукала в натовпі зелену куртку, але не побачила."
+          }
+        },
+        {
+          "text": "On the way to the river, she passed the park.",
+          "translations": {
+            "uk": "Дорогою до річки вона проходила повз парк."
+          }
+        },
+        {
+          "text": "The hut was closed.",
+          "translations": {
+            "uk": "Будка була зачинена."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then they started.",
+          "translations": {
+            "uk": "А тоді дали старт."
+          }
+        },
+        {
+          "text": "Max disappeared in the first minute.",
+          "translations": {
+            "uk": "Макс зник за першу ж хвилину."
+          }
+        },
+        {
+          "text": "Jodie went fast, then she came back and ran next to Wanda and Mr Okoro.",
+          "translations": {
+            "uk": "Джоді рвонула вперед, а тоді повернулася й побігла поруч із Вандою та паном Окоро."
+          }
+        },
+        {
+          "text": "“We finish together,” she said.",
+          "translations": {
+            "uk": "— Фінішуємо разом, — сказала вона."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At three kilometres, Wanda's legs started to hurt.",
+          "translations": {
+            "uk": "На третьому кілометрі в Ванди заболіли ноги."
+          }
+        },
+        {
+          "text": "Her face was hot, and she wanted to stop.",
+          "translations": {
+            "uk": "Обличчя палало, і їй хотілося зупинитися."
+          }
+        },
+        {
+          "text": "Then she looked down.",
+          "translations": {
+            "uk": "А тоді вона глянула вниз."
+          }
+        },
+        {
+          "text": "On the road, there was a white arrow.",
+          "translations": {
+            "uk": "На дорозі була біла стрілка."
+          }
+        },
+        {
+          "text": "Next to it, somebody wrote: “3 km. Slow is fine. Don't stop.”",
+          "translations": {
+            "uk": "Поруч хтось написав: «3 км. Повільно — це нормально. Не зупиняйся»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Mr Okoro laughed.",
+          "translations": {
+            "uk": "Пан Окоро засміявся."
+          }
+        },
+        {
+          "text": "“He's here,” he said.",
+          "translations": {
+            "uk": "— Він тут, — сказав він."
+          }
+        },
+        {
+          "text": "At four kilometres, there was another arrow.",
+          "translations": {
+            "uk": "На четвертому кілометрі була ще одна стрілка."
+          }
+        },
+        {
+          "text": "At five, there was one more: “Jodie, arms!”",
+          "translations": {
+            "uk": "На п'ятому — ще одна: «Джоді, руки!»"
+          }
+        },
+        {
+          "text": "Jodie laughed and moved her arms like a train.",
+          "translations": {
+            "uk": "Джоді засміялася й заходила руками, як паротяг."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The last kilometre was the hardest.",
+          "translations": {
+            "uk": "Останній кілометр був найважчим."
+          }
+        },
+        {
+          "text": "Mr Okoro walked for a minute, and they walked with him.",
+          "translations": {
+            "uk": "Пан Окоро хвилину йшов пішки, і вони йшли разом із ним."
+          }
+        },
+        {
+          "text": "Then they heard a voice from the side of the road.",
+          "translations": {
+            "uk": "І тут вони почули голос з узбіччя."
+          }
+        },
+        {
+          "text": "“Stop walking!",
+          "translations": {
+            "uk": "— Не йдіть!"
+          }
+        },
+        {
+          "text": "You're not on my grass now!”",
+          "translations": {
+            "uk": "Ви тут не на моєму газоні!"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It was Mr Fenwick.",
+          "translations": {
+            "uk": "Це був пан Фенвік."
+          }
+        },
+        {
+          "text": "He had his green jacket on and a box of chalk in his hand.",
+          "translations": {
+            "uk": "Він був у своїй зеленій куртці й тримав у руці коробку крейди."
+          }
+        },
+        {
+          "text": "His knees were slow, but he walked next to them on the side of the road.",
+          "translations": {
+            "uk": "Коліна в нього були повільні, але він ішов поруч із ними узбіччям."
+          }
+        },
+        {
+          "text": "“Arms, Jodie!” he shouted.",
+          "translations": {
+            "uk": "— Руки, Джоді! — гукав він."
+          }
+        },
+        {
+          "text": "“Wanda, look up!",
+          "translations": {
+            "uk": "— Ванда, голову вище!"
+          }
+        },
+        {
+          "text": "Okoro, faster than that!”",
+          "translations": {
+            "uk": "Окоро, швидше!"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They ran over the finish line together.",
+          "translations": {
+            "uk": "Вони перетнули фінішну лінію разом."
+          }
+        },
+        {
+          "text": "The clock said one hour and nineteen minutes.",
+          "translations": {
+            "uk": "Годинник показував годину й дев'ятнадцять хвилин."
+          }
+        },
+        {
+          "text": "Behind them, there were only four more runners.",
+          "translations": {
+            "uk": "Позаду них було лише четверо бігунів."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Max was there with a medal around his neck.",
+          "translations": {
+            "uk": "Там уже стояв Макс із медаллю на шиї."
+          }
+        },
+        {
+          "text": "His time was fifty-two minutes, not fifty.",
+          "translations": {
+            "uk": "Його час — п'ятдесят дві хвилини, а не п'ятдесят."
+          }
+        },
+        {
+          "text": "He looked at Wanda's red, happy face, and for once he didn't laugh.",
+          "translations": {
+            "uk": "Він глянув на червоне, щасливе обличчя Ванди й цього разу не засміявся."
+          }
+        },
+        {
+          "text": "“You did it,” he said.",
+          "translations": {
+            "uk": "— Ти це зробила, — сказав він."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Mr Fenwick gave each of them a piece of chalk.",
+          "translations": {
+            "uk": "Пан Фенвік дав кожному по шматочку крейди."
+          }
+        },
+        {
+          "text": "“For next year,” he said.",
+          "translations": {
+            "uk": "— На наступний рік, — сказав він."
+          }
+        },
+        {
+          "text": "“I'm going to walk it with you.”",
+          "translations": {
+            "uk": "— Я пройду її з вами."
+          }
+        },
+        {
+          "text": "“Walk?” said Mr Okoro.",
+          "translations": {
+            "uk": "— Пройдете? — перепитав пан Окоро."
+          }
+        },
+        {
+          "text": "“No, no.",
+          "translations": {
+            "uk": "— Ні-ні."
+          }
+        },
+        {
+          "text": "We're going to run it.”",
+          "translations": {
+            "uk": "Ми її пробіжимо."
+          }
+        }
+      ]
+    }
+  ]
+}

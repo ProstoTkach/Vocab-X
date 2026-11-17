@@ -1,0 +1,200 @@
+{
+  "id": "text:en-b2-transition-5",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 3,
+  "format": "serial",
+  "title": "A Period of Transition: Evenings",
+  "titleI18n": {
+    "uk": "Перехідний період: вільні вечори"
+  },
+  "summaryI18n": {
+    "uk": "Синя папка нарешті розгорнута, і пан Гартлі мусить пояснити, що означав «перехідний період». А Імоджен — дещо зізнатися.",
+    "en": "The blue folder is finally open, and Mr Hartley has to explain what the period of transition meant. Imogen has a confession of her own."
+  },
+  "topics": ["career", "work"],
+  "keywords": ["retire", "board", "promotion", "confession", "score", "office"],
+  "series": {
+    "id": "series:en-b2-transition",
+    "episode": 5,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "For a week, Imogen Hale had believed she was hiring her own replacement, and now she sat in her boss's office beside the man she had nearly rejected.",
+          "translations": {
+            "uk": "Цілий тиждень Імоджен Гейл вірила, що шукає собі заміну, а тепер сиділа в кабінеті начальника поруч із чоловіком, якого мало не відхилила."
+          }
+        },
+        {
+          "text": "Mr Hartley pushed the blue folder across the desk.",
+          "translations": {
+            "uk": "Пан Гартлі посунув синю папку через стіл."
+          }
+        },
+        {
+          "text": "Inside was a letter to the board, dated three months earlier, and the first line was about him, not about her.",
+          "translations": {
+            "uk": "Усередині лежав лист до ради директорів, датований трьома місяцями раніше, і перший рядок стосувався його, а не її."
+          }
+        },
+        {
+          "text": "Beside her, Hamid was reading it upside down, which she suspected was one of his skills.",
+          "translations": {
+            "uk": "Хамід поруч читав його догори дриґом, і вона підозрювала, що це одна з його навичок."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"I'm retiring at the end of the year,\" Mr Hartley said.",
+          "translations": {
+            "uk": "«Наприкінці року я йду на пенсію», — сказав пан Гартлі."
+          }
+        },
+        {
+          "text": "\"My wife and I have bought a boat, which is either a wonderful idea or the most expensive mistake of our lives.\"",
+          "translations": {
+            "uk": "«Ми з дружиною купили човен — це або чудова ідея, або найдорожча помилка в нашому житті»."
+          }
+        },
+        {
+          "text": "He glanced at the sailing calendar with open longing.",
+          "translations": {
+            "uk": "Він кинув на календар із вітрильниками погляд, повний неприхованої туги."
+          }
+        },
+        {
+          "text": "\"The board agreed yesterday that you should take my place, and they asked me to keep it quiet until it was official.\"",
+          "translations": {
+            "uk": "«Учора рада погодилася, що моє місце маєш зайняти ти, і мене попросили мовчати, доки це не стане офіційним»."
+          }
+        },
+        {
+          "text": "\"I thought the job advert was a fairly obvious hint.\"",
+          "translations": {
+            "uk": "«Я думав, що оголошення про вакансію — доволі прозорий натяк»."
+          }
+        },
+        {
+          "text": "\"It said a period of transition,\" Imogen said faintly.",
+          "translations": {
+            "uk": "«Там було написано \"перехідний період\"», — ледь чутно сказала Імоджен."
+          }
+        },
+        {
+          "text": "\"Exactly,\" said Mr Hartley, delighted.",
+          "translations": {
+            "uk": "«Саме так», — радісно сказав пан Гартлі."
+          }
+        },
+        {
+          "text": "\"Mine.\"",
+          "translations": {
+            "uk": "«Мій»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Imogen thought of the six she had written next to Hamid's name, and of the polite, empty recommendation she had deleted the day before.",
+          "translations": {
+            "uk": "Імоджен згадала шістку, яку поставила біля імені Хаміда, і ввічливу порожню рекомендацію, яку видалила напередодні."
+          }
+        },
+        {
+          "text": "She thought of how close she had come to choosing someone who had memorised the website, simply because that person would not frighten her.",
+          "translations": {
+            "uk": "Вона подумала, як близько була до того, щоб обрати людину, яка вивчила сайт напам'ять, лише тому, що та її не лякала."
+          }
+        },
+        {
+          "text": "It was not a pleasant thought, and she decided it was better said aloud than kept.",
+          "translations": {
+            "uk": "Це була неприємна думка, і вона вирішила, що краще сказати її вголос, ніж тримати в собі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"Before anyone signs anything,\" she said, turning to Hamid, \"you should know that I gave you six out of ten.\"",
+          "translations": {
+            "uk": "«Перш ніж хтось щось підпише, — сказала вона, повернувшись до Хаміда, — ви маєте знати, що я поставила вам шість із десяти»."
+          }
+        },
+        {
+          "text": "Mr Hartley raised his eyebrows.",
+          "translations": {
+            "uk": "Пан Гартлі звів брови."
+          }
+        },
+        {
+          "text": "Hamid only nodded, as if this were a perfectly reasonable piece of information about deliveries.",
+          "translations": {
+            "uk": "Хамід лише кивнув, наче це була цілком звичайна інформація про поставки."
+          }
+        },
+        {
+          "text": "\"Out of fear, or because of my answers?\" he asked.",
+          "translations": {
+            "uk": "«Від страху чи через мої відповіді?» — запитав він."
+          }
+        },
+        {
+          "text": "\"Fear,\" Imogen admitted.",
+          "translations": {
+            "uk": "«Від страху», — визнала Імоджен."
+          }
+        },
+        {
+          "text": "\"Your answers were better than mine would have been.\"",
+          "translations": {
+            "uk": "«Ваші відповіді були кращими, ніж були б мої»."
+          }
+        },
+        {
+          "text": "\"Then I'll take it as a ten,\" Hamid said, and wrote something in his notebook that he would not let her see.",
+          "translations": {
+            "uk": "«Тоді вважатиму це десяткою», — сказав Хамід і записав у блокнот щось, чого не дав їй побачити."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He started three weeks later.",
+          "translations": {
+            "uk": "Він вийшов на роботу через три тижні."
+          }
+        },
+        {
+          "text": "On his first morning, Imogen put her mug and her plant into a cardboard box and carried it along the corridor.",
+          "translations": {
+            "uk": "Його першого ранку Імоджен склала чашку й вазон у картонну коробку й понесла коридором."
+          }
+        },
+        {
+          "text": "She put it down on Mr Hartley's old desk, beneath a sailing calendar he had left behind on purpose.",
+          "translations": {
+            "uk": "Вона поставила її на старий стіл пана Гартлі, під календарем із вітрильниками, який він залишив навмисно."
+          }
+        },
+        {
+          "text": "That evening, for the first time in eleven years, she went home at five.",
+          "translations": {
+            "uk": "Того вечора вперше за одинадцять років вона пішла додому о п'ятій."
+          }
+        }
+      ]
+    }
+  ]
+}

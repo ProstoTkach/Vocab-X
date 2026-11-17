@@ -1,0 +1,228 @@
+{
+  "id": "text:en-a2-yellow-umbrella-3",
+  "lang": "en",
+  "cefr": "A2",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Yellow Umbrella: The 8:15 Train",
+  "titleI18n": {
+    "uk": "Жовта парасолька: потяг о 8:15"
+  },
+  "summaryI18n": {
+    "uk": "Щоб розгадати таємницю парасольки, Кемаль сідає на ранковий потяг і бачить те, чого не мав бачити.",
+    "en": "To solve the mystery of the umbrella, Kemal takes the morning train and sees something he was not meant to see."
+  },
+  "topics": ["work", "travel"],
+  "keywords": ["train", "umbrella", "seat", "carriage", "secret", "colleague"],
+  "series": {
+    "id": "series:en-a2-yellow-umbrella",
+    "episode": 3,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "The letters on the yellow umbrella were R.M.",
+          "translations": {
+            "uk": "На жовтій парасольці були літери R.M."
+          }
+        },
+        {
+          "text": "Kemal's colleague was Rosa Marsh.",
+          "translations": {
+            "uk": "Колегу Кемаля звали Роза Марш."
+          }
+        },
+        {
+          "text": "And every Monday, a man called Arthur found the same umbrella on the same train.",
+          "translations": {
+            "uk": "А щопонеділка чоловік на ім'я Артур знаходив ту саму парасольку в тому самому потязі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Is it your umbrella?” Kemal asked Rosa.",
+          "translations": {
+            "uk": "— Це твоя парасолька? — спитав Кемаль Розу."
+          }
+        },
+        {
+          "text": "Rosa laughed.",
+          "translations": {
+            "uk": "Роза засміялася."
+          }
+        },
+        {
+          "text": "“There are lots of people with an R and an M in this city,” she said.",
+          "translations": {
+            "uk": "— У цьому місті купа людей з R і M в імені, — сказала вона."
+          }
+        },
+        {
+          "text": "“Rachel Moss.”",
+          "translations": {
+            "uk": "— Рейчел Мосс."
+          }
+        },
+        {
+          "text": "“Robert Miller.”",
+          "translations": {
+            "uk": "— Роберт Міллер."
+          }
+        },
+        {
+          "text": "“My dentist, Rita Mann.”",
+          "translations": {
+            "uk": "— Моя стоматологиня, Ріта Манн."
+          }
+        },
+        {
+          "text": "Then she went into the kitchen and made very loud tea.",
+          "translations": {
+            "uk": "А тоді пішла на кухню й дуже гучно заварювала чай."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Kemal had a plan.",
+          "translations": {
+            "uk": "У Кемаля був план."
+          }
+        },
+        {
+          "text": "On Monday, he didn't take the bus to work.",
+          "translations": {
+            "uk": "У понеділок він не поїхав на роботу автобусом."
+          }
+        },
+        {
+          "text": "He walked to the small station before the city, and he got on the 8:15 train.",
+          "translations": {
+            "uk": "Він пішов на маленьку станцію перед містом і сів на потяг о 8:15."
+          }
+        },
+        {
+          "text": "It was crowded and warm.",
+          "translations": {
+            "uk": "Там було тісно й тепло."
+          }
+        },
+        {
+          "text": "He found a seat at the back of the carriage and hid behind a newspaper.",
+          "translations": {
+            "uk": "Він знайшов місце в кінці вагона й сховався за газетою."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At the next stop, a woman got on with a yellow umbrella.",
+          "translations": {
+            "uk": "На наступній зупинці зайшла жінка з жовтою парасолькою."
+          }
+        },
+        {
+          "text": "It was Rosa.",
+          "translations": {
+            "uk": "Це була Роза."
+          }
+        },
+        {
+          "text": "She sat down near the door and looked out of the window.",
+          "translations": {
+            "uk": "Вона сіла біля дверей і дивилася у вікно."
+          }
+        },
+        {
+          "text": "Before the last stop, she put the umbrella under her seat.",
+          "translations": {
+            "uk": "Перед останньою зупинкою вона поклала парасольку під сидіння."
+          }
+        },
+        {
+          "text": "Then she got off quickly without it.",
+          "translations": {
+            "uk": "А тоді швидко вийшла без неї."
+          }
+        },
+        {
+          "text": "She didn't look back.",
+          "translations": {
+            "uk": "Вона не озирнулася."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "A tall man in a green coat stood up at the other end of the carriage.",
+          "translations": {
+            "uk": "У другому кінці вагона підвівся високий чоловік у зеленому пальті."
+          }
+        },
+        {
+          "text": "It was Arthur.",
+          "translations": {
+            "uk": "Це був Артур."
+          }
+        },
+        {
+          "text": "He walked to Rosa's seat and picked up the umbrella.",
+          "translations": {
+            "uk": "Він підійшов до Розиного місця й підняв парасольку."
+          }
+        },
+        {
+          "text": "He held it for a moment, and he smiled like a happy child.",
+          "translations": {
+            "uk": "Він потримав її мить і всміхнувся, мов щаслива дитина."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then he saw Kemal behind the newspaper.",
+          "translations": {
+            "uk": "А тоді помітив Кемаля за газетою."
+          }
+        },
+        {
+          "text": "Arthur's face went red.",
+          "translations": {
+            "uk": "Артур почервонів."
+          }
+        },
+        {
+          "text": "He sat down next to Kemal and spoke very quietly.",
+          "translations": {
+            "uk": "Він сів поруч із Кемалем і заговорив дуже тихо."
+          }
+        },
+        {
+          "text": "“Please,” he said.",
+          "translations": {
+            "uk": "— Будь ласка, — сказав він."
+          }
+        },
+        {
+          "text": "“Don't tell her.”",
+          "translations": {
+            "uk": "— Не кажіть їй."
+          }
+        }
+      ]
+    }
+  ]
+}

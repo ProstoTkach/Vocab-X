@@ -4,9 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node scripts/sync-media.mjs && next dev",
-    "build": "node scripts/sync-media.mjs && next build",
+    "dev": "node scripts/sync-media.mjs && node scripts/sync-reading.mjs && next dev",
+    "build": "node scripts/sync-media.mjs && node scripts/sync-reading.mjs && next build",
     "sync-media": "node scripts/sync-media.mjs",
+    "sync-reading": "node scripts/sync-reading.mjs",
     "start": "next start",
     "typecheck": "tsc --noEmit -p .",
     "e2e": "playwright test",

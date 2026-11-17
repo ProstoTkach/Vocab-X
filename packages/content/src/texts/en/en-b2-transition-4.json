@@ -1,0 +1,206 @@
+{
+  "id": "text:en-b2-transition-4",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 3,
+  "format": "serial",
+  "title": "A Period of Transition: Ten O'Clock",
+  "titleI18n": {
+    "uk": "Перехідний період: о десятій"
+  },
+  "summaryI18n": {
+    "uk": "Начальник кличе Імоджен і найкращого кандидата на розмову. Поки вони чекають під дверима, кандидат каже їй щось несподіване.",
+    "en": "The boss calls Imogen and the best candidate in for a talk. While they wait outside his door, the candidate tells her something unexpected."
+  },
+  "topics": ["career", "work"],
+  "keywords": ["meeting", "warehouse", "report", "folder", "calendar", "assume"],
+  "series": {
+    "id": "series:en-b2-transition",
+    "episode": 4,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Imogen Hale arrived at the office at seven, three hours before the meeting, because she could not stay at home any longer.",
+          "translations": {
+            "uk": "Імоджен Гейл прийшла в офіс о сьомій, за три години до зустрічі, бо більше не могла сидіти вдома."
+          }
+        },
+        {
+          "text": "For a week she had been interviewing candidates for her own job, and today her boss, Mr Hartley, wanted to see her together with the best of them.",
+          "translations": {
+            "uk": "Цілий тиждень вона проводила співбесіди з кандидатами на власну посаду, а сьогодні її начальник, пан Гартлі, хотів бачити її разом із найкращим із них."
+          }
+        },
+        {
+          "text": "She tidied her desk, then untidied it, because a tidy desk looked like someone preparing to leave.",
+          "translations": {
+            "uk": "Вона прибрала на столі, а потім знову розклала речі, бо прибраний стіл виглядав як стіл людини, що збирається піти."
+          }
+        },
+        {
+          "text": "She made coffee, drank it and made more, although her hands were already shaking slightly.",
+          "translations": {
+            "uk": "Вона зварила каву, випила її й зварила ще, хоча руки в неї вже трохи тремтіли."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Hamid Idris arrived at half past nine with the same notebook and a box of pastries for the warehouse staff.",
+          "translations": {
+            "uk": "Хамід Ідріс прийшов о пів на десяту з тим самим блокнотом і коробкою випічки для працівників складу."
+          }
+        },
+        {
+          "text": "Nobody had told him to bring anything, and nobody needed to.",
+          "translations": {
+            "uk": "Ніхто не казав йому щось приносити, і не треба було."
+          }
+        },
+        {
+          "text": "Within ten minutes, two forklift drivers who had ignored every manager for a decade were showing him the loading schedule.",
+          "translations": {
+            "uk": "За десять хвилин двоє водіїв навантажувачів, які десять років не зважали на жодного керівника, уже показували йому графік завантаження."
+          }
+        },
+        {
+          "text": "He remembered their names after hearing them once, which had taken Imogen three months.",
+          "translations": {
+            "uk": "Він запам'ятав їхні імена з першого разу, а Імоджен на це знадобилося три місяці."
+          }
+        },
+        {
+          "text": "She watched from the doorway and felt something complicated, somewhere between pride and panic.",
+          "translations": {
+            "uk": "Вона дивилася з дверей і відчувала щось складне — між гордістю й панікою."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "While they waited outside Mr Hartley's office, Hamid turned to her.",
+          "translations": {
+            "uk": "Поки вони чекали під кабінетом пана Гартлі, Хамід обернувся до неї."
+          }
+        },
+        {
+          "text": "\"I should be honest about something,\" he said.",
+          "translations": {
+            "uk": "«Мушу дещо чесно сказати», — промовив він."
+          }
+        },
+        {
+          "text": "\"When I applied, I assumed I'd be replacing someone who was leaving.\"",
+          "translations": {
+            "uk": "«Коли я подавався, то думав, що замінятиму людину, яка йде»."
+          }
+        },
+        {
+          "text": "\"But Mr Hartley called me last night and said I would be reporting to you.\"",
+          "translations": {
+            "uk": "«Але вчора ввечері пан Гартлі подзвонив мені й сказав, що я підпорядковуватимусь вам»."
+          }
+        },
+        {
+          "text": "Imogen stared at him.",
+          "translations": {
+            "uk": "Імоджен утупилася в нього."
+          }
+        },
+        {
+          "text": "\"To me?\" she repeated.",
+          "translations": {
+            "uk": "«Мені?» — перепитала вона."
+          }
+        },
+        {
+          "text": "\"To you,\" he said, and looked slightly embarrassed.",
+          "translations": {
+            "uk": "«Вам», — сказав він і трохи зніяковів."
+          }
+        },
+        {
+          "text": "\"I hope that's all right, because I applied here to work with you, and anything else would be rather awkward.\"",
+          "translations": {
+            "uk": "«Сподіваюся, це нормально, бо я подавався сюди, щоб працювати з вами, а інакше вийшло б доволі незручно»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Imogen's mind raced through everything she had seen in the past week.",
+          "translations": {
+            "uk": "Думки Імоджен промчали крізь усе, що вона бачила за минулий тиждень."
+          }
+        },
+        {
+          "text": "The sailing calendar that Mr Hartley could not stop looking at.",
+          "translations": {
+            "uk": "Календар із вітрильниками, від якого пан Гартлі не міг відірвати очей."
+          }
+        },
+        {
+          "text": "The blue folder he closed whenever anyone came near.",
+          "translations": {
+            "uk": "Синя папка, яку він закривав щоразу, коли хтось наближався."
+          }
+        },
+        {
+          "text": "The strange promise that she would get her evenings back, as if that were a gift and not a threat.",
+          "translations": {
+            "uk": "Дивна обіцянка, що вона матиме вільні вечори, наче це подарунок, а не погроза."
+          }
+        },
+        {
+          "text": "If Hamid was going to do her job and still report to her, then her job was not what was disappearing.",
+          "translations": {
+            "uk": "Якщо Хамід виконуватиме її роботу й водночас підпорядковуватиметься їй, то зникала зовсім не її посада."
+          }
+        },
+        {
+          "text": "Somebody was leaving, she realised, and it might not be her at all.",
+          "translations": {
+            "uk": "Хтось таки йшов, зрозуміла вона, і, можливо, зовсім не вона."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The door opened, and Mr Hartley looked out at them with the expression of a man who has rehearsed a speech and forgotten the first line.",
+          "translations": {
+            "uk": "Двері відчинилися, і пан Гартлі визирнув до них із виразом людини, яка відрепетирувала промову й забула перший рядок."
+          }
+        },
+        {
+          "text": "On the desk behind him, the blue folder lay open for the first time.",
+          "translations": {
+            "uk": "На столі позаду нього вперше лежала розгорнута синя папка."
+          }
+        },
+        {
+          "text": "\"Come in, both of you,\" he said.",
+          "translations": {
+            "uk": "«Заходьте обоє», — сказав він."
+          }
+        },
+        {
+          "text": "\"And Imogen, you'd better sit down.\"",
+          "translations": {
+            "uk": "«А ти, Імоджен, краще сядь»."
+          }
+        }
+      ]
+    }
+  ]
+}

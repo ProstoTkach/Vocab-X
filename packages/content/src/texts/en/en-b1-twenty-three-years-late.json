@@ -1,0 +1,117 @@
+{
+  "id": "text:en-b1-twenty-three-years-late",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 1,
+  "format": "letter",
+  "title": "Twenty-Three Years Late",
+  "titleI18n": {
+    "uk": "Із запізненням на двадцять три роки"
+  },
+  "summaryI18n": {
+    "uk": "До бібліотеки приходить посилка: книжка, торт і лист із вибаченнями.",
+    "en": "A parcel arrives at the library: a book, a cake and a letter of apology."
+  },
+  "topics": ["education"],
+  "keywords": ["library", "book", "essay", "daughter", "homework", "fine", "apology"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Dear Library Staff,",
+          "translations": {
+            "uk": "Шановні працівники бібліотеки!"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "I am returning a book that I borrowed twenty-three years ago.",
+          "translations": {
+            "uk": "Повертаю книжку, яку взяв двадцять три роки тому."
+          }
+        },
+        {
+          "text": "I took it out at fourteen, for a school essay about river birds.",
+          "translations": {
+            "uk": "Я взяв її в чотирнадцять років для шкільного твору про річкових птахів."
+          }
+        },
+        {
+          "text": "I never wrote the essay, and I was too embarrassed to bring the book back.",
+          "translations": {
+            "uk": "Твору я так і не написав, і мені було надто соромно повертати книжку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Last week, my daughter came home with the same homework.",
+          "translations": {
+            "uk": "Минулого тижня моя донька прийшла зі школи з тим самим домашнім завданням."
+          }
+        },
+        {
+          "text": "I gave her this book.",
+          "translations": {
+            "uk": "Я дав їй цю книжку."
+          }
+        },
+        {
+          "text": "She read it in two evenings and got the best mark in her class.",
+          "translations": {
+            "uk": "Вона прочитала її за два вечори й отримала найкращу оцінку в класі."
+          }
+        },
+        {
+          "text": "Then she found your old stamp inside and asked me about the date.",
+          "translations": {
+            "uk": "А тоді знайшла всередині вашу стару печатку й спитала мене про дату."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "I don't know the fine after twenty-three years, so I have included a cake.",
+          "translations": {
+            "uk": "Я не знаю, який штраф набігає за двадцять три роки, тож додаю торт."
+          }
+        },
+        {
+          "text": "My daughter baked it.",
+          "translations": {
+            "uk": "Його спекла моя донька."
+          }
+        },
+        {
+          "text": "She says I'm not allowed to borrow anything from her either.",
+          "translations": {
+            "uk": "Вона каже, що в неї я теж більше нічого не позичу."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "With apologies,",
+          "translations": {
+            "uk": "З вибаченнями"
+          }
+        },
+        {
+          "text": "Kristof",
+          "translations": {
+            "uk": "Кристоф"
+          }
+        }
+      ]
+    }
+  ]
+}

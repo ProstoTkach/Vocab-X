@@ -1,0 +1,256 @@
+{
+  "id": "text:en-c1-reference-3",
+  "lang": "en",
+  "cefr": "C1",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Reference: A Very Good Forgery",
+  "titleI18n": {
+    "uk": "Рекомендація: дуже добра підробка"
+  },
+  "summaryI18n": {
+    "uk": "Яра влаштовує кандидатці другу співбесіду, про справжню мету якої та не здогадується.",
+    "en": "Yara invites a candidate to a second interview whose real purpose the candidate does not suspect."
+  },
+  "topics": ["career", "education"],
+  "keywords": ["forgery", "confession", "receipt", "interview", "honesty", "brother"],
+  "series": {
+    "id": "series:en-c1-reference",
+    "episode": 3,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Of the three handwritten references on Yara's desk, two had been written by Winifred Vance, a retired evening-class teacher, and one had been forged.",
+          "translations": {
+            "uk": "Із трьох рукописних рекомендацій на столі в Яри дві написала Вініфред Венс, учителька вечірніх курсів на пенсії, а одну підробили."
+          }
+        },
+        {
+          "text": "Walter, her manager, took the news with the grim satisfaction of a man whose suspicions had been confirmed.",
+          "translations": {
+            "uk": "Волтер, її керівник, сприйняв новину з похмурим задоволенням людини, чиї підозри справдилися."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"One forgery contaminates the lot,\" he said.",
+          "translations": {
+            "uk": "— Одна підробка псує все, — сказав він."
+          }
+        },
+        {
+          "text": "\"Reject all three by Friday, and next time we ask for references from actual employers.\"",
+          "translations": {
+            "uk": "— Відмов усім трьом до п'ятниці, а наступного разу проси рекомендації від справжніх роботодавців."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"Mr Varga and Wanda did nothing wrong,\" Yara said.",
+          "translations": {
+            "uk": "— Пан Варга й Ванда нічого поганого не зробили, — сказала Яра."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"Then they'll find something else,\" Walter replied, and the conversation, as far as he was concerned, was over.",
+          "translations": {
+            "uk": "— Тоді знайдуть щось інше, — відповів Волтер, і розмову, як на нього, було закінчено."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Yara invited Yasmin for what she described, not quite truthfully, as a second interview.",
+          "translations": {
+            "uk": "Яра запросила Ясмін на, як вона висловилася не зовсім чесно, другу співбесіду."
+          }
+        },
+        {
+          "text": "She placed a shoebox in front of her containing a year of receipts from an imaginary bakery, and asked her to find out why the accounts did not balance.",
+          "translations": {
+            "uk": "Вона поставила перед нею коробку з-під взуття, де лежали чеки уявної пекарні за цілий рік, і попросила з'ясувати, чому не сходиться баланс."
+          }
+        },
+        {
+          "text": "Yara had designed the exercise to take an hour.",
+          "translations": {
+            "uk": "Яра розрахувала це завдання на годину."
+          }
+        },
+        {
+          "text": "Most candidates spent the first twenty minutes sorting the receipts by colour and the next twenty apologising.",
+          "translations": {
+            "uk": "Більшість кандидатів перші двадцять хвилин розкладали чеки за кольором, а наступні двадцять — вибачалися."
+          }
+        },
+        {
+          "text": "Yasmin sorted the receipts into piles with the brisk concentration of a card dealer, and after eleven minutes she held one up.",
+          "translations": {
+            "uk": "Ясмін розклала чеки на купки зі зосередженою спритністю круп'є і за одинадцять хвилин підняла один угору."
+          }
+        },
+        {
+          "text": "\"Your baker is paying for flour twice,\" she said.",
+          "translations": {
+            "uk": "— Ваш пекар платить за борошно двічі, — сказала вона."
+          }
+        },
+        {
+          "text": "\"Same supplier, same date, different invoice numbers. Either someone is careless or someone is clever.\"",
+          "translations": {
+            "uk": "— Той самий постачальник, та сама дата, різні номери рахунків. Або хтось неуважний, або хтось хитрий."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It was the discrepancy Yara had hidden, and nobody had ever found it in under forty minutes.",
+          "translations": {
+            "uk": "Саме цю розбіжність сховала Яра, і ще ніхто не знаходив її швидше ніж за сорок хвилин."
+          }
+        },
+        {
+          "text": "She let the silence stretch, then slid the cream-coloured letter across the table.",
+          "translations": {
+            "uk": "Вона дала тиші затягнутися, а тоді підсунула через стіл лист на кремовому папері."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Yasmin looked at it for a while and did not pretend.",
+          "translations": {
+            "uk": "Ясмін довго дивилася на нього й не стала вдавати."
+          }
+        },
+        {
+          "text": "That, Yara thought afterwards, was what she remembered most clearly.",
+          "translations": {
+            "uk": "Саме це, як потім подумала Яра, запам'яталося їй найкраще."
+          }
+        },
+        {
+          "text": "She had watched hundreds of people caught out in small lies, and almost all of them began by explaining that it was not really a lie at all.",
+          "translations": {
+            "uk": "Вона бачила сотні людей, спійманих на дрібній брехні, і майже всі починали з пояснень, що це, власне, й не брехня."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"My brother did Mrs Vance's course,\" Yasmin said quietly.",
+          "translations": {
+            "uk": "— Мій брат закінчив курс пані Венс, — тихо сказала Ясмін."
+          }
+        },
+        {
+          "text": "\"He'd failed everything at school, and then one evening a week for two years he went to her classroom, and afterwards her letter got him his first proper job.\"",
+          "translations": {
+            "uk": "— У школі він завалив усе, а потім два роки щотижня по вечорах ходив до неї на заняття, і її лист допоміг йому отримати першу справжню роботу."
+          }
+        },
+        {
+          "text": "\"The college closed the year I turned sixteen, so I learnt from his old notes and from the library instead.\"",
+          "translations": {
+            "uk": "— Коледж закрили того року, коли мені виповнилося шістнадцять, тож я вчилася за його старими конспектами й у бібліотеці."
+          }
+        },
+        {
+          "text": "\"I practised her handwriting from his letter for three weeks.\"",
+          "translations": {
+            "uk": "— Я три тижні вчилася писати її почерком за його листом."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"Why not just apply without a reference?\" Yara asked.",
+          "translations": {
+            "uk": "— Чому не подати заявку просто без рекомендації? — спитала Яра."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"I did, forty times.\" Yasmin shrugged, but her hands were not quite steady.",
+          "translations": {
+            "uk": "— Я подавала, сорок разів. — Ясмін знизала плечима, але руки в неї трохи тремтіли."
+          }
+        },
+        {
+          "text": "\"I didn't think I was lying about myself. Everything in that letter is true, except the person who wrote it.\"",
+          "translations": {
+            "uk": "— Я не вважала, що брешу про себе. Усе в тому листі правда, крім того, хто його написав."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "That evening Yara phoned the launderette and, after some shouting over the dryers, reached Winifred.",
+          "translations": {
+            "uk": "Того вечора Яра подзвонила в пральню і, трохи покричавши крізь гуркіт сушарок, додзвонилася до Вініфред."
+          }
+        },
+        {
+          "text": "She told her everything, including Walter's deadline, and waited to hear disappointment in the old woman's voice.",
+          "translations": {
+            "uk": "Вона розповіла їй усе, зокрема й про термін, який поставив Волтер, і чекала почути в голосі старої розчарування."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Instead there was a long, thoughtful pause.",
+          "translations": {
+            "uk": "Натомість запала довга задумлива пауза."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"Bring her to me on Thursday,\" Winifred said at last.",
+          "translations": {
+            "uk": "— Приведіть її до мене в четвер, — нарешті сказала Вініфред."
+          }
+        },
+        {
+          "text": "\"And tell her to bring two pencils. I'd like to give her an exam.\"",
+          "translations": {
+            "uk": "— І скажіть, хай візьме два олівці. Я хочу влаштувати їй іспит."
+          }
+        }
+      ]
+    }
+  ]
+}

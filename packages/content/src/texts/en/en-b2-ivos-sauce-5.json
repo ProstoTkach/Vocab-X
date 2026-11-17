@@ -1,0 +1,96 @@
+{
+  "id": "text:en-b2-ivos-sauce-5",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 1,
+  "format": "serial",
+  "title": "Ivo's Sauce: Fifty a Week",
+  "titleI18n": {
+    "uk": "Соус Іво: п'ятдесят на тиждень"
+  },
+  "summaryI18n": {
+    "uk": "Вечірка фірми, двісті банок на столі й двадцять із них — з вогником на кришці. Іво ховається біля напоїв і чекає.",
+    "en": "The firm's party, two hundred jars on a table, and twenty of them with a flame on the lid. Ivo hides near the drinks and waits."
+  },
+  "topics": ["money", "work"],
+  "keywords": ["party", "guest", "jar", "card", "spreadsheet", "week"],
+  "series": {
+    "id": "series:en-b2-ivos-sauce",
+    "episode": 5,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "On the night of the party, two hundred jars stood on a long table, twenty of them with red flames on the lids.",
+          "translations": {
+            "uk": "У вечір свята на довгому столі стояли двісті банок, і на двадцятьох із них були червоні вогники."
+          }
+        },
+        {
+          "text": "Ivo hid near the drinks and watched the guests, most of them serious people in grey suits.",
+          "translations": {
+            "uk": "Іво сховався біля напоїв і спостерігав за гостями — переважно серйозними людьми в сірих костюмах."
+          }
+        },
+        {
+          "text": "Within ten minutes, every jar with a flame was gone.",
+          "translations": {
+            "uk": "За десять хвилин усі банки з вогником зникли."
+          }
+        },
+        {
+          "text": "People were arguing politely over the last one, and a tall man from a chain of cafés was asking who had made it.",
+          "translations": {
+            "uk": "Люди ввічливо сперечалися за останню, а високий чоловік із мережі кав'ярень розпитував, хто її зробив."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Mrs Haddad found Ivo and handed him the man's business card.",
+          "translations": {
+            "uk": "Пані Хаддад знайшла Іво й передала йому візитку того чоловіка."
+          }
+        },
+        {
+          "text": "\"He wants fifty jars a week, the hot ones,\" she said.",
+          "translations": {
+            "uk": "«Він хоче п'ятдесят банок на тиждень, гострих», — сказала вона."
+          }
+        },
+        {
+          "text": "\"I should tell you that I can't eat spicy food at all, and I cried for an hour after that cracker.\"",
+          "translations": {
+            "uk": "«Мушу зізнатися: я взагалі не їм гострого, і після того крекера я плакала годину»."
+          }
+        },
+        {
+          "text": "\"Then why did you order two hundred jars?\"",
+          "translations": {
+            "uk": "«Тоді навіщо ви замовили двісті банок?»"
+          }
+        },
+        {
+          "text": "\"Because you draw chillies in the margins of every spreadsheet you send me,\" she said.",
+          "translations": {
+            "uk": "«Бо ви малюєте перчики на полях кожної таблиці, яку мені надсилаєте», — сказала вона."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Monday, Ivo asked to work four days a week, and she said yes before he had finished the question.",
+          "translations": {
+            "uk": "У понеділок Іво попросив дозволу працювати чотири дні на тиждень, і вона погодилася ще до того, як він договорив."
+          }
+        }
+      ]
+    }
+  ]
+}

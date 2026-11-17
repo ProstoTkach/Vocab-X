@@ -1,0 +1,96 @@
+{
+  "id": "text:en-b2-ivos-sauce-3",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 1,
+  "format": "serial",
+  "title": "Ivo's Sauce: The Woman Upstairs",
+  "titleI18n": {
+    "uk": "Соус Іво: сусідка згори"
+  },
+  "summaryI18n": {
+    "uk": "Уночі в двері Іво стукає сусідка в халаті й плавальних окулярах. Він чекає скарги, але в неї зовсім інші плани.",
+    "en": "Late at night, a neighbour in a dressing gown and swimming goggles knocks on Ivo's door. He expects a complaint, but she has other plans."
+  },
+  "topics": ["money", "work"],
+  "keywords": ["neighbour", "jam", "kitchen", "batch", "complaint", "vinegar"],
+  "series": {
+    "id": "series:en-b2-ivos-sauce",
+    "episode": 3,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "The woman at the door was Mrs Ilic from upstairs, wearing a dressing gown and swimming goggles.",
+          "translations": {
+            "uk": "На порозі стояла пані Ілич із верхнього поверху — у халаті й плавальних окулярах."
+          }
+        },
+        {
+          "text": "Ivo expected a complaint, since his flat had smelled of chilli all week while he tried to make two hundred jars of sauce.",
+          "translations": {
+            "uk": "Іво чекав скарги: цілий тиждень його квартира пахла перцем, бо він намагався зробити двісті банок соусу."
+          }
+        },
+        {
+          "text": "Instead, she walked past him into the kitchen and looked into the pot like a doctor.",
+          "translations": {
+            "uk": "Натомість вона пройшла повз нього на кухню й зазирнула в каструлю, як лікар."
+          }
+        },
+        {
+          "text": "\"Too much salt, not enough vinegar, and your jars are dirty,\" she said.",
+          "translations": {
+            "uk": "«Забагато солі, замало оцту, і банки у вас брудні», — сказала вона."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "It turned out that she had sold jam at markets for thirty years before she retired.",
+          "translations": {
+            "uk": "З'ясувалося, що до пенсії вона тридцять років продавала варення на ринках."
+          }
+        },
+        {
+          "text": "She also had a kitchen four times bigger than theirs, and she was bored.",
+          "translations": {
+            "uk": "А ще в неї була кухня вчетверо більша за їхню, і їй було нудно."
+          }
+        },
+        {
+          "text": "For two weeks, the three of them cooked every evening while Mrs Ilic gave orders like a general.",
+          "translations": {
+            "uk": "Два тижні вони втрьох готували щовечора, а пані Ілич командувала, як генерал."
+          }
+        },
+        {
+          "text": "Hiro bought the chillies, Ivo washed jars, and the number on the fridge reached one hundred and eighty.",
+          "translations": {
+            "uk": "Хіро купував перець, Іво мив банки, а число на холодильнику дійшло до ста вісімдесяти."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On the last night, Mrs Ilic tasted the new batch and put her spoon down.",
+          "translations": {
+            "uk": "Останнього вечора пані Ілич скуштувала нову партію й відклала ложку."
+          }
+        },
+        {
+          "text": "\"Hiro,\" she said quietly, \"which chillies did you buy this time?\"",
+          "translations": {
+            "uk": "«Хіро, — тихо сказала вона, — який перець ти купив цього разу?»"
+          }
+        }
+      ]
+    }
+  ]
+}

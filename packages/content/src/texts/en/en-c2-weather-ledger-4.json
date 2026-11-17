@@ -1,0 +1,220 @@
+{
+  "id": "text:en-c2-weather-ledger-4",
+  "lang": "en",
+  "cefr": "C2",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Weather Ledger: The Other Ledger",
+  "titleI18n": {
+    "uk": "Журнал погоди: інший журнал"
+  },
+  "summaryI18n": {
+    "uk": "У кінці продуваної вітрами ґрунтівки Петра знаходить кімнату, яку вже бачила, — тільки іншого кольору.",
+    "en": "At the end of a windswept track, Petra finds a room she has seen before — in another colour."
+  },
+  "topics": ["climate", "emotions"],
+  "keywords": ["cottage", "coast", "wind", "bird", "ledger", "promise", "cliff"],
+  "series": {
+    "id": "series:en-c2-weather-ledger",
+    "episode": 4,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "The cottage at Quillan Head stood on a headland at the end of a track so buffeted by the wind that Petra's car door was nearly torn from her hand when she opened it.",
+          "translations": {
+            "uk": "Котедж на Квіллан-Гед стояв на мисі, у кінці ґрунтівки, яку так шарпав вітер, що, коли Петра відчинила дверцята машини, їх мало не вирвало їй з руки."
+          }
+        },
+        {
+          "text": "She had left Upcombe at dawn, with Mr Urquhart's forty green ledgers still on his shelf and her interview, now six hours away, rehearsed so relentlessly on the motorway that the answers had begun to sound like someone else's.",
+          "translations": {
+            "uk": "Вона виїхала з Апкума на світанку: сорок зелених журналів пана Еркарта досі стояли в нього на полиці, а співбесіду, до якої лишалося шість годин, вона так невпинно репетирувала на автостраді, що відповіді почали звучати так, ніби їх давав хтось інший."
+          }
+        },
+        {
+          "text": "Nine years was a long time, and she half expected to find the cottage sold, or derelict, or occupied by someone who had never heard of terns.",
+          "translations": {
+            "uk": "Дев'ять років — довгий час, і вона майже чекала, що котедж продали, що він занедбаний або що там живе хтось, хто ніколи не чув про крячків."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The woman who opened the door was small, wiry and weather-beaten, with binoculars round her neck and a pencil behind each ear, as though she had once mislaid one at a crucial moment and resolved never to let it happen again.",
+          "translations": {
+            "uk": "Жінка, що відчинила двері, була невисока, жилава, обвітрена, з біноклем на шиї й олівцем за кожним вухом, ніби колись загубила один у важливу мить і вирішила, що більше такого не допустить."
+          }
+        },
+        {
+          "text": "Petra explained who she was, and the woman listened without interrupting, which Petra was beginning to recognise as a hereditary trait.",
+          "translations": {
+            "uk": "Петра пояснила, хто вона, і жінка вислухала не перебиваючи — Петра вже починала впізнавати в цьому родинну рису."
+          }
+        },
+        {
+          "text": "\"He sent you?\" Ottilie asked at last.",
+          "translations": {
+            "uk": "— Він вас прислав? — нарешті спитала Оттілі."
+          }
+        },
+        {
+          "text": "\"No,\" said Petra, \"and he'd be furious if he knew I was here.\"",
+          "translations": {
+            "uk": "— Ні, — сказала Петра, — і він би розлютився, якби знав, що я тут."
+          }
+        },
+        {
+          "text": "Ottilie considered this with a squint and then stood aside to let her in.",
+          "translations": {
+            "uk": "Оттілі обміркувала це, примружившись, і відступила, щоб її впустити."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The front room was an uncanny mirror of her brother's, which Petra found almost unbearable.",
+          "translations": {
+            "uk": "Вітальня була моторошно точним відображенням братової, і Петрі від цього стало майже нестерпно."
+          }
+        },
+        {
+          "text": "Along one wall, arranged by year and bleached by the sun, stood forty tall volumes, only these were blue.",
+          "translations": {
+            "uk": "Уздовж однієї стіни стояли сорок високих томів, розставлених за роками й вибілених сонцем, тільки ці були сині."
+          }
+        },
+        {
+          "text": "The figures in them chronicled not rain in a garden but gales over the open sea, the height of the tides and the tally of every bird that had nested on the cliffs.",
+          "translations": {
+            "uk": "Цифри в них описували не дощ у саду, а шторми у відкритому морі, висоту припливів і лік кожного птаха, що гніздився на скелях."
+          }
+        },
+        {
+          "text": "And in the margins, in round pencil, the same quiet second record ran on: first swallow over the harbour, sea fog at noon, the terns early again.",
+          "translations": {
+            "uk": "А на берегах круглим олівцевим почерком тягнувся той самий тихий другий запис: перша ластівка над гаванню, морський туман опівдні, крячки знову рано."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"We never agreed on anything,\" Ottilie said, filling a dented kettle.",
+          "translations": {
+            "uk": "— Ми ніколи ні в чому не погоджувалися, — сказала Оттілі, наливаючи пом'ятий чайник."
+          }
+        },
+        {
+          "text": "\"When he came after me, we argued for six days without stopping, about the job, about the station, about whose turn it had been to mend the fence in some year neither of us could even remember.",
+          "translations": {
+            "uk": "— Коли він приїхав за мною, ми сперечалися шість днів без упину — про роботу, про станцію, про те, чия була черга лагодити паркан у якомусь році, якого жоден із нас не пам'ятав."
+          }
+        },
+        {
+          "text": "On the seventh day we agreed never to speak to each other again, and it's the only promise either of us has ever kept with any diligence.\"",
+          "translations": {
+            "uk": "На сьомий день ми домовилися більше ніколи не розмовляти, і це єдина обіцянка, якої ми обоє сумлінно дотримали."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"He didn't record a single figure that week,\" Petra said.",
+          "translations": {
+            "uk": "— Того тижня він не записав жодної цифри, — сказала Петра."
+          }
+        },
+        {
+          "text": "\"It's the only gap in forty years.\"",
+          "translations": {
+            "uk": "— Це єдина прогалина за сорок років."
+          }
+        },
+        {
+          "text": "Ottilie set the kettle down very gingerly, as if it had suddenly become heavier, and went to the shelf.",
+          "translations": {
+            "uk": "Оттілі дуже обережно поставила чайник, ніби той раптом поважчав, і підійшла до полиці."
+          }
+        },
+        {
+          "text": "She took out the first blue volume, opened it near the beginning and handed it to Petra without a word.",
+          "translations": {
+            "uk": "Вона дістала перший синій том, розгорнула його майже на початку й мовчки передала Петрі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "There, in the round hand, were the seven missing days, every figure complete: wind, rain and temperature, all taken from a borrowed thermometer on the cluttered windowsill of the cottage.",
+          "translations": {
+            "uk": "Там, круглим почерком, були сім відсутніх днів, з усіма до одної цифрами: вітер, дощ, температура — усе виміряно позиченим термометром на захаращеному підвіконні котеджу."
+          }
+        },
+        {
+          "text": "And in the margin, beside each day, there was a single line.",
+          "translations": {
+            "uk": "А на березі, біля кожного дня, був один рядок."
+          }
+        },
+        {
+          "text": "\"Owen arrived, in the wrong coat, as usual.\"",
+          "translations": {
+            "uk": "«Приїхав Оуен — як завжди, не в тому пальті»."
+          }
+        },
+        {
+          "text": "\"Owen still shouting; torrential rain all afternoon.\"",
+          "translations": {
+            "uk": "«Оуен досі кричить; злива цілий день»."
+          }
+        },
+        {
+          "text": "\"Owen sombre all evening; watched the gannets with me at dusk.\"",
+          "translations": {
+            "uk": "«Оуен цілий вечір похмурий; дивився зі мною на олушів у сутінках»."
+          }
+        },
+        {
+          "text": "And on the seventh day, with poignant brevity: \"Owen gone home; wind from the west, easing.\"",
+          "translations": {
+            "uk": "А сьомого дня, з щемливою стислістю: «Оуен поїхав додому; вітер західний, стихає»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Petra's phone buzzed on the table with a reminder that her interview began in two hours and that she was, by any route, four hours from the city.",
+          "translations": {
+            "uk": "На столі задзижчав телефон Петри: нагадування, що співбесіда починається за дві години, а до міста їй, хоч як їдь, чотири години."
+          }
+        },
+        {
+          "text": "She could, she supposed, do it by video from the kitchen, with the gannets and the gale as witnesses.",
+          "translations": {
+            "uk": "Мабуть, можна було б пройти її відеозв'язком із кухні, при олушах і штормі за свідків."
+          }
+        },
+        {
+          "text": "But Ottilie was already holding the blue ledger out towards her, and asking, in a voice that was trying very hard to sound uninterested, whether Owen still took his readings at nine.",
+          "translations": {
+            "uk": "Але Оттілі вже простягала їй синій журнал і питала голосом, який дуже старався звучати байдуже, чи Оуен досі знімає показники о дев'ятій."
+          }
+        }
+      ]
+    }
+  ]
+}

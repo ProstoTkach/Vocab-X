@@ -1,0 +1,582 @@
+{
+  "id": "text:en-b1-cooking-from-zero-2",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 8,
+  "format": "serial",
+  "title": "Cooking from Zero: Room 14",
+  "titleI18n": {
+    "uk": "Готуємо з нуля: кімната 14"
+  },
+  "summaryI18n": {
+    "uk": "Кеннет учиться різати цибулю і пробує з'ясувати, що його дружина робить у тому самому коледжі.",
+    "en": "Kenneth learns to cut an onion and tries to find out what his wife is doing at the same college."
+  },
+  "topics": ["food", "education"],
+  "keywords": ["onion", "knife", "fry", "lie", "corridor", "scarf", "engine"],
+  "series": {
+    "id": "series:en-b1-cooking-from-zero",
+    "episode": 2,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "For a whole week, Kenneth did not say a word about the blue car.",
+          "translations": {
+            "uk": "Цілий тиждень Кеннет ні словом не обмовився про синю машину."
+          }
+        },
+        {
+          "text": "He could not ask Judith why it had been at the college.",
+          "translations": {
+            "uk": "Він не міг спитати Джудіт, чому вона стояла біля коледжу."
+          }
+        },
+        {
+          "text": "If he asked, she would ask why he had been there too.",
+          "translations": {
+            "uk": "Якби він спитав, вона спитала б, що він сам там робив."
+          }
+        },
+        {
+          "text": "And then she would know that her husband, who had never boiled an egg, was secretly learning to cook.",
+          "translations": {
+            "uk": "І тоді вона дізналася б, що її чоловік, який ніколи не варив яєць, потай учиться готувати."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "So he said nothing, and so did she.",
+          "translations": {
+            "uk": "Тож він мовчав, і вона теж."
+          }
+        },
+        {
+          "text": "“How was the quiz?” she asked on Wednesday morning.",
+          "translations": {
+            "uk": "«Як вікторина?» — спитала вона в середу вранці."
+          }
+        },
+        {
+          "text": "“We came second,” said Kenneth.",
+          "translations": {
+            "uk": "«Ми посіли друге місце», — сказав Кеннет."
+          }
+        },
+        {
+          "text": "“Well done. What was the last question?”",
+          "translations": {
+            "uk": "«Молодці. А яке було останнє питання?»"
+          }
+        },
+        {
+          "text": "“Something about rivers,” he said, and quickly asked about her book club.",
+          "translations": {
+            "uk": "«Щось про річки», — відповів він і швидко спитав про її книжковий клуб."
+          }
+        },
+        {
+          "text": "“Lovely,” said Judith. “We're reading a very long book about a ship.”",
+          "translations": {
+            "uk": "«Чудово, — сказала Джудіт. — Читаємо дуже довгу книжку про корабель»."
+          }
+        },
+        {
+          "text": "She looked at him over her cup, and he looked at the newspaper.",
+          "translations": {
+            "uk": "Вона дивилася на нього поверх чашки, а він — у газету."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On Tuesday evening, he took the bus to the college again.",
+          "translations": {
+            "uk": "У вівторок увечері він знову поїхав автобусом до коледжу."
+          }
+        },
+        {
+          "text": "He checked the car park first.",
+          "translations": {
+            "uk": "Спершу він оглянув парковку."
+          }
+        },
+        {
+          "text": "The blue car was there, under the same lamp.",
+          "translations": {
+            "uk": "Синя машина стояла там, під тим самим ліхтарем."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "In Room 12, Kemi was standing behind a mountain of onions.",
+          "translations": {
+            "uk": "У кімнаті 12 Кемі стояла за горою цибулі."
+          }
+        },
+        {
+          "text": "“Tonight we learn to use a knife,” she said. “Nobody leaves until they have cut ten onions.”",
+          "translations": {
+            "uk": "«Сьогодні вчимося користуватися ножем, — сказала вона. — Ніхто не піде, поки не поріже десять цибулин»."
+          }
+        },
+        {
+          "text": "Joanna looked at her hands, which were very important to a dentist.",
+          "translations": {
+            "uk": "Джоанна подивилася на свої руки — для стоматологині вони були дуже важливі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Kemi showed them how to hold the onion.",
+          "translations": {
+            "uk": "Кемі показала, як тримати цибулину."
+          }
+        },
+        {
+          "text": "“Make your fingers like a cat's paw,” she said, curling them in. “The knife touches your fingers here, not your skin.”",
+          "translations": {
+            "uk": "«Складіть пальці, як котячу лапку, — сказала вона, підгинаючи їх. — Ніж торкається пальців ось тут, а не шкіри»."
+          }
+        },
+        {
+          "text": "It looked easy when she did it.",
+          "translations": {
+            "uk": "Коли це робила вона, здавалося просто."
+          }
+        },
+        {
+          "text": "Her knife moved so fast that the onion seemed to fall apart by itself.",
+          "translations": {
+            "uk": "Її ніж рухався так швидко, що цибулина ніби сама розпадалася."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Kenneth's knife did not move fast.",
+          "translations": {
+            "uk": "Ніж Кеннета швидко не рухався."
+          }
+        },
+        {
+          "text": "His first onion took six minutes.",
+          "translations": {
+            "uk": "Перша цибулина забрала шість хвилин."
+          }
+        },
+        {
+          "text": "By the third onion, he was crying so much that he could not see the board.",
+          "translations": {
+            "uk": "На третій цибулині він плакав так, що не бачив дошки."
+          }
+        },
+        {
+          "text": "Joanna was crying too, and so was the quiet man at the back who never told anyone his name.",
+          "translations": {
+            "uk": "Плакала й Джоанна, і тихий чоловік у глибині кімнати, який нікому так і не сказав свого імені."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Only Kian was not crying.",
+          "translations": {
+            "uk": "Не плакав лише Кіан."
+          }
+        },
+        {
+          "text": "He was wearing swimming goggles.",
+          "translations": {
+            "uk": "Він був у плавальних окулярах."
+          }
+        },
+        {
+          "text": "“My sisters' idea,” he said. “They're nine. They have a lot of ideas.”",
+          "translations": {
+            "uk": "«Ідея моїх сестер, — сказав він. — Їм по дев'ять. У них багато ідей»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "During the break, Kian told Kenneth that his mum worked nights at the hospital.",
+          "translations": {
+            "uk": "На перерві Кіан розповів Кеннетові, що його мама працює в лікарні нічними змінами."
+          }
+        },
+        {
+          "text": "On those nights, Kian made dinner for the twins.",
+          "translations": {
+            "uk": "У ці ночі вечерю для близнючок готував Кіан."
+          }
+        },
+        {
+          "text": "“Mostly pasta,” he said. “They're getting bored of pasta. I'm getting bored of pasta.”",
+          "translations": {
+            "uk": "«Переважно макарони, — сказав він. — Їм уже набридли макарони. Мені вже набридли макарони»."
+          }
+        },
+        {
+          "text": "Kenneth thought about himself at sixteen.",
+          "translations": {
+            "uk": "Кеннет згадав себе в шістнадцять."
+          }
+        },
+        {
+          "text": "At sixteen, he had not even known where his mother kept the plates.",
+          "translations": {
+            "uk": "У шістнадцять він навіть не знав, де мама тримає тарілки."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "After the onions came the frying.",
+          "translations": {
+            "uk": "Після цибулі взялися смажити."
+          }
+        },
+        {
+          "text": "“Low heat,” said Kemi. “Onions are like people. If you push them, they burn.”",
+          "translations": {
+            "uk": "«Слабкий вогонь, — сказала Кемі. — Цибуля як люди: якщо підганяти, вона пригорає»."
+          }
+        },
+        {
+          "text": "Kenneth pushed his onions.",
+          "translations": {
+            "uk": "Кеннет свою цибулю підганяв."
+          }
+        },
+        {
+          "text": "They burned.",
+          "translations": {
+            "uk": "Вона пригоріла."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "His second pan was better.",
+          "translations": {
+            "uk": "Друга сковорідка вийшла краще."
+          }
+        },
+        {
+          "text": "He turned the heat down and stirred, and waited, and stirred.",
+          "translations": {
+            "uk": "Він зменшив вогонь і помішував, і чекав, і помішував."
+          }
+        },
+        {
+          "text": "Slowly the onions became soft and golden.",
+          "translations": {
+            "uk": "Повільно цибуля ставала м'якою й золотистою."
+          }
+        },
+        {
+          "text": "The room filled with a smell that reminded him of every good dinner he had ever eaten.",
+          "translations": {
+            "uk": "Кімнату наповнив запах, який нагадував йому кожну добру вечерю в його житті."
+          }
+        },
+        {
+          "text": "Kemi looked into his pan and nodded.",
+          "translations": {
+            "uk": "Кемі зазирнула в його сковорідку й кивнула."
+          }
+        },
+        {
+          "text": "“That's a real onion, Mr Jarvis,” she said.",
+          "translations": {
+            "uk": "«Оце справжня цибуля, містере Джарвіс», — сказала вона."
+          }
+        },
+        {
+          "text": "He felt as proud as on the day he drove his first train.",
+          "translations": {
+            "uk": "Він був гордий, як того дня, коли повів свій перший потяг."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At half past eight, he said he needed the toilet.",
+          "translations": {
+            "uk": "О пів на дев'яту він сказав, що йому треба до вбиральні."
+          }
+        },
+        {
+          "text": "It was the third lie, or perhaps the fifth.",
+          "translations": {
+            "uk": "Це була третя брехня, а може, п'ята."
+          }
+        },
+        {
+          "text": "He had stopped counting.",
+          "translations": {
+            "uk": "Він перестав рахувати."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The corridor was long and smelled of paint.",
+          "translations": {
+            "uk": "Коридор був довгий і пахнув фарбою."
+          }
+        },
+        {
+          "text": "He walked past a room full of people painting a bowl of fruit.",
+          "translations": {
+            "uk": "Він пройшов повз кімнату, де люди малювали вазу з фруктами."
+          }
+        },
+        {
+          "text": "He walked past a room where a man was teaching Spanish to a group of very tired faces.",
+          "translations": {
+            "uk": "Повз кімнату, де чоловік викладав іспанську групі дуже втомлених облич."
+          }
+        },
+        {
+          "text": "Judith was in neither of them.",
+          "translations": {
+            "uk": "Джудіт не було в жодній."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "At the end of the corridor was Room 14.",
+          "translations": {
+            "uk": "У кінці коридору була кімната 14."
+          }
+        },
+        {
+          "text": "The door had a small window in it, and from behind it came the sound of metal on metal.",
+          "translations": {
+            "uk": "У дверях було маленьке віконце, а з-за них долинав брязкіт металу об метал."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Kenneth looked through the window.",
+          "translations": {
+            "uk": "Кеннет зазирнув у віконце."
+          }
+        },
+        {
+          "text": "In the middle of the room, on a big table, there was a car engine.",
+          "translations": {
+            "uk": "Посеред кімнати на великому столі стояв автомобільний двигун."
+          }
+        },
+        {
+          "text": "Around it stood six people in dark blue overalls, with dirty hands and serious faces.",
+          "translations": {
+            "uk": "Навколо нього стояли шестеро людей у темно-синіх комбінезонах, із брудними руками й серйозними обличчями."
+          }
+        },
+        {
+          "text": "A large man with a grey beard was pointing at something inside it.",
+          "translations": {
+            "uk": "Великий чоловік із сивою бородою показував на щось усередині."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "One of the six had her back to the door.",
+          "translations": {
+            "uk": "Одна з шести стояла спиною до дверей."
+          }
+        },
+        {
+          "text": "She was small, with grey hair tied up.",
+          "translations": {
+            "uk": "Вона була невисока, із сивим волоссям, зібраним угору."
+          }
+        },
+        {
+          "text": "She was holding a tool as if she had held one all her life.",
+          "translations": {
+            "uk": "Вона тримала інструмент так, ніби тримала його все життя."
+          }
+        },
+        {
+          "text": "Around her neck, under the overalls, was a red scarf.",
+          "translations": {
+            "uk": "На шиї, під комбінезоном, був червоний шарф."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Kenneth knew that scarf.",
+          "translations": {
+            "uk": "Кеннет знав цей шарф."
+          }
+        },
+        {
+          "text": "He had bought it for her in a market in Wales, the year their son was born.",
+          "translations": {
+            "uk": "Він купив його їй на ринку в Уельсі того року, коли народився їхній син."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The woman said something, and the others laughed.",
+          "translations": {
+            "uk": "Жінка щось сказала, і всі засміялися."
+          }
+        },
+        {
+          "text": "Kenneth knew that laugh as well.",
+          "translations": {
+            "uk": "Цей сміх Кеннет теж знав."
+          }
+        },
+        {
+          "text": "It was the same laugh that had sent him to Room 12.",
+          "translations": {
+            "uk": "Це був той самий сміх, через який він опинився в кімнаті 12."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then the woman began to turn towards the door.",
+          "translations": {
+            "uk": "Тоді жінка почала обертатися до дверей."
+          }
+        },
+        {
+          "text": "Kenneth moved away from the window so fast that he nearly fell over a bin.",
+          "translations": {
+            "uk": "Кеннет відскочив від віконця так швидко, що мало не перечепився через смітник."
+          }
+        },
+        {
+          "text": "He hurried back down the corridor, past the Spanish and the fruit, and only stopped when he was safe among the onions.",
+          "translations": {
+            "uk": "Він поспішив назад коридором, повз іспанську й фрукти, і зупинився лише тоді, коли опинився в безпеці серед цибулі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Long toilet,” said Kian.",
+          "translations": {
+            "uk": "«Довго ж ви у вбиральні», — сказав Кіан."
+          }
+        },
+        {
+          "text": "“Big college,” said Kenneth.",
+          "translations": {
+            "uk": "«Великий коледж», — сказав Кеннет."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "On the bus home, he read the notice he had taken from the board outside Room 14.",
+          "translations": {
+            "uk": "В автобусі дорогою додому він перечитав оголошення, яке зняв із дошки біля кімнати 14."
+          }
+        },
+        {
+          "text": "“Car Care for Beginners,” it said. “Learn to look after your own car.”",
+          "translations": {
+            "uk": "«Догляд за авто для початківців, — було написано там. — Навчіться доглядати за власною машиною»."
+          }
+        },
+        {
+          "text": "“Change a tyre, check your oil and never feel helpless again.”",
+          "translations": {
+            "uk": "«Міняйте колесо, перевіряйте мастило й більше ніколи не почувайтеся безпорадними»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Kenneth looked out of the dark window.",
+          "translations": {
+            "uk": "Кеннет дивився в темне вікно."
+          }
+        },
+        {
+          "text": "In thirty-eight years, Judith had never once opened the bonnet of a car.",
+          "translations": {
+            "uk": "За тридцять вісім років Джудіт жодного разу не відкрила капот машини."
+          }
+        },
+        {
+          "text": "She called it “the noisy box”.",
+          "translations": {
+            "uk": "Вона називала її «гучною коробкою»."
+          }
+        },
+        {
+          "text": "So why was she learning to fix one in secret?",
+          "translations": {
+            "uk": "То навіщо вона потай учиться її лагодити?"
+          }
+        },
+        {
+          "text": "And had she seen him through the window?",
+          "translations": {
+            "uk": "І чи бачила вона його у віконці?"
+          }
+        }
+      ]
+    }
+  ]
+}

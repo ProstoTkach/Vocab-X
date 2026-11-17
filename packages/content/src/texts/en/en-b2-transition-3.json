@@ -1,0 +1,218 @@
+{
+  "id": "text:en-b2-transition-3",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 3,
+  "format": "serial",
+  "title": "A Period of Transition: The Reference",
+  "titleI18n": {
+    "uk": "Перехідний період: рекомендація"
+  },
+  "summaryI18n": {
+    "uk": "Імоджен телефонує колишній керівниці найкращого кандидата й сподівається почути щось погане. Чує вона зовсім інше.",
+    "en": "Imogen calls the best candidate's former manager, hoping to hear something bad. What she hears is something else entirely."
+  },
+  "topics": ["career", "work"],
+  "keywords": ["reference", "manager", "weakness", "recommendation", "phone", "honest"],
+  "series": {
+    "id": "series:en-b2-transition",
+    "episode": 3,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "By Thursday, Imogen Hale had written a six next to the best candidate for her own job, and she had not slept well since.",
+          "translations": {
+            "uk": "До четверга Імоджен Гейл поставила шістку найкращому кандидатові на власну посаду і відтоді погано спала."
+          }
+        },
+        {
+          "text": "Hamid Idris was calm, clever and annoyingly kind, and he had asked the one question she could not answer: why was the position open?",
+          "translations": {
+            "uk": "Хамід Ідріс був спокійним, розумним і дратівливо доброзичливим, і він поставив єдине запитання, на яке вона не могла відповісти: чому посада вакантна?"
+          }
+        },
+        {
+          "text": "Her boss, Mr Hartley, wanted a recommendation by Friday.",
+          "translations": {
+            "uk": "Її начальник, пан Гартлі, чекав рекомендацію до п'ятниці."
+          }
+        },
+        {
+          "text": "So she did what any careful professional would do: she called his references and hoped for something terrible.",
+          "translations": {
+            "uk": "Тож вона зробила те, що зробив би будь-який сумлінний фахівець: зателефонувала його рекомендантам і сподівалася почути щось жахливе."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "His former manager, a woman called Ingrid, answered on the first ring.",
+          "translations": {
+            "uk": "Його колишня керівниця, жінка на ім'я Інгрід, відповіла після першого гудка."
+          }
+        },
+        {
+          "text": "\"Hamid?\" she said, and Imogen could hear her smiling.",
+          "translations": {
+            "uk": "«Хамід?» — перепитала вона, і Імоджен почула, що вона всміхається."
+          }
+        },
+        {
+          "text": "\"We still miss him.\"",
+          "translations": {
+            "uk": "«Ми досі за ним сумуємо»."
+          }
+        },
+        {
+          "text": "\"He reorganised our entire stores in a month and somehow made everyone think it was their own idea.\"",
+          "translations": {
+            "uk": "«Він за місяць перебудував увесь наш склад і якось зробив так, що кожен вважав це власною ідеєю»."
+          }
+        },
+        {
+          "text": "Imogen wrote \"manipulative?\" in her notebook, then crossed it out, because she knew it was unfair.",
+          "translations": {
+            "uk": "Імоджен записала в блокноті «маніпулятор?», а потім закреслила, бо знала, що це несправедливо."
+          }
+        },
+        {
+          "text": "\"Any weaknesses?\" she asked hopefully.",
+          "translations": {
+            "uk": "«Якісь слабкі сторони?» — з надією запитала вона."
+          }
+        },
+        {
+          "text": "Ingrid thought about it for so long that Imogen began to feel optimistic.",
+          "translations": {
+            "uk": "Інгрід думала так довго, що Імоджен уже почала сподіватися."
+          }
+        },
+        {
+          "text": "\"He'll tell you exactly what he thinks, even when you'd rather he didn't,\" she said at last.",
+          "translations": {
+            "uk": "«Він скаже вам точно, що думає, навіть коли ви воліли б цього не чути», — нарешті сказала вона."
+          }
+        },
+        {
+          "text": "\"Our director once asked his opinion of a new computer system, and Hamid called it an expensive way to lose paperwork.\"",
+          "translations": {
+            "uk": "«Якось наш директор попросив його оцінити нову комп'ютерну систему, і Хамід назвав її дорогим способом губити документи»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Imogen put her pen down.",
+          "translations": {
+            "uk": "Імоджен поклала ручку."
+          }
+        },
+        {
+          "text": "She had used those exact words herself, about her own finance director, and it had been one of the proudest moments of her career.",
+          "translations": {
+            "uk": "Вона сама вжила саме ці слова про свого фінансового директора, і це був один із моментів, якими вона найбільше пишалася у своїй кар'єрі."
+          }
+        },
+        {
+          "text": "\"Why did he leave?\" she asked, more gently than she had intended.",
+          "translations": {
+            "uk": "«Чому він пішов?» — запитала вона м'якше, ніж збиралася."
+          }
+        },
+        {
+          "text": "\"He wanted to learn from someone better than me,\" Ingrid said, without any bitterness.",
+          "translations": {
+            "uk": "«Він хотів учитися в когось кращого за мене», — без жодної гіркоти сказала Інгрід."
+          }
+        },
+        {
+          "text": "\"He said he had read an interview with the woman who built your operations team, and he wanted to work with her.\"",
+          "translations": {
+            "uk": "«Він сказав, що читав інтерв'ю з жінкою, яка створила ваш операційний відділ, і хотів працювати з нею»."
+          }
+        },
+        {
+          "text": "\"That's you, isn't it?\"",
+          "translations": {
+            "uk": "«Це ж ви, правда?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "After the call, Imogen sat for a long time without moving.",
+          "translations": {
+            "uk": "Після розмови Імоджен довго сиділа нерухомо."
+          }
+        },
+        {
+          "text": "Somewhere outside, a delivery lorry was reversing, beeping patiently, as it did every afternoon at four.",
+          "translations": {
+            "uk": "Десь надворі, терпляче пищачи, задкувала вантажівка, як щодня о четвертій."
+          }
+        },
+        {
+          "text": "She opened the recommendation she had started that morning, which praised the second candidate's \"excellent knowledge of our values\".",
+          "translations": {
+            "uk": "Вона відкрила рекомендацію, яку почала того ранку і в якій хвалила «чудове знання наших цінностей» другої кандидатки."
+          }
+        },
+        {
+          "text": "It was a reasonable document, carefully worded, and she was ashamed of every line of it.",
+          "translations": {
+            "uk": "Це був цілком пристойний документ, обережно сформульований, і їй було соромно за кожен його рядок."
+          }
+        },
+        {
+          "text": "She selected the whole page and deleted it.",
+          "translations": {
+            "uk": "Вона виділила всю сторінку й видалила."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Then her phone rang, and it was Mr Hartley, who never called when an email would do.",
+          "translations": {
+            "uk": "Потім задзвонив телефон — це був пан Гартлі, який ніколи не дзвонив, якщо можна було написати."
+          }
+        },
+        {
+          "text": "\"Forget Friday,\" he said.",
+          "translations": {
+            "uk": "«Забудь про п'ятницю», — сказав він."
+          }
+        },
+        {
+          "text": "\"Ingrid is an old friend of mine, and she has just told me all about this Hamid.\"",
+          "translations": {
+            "uk": "«Інгрід — моя давня знайома, і вона щойно розповіла мені все про цього Хаміда»."
+          }
+        },
+        {
+          "text": "\"Bring him in tomorrow at ten.\"",
+          "translations": {
+            "uk": "«Запроси його завтра на десяту»."
+          }
+        },
+        {
+          "text": "\"There's something I need to tell you both, and I'm afraid it's rather overdue.\"",
+          "translations": {
+            "uk": "«Мені треба дещо сказати вам обом, і, боюся, це давно слід було зробити»."
+          }
+        }
+      ]
+    }
+  ]
+}

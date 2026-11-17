@@ -1,0 +1,293 @@
+{
+  "id": "text:en-b2-thirty-days",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 5,
+  "format": "diary",
+  "title": "Thirty Days Without Spending",
+  "titleI18n": {
+    "uk": "Тридцять днів без витрат"
+  },
+  "summaryI18n": {
+    "uk": "Брат побився з Іззі об заклад, що вона не витримає місяць без зайвих витрат. Вона веде щоденник — і помічає, що брат поводиться дивно.",
+    "en": "Izzy's brother bets her she cannot last a month without spending. She keeps a diary and notices that her brother is acting strangely."
+  },
+  "topics": ["money", "social"],
+  "keywords": ["bet", "spend", "save", "brother", "neighbour", "subscription", "diary"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Day 1. My brother Harry has bet me a hundred pounds that I cannot go thirty days without spending money on anything except rent, bills and basic food.",
+          "translations": {
+            "uk": "День 1. Мій брат Гаррі побився зі мною об заклад на сто фунтів, що я не протримаюся тридцять днів, не витрачаючи гроші ні на що, крім оренди, рахунків і найнеобхіднішої їжі."
+          }
+        },
+        {
+          "text": "I accepted immediately, mainly because of the expression on his face.",
+          "translations": {
+            "uk": "Я одразу погодилася, головним чином через вираз його обличчя."
+          }
+        },
+        {
+          "text": "Harry has never lost a bet in his life, and he reminds me of this at every family dinner.",
+          "translations": {
+            "uk": "Гаррі ще ніколи не програвав закладу і нагадує мені про це на кожній сімейній вечері."
+          }
+        },
+        {
+          "text": "By ten o'clock this morning I had walked to the café near the office and ordered a flat white.",
+          "translations": {
+            "uk": "Сьогодні до десятої ранку я встигла дійти до кав'ярні біля офісу й замовити флет-вайт."
+          }
+        },
+        {
+          "text": "I remembered just in time, with my card already in my hand.",
+          "translations": {
+            "uk": "Згадала я в останню мить, уже тримаючи картку в руці."
+          }
+        },
+        {
+          "text": "I told the barista I had changed my mind about coffee in general.",
+          "translations": {
+            "uk": "Я сказала бариста, що передумала щодо кави взагалі."
+          }
+        },
+        {
+          "text": "She looked worried for me.",
+          "translations": {
+            "uk": "Вона подивилася на мене стурбовано."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Day 4. Harry has rung three times to ask how I am coping.",
+          "translations": {
+            "uk": "День 4. Гаррі тричі дзвонив спитати, як я тримаюся."
+          }
+        },
+        {
+          "text": "\"Just admit it, Izzy,\" he said today, sounding far too pleased with himself.",
+          "translations": {
+            "uk": "«Просто визнай, Іззі», — сказав він сьогодні надто вдоволеним голосом."
+          }
+        },
+        {
+          "text": "I am coping very well, except that I now know exactly how much I used to spend on things I did not need.",
+          "translations": {
+            "uk": "Тримаюся я чудово, якщо не рахувати того, що тепер точно знаю, скільки раніше витрачала на непотрібне."
+          }
+        },
+        {
+          "text": "Last night I went through my bank statements and found eleven subscriptions, including one to a language app I have not opened since the spring.",
+          "translations": {
+            "uk": "Учора ввечері я переглянула банківські виписки й знайшла одинадцять підписок, зокрема на застосунок для вивчення мов, який я не відкривала з весни."
+          }
+        },
+        {
+          "text": "I cancelled ten of them and kept the one for music, because I am trying to save money, not to suffer.",
+          "translations": {
+            "uk": "Десять я скасувала, а музичну лишила, бо намагаюся заощадити, а не страждати."
+          }
+        },
+        {
+          "text": "When I suggested that Harry come round for a free dinner, he said he was too busy, which is unusual for a man who has never refused free food.",
+          "translations": {
+            "uk": "Коли я запропонувала Гаррі прийти на безкоштовну вечерю, він сказав, що надто зайнятий, — дивно для людини, яка ніколи не відмовлялася від дармової їжі."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Day 9. The hardest part is not the shopping.",
+          "translations": {
+            "uk": "День 9. Найважче — не покупки."
+          }
+        },
+        {
+          "text": "It is other people.",
+          "translations": {
+            "uk": "Найважче — інші люди."
+          }
+        },
+        {
+          "text": "My friends invited me for drinks on Friday, and I had to explain, which made me sound either very poor or slightly mad.",
+          "translations": {
+            "uk": "Друзі покликали мене в п'ятницю випити, і мені довелося пояснювати, тож я здавалася або дуже бідною, або трохи божевільною."
+          }
+        },
+        {
+          "text": "Instead, I invited them to my flat and said everyone had to bring one thing from their kitchen cupboards.",
+          "translations": {
+            "uk": "Натомість я запросила їх до себе й сказала, що кожен має принести щось зі своїх кухонних шафок."
+          }
+        },
+        {
+          "text": "We ended up with pasta, a jar of olives, half a cake and a bottle of something orange that Imran had brought back from a holiday years ago.",
+          "translations": {
+            "uk": "У результаті в нас були макарони, банка оливок, пів торта й пляшка чогось помаранчевого, яку Імран колись привіз із відпустки."
+          }
+        },
+        {
+          "text": "It was the best evening we have had in months, and nobody had to split a bill.",
+          "translations": {
+            "uk": "Це був найкращий вечір за кілька місяців, і нікому не довелося ділити рахунок."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Day 14. Halfway, and something strange has happened: I have started to notice my own neighbourhood.",
+          "translations": {
+            "uk": "День 14. Половина шляху, і сталося щось дивне: я почала помічати свій район."
+          }
+        },
+        {
+          "text": "Because I can't buy lunch, I bring sandwiches and eat them in the little park behind the library, which I did not know existed.",
+          "translations": {
+            "uk": "Оскільки купувати обід я не можу, то беру бутерброди з собою і їм у маленькому парку за бібліотекою, про існування якого навіть не знала."
+          }
+        },
+        {
+          "text": "There is an old man there who feeds the pigeons and has opinions about every one of them.",
+          "translations": {
+            "uk": "Там є дідусь, який годує голубів і має думку про кожного з них."
+          }
+        },
+        {
+          "text": "Today he introduced me to one called Hector, who apparently cannot be trusted.",
+          "translations": {
+            "uk": "Сьогодні він познайомив мене з одним, на ім'я Гектор, якому, вочевидь, не можна довіряти."
+          }
+        },
+        {
+          "text": "I have also learned the names of three people at my bus stop, which in this city is almost a scandal.",
+          "translations": {
+            "uk": "А ще я дізналася імена трьох людей на своїй зупинці, що для цього міста майже скандал."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Day 20. A terrible day.",
+          "translations": {
+            "uk": "День 20. Жахливий день."
+          }
+        },
+        {
+          "text": "The washing machine stopped working with all my clothes inside it, full of water, like a very sad aquarium.",
+          "translations": {
+            "uk": "Пральна машина зламалася з усім моїм одягом усередині, повна води, як дуже сумний акваріум."
+          }
+        },
+        {
+          "text": "I spent an hour feeling sorry for myself and another hour watching repair videos.",
+          "translations": {
+            "uk": "Годину я себе жаліла, ще годину дивилася відео про ремонт."
+          }
+        },
+        {
+          "text": "Then I knocked on my neighbour's door, which I have never done before.",
+          "translations": {
+            "uk": "А тоді постукала до сусіда, чого ніколи раніше не робила."
+          }
+        },
+        {
+          "text": "His name is Hassan, and it turns out that he can fix washing machines but cannot cook at all.",
+          "translations": {
+            "uk": "Його звуть Хасан, і виявилося, що він уміє лагодити пральні машини, а от готувати не вміє взагалі."
+          }
+        },
+        {
+          "text": "We have agreed on an exchange: he fixed the filter, and I am teaching him to make soup on Thursdays.",
+          "translations": {
+            "uk": "Ми домовилися про обмін: він полагодив фільтр, а я щочетверга вчу його варити суп."
+          }
+        },
+        {
+          "text": "I don't think this counts as spending.",
+          "translations": {
+            "uk": "Не думаю, що це рахується як витрати."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Day 27. Harry came round tonight, at last, and confessed.",
+          "translations": {
+            "uk": "День 27. Сьогодні нарешті прийшов Гаррі й у всьому зізнався."
+          }
+        },
+        {
+          "text": "He has secretly been doing the same thing for a month, because he is saving for the deposit on a flat and did not want to suffer alone.",
+          "translations": {
+            "uk": "Він уже місяць таємно робить те саме, бо збирає на перший внесок за квартиру й не хотів страждати сам."
+          }
+        },
+        {
+          "text": "The bet was his way of getting company without having to ask for it.",
+          "translations": {
+            "uk": "Заклад був його способом знайти собі компанію, не просячи про неї."
+          }
+        },
+        {
+          "text": "That explains the free dinner he refused: he thought I would see his face and guess.",
+          "translations": {
+            "uk": "Ось чому він відмовився від безкоштовної вечері: думав, що я побачу його обличчя й усе зрозумію."
+          }
+        },
+        {
+          "text": "He also admitted that he failed on day two, because of a pair of trainers.",
+          "translations": {
+            "uk": "Ще він зізнався, що зірвався на другий день — через пару кросівок."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Day 30. I have won.",
+          "translations": {
+            "uk": "День 30. Я виграла."
+          }
+        },
+        {
+          "text": "Harry transferred the hundred pounds this morning with a message full of sad faces.",
+          "translations": {
+            "uk": "Гаррі зранку переказав мені сто фунтів із повідомленням, повним сумних смайликів."
+          }
+        },
+        {
+          "text": "I sent it straight back, into the savings account for his flat, with a message that said \"for the kitchen\".",
+          "translations": {
+            "uk": "Я одразу переказала їх назад, на ощадний рахунок для його квартири, з повідомленням «на кухню»."
+          }
+        },
+        {
+          "text": "Tomorrow I am allowed to spend money again, and I have made a list.",
+          "translations": {
+            "uk": "Завтра мені знову можна витрачати гроші, і я склала список."
+          }
+        },
+        {
+          "text": "It is very short: soup ingredients for Hassan, seeds for Hector, and one flat white, which I am going to drink extremely slowly.",
+          "translations": {
+            "uk": "Він дуже короткий: продукти для супу з Хасаном, насіння для Гектора й один флет-вайт, який я питиму дуже-дуже повільно."
+          }
+        }
+      ]
+    }
+  ]
+}

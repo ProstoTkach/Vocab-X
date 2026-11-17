@@ -1,0 +1,1127 @@
+{
+  "id": "text:en-b1-waste-detective",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 8,
+  "format": "dialogue",
+  "title": "The Waste Detective",
+  "titleI18n": {
+    "uk": "Детектив зі сміття"
+  },
+  "summaryI18n": {
+    "uk": "Фредді отримав шкільне завдання: знайти, де в домі марнують найбільше. Почати він вирішує з бабусиної кухні.",
+    "en": "Freddie's school project is to find where a home wastes the most. He decides to start in his gran's kitchen."
+  },
+  "topics": ["climate"],
+  "keywords": ["waste", "project", "grandmother", "plastic", "energy", "kitchen", "rubbish"],
+  "paragraphs": [
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "Gran, I need your help with my school project.",
+          "translations": {
+            "uk": "Бабусю, мені потрібна твоя допомога зі шкільним проєктом."
+          }
+        },
+        {
+          "text": "It's about the environment.",
+          "translations": {
+            "uk": "Він про довкілля."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "Wonderful.",
+          "translations": {
+            "uk": "Чудово."
+          }
+        },
+        {
+          "text": "Do you want a biscuit first?",
+          "translations": {
+            "uk": "Хочеш спочатку печиво?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "No, thank you.",
+          "translations": {
+            "uk": "Ні, дякую."
+          }
+        },
+        {
+          "text": "Well, maybe one.",
+          "translations": {
+            "uk": "Ну, хіба одне."
+          }
+        },
+        {
+          "text": "The project is called “Waste Detective”.",
+          "translations": {
+            "uk": "Проєкт називається «Детектив зі сміття»."
+          }
+        },
+        {
+          "text": "We have to choose a home and find all the ways it wastes energy, water and food.",
+          "translations": {
+            "uk": "Треба вибрати будинок і знайти всі способи, якими в ньому марнують енергію, воду й їжу."
+          }
+        },
+        {
+          "text": "Then we write a report and suggest how to improve things.",
+          "translations": {
+            "uk": "Потім написати звіт і запропонувати, як усе покращити."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "And you chose my home?",
+          "translations": {
+            "uk": "І ти вибрав мій дім?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "Yes.",
+          "translations": {
+            "uk": "Так."
+          }
+        },
+        {
+          "text": "No offence, Gran, but your house is very old.",
+          "translations": {
+            "uk": "Не ображайся, бабусю, але твій будинок дуже старий."
+          }
+        },
+        {
+          "text": "I think I'll find a lot.",
+          "translations": {
+            "uk": "Думаю, я багато чого знайду."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "None taken.",
+          "translations": {
+            "uk": "Я й не ображаюся."
+          }
+        },
+        {
+          "text": "I'm very old too.",
+          "translations": {
+            "uk": "Я теж дуже стара."
+          }
+        },
+        {
+          "text": "Where do you want to start, detective?",
+          "translations": {
+            "uk": "З чого почнемо, детективе?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "The kitchen.",
+          "translations": {
+            "uk": "З кухні."
+          }
+        },
+        {
+          "text": "Our teacher says most families throw away about a third of the food they buy.",
+          "translations": {
+            "uk": "Наша вчителька каже, що більшість родин викидає приблизно третину їжі, яку купує."
+          }
+        },
+        {
+          "text": "Can I look in your fridge?",
+          "translations": {
+            "uk": "Можна мені зазирнути в холодильник?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "Go ahead.",
+          "translations": {
+            "uk": "Прошу."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "Hmm.",
+          "translations": {
+            "uk": "Гм."
+          }
+        },
+        {
+          "text": "There isn't much in here.",
+          "translations": {
+            "uk": "Тут небагато всього."
+          }
+        },
+        {
+          "text": "Half a cabbage, some cheese, three eggs and a bowl of something brown.",
+          "translations": {
+            "uk": "Пів капусти, трохи сиру, три яйця й миска чогось коричневого."
+          }
+        },
+        {
+          "text": "What is the brown thing?",
+          "translations": {
+            "uk": "Що це за коричневе?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "That's yesterday's soup.",
+          "translations": {
+            "uk": "Це вчорашній суп."
+          }
+        },
+        {
+          "text": "Before that, it was Sunday's dinner.",
+          "translations": {
+            "uk": "А до того — недільний обід."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "Sunday's dinner became soup?",
+          "translations": {
+            "uk": "Недільний обід став супом?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "Everything becomes soup in the end, Freddie.",
+          "translations": {
+            "uk": "Зрештою все стає супом, Фредді."
+          }
+        },
+        {
+          "text": "It's one of the rules of life.",
+          "translations": {
+            "uk": "Це один із законів життя."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "Okay.",
+          "translations": {
+            "uk": "Гаразд."
+          }
+        },
+        {
+          "text": "I'll write “No food waste found”.",
+          "translations": {
+            "uk": "Напишу: «Харчових відходів не виявлено»."
+          }
+        },
+        {
+          "text": "But the fridge is very old.",
+          "translations": {
+            "uk": "Але холодильник дуже старий."
+          }
+        },
+        {
+          "text": "Old fridges use a lot of electricity.",
+          "translations": {
+            "uk": "Старі холодильники споживають багато електрики."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "That fridge is younger than your father.",
+          "translations": {
+            "uk": "Цей холодильник молодший за твого батька."
+          }
+        },
+        {
+          "text": "I bought it the year he left home, and it has never broken.",
+          "translations": {
+            "uk": "Я купила його того року, коли твій тато пішов з дому, і він жодного разу не зламався."
+          }
+        },
+        {
+          "text": "Your parents have had three fridges since then.",
+          "translations": {
+            "uk": "Твої батьки відтоді змінили три холодильники."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "That's true.",
+          "translations": {
+            "uk": "Правда."
+          }
+        },
+        {
+          "text": "The last one stopped working after two years.",
+          "translations": {
+            "uk": "Останній перестав працювати через два роки."
+          }
+        },
+        {
+          "text": "Dad said it was cheaper to buy a new one than to repair it.",
+          "translations": {
+            "uk": "Тато сказав, що купити новий дешевше, ніж лагодити."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "Write that down, detective.",
+          "translations": {
+            "uk": "Запиши це, детективе."
+          }
+        },
+        {
+          "text": "Not in my report.",
+          "translations": {
+            "uk": "Тільки не в мій звіт."
+          }
+        },
+        {
+          "text": "In your parents' report.",
+          "translations": {
+            "uk": "У звіт про твоїх батьків."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "Gran!",
+          "translations": {
+            "uk": "Бабусю!"
+          }
+        },
+        {
+          "text": "Okay, next: water.",
+          "translations": {
+            "uk": "Гаразд, далі — вода."
+          }
+        },
+        {
+          "text": "Do you take baths or showers?",
+          "translations": {
+            "uk": "Ти приймаєш ванну чи душ?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "Showers.",
+          "translations": {
+            "uk": "Душ."
+          }
+        },
+        {
+          "text": "Short ones.",
+          "translations": {
+            "uk": "Короткий."
+          }
+        },
+        {
+          "text": "The water in this house takes ten minutes to get hot, so I don't waste it.",
+          "translations": {
+            "uk": "Вода в цьому будинку нагрівається десять хвилин, тож я її не марную."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "And what's that big green thing outside the back door?",
+          "translations": {
+            "uk": "А що це за велика зелена штука за задніми дверима?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "That's a barrel.",
+          "translations": {
+            "uk": "Це бочка."
+          }
+        },
+        {
+          "text": "It collects the rain from the roof.",
+          "translations": {
+            "uk": "У неї збирається дощова вода з даху."
+          }
+        },
+        {
+          "text": "I use it for the garden.",
+          "translations": {
+            "uk": "Я поливаю нею город."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "You collect rain?",
+          "translations": {
+            "uk": "Ти збираєш дощ?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "Somebody has to.",
+          "translations": {
+            "uk": "Хтось же мусить."
+          }
+        },
+        {
+          "text": "It falls for free.",
+          "translations": {
+            "uk": "Він падає безкоштовно."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "This isn't going the way I planned.",
+          "translations": {
+            "uk": "Усе йде не так, як я планував."
+          }
+        },
+        {
+          "text": "Okay.",
+          "translations": {
+            "uk": "Гаразд."
+          }
+        },
+        {
+          "text": "What about plastic?",
+          "translations": {
+            "uk": "А пластик?"
+          }
+        },
+        {
+          "text": "Everybody uses too much plastic.",
+          "translations": {
+            "uk": "Усі використовують забагато пластику."
+          }
+        },
+        {
+          "text": "Can I look in your cupboards?",
+          "translations": {
+            "uk": "Можна зазирнути у твої шафки?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "Be careful with the top one.",
+          "translations": {
+            "uk": "Обережно з верхньою."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "Why?",
+          "translations": {
+            "uk": "Чому?"
+          }
+        },
+        {
+          "text": "Oh!",
+          "translations": {
+            "uk": "Ой!"
+          }
+        },
+        {
+          "text": "Gran, there are hundreds of plastic bags in here!",
+          "translations": {
+            "uk": "Бабусю, тут сотні пластикових пакетів!"
+          }
+        },
+        {
+          "text": "Finally!",
+          "translations": {
+            "uk": "Нарешті!"
+          }
+        },
+        {
+          "text": "This is the worst thing I've seen all day.",
+          "translations": {
+            "uk": "Це найгірше, що я сьогодні бачив."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "Count them.",
+          "translations": {
+            "uk": "Порахуй їх."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "I can't count them.",
+          "translations": {
+            "uk": "Не можу я їх порахувати."
+          }
+        },
+        {
+          "text": "There are too many.",
+          "translations": {
+            "uk": "Їх забагато."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "Then look at them.",
+          "translations": {
+            "uk": "Тоді подивися на них."
+          }
+        },
+        {
+          "text": "Are any of them new?",
+          "translations": {
+            "uk": "Чи є серед них нові?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "Well, no.",
+          "translations": {
+            "uk": "Ну, ні."
+          }
+        },
+        {
+          "text": "They're all old and soft.",
+          "translations": {
+            "uk": "Усі старі й м'які."
+          }
+        },
+        {
+          "text": "Some of them have little holes in them.",
+          "translations": {
+            "uk": "Деякі з дірочками."
+          }
+        },
+        {
+          "text": "This one is from a shop that doesn't even exist any more.",
+          "translations": {
+            "uk": "Оцей узагалі з крамниці, якої вже немає."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "That one is older than you.",
+          "translations": {
+            "uk": "Той старший за тебе."
+          }
+        },
+        {
+          "text": "I've used it every week for twenty years.",
+          "translations": {
+            "uk": "Я користуюся ним щотижня двадцять років."
+          }
+        },
+        {
+          "text": "I haven't bought a plastic bag since your mother was at school.",
+          "translations": {
+            "uk": "Я не купувала пластикових пакетів відтоді, як твоя мама ходила до школи."
+          }
+        },
+        {
+          "text": "When one gets a hole, it holds potatoes.",
+          "translations": {
+            "uk": "Коли пакет продирається, у ньому тримають картоплю."
+          }
+        },
+        {
+          "text": "When it gets a bigger hole, it holds onions.",
+          "translations": {
+            "uk": "Коли дірка більша — цибулю."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "And when it gets a really big hole?",
+          "translations": {
+            "uk": "А коли дірка зовсім велика?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "Then I cut it up and use it to tie my tomatoes.",
+          "translations": {
+            "uk": "Тоді я розрізаю його й підв'язую ним помідори."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "Gran, are you secretly a scientist?",
+          "translations": {
+            "uk": "Бабусю, ти що, таємно науковиця?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "No, darling.",
+          "translations": {
+            "uk": "Ні, любий."
+          }
+        },
+        {
+          "text": "I'm secretly poor.",
+          "translations": {
+            "uk": "Я таємно бідна."
+          }
+        },
+        {
+          "text": "Well, I was.",
+          "translations": {
+            "uk": "Ну, була."
+          }
+        },
+        {
+          "text": "When I was young, nobody had money for new things.",
+          "translations": {
+            "uk": "Коли я була молода, ні в кого не було грошей на нові речі."
+          }
+        },
+        {
+          "text": "We mended socks, we kept jars, we turned off every light.",
+          "translations": {
+            "uk": "Ми штопали шкарпетки, зберігали банки, вимикали кожну лампочку."
+          }
+        },
+        {
+          "text": "We didn't call it saving the planet.",
+          "translations": {
+            "uk": "Ми не називали це порятунком планети."
+          }
+        },
+        {
+          "text": "We called it Tuesday.",
+          "translations": {
+            "uk": "Ми називали це вівторком."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "Wait.",
+          "translations": {
+            "uk": "Стривай."
+          }
+        },
+        {
+          "text": "That's a good line.",
+          "translations": {
+            "uk": "Гарна фраза."
+          }
+        },
+        {
+          "text": "Can I put that in my report?",
+          "translations": {
+            "uk": "Можна я вставлю її у звіт?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "If you give me another biscuit.",
+          "translations": {
+            "uk": "Якщо даси мені ще печива."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "Here.",
+          "translations": {
+            "uk": "Тримай."
+          }
+        },
+        {
+          "text": "Okay, the last thing on my list is electricity.",
+          "translations": {
+            "uk": "Гаразд, останнє в моєму списку — електрика."
+          }
+        },
+        {
+          "text": "Lights left on, machines on standby, chargers in the wall.",
+          "translations": {
+            "uk": "Невимкнене світло, прилади в режимі очікування, зарядки в розетках."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "Look around, detective.",
+          "translations": {
+            "uk": "Роззирнися, детективе."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "Your lights are all off.",
+          "translations": {
+            "uk": "У тебе все світло вимкнене."
+          }
+        },
+        {
+          "text": "The television is unplugged.",
+          "translations": {
+            "uk": "Телевізор вимкнений з розетки."
+          }
+        },
+        {
+          "text": "There's nothing in the wall except... oh.",
+          "translations": {
+            "uk": "У розетках нічого немає, крім... ой."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "Except?",
+          "translations": {
+            "uk": "Крім?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "Except my phone charger.",
+          "translations": {
+            "uk": "Крім моєї зарядки."
+          }
+        },
+        {
+          "text": "I plugged it in when I arrived.",
+          "translations": {
+            "uk": "Я ввімкнув її, коли прийшов."
+          }
+        },
+        {
+          "text": "And my phone isn't even on it.",
+          "translations": {
+            "uk": "А телефон навіть не на ній."
+          }
+        },
+        {
+          "text": "It's in my pocket.",
+          "translations": {
+            "uk": "Він у мене в кишені."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "Well, well.",
+          "translations": {
+            "uk": "Оце так."
+          }
+        },
+        {
+          "text": "It seems the detective has found the criminal.",
+          "translations": {
+            "uk": "Схоже, детектив знайшов злочинця."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "This is terrible.",
+          "translations": {
+            "uk": "Це жахливо."
+          }
+        },
+        {
+          "text": "My report is going to say “Nothing to improve”.",
+          "translations": {
+            "uk": "У моєму звіті буде: «Покращувати нічого»."
+          }
+        },
+        {
+          "text": "Mrs Garcia will think I didn't even try.",
+          "translations": {
+            "uk": "Місіс Гарсія подумає, що я навіть не старався."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "Then write a different report.",
+          "translations": {
+            "uk": "Тоді напиши інший звіт."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "What do you mean?",
+          "translations": {
+            "uk": "Що ти маєш на увазі?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "You came here to find the waste.",
+          "translations": {
+            "uk": "Ти прийшов сюди шукати, де марнують."
+          }
+        },
+        {
+          "text": "You didn't find it.",
+          "translations": {
+            "uk": "І не знайшов."
+          }
+        },
+        {
+          "text": "Perhaps that is the interesting part.",
+          "translations": {
+            "uk": "Можливо, це й є найцікавіше."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "You mean... I could write about you?",
+          "translations": {
+            "uk": "Тобто... я можу написати про тебе?"
+          }
+        },
+        {
+          "text": "Not “how to improve Gran's house”, but “what we can learn from Gran's house”?",
+          "translations": {
+            "uk": "Не «як покращити бабусин дім», а «чого можна навчитися з бабусиного дому»?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "I didn't say that.",
+          "translations": {
+            "uk": "Я такого не казала."
+          }
+        },
+        {
+          "text": "You did.",
+          "translations": {
+            "uk": "Це ти сказав."
+          }
+        },
+        {
+          "text": "You're the detective.",
+          "translations": {
+            "uk": "Ти ж детектив."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "I could film you.",
+          "translations": {
+            "uk": "Я можу тебе зняти."
+          }
+        },
+        {
+          "text": "The soup, the barrel, the bags and the tomatoes.",
+          "translations": {
+            "uk": "Суп, бочку, пакети й помідори."
+          }
+        },
+        {
+          "text": "And you could say the thing about Tuesday.",
+          "translations": {
+            "uk": "А ти скажеш ту фразу про вівторок."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "Film me?",
+          "translations": {
+            "uk": "Зняти мене?"
+          }
+        },
+        {
+          "text": "In this old cardigan?",
+          "translations": {
+            "uk": "У цьому старому светрі?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "It's perfect.",
+          "translations": {
+            "uk": "Він ідеальний."
+          }
+        },
+        {
+          "text": "How old is it?",
+          "translations": {
+            "uk": "Скільки йому років?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "I mended it last winter.",
+          "translations": {
+            "uk": "Я його залатала минулої зими."
+          }
+        },
+        {
+          "text": "And the winter before.",
+          "translations": {
+            "uk": "І позаминулої."
+          }
+        },
+        {
+          "text": "I don't remember when I bought it.",
+          "translations": {
+            "uk": "Не пам'ятаю, коли я його купила."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "Gran, that's even better.",
+          "translations": {
+            "uk": "Бабусю, це ще краще."
+          }
+        },
+        {
+          "text": "Stay there.",
+          "translations": {
+            "uk": "Не рухайся."
+          }
+        },
+        {
+          "text": "Don't move.",
+          "translations": {
+            "uk": "Стій отак."
+          }
+        },
+        {
+          "text": "I'm getting my phone.",
+          "translations": {
+            "uk": "Я по телефон."
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "Freddie?",
+          "translations": {
+            "uk": "Фредді?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Freddie",
+      "sentences": [
+        {
+          "text": "Yes?",
+          "translations": {
+            "uk": "Що?"
+          }
+        }
+      ]
+    },
+    {
+      "speaker": "Gran",
+      "sentences": [
+        {
+          "text": "Unplug your charger first.",
+          "translations": {
+            "uk": "Спершу вимкни зарядку."
+          }
+        }
+      ]
+    }
+  ]
+}

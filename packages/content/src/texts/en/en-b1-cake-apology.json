@@ -1,0 +1,132 @@
+{
+  "id": "text:en-b1-cake-apology",
+  "lang": "en",
+  "cefr": "B1",
+  "minutes": 1,
+  "format": "story",
+  "title": "An Apology About Cake",
+  "titleI18n": {
+    "uk": "Вибачення за торт"
+  },
+  "summaryI18n": {
+    "uk": "Джина з'їла торт своєї сусідки по квартирі. Вибачитися власними словами їй надто соромно.",
+    "en": "Gina has eaten her flatmate's cake. She is too ashamed to apologise in her own words."
+  },
+  "topics": ["ai"],
+  "keywords": ["cake", "apology", "message", "birthday", "style", "hug"],
+  "deckId": "builtin:en-topic-ai",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Fern's birthday cake was gone, and Gina had eaten all of it.",
+          "translations": {
+            "uk": "Іменинного торта Ферн більше не було: Джина з'їла його до крихти."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Too ashamed to write an apology herself, she opened a chatbot.",
+          "translations": {
+            "uk": "Їй було надто соромно писати вибачення самій, тож вона відкрила чат-бот."
+          }
+        },
+        {
+          "text": "Her prompt was simple: “Generate a kind apology about cake.”",
+          "translations": {
+            "uk": "Запит був простий: «Згенеруй щире вибачення за торт»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The message it gave her was beautiful, but not very accurate.",
+          "translations": {
+            "uk": "Повідомлення вийшло чудове, але не дуже точне."
+          }
+        },
+        {
+          "text": "It had no data about Fern, so it talked about “the cake you made with love”.",
+          "translations": {
+            "uk": "Даних про Ферн у нього не було, тож там ішлося про «торт, який ти спекла з любов'ю»."
+          }
+        },
+        {
+          "text": "Fern had bought it.",
+          "translations": {
+            "uk": "А Ферн його купила."
+          }
+        },
+        {
+          "text": "Still, Gina sent it.",
+          "translations": {
+            "uk": "Та Джина все одно його надіслала."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Ten minutes later, Fern answered: “I accept your apology and send you a virtual hug.”",
+          "translations": {
+            "uk": "За десять хвилин Ферн відповіла: «Я приймаю твої вибачення й надсилаю тобі віртуальні обійми»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "But Gina knew that style.",
+          "translations": {
+            "uk": "Але Джина знала цей стиль."
+          }
+        },
+        {
+          "text": "It was the same algorithm.",
+          "translations": {
+            "uk": "Це був той самий алгоритм."
+          }
+        },
+        {
+          "text": "She knocked on Fern's door.",
+          "translations": {
+            "uk": "Вона постукала у Фернині двері."
+          }
+        },
+        {
+          "text": "“Did a computer write that?”",
+          "translations": {
+            "uk": "«Це тобі комп'ютер написав?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "“Did one write yours?”",
+          "translations": {
+            "uk": "«А тобі?»"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "They laughed and went out under a grey cloud to buy a new cake.",
+          "translations": {
+            "uk": "Вони засміялися й пішли під сірою хмарою купувати новий торт."
+          }
+        }
+      ]
+    }
+  ]
+}

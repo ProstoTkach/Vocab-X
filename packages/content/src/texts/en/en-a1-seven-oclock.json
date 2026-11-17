@@ -1,0 +1,354 @@
+{
+  "id": "text:en-a1-seven-oclock",
+  "lang": "en",
+  "cefr": "A1",
+  "minutes": 5,
+  "format": "story",
+  "title": "Seven O'Clock",
+  "titleI18n": {
+    "uk": "О сьомій"
+  },
+  "summaryI18n": {
+    "uk": "Щоранку о сьомій дідусь кудись іде й повертається щасливий. Ісла вирішує дізнатися куди.",
+    "en": "Every morning at seven, Grandad goes out and comes back happy. Isla wants to know where he goes."
+  },
+  "topics": ["sport"],
+  "keywords": ["grandfather", "morning", "sea", "cold", "swim", "secret"],
+  "deckId": "builtin:en-a1-basics",
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Every morning at seven, Grandad leaves the house.",
+          "translations": {
+            "uk": "Щоранку о сьомій дідусь виходить із дому."
+          }
+        },
+        {
+          "text": "He always comes back at eight.",
+          "translations": {
+            "uk": "Повертається він завжди о восьмій."
+          }
+        },
+        {
+          "text": "And he is always very happy.",
+          "translations": {
+            "uk": "І завжди дуже щасливий."
+          }
+        },
+        {
+          "text": "Where does he go?",
+          "translations": {
+            "uk": "Куди він ходить?"
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Isla is eleven.",
+          "translations": {
+            "uk": "Ісла одинадцять років."
+          }
+        },
+        {
+          "text": "She lives with her family in a big house near the sea.",
+          "translations": {
+            "uk": "Вона живе з родиною у великому будинку біля моря."
+          }
+        },
+        {
+          "text": "At breakfast, Grandad eats a lot of bread and drinks hot tea.",
+          "translations": {
+            "uk": "За сніданком дідусь їсть багато хліба й п'є гарячий чай."
+          }
+        },
+        {
+          "text": "His hair is always wet.",
+          "translations": {
+            "uk": "Волосся в нього завжди мокре."
+          }
+        },
+        {
+          "text": "“Grandad, where do you go in the morning?” Isla asks.",
+          "translations": {
+            "uk": "— Дідусю, куди ти ходиш уранці? — питає Ісла."
+          }
+        },
+        {
+          "text": "“To see a friend,” he says.",
+          "translations": {
+            "uk": "— До друга, — каже він."
+          }
+        },
+        {
+          "text": "“What friend?”",
+          "translations": {
+            "uk": "— До якого друга?"
+          }
+        },
+        {
+          "text": "But Grandad only smiles and reads his newspaper.",
+          "translations": {
+            "uk": "Але дідусь тільки всміхається й читає газету."
+          }
+        },
+        {
+          "text": "He does not speak in the morning.",
+          "translations": {
+            "uk": "Уранці він не любить говорити."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Today is Saturday, and there is no school.",
+          "translations": {
+            "uk": "Сьогодні субота, і до школи не треба."
+          }
+        },
+        {
+          "text": "At seven, Isla hears the door.",
+          "translations": {
+            "uk": "О сьомій Ісла чує, як грюкають двері."
+          }
+        },
+        {
+          "text": "She puts on her coat and goes out after Grandad.",
+          "translations": {
+            "uk": "Вона вдягає куртку й виходить слідом за дідусем."
+          }
+        },
+        {
+          "text": "He has a big bag on his back.",
+          "translations": {
+            "uk": "На спині в нього великий рюкзак."
+          }
+        },
+        {
+          "text": "He goes down to the beach.",
+          "translations": {
+            "uk": "Він спускається на пляж."
+          }
+        },
+        {
+          "text": "Isla stands behind a boat and watches.",
+          "translations": {
+            "uk": "Ісла ховається за човном і дивиться."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "There is a woman on the beach.",
+          "translations": {
+            "uk": "На пляжі стоїть жінка."
+          }
+        },
+        {
+          "text": "She is old too, and she has a red hat.",
+          "translations": {
+            "uk": "Вона теж немолода, у червоній шапці."
+          }
+        },
+        {
+          "text": "“Morning, Edna!” Grandad says.",
+          "translations": {
+            "uk": "— Доброго ранку, Едно! — каже дідусь."
+          }
+        },
+        {
+          "text": "“Morning, Joe!” the woman says.",
+          "translations": {
+            "uk": "— Доброго ранку, Джо! — відповідає жінка."
+          }
+        },
+        {
+          "text": "Grandad opens his bag.",
+          "translations": {
+            "uk": "Дідусь відкриває рюкзак."
+          }
+        },
+        {
+          "text": "He takes off his coat, his shirt and his trousers.",
+          "translations": {
+            "uk": "Він знімає куртку, сорочку й штани."
+          }
+        },
+        {
+          "text": "Under his clothes, he has old swimming shorts.",
+          "translations": {
+            "uk": "Під одягом у нього старі плавки."
+          }
+        },
+        {
+          "text": "The sea is grey and very, very cold.",
+          "translations": {
+            "uk": "Море сіре й дуже-дуже холодне."
+          }
+        },
+        {
+          "text": "But Grandad and Edna walk into the water.",
+          "translations": {
+            "uk": "Але дідусь і Една заходять у воду."
+          }
+        },
+        {
+          "text": "They swim and laugh and shout.",
+          "translations": {
+            "uk": "Вони пливуть, сміються й кричать."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Isla comes out from behind the boat.",
+          "translations": {
+            "uk": "Ісла виходить із-за човна."
+          }
+        },
+        {
+          "text": "“Grandad!”",
+          "translations": {
+            "uk": "— Дідусю!"
+          }
+        },
+        {
+          "text": "Grandad looks at her from the water.",
+          "translations": {
+            "uk": "Дідусь дивиться на неї з води."
+          }
+        },
+        {
+          "text": "He is not angry.",
+          "translations": {
+            "uk": "Він не сердиться."
+          }
+        },
+        {
+          "text": "He is happy.",
+          "translations": {
+            "uk": "Він радий."
+          }
+        },
+        {
+          "text": "“Ah, Isla.",
+          "translations": {
+            "uk": "— О, Ісло."
+          }
+        },
+        {
+          "text": "Do you want to come in?”",
+          "translations": {
+            "uk": "Хочеш до нас?"
+          }
+        },
+        {
+          "text": "“No! It's cold!”",
+          "translations": {
+            "uk": "— Ні! Там холодно!"
+          }
+        },
+        {
+          "text": "“Yes, it is,” Edna says.",
+          "translations": {
+            "uk": "— Ще й як, — каже Една."
+          }
+        },
+        {
+          "text": "“That's why it's good.”",
+          "translations": {
+            "uk": "— Тому й добре."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Isla looks at the grey water.",
+          "translations": {
+            "uk": "Ісла дивиться на сіру воду."
+          }
+        },
+        {
+          "text": "She thinks about her warm bed.",
+          "translations": {
+            "uk": "Вона думає про своє тепле ліжко."
+          }
+        },
+        {
+          "text": "Then she takes off her shoes and runs into the sea.",
+          "translations": {
+            "uk": "Потім знімає черевики й біжить у море."
+          }
+        },
+        {
+          "text": "For a moment, she can't speak.",
+          "translations": {
+            "uk": "На мить вона не може й слова сказати."
+          }
+        },
+        {
+          "text": "Then she starts to laugh.",
+          "translations": {
+            "uk": "А потім починає сміятися."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Ten minutes later, they sit on the beach in big towels.",
+          "translations": {
+            "uk": "За десять хвилин вони сидять на пляжі, загорнуті у великі рушники."
+          }
+        },
+        {
+          "text": "Edna has hot chocolate in a bottle.",
+          "translations": {
+            "uk": "В Едни є гарячий шоколад у пляшці."
+          }
+        },
+        {
+          "text": "It is cheap chocolate from the shop.",
+          "translations": {
+            "uk": "Це дешевий шоколад із крамниці."
+          }
+        },
+        {
+          "text": "But today, it is the best drink in the world.",
+          "translations": {
+            "uk": "Але сьогодні це найкращий напій на світі."
+          }
+        },
+        {
+          "text": "“Tomorrow at seven?” Grandad asks.",
+          "translations": {
+            "uk": "— Завтра о сьомій? — питає дідусь."
+          }
+        },
+        {
+          "text": "Isla is very happy.",
+          "translations": {
+            "uk": "Ісла дуже щаслива."
+          }
+        },
+        {
+          "text": "“Tomorrow at seven,” she says.",
+          "translations": {
+            "uk": "— Завтра о сьомій, — каже вона."
+          }
+        }
+      ]
+    }
+  ]
+}

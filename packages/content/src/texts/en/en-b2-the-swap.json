@@ -1,0 +1,525 @@
+{
+  "id": "text:en-b2-the-swap",
+  "lang": "en",
+  "cefr": "B2",
+  "minutes": 8,
+  "format": "diary",
+  "title": "The Swap",
+  "titleI18n": {
+    "uk": "Обмін"
+  },
+  "summaryI18n": {
+    "uk": "Охайна Саскія на два тижні міняється квартирами з незнайомкою з приморського містечка, щоб у тиші прийняти важливе рішення. Тиші в квартирі Розаріо немає. Зате є кактус, який її ненавидить.",
+    "en": "Tidy Saskia swaps flats with a stranger in a seaside town for two weeks to make a big decision in peace. Rosario's flat is not peaceful, but it does have a cactus that hates her."
+  },
+  "topics": ["home", "travel", "emotions"],
+  "keywords": ["flat", "swap", "neighbour", "list", "decision", "cactus", "sea"],
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Saturday. I have arrived, and I would like to state, for the record, that the photographs on the website were taken by a liar.",
+          "translations": {
+            "uk": "Субота. Я приїхала, і хочу заявити, для протоколу, що фотографії на сайті робив брехун."
+          }
+        },
+        {
+          "text": "The flat is above a fish shop, three minutes from the sea, and it is beautiful in the way a jumble sale is beautiful.",
+          "translations": {
+            "uk": "Квартира над рибною крамницею, за три хвилини від моря, і вона гарна так, як гарний блошиний ринок."
+          }
+        },
+        {
+          "text": "There are forty-one plants.",
+          "translations": {
+            "uk": "Тут сорок одна рослина."
+          }
+        },
+        {
+          "text": "I counted them, because counting things calms me down.",
+          "translations": {
+            "uk": "Я їх порахувала, бо рахування мене заспокоює."
+          }
+        },
+        {
+          "text": "There are books on every surface, including the bath, and paintings leaning against every wall, and nothing at all in the fridge except a jar of olives and a list.",
+          "translations": {
+            "uk": "Книжки лежать на кожній поверхні, навіть у ванні, до кожної стіни прихилені картини, а в холодильнику немає нічого, крім банки оливок і списку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The list was in Rosario's handwriting and headed \"Things I'm too scared to do\".",
+          "translations": {
+            "uk": "Список був написаний почерком Розаріо й мав заголовок «Що я боюся зробити»."
+          }
+        },
+        {
+          "text": "Half the items had been crossed out: \"swim in winter\", \"phone Dad first\", \"sing in public\".",
+          "translations": {
+            "uk": "Половину пунктів було викреслено: «поплавати взимку», «першою подзвонити татові», «заспівати на людях»."
+          }
+        },
+        {
+          "text": "I put it back exactly where I found it and felt as though I had read someone's diary.",
+          "translations": {
+            "uk": "Я поклала його рівно туди, де знайшла, і почувалася так, ніби прочитала чужий щоденник."
+          }
+        },
+        {
+          "text": "This is, of course, ironic, since I am writing in one.",
+          "translations": {
+            "uk": "Що, звісно, іронічно, бо пишу я саме в щоденнику."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "I came here to think.",
+          "translations": {
+            "uk": "Я приїхала сюди подумати."
+          }
+        },
+        {
+          "text": "On the first of next month I have to tell head office whether I will move to the capital and run the new department.",
+          "translations": {
+            "uk": "Першого числа наступного місяця я маю сказати головному офісу, чи переїду до столиці керувати новим відділом."
+          }
+        },
+        {
+          "text": "It is a big promotion, and everyone at work assumes I will say yes.",
+          "translations": {
+            "uk": "Це велике підвищення, і всі на роботі вважають, що я погоджуся."
+          }
+        },
+        {
+          "text": "I assumed it too, until I found that I could not sleep.",
+          "translations": {
+            "uk": "Я теж так вважала, аж поки не виявила, що не можу спати."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Sunday. Rosario has left notes everywhere, like a treasure hunt organised by a very disorganised pirate.",
+          "translations": {
+            "uk": "Неділя. Розаріо лишила записки всюди, як скарбошукання, яке влаштував дуже неорганізований пірат."
+          }
+        },
+        {
+          "text": "On the kettle: \"Hit it on the side if it won't start.\"",
+          "translations": {
+            "uk": "На чайнику: «Якщо не вмикається, стукни збоку»."
+          }
+        },
+        {
+          "text": "On the window: \"Don't open this one, the seagulls have a plan.\"",
+          "translations": {
+            "uk": "На вікні: «Це не відчиняй, у чайок є план»."
+          }
+        },
+        {
+          "text": "On a small, angry-looking cactus in the kitchen: \"Water every Tuesday.",
+          "translations": {
+            "uk": "На маленькому кактусі з сердитим виглядом на кухні: «Поливати щовівторка."
+          }
+        },
+        {
+          "text": "Not the cactus.",
+          "translations": {
+            "uk": "Не кактус."
+          }
+        },
+        {
+          "text": "The cactus hates everyone.\"",
+          "translations": {
+            "uk": "Кактус ненавидить усіх»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "I sent Rosario a message to say I had arrived.",
+          "translations": {
+            "uk": "Я написала Розаріо, що приїхала."
+          }
+        },
+        {
+          "text": "She replied with a photo of my living room, taken from my sofa.",
+          "translations": {
+            "uk": "Вона відповіла фотографією моєї вітальні, знятою з мого дивана."
+          }
+        },
+        {
+          "text": "\"Your flat is so quiet I can hear my own thoughts,\" she wrote.",
+          "translations": {
+            "uk": "«У твоїй квартирі так тихо, що я чую власні думки, — написала вона."
+          }
+        },
+        {
+          "text": "\"Most of them are not very good.",
+          "translations": {
+            "uk": "— Більшість із них не дуже хороші."
+          }
+        },
+        {
+          "text": "How do you live like this?\"",
+          "translations": {
+            "uk": "Як ти так живеш?»"
+          }
+        },
+        {
+          "text": "I told her I lived like this on purpose.",
+          "translations": {
+            "uk": "Я відповіла, що живу так навмисно."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Tuesday. I watered forty plants and did not water the cactus.",
+          "translations": {
+            "uk": "Вівторок. Я полила сорок рослин і не полила кактус."
+          }
+        },
+        {
+          "text": "The cactus looked at me as if it knew.",
+          "translations": {
+            "uk": "Кактус дивився на мене так, наче все знав."
+          }
+        },
+        {
+          "text": "In the afternoon a woman from the flat downstairs knocked on the door with a plate of fried fish.",
+          "translations": {
+            "uk": "По обіді жінка з квартири знизу постукала в двері з тарілкою смаженої риби."
+          }
+        },
+        {
+          "text": "She had the expression of someone who had heard a great deal about me.",
+          "translations": {
+            "uk": "Вона мала вигляд людини, яка багато про мене чула."
+          }
+        },
+        {
+          "text": "Her name is Mrs Raines, and she runs the fish shop.",
+          "translations": {
+            "uk": "Її звати місіс Рейнс, і вона тримає рибну крамницю."
+          }
+        },
+        {
+          "text": "She told me that on Thursdays everybody in the building eats together on the roof, and that Rosario always brings the bread.",
+          "translations": {
+            "uk": "Вона сказала, що щочетверга всі мешканці будинку вечеряють разом на даху і що Розаріо завжди приносить хліб."
+          }
+        },
+        {
+          "text": "I said I was only a visitor.",
+          "translations": {
+            "uk": "Я сказала, що я тут лише гостя."
+          }
+        },
+        {
+          "text": "She said that made no difference to the bread.",
+          "translations": {
+            "uk": "Вона сказала, що на хліб це ніяк не впливає."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Thursday. I bought bread.",
+          "translations": {
+            "uk": "Четвер. Я купила хліб."
+          }
+        },
+        {
+          "text": "I bought four kinds, because I did not know which kind Rosario usually brought, and I was afraid of getting it wrong.",
+          "translations": {
+            "uk": "Я купила чотири види, бо не знала, який зазвичай приносить Розаріо, і боялася помилитися."
+          }
+        },
+        {
+          "text": "There were eleven people on the roof, two dogs and a baby, and nobody asked me what I did for a living.",
+          "translations": {
+            "uk": "На даху було одинадцятеро людей, двоє собак і немовля, і ніхто не спитав, ким я працюю."
+          }
+        },
+        {
+          "text": "They asked what I thought of the sea.",
+          "translations": {
+            "uk": "Вони спитали, що я думаю про море."
+          }
+        },
+        {
+          "text": "I realised I had not looked at it properly yet, although it was three minutes away.",
+          "translations": {
+            "uk": "Я зрозуміла, що ще жодного разу як слід на нього не подивилася, хоч воно за три хвилини звідси."
+          }
+        },
+        {
+          "text": "An old man called Silas, who used to be a fisherman, told me that the sea looked different every morning.",
+          "translations": {
+            "uk": "Старий на ім'я Сайлас, колишній рибалка, сказав мені, що море щоранку інше."
+          }
+        },
+        {
+          "text": "He said it was a waste of a life not to check.",
+          "translations": {
+            "uk": "І що не перевіряти це — змарнувати життя."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Friday. I checked, and he is right.",
+          "translations": {
+            "uk": "П'ятниця. Я перевірила, і він має рацію."
+          }
+        },
+        {
+          "text": "I also noticed that my phone has not rung for two days, which has never happened before, and that I have not missed it.",
+          "translations": {
+            "uk": "А ще я помітила, що мій телефон не дзвонив уже два дні, чого ніколи раніше не бувало, і що я за ним не скучила."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Sunday. I have stopped making lists.",
+          "translations": {
+            "uk": "Неділя. Я перестала складати списки."
+          }
+        },
+        {
+          "text": "I am not sure when it happened.",
+          "translations": {
+            "uk": "Не знаю, коли це сталося."
+          }
+        },
+        {
+          "text": "I have started walking along the beach at seven every morning without a plan.",
+          "translations": {
+            "uk": "Я почала щоранку о сьомій гуляти пляжем без жодного плану."
+          }
+        },
+        {
+          "text": "Yesterday I found a box of Rosario's watercolours under the sofa and painted the view from the kitchen window.",
+          "translations": {
+            "uk": "А вчора знайшла під диваном коробку Розаріо з аквареллю й намалювала краєвид із кухонного вікна."
+          }
+        },
+        {
+          "text": "It is a very bad painting.",
+          "translations": {
+            "uk": "Малюнок дуже поганий."
+          }
+        },
+        {
+          "text": "The seagulls look like flying sausages.",
+          "translations": {
+            "uk": "Чайки схожі на летючі сосиски."
+          }
+        },
+        {
+          "text": "I have not enjoyed anything so much in years.",
+          "translations": {
+            "uk": "Я багато років нічим так не тішилася."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Rosario sent me a message tonight.",
+          "translations": {
+            "uk": "Сьогодні ввечері Розаріо надіслала мені повідомлення."
+          }
+        },
+        {
+          "text": "She has been doing her best work in months, she said, because in my flat there is nothing to look at except the work.",
+          "translations": {
+            "uk": "Вона каже, що працює найкраще за кілька місяців, бо в моїй квартирі немає на що дивитися, крім роботи."
+          }
+        },
+        {
+          "text": "She has also, she admitted, tidied my kitchen cupboards, because she wanted to know what it felt like.",
+          "translations": {
+            "uk": "А ще, зізналася вона, прибрала мої кухонні шафки, бо хотіла дізнатися, як це."
+          }
+        },
+        {
+          "text": "\"It felt amazing,\" she wrote.",
+          "translations": {
+            "uk": "«Це було неймовірно, — написала вона."
+          }
+        },
+        {
+          "text": "\"Don't tell anyone.\"",
+          "translations": {
+            "uk": "— Нікому не кажи»."
+          }
+        },
+        {
+          "text": "I asked her, because it seemed fair, what she would do about head office if she were me.",
+          "translations": {
+            "uk": "Я спитала її — це здавалося чесним, — що б вона на моєму місці відповіла головному офісу."
+          }
+        },
+        {
+          "text": "She did not reply.",
+          "translations": {
+            "uk": "Вона не відповіла."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Monday. My manager rang this morning to ask, in a cheerful voice that was not cheerful at all, whether I had made a decision.",
+          "translations": {
+            "uk": "Понеділок. Сьогодні вранці подзвонив мій керівник і бадьорим голосом, у якому не було нічого бадьорого, спитав, чи я вже ухвалила рішення."
+          }
+        },
+        {
+          "text": "I told him I was still thinking, which was true, although I had not seriously thought about it for days.",
+          "translations": {
+            "uk": "Я сказала, що ще думаю, і це була правда, хоча вже кілька днів як слід про це не думала."
+          }
+        },
+        {
+          "text": "Afterwards I went downstairs, and Mrs Raines taught me how to clean a fish, which is a skill I have managed without for thirty-four years.",
+          "translations": {
+            "uk": "Потім я спустилася вниз, і місіс Рейнс навчила мене чистити рибу — уміння, без якого я обходилася тридцять чотири роки."
+          }
+        },
+        {
+          "text": "She says I have good hands for it and could have a job in the shop any time I liked.",
+          "translations": {
+            "uk": "Вона каже, що в мене для цього хороші руки і що я будь-коли можу піти працювати до крамниці."
+          }
+        },
+        {
+          "text": "I think she was joking, but I am not completely sure.",
+          "translations": {
+            "uk": "Думаю, вона жартувала, але я не зовсім певна."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Tuesday. My last full day.",
+          "translations": {
+            "uk": "Вівторок. Мій останній повний день."
+          }
+        },
+        {
+          "text": "I watered forty plants, and then, for reasons I cannot fully explain, I gave the cactus a very small amount of water.",
+          "translations": {
+            "uk": "Я полила сорок рослин, а потім, із причин, яких не можу до кінця пояснити, дала кактусові зовсім трохи води."
+          }
+        },
+        {
+          "text": "Nothing terrible happened.",
+          "translations": {
+            "uk": "Нічого жахливого не сталося."
+          }
+        },
+        {
+          "text": "I am almost disappointed, and I think the cactus is too.",
+          "translations": {
+            "uk": "Я майже розчарована, і, здається, кактус теж."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Wednesday. Home, and the first thing I noticed was the smell of somebody else's coffee.",
+          "translations": {
+            "uk": "Середа. Удома, і перше, що я помітила, — запах чужої кави."
+          }
+        },
+        {
+          "text": "My flat is tidier than I left it, which I did not think was possible.",
+          "translations": {
+            "uk": "Моя квартира охайніша, ніж я її залишила, а я й не думала, що таке можливо."
+          }
+        },
+        {
+          "text": "The cupboards are in alphabetical order.",
+          "translations": {
+            "uk": "У шафках усе за абеткою."
+          }
+        },
+        {
+          "text": "There is a plant on the kitchen table that was not there before, a small and angry-looking cactus, and stuck to the fridge is a list in Rosario's handwriting.",
+          "translations": {
+            "uk": "На кухонному столі стоїть рослина, якої раніше не було, — маленький кактус із сердитим виглядом, а до холодильника приліплено список почерком Розаріо."
+          }
+        },
+        {
+          "text": "It is headed \"Things Saskia might be too scared to do\".",
+          "translations": {
+            "uk": "Він має заголовок «Що Саскія, можливо, боїться зробити»."
+          }
+        },
+        {
+          "text": "There is only one item on it.",
+          "translations": {
+            "uk": "У ньому лише один пункт."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "I read it standing in my coat, with my suitcase still in the doorway.",
+          "translations": {
+            "uk": "Я прочитала його, стоячи в пальті, з валізою ще на порозі."
+          }
+        },
+        {
+          "text": "Then I sat down at the kitchen table, next to the cactus, and wrote an email to head office.",
+          "translations": {
+            "uk": "Потім сіла за кухонний стіл, поруч із кактусом, і написала листа до головного офісу."
+          }
+        },
+        {
+          "text": "It was very short and very polite, and it began with the word \"no\".",
+          "translations": {
+            "uk": "Він був дуже коротким і дуже ввічливим і починався зі слова «ні»."
+          }
+        },
+        {
+          "text": "Then I took a pen and crossed the item off Rosario's list.",
+          "translations": {
+            "uk": "А тоді взяла ручку й викреслила цей пункт зі списку Розаріо."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "text:en-c1-reference-5",
+  "lang": "en",
+  "cefr": "C1",
+  "minutes": 3,
+  "format": "serial",
+  "title": "The Reference: The Borrowed Pen",
+  "titleI18n": {
+    "uk": "Рекомендація: позичена ручка"
+  },
+  "summaryI18n": {
+    "uk": "Волтер мусить пояснити, звідки знає пані Венс, — і до п'ятниці лишається один день.",
+    "en": "Walter has to explain how he knows Mrs Vance, and there is one day left before Friday."
+  },
+  "topics": ["career", "education"],
+  "keywords": ["pen", "manager", "reference", "motto", "teacher", "contract"],
+  "series": {
+    "id": "series:en-c1-reference",
+    "episode": 5,
+    "of": 5
+  },
+  "paragraphs": [
+    {
+      "sentences": [
+        {
+          "text": "Yara delivered the message on Thursday afternoon, standing in Walter's doorway with Winifred Vance's honest reference for Yasmin in her bag.",
+          "translations": {
+            "uk": "Яра передала повідомлення в четвер по обіді, стоячи у дверях Волтерового кабінету з чесною рекомендацією від Вініфред Венс для Ясмін у сумці."
+          }
+        },
+        {
+          "text": "\"Mrs Vance would like her pen back,\" she said, and watched her manager's face do something she had never seen it do before.",
+          "translations": {
+            "uk": "— Пані Венс хотіла б отримати назад свою ручку, — сказала вона й побачила, як на обличчі її керівника відбулося щось таке, чого вона ніколи раніше не бачила."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Walter closed his laptop.",
+          "translations": {
+            "uk": "Волтер закрив ноутбук."
+          }
+        },
+        {
+          "text": "Then he opened the bottom drawer of his desk, the one everybody assumed contained biscuits, and took out an old black fountain pen with a chipped gold clip.",
+          "translations": {
+            "uk": "Потім висунув нижню шухляду столу, у якій, як усі вважали, лежало печиво, і дістав стару чорну авторучку з надщербленим золотим затискачем."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"I was nineteen,\" he said.",
+          "translations": {
+            "uk": "— Мені було дев'ятнадцять, — сказав він."
+          }
+        },
+        {
+          "text": "\"I had failed every exam I had ever taken, and I was stacking boxes in a warehouse on the night shift.\"",
+          "translations": {
+            "uk": "— Я провалив усі іспити, які коли-небудь складав, і тягав коробки на складі в нічну зміну."
+          }
+        },
+        {
+          "text": "\"A colleague dragged me to an evening class, mainly, I think, so that he wouldn't have to go alone.\"",
+          "translations": {
+            "uk": "— Колега затягнув мене на вечірні курси — гадаю, головно для того, щоб не йти самому."
+          }
+        },
+        {
+          "text": "\"He dropped out after a month. I stayed for two years.\"",
+          "translations": {
+            "uk": "— Він кинув через місяць. А я лишився на два роки."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He turned the pen over in his fingers.",
+          "translations": {
+            "uk": "Він покрутив ручку в пальцях."
+          }
+        },
+        {
+          "text": "\"When I finished, she wrote me a reference on that cream paper of hers, and it said I had the rare habit of finishing things.\"",
+          "translations": {
+            "uk": "— Коли я закінчив, вона написала мені рекомендацію на тому своєму кремовому папері, і там ішлося, що я маю рідкісну звичку доводити справи до кінця."
+          }
+        },
+        {
+          "text": "\"I had never finished anything in my life before that course, so I decided she must know something I didn't.\"",
+          "translations": {
+            "uk": "— До того курсу я в житті нічого не доводив до кінця, тож вирішив, що вона, мабуть, знає щось, чого не знаю я."
+          }
+        },
+        {
+          "text": "\"On my first day at my first office job, I realised I'd brought nothing to sign the contract with, and she lent me this.\"",
+          "translations": {
+            "uk": "— У перший день на першій офісній роботі я зрозумів, що мені нічим підписати контракт, і вона позичила мені оцю."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"And you never gave it back,\" Yara said.",
+          "translations": {
+            "uk": "— І ви так і не повернули її, — сказала Яра."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "\"I meant to, for about thirty years,\" Walter admitted.",
+          "translations": {
+            "uk": "— Збирався — років тридцять, — зізнався Волтер."
+          }
+        },
+        {
+          "text": "\"By the time I felt successful enough to face her, the college had gone and I had no idea where she was.\"",
+          "translations": {
+            "uk": "— Коли я нарешті відчув себе достатньо успішним, щоб подивитися їй в очі, коледжу вже не було, і я гадки не мав, де вона."
+          }
+        },
+        {
+          "text": "He gave a short, embarrassed laugh.",
+          "translations": {
+            "uk": "Він коротко й зніяковіло засміявся."
+          }
+        },
+        {
+          "text": "\"It turns out she was four streets away, doing my job better than I do.\"",
+          "translations": {
+            "uk": "— Виявляється, вона була за чотири вулиці звідси й робила мою роботу краще за мене."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "He read Winifred's new letter twice, lingering on the line about the forged signature, and something in his posture slowly unclenched.",
+          "translations": {
+            "uk": "Він двічі перечитав новий лист Вініфред, затримуючись на рядку про підроблений підпис, і щось у його поставі поволі відпустило."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The decision Walter emailed on Friday morning was not the one he had demanded.",
+          "translations": {
+            "uk": "Рішення, яке Волтер надіслав у п'ятницю вранці, було зовсім не тим, якого він вимагав."
+          }
+        },
+        {
+          "text": "Mr Varga and Wanda were offered permanent contracts.",
+          "translations": {
+            "uk": "Панові Варзі й Ванді запропонували постійні контракти."
+          }
+        },
+        {
+          "text": "Wanda's first email to the department contained a spreadsheet so elegant that Walter, who distrusted spreadsheets, printed it out.",
+          "translations": {
+            "uk": "Перший лист Ванди відділові містив таблицю, таку елегантну, що Волтер, який не довіряв таблицям, її роздрукував."
+          }
+        },
+        {
+          "text": "Yasmin was offered six months' probation, with both letters, the forged one and the honest one, placed side by side in her personnel file at Walter's insistence.",
+          "translations": {
+            "uk": "Ясмін запропонували шість місяців випробувального терміну, а обидва листи — підроблений і чесний — на вимогу Волтера поклали поруч у її особову справу."
+          }
+        },
+        {
+          "text": "The new policy on references was quietly rewritten to include \"a teacher who has watched the candidate learn\".",
+          "translations": {
+            "uk": "Нове правило щодо рекомендацій тихенько переписали, додавши туди «вчителя, який бачив, як кандидат навчається»."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "The following Thursday, Walter took an early lunch for the first time in living memory.",
+          "translations": {
+            "uk": "Наступного четверга Волтер уперше на людській пам'яті пішов на обід раніше."
+          }
+        },
+        {
+          "text": "Yara, who had invented an urgent errand in the same direction, saw him through the steamy window of the launderette, handing the pen across the folding table like a schoolboy returning a library book long overdue.",
+          "translations": {
+            "uk": "Яра, яка вигадала собі термінову справу в тому ж напрямку, бачила крізь запітніле вікно пральні, як він простягає ручку через розкладний столик, мов школяр, що повертає давно прострочену бібліотечну книжку."
+          }
+        }
+      ]
+    },
+    {
+      "sentences": [
+        {
+          "text": "Winifred examined it, nodded, and then, to Walter's visible astonishment, gave it straight to the young woman sitting beside her.",
+          "translations": {
+            "uk": "Вініфред оглянула її, кивнула, а тоді, на очевидний подив Волтера, одразу ж віддала її молодій жінці, що сиділа поруч."
+          }
+        },
+        {
+          "text": "Yasmin had come to help with the Thursday queue.",
+          "translations": {
+            "uk": "Ясмін прийшла допомогти з четверговою чергою."
+          }
+        }
+      ]
+    }
+  ]
+}
