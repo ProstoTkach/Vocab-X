@@ -85,6 +85,8 @@ interface Work {
   seed: string;
   task?: GeneratedTask;
   failed: string[];
+  /** Specifics for the feedback: the blocked words, the distractors that fit. */
+  notes: string[];
   c5a?: LevelScore;
   c6det?: DistractorScore;
   c6?: number;
@@ -226,6 +228,7 @@ export async function runPipeline(
         slot,
         seed: `${ctx.level}|${slot.word.lemma}|v${slot.variant}|a${slot.attempt}`,
         failed: [],
+        notes: [],
         solver: [],
         tokens: {},
         latencyMs: {},
@@ -266,7 +269,11 @@ export async function runPipeline(
       distractors: task.distractors,
     };
     w.failed.push(...checkTarget(text, word, ctx.adapter));
-    if (blockedWords(text, ctx.blocklist, ctx.adapter).length) w.failed.push('blocked');
+    const blocked = blockedWords(text, ctx.blocklist, ctx.adapter);
+    if (blocked.length) {
+      w.failed.push('blocked');
+      w.notes.push(`Not allowed: ${blocked.join(', ')}. Do not use these words or their forms.`);
+    }
     if (ids.has(taskId({ ...text, pos: word.pos ?? task.pos }))) w.failed.push('duplicate');
     w.c5a = levelScore(
       { ...text, cefr: ctx.level },
@@ -318,13 +325,17 @@ export async function runPipeline(
         const opt = verdict.options;
         if (verdict.unsafe) w.failed.push('unsafe');
         if (!opt[a].fits) w.failed.push('answerUnfit');
-        if (task.distractors.some((d) => opt[letterOf(l, d)].fits)) w.failed.push('distractorFits');
+        const fitting = task.distractors.filter((d) => opt[letterOf(l, d)].fits);
+        if (fitting.length) {
+          w.failed.push('distractorFits');
+          w.notes.push(`These distractors fit the gap and must go: ${fitting.join(', ')}.`);
+        }
         const pos = w.slot.word.pos ?? task.pos;
         const good = task.distractors.filter((d, k) => {
           const x = letterOf(l, d);
           const det = w.c6det!.distractors[k]!;
           const synonym = opt[a].same.includes(x) || opt[x].same.includes(a);
-          return det.rankOk && !det.synonym && !synonym && opt[x].pos === pos;
+          return det.rankOk && det.levelOk && !det.synonym && !synonym && opt[x].pos === pos;
         }).length;
         w.c6 = good / task.distractors.length;
         w.c7 = verdict.grammar;
@@ -358,7 +369,12 @@ export async function runPipeline(
     }
   }
 
-  function finish(w: Work): { accepted: GapTask | null; failed: string[]; low: string[] } {
+  function finish(w: Work): {
+    accepted: GapTask | null;
+    failed: string[];
+    low: string[];
+    notes: string[];
+  } {
     const scores = { c5a: w.c5a?.score ?? 0, c6: w.c6 ?? 0, c7: w.c7 ?? 0 };
     const failed = [...new Set(w.failed)];
     const v = accept(failed, scores, { qMin });
@@ -420,6 +436,7 @@ export async function runPipeline(
               rank: d.rank,
               logRatio: Number.isFinite(d.logRatio) ? round3(d.logRatio) : null,
               rankOk: d.rankOk,
+              levelOk: d.levelOk,
               synonym: d.synonym,
             })),
             answerRank: w.c6det.answerRank,
@@ -436,7 +453,7 @@ export async function runPipeline(
       ...(gap ? { id: gap.id } : {}),
     });
     for (const f of all) summary.failures[f] = (summary.failures[f] ?? 0) + 1;
-    return { accepted: gap, failed: all, low };
+    return { accepted: gap, failed: all, low, notes: w.notes };
   }
 
   const initial = new Map(words.map((w) => [w.id, count.get(norm(w.lemma)) ?? 0]));
@@ -481,7 +498,13 @@ export async function runPipeline(
           next.push({
             ...w.slot,
             attempt: attempt + 1,
-            feedback: feedbackLines(r.failed, r.low, ctx.feedback),
+            feedback: [
+              ...feedbackLines(r.failed, r.low, ctx.feedback),
+              ...r.notes,
+              ...(w.task
+                ? [`The rejected sentence was: "${w.task.sentence}". Write a different one.`]
+                : []),
+            ],
           });
         } else {
           summary.fallback++;

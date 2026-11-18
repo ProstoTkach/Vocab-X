@@ -14,7 +14,7 @@ screenshots, work log, manual checks, handoff); the rows of "Sessions" below rep
 
 ## Progress and handoff
 
-Next: **T3**. Done: T0 (this document; providers, keys in `tools/task-gen/.env.local`, limits, owner decisions 1–4, 2026-11-17); T1 (`packages/core/src/tasks/` + `config/tasks.ts`, 2026-11-17); T2 (`tools/task-gen`, design in "T2 design", 2026-11-17).
+Next: **T4** (app integration). Open from T3: distractor level was not implemented (pool of 1185 tasks generated without it; decide in T4: filter or regenerate); C1/C2 solved by gpt-oss-20b after the Groq daily quota ran out. Done: T3 (pilot 2026-11-17, full run and pool 2026-11-18); T0 (this document; providers, keys in `tools/task-gen/.env.local`, limits, owner decisions 1–4, 2026-11-17); T1 (`packages/core/src/tasks/` + `config/tasks.ts`, 2026-11-17); T2 (`tools/task-gen`, design in "T2 design", 2026-11-17).
 
 Handoff: as in `docs/PRELAUNCH_PLAN.md` ("Handoff rule"): work log entry headed `T<n>`, manual
 checks, then the model and a ready prompt for the next row. Update the two lines above.

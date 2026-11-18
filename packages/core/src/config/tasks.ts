@@ -1,6 +1,6 @@
 /**
  * Thresholds of the LLM-generated gap tasks (docs/LLM_TASKS_PLAN.md, "Criteria"). Symbols follow
- * the thesis notation (wᵢ, Q_min, δ, θ, N_min, K). Starting values; Q_min and w are tuned in T3.
+ * the thesis notation (wᵢ, Q_min, δ, θ, N_min, K). Starting values; Q_min and δ were tuned in T3 (pilot: Q_min 0.7 let in tasks with no good distractor).
  */
 export interface TaskWeights {
   /** C5a: share of the sentence's words at or below the target level. */
@@ -27,6 +27,8 @@ export interface TaskParams {
   qMin: number;
   /** δ: a distractor's frequency rank may differ from the answer's by |ln(rank ratio)| ≤ δ. */
   rankDelta: number;
+  /** A distractor's CEFR band may be this many levels below the answer's (1: one level of noise in the CEFR tags; "sweet" for "adequate" is still out). */
+  levelSlack: number;
   /** θ: a word of the sentence counts as known (C5b) when the learner recalls it with R ≥ θ. */
   theta: number;
   /** N_min: answers a task needs before the retire rule applies. */
@@ -42,9 +44,11 @@ export interface TaskParams {
 
 export const TASK_PARAMS: TaskParams = {
   weights: { c5a: 0.4, c6: 0.3, c7: 0.3 },
-  qMin: 0.7,
-  // Within a factor of 3 either way ("achieve" #900 takes distractors from #300 to #2700).
-  rankDelta: Math.log(3),
+  qMin: 0.8,
+  // Within a factor of 5 either way ("achieve" #900 takes distractors from #180 to #4500). T3 pilot
+  // (35 accepted tasks, 87 distractors): ln 3 let 48% of the model's distractors through, ln 5 77%.
+  rankDelta: Math.log(5),
+  levelSlack: 1,
   theta: 0.8,
   nMin: 30,
   retire: { minRpb: 0.1, minPAdj: 0.2, maxPAdj: 0.95 },

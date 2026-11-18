@@ -7,6 +7,7 @@ import {
   type PartOfSpeech,
   type Word,
   baseNormalize,
+  bandOfLemma,
   clozeOf,
   hashString,
 } from '@vocabx/core';
@@ -44,9 +45,16 @@ export function mockProvider(opts: MockOptions): Provider {
 
   function distractors(w: Word, answer: string): [string, string, string] {
     const own = rank(w);
+    const band = (o: Word) => bandOfLemma(opts.lexicon, baseNormalize(o.lemma, o.lang));
+    const ownBand = band(w);
     const near = opts.words
       .filter(
-        (o) => o.lang === w.lang && o.pos === w.pos && o.lemma !== w.lemma && !/\s/.test(o.term),
+        (o) =>
+          o.lang === w.lang &&
+          o.pos === w.pos &&
+          o.lemma !== w.lemma &&
+          !/\s/.test(o.term) &&
+          band(o) >= ownBand,
       )
       .sort(
         (a, b) =>

@@ -38,6 +38,22 @@ export interface Provider {
 
 export type FetchLike = (url: string, init: RequestInit) => Promise<Response>;
 
+/** A dropped connection ("fetch failed", a reset) is a retryable error, not a crash of the run. */
+export function networkSafe(fetchFn: FetchLike): FetchLike {
+  return async (url, init) => {
+    try {
+      return await fetchFn(url, init);
+    } catch (e) {
+      const cause = (e as { cause?: { code?: string } }).cause?.code;
+      throw new ProviderError(
+        `network: ${(e as Error).message}${cause ? ` (${cause})` : ''}`,
+        0,
+        true,
+      );
+    }
+  };
+}
+
 /** An API error; `retryable` ones are tried again after `retryAfterMs` (or a backoff). */
 export class ProviderError extends Error {
   constructor(

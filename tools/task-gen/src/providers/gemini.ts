@@ -8,6 +8,7 @@ import {
   parseDuration,
   readJson,
   retryableStatus,
+  networkSafe,
 } from './types';
 
 const BASE = 'https://generativelanguage.googleapis.com/v1beta/models';
@@ -29,8 +30,9 @@ interface GeminiReply {
 export function geminiProvider(
   model: string,
   apiKey: string,
-  fetchFn: FetchLike = fetch,
+  rawFetch: FetchLike = fetch,
 ): Provider {
+  const fetchFn = networkSafe(rawFetch);
   return {
     name: 'gemini',
     model,
@@ -74,7 +76,7 @@ function geminiError(status: number, json: GeminiReply): ProviderError {
   const retry = details.find((d) => d['@type']?.endsWith('RetryInfo'))?.retryDelay;
   // A daily quota names itself in the violation: "GenerateRequestsPerDayPerProjectPerModel-…".
   const daily = details.some((d) => d.violations?.some((v) => /PerDay/i.test(v.quotaId ?? '')));
-  const message = `gemini ${status}: ${json.error?.message ?? 'no message'}`.slice(0, 300);
+  const message = `gemini ${status}: ${json.error?.message ?? 'no message'}`.slice(0, 700);
   return new ProviderError(
     message,
     status,

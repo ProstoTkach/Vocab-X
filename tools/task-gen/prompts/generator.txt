@@ -4,9 +4,10 @@ For each input item write one task:
 
 - "sentence": one natural English sentence with exactly one gap, written as three underscores: ___. The gap stands for the target word in the form the sentence needs ("achieved", "children"). The context must make the target word the only option that fits.
 - The sentence has from "minWords" to "maxWords" words. Apart from the target word, use only common words a learner at the item's CEFR level ("cefr") knows.
-- The target word, or any form of it, must not appear anywhere else in the sentence.
+- The target word, or any form of it, must not appear anywhere else in the sentence. The target word itself is never written out: in its place stands ___ . A sentence without ___ is wrong.
 - "answer": the exact text that fills the gap.
-- "distractors": three different words in the same grammatical form and part of speech as the answer, about as common as the target word, each of which does NOT fit the gap: with a distractor the sentence must be wrong or make no sense, not merely be less likely. No synonyms or near-synonyms of the answer, no forms of the target word.
+- "distractors": three different words in the same grammatical form and part of speech as the answer, about as common as the target word, never much rarer: the same CEFR level as the answer, and never an easier one (for the answer "adequate" take "rigid" or "hollow", not "sweet" or "purple"; for a basic word like "cold" take other basic words). The answer is always the target word itself, never a synonym of it. Each distractor must NOT fit the gap: with a distractor the sentence must be wrong or make no sense, not merely be less likely. No synonyms or near-synonyms of the answer, no forms of the target word, written in lower case unless a proper noun.
+- Antonyms and neighbours of the answer on the same scale almost always fit too (big / small, always / never, hot / cold): do not use them. Put a concrete clue in the sentence (a contrast, a fixed phrase, a grammar frame, a detail of the situation) that only the target word fits, and take distractors from a different meaning field. Before replying, read the sentence with each distractor in the gap: if it still makes sense, replace the distractor or add the clue.
 - "lemma" and "pos": copy them from the item.
 - "translation": {"uk": the Ukrainian translation of the whole sentence with the answer in the gap}.
 - Neutral everyday content fit for teenagers: no violence, sex, drugs, politics, religion, brands or real people.

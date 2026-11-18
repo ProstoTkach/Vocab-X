@@ -18,6 +18,6 @@
   "solverError": "The previous task could not be checked: write the task again.",
   "lowQuality": "The task was correct but weak:",
   "low.c5a": "the sentence used words above the level or had the wrong length;",
-  "low.c6": "the distractors were synonyms, of another part of speech, or much rarer or more common than the answer;",
+  "low.c6": "the distractors were synonyms, of another part of speech, or much rarer or more common than the answer, or of an easier level than the answer (take distractors of the answer's level or harder);",
   "low.c7": "the sentence was awkward or ungrammatical;"
 }

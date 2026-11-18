@@ -58,12 +58,12 @@ describe('Q and accept', () => {
     expect(qualityScore({ c5a: 1, c6: 0, c7: 0 }, { c5a: 0.5, c6: 0.25, c7: 0.25 })).toBe(0.5);
   });
 
-  test('accepted: no hard failure and Q ≥ Q_min (0.7 exactly passes)', () => {
-    expect(accept([], { c5a: 1, c6: 1, c7: 0 })).toMatchObject({
+  test('accepted: no hard failure and Q ≥ Q_min (the bound itself passes)', () => {
+    expect(accept([], { c5a: 1, c6: 1, c7: 0 }, { qMin: 0.7 })).toMatchObject({
       accepted: true,
       lowQuality: false,
     });
-    expect(accept([], { c5a: 1, c6: 0.5, c7: 0.4 })).toMatchObject({
+    expect(accept([], { c5a: 1, c6: 0.5, c7: 0.4 }, { qMin: 0.7 })).toMatchObject({
       accepted: false,
       lowQuality: true,
     });

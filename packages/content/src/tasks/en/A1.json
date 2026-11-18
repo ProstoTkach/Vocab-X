@@ -1,0 +1,724 @@
+[
+  {
+    "id": "t4165a144f3dd9997",
+    "lang": "en",
+    "lemma": "cheap",
+    "pos": "adjective",
+    "cefr": "A1",
+    "sentence": "I found a ___ ticket for the bus online.",
+    "answer": "cheap",
+    "distractors": ["loose", "firm", "rigid"],
+    "translation": { "uk": "Я знайшов дешевий квиток на автобус в інтернеті." },
+    "scores": { "c5a": 0.875, "c6": 0.667, "c7": 1, "q": 0.85 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tb68b2ee7a3d81286",
+    "lang": "en",
+    "lemma": "cheap",
+    "pos": "adjective",
+    "cefr": "A1",
+    "sentence": "These notebooks are ___ at only one dollar.",
+    "answer": "cheap",
+    "distractors": ["clean", "smart", "fresh"],
+    "translation": { "uk": "Ці зошити дешеві, коштують лише один долар." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "td03b89ac369c26c7",
+    "lang": "en",
+    "lemma": "cheap",
+    "pos": "adjective",
+    "cefr": "A1",
+    "sentence": "I bought this pen because it was very ___.",
+    "answer": "cheap",
+    "distractors": ["clean", "quiet", "bright"],
+    "translation": { "uk": "Я купив цю ручку, бо вона була дуже дешевою." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t4020ef7d261f3a8a",
+    "lang": "en",
+    "lemma": "cold",
+    "pos": "adjective",
+    "cefr": "A1",
+    "sentence": "This milk is too ___ to drink now.",
+    "answer": "cold",
+    "distractors": ["fresh", "sweet", "clean"],
+    "translation": { "uk": "Це молоко занадто холодне, щоб пити його зараз." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t46cde707dcf3b1e6",
+    "lang": "en",
+    "lemma": "cold",
+    "pos": "adjective",
+    "cefr": "A1",
+    "sentence": "Ice cream is very ___ to eat.",
+    "answer": "cold",
+    "distractors": ["loud", "late", "dark"],
+    "translation": { "uk": "Морозиво дуже холодне, коли його їси." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tec7451de4c2659ad",
+    "lang": "en",
+    "lemma": "cold",
+    "pos": "adjective",
+    "cefr": "A1",
+    "sentence": "Please put on your coat because the wind is ___.",
+    "answer": "cold",
+    "distractors": ["loud", "dark", "fast"],
+    "translation": { "uk": "Будь ласка, одягни пальто, бо вітер холодний." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t62f3995fd7b2d1d6",
+    "lang": "en",
+    "lemma": "drink",
+    "pos": "verb",
+    "cefr": "A1",
+    "sentence": "Children need to ___ milk every day.",
+    "answer": "drink",
+    "distractors": ["read", "write", "paint"],
+    "translation": { "uk": "Дітям потрібно пити молоко щодня." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ted2ab14f7517e648",
+    "lang": "en",
+    "lemma": "drink",
+    "pos": "verb",
+    "cefr": "A1",
+    "sentence": "Cats need to ___ fresh water every day.",
+    "answer": "drink",
+    "distractors": ["wash", "read", "jump"],
+    "translation": { "uk": "Котам потрібно пити свіжу воду щодня." },
+    "scores": { "c5a": 0.857, "c6": 1, "c7": 1, "q": 0.943 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tf1b65615bd30edf8",
+    "lang": "en",
+    "lemma": "drink",
+    "pos": "verb",
+    "cefr": "A1",
+    "sentence": "I want to ___ some water after the game.",
+    "answer": "drink",
+    "distractors": ["wash", "cook", "read"],
+    "translation": { "uk": "Я хочу випити трохи води після гри." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t1a04046c8436314b",
+    "lang": "en",
+    "lemma": "eat",
+    "pos": "verb",
+    "cefr": "A1",
+    "sentence": "Do you want to ___ fish for dinner?",
+    "answer": "eat",
+    "distractors": ["run", "read", "sing"],
+    "translation": { "uk": "Ти хочеш їсти рибу на вечерю?" },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t7670af36cc61b539",
+    "lang": "en",
+    "lemma": "eat",
+    "pos": "verb",
+    "cefr": "A1",
+    "sentence": "I want to ___ an apple.",
+    "answer": "eat",
+    "distractors": ["run", "sing", "jump"],
+    "translation": { "uk": "Я хочу з'їсти яблуко." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tcdf9e6e72a505bc4",
+    "lang": "en",
+    "lemma": "eat",
+    "pos": "verb",
+    "cefr": "A1",
+    "sentence": "Cats like to ___ fish for their dinner.",
+    "answer": "eat",
+    "distractors": ["run", "read", "jump"],
+    "translation": { "uk": "Коти люблять їсти рибу на обід." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t00cfdd275f0796ec",
+    "lang": "en",
+    "lemma": "family",
+    "pos": "noun",
+    "cefr": "A1",
+    "sentence": "My ___ has a brown dog and a cat.",
+    "answer": "family",
+    "distractors": ["school", "pencil", "window"],
+    "translation": { "uk": "У моєї родини є коричневий собака та кіт." },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t527b34932ae8abe0",
+    "lang": "en",
+    "lemma": "family",
+    "pos": "noun",
+    "cefr": "A1",
+    "sentence": "My ___ has four people in it.",
+    "answer": "family",
+    "distractors": ["school", "market", "garden"],
+    "translation": { "uk": "У моїй родині чотири людини." },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t96832b1449d4756f",
+    "lang": "en",
+    "lemma": "family",
+    "pos": "noun",
+    "cefr": "A1",
+    "sentence": "His ___ cooks dinner together every Sunday.",
+    "answer": "family",
+    "distractors": ["window", "pencil", "guitar"],
+    "translation": { "uk": "Його сім'я готує вечерю разом щонеділі." },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t7702d34a77f10325",
+    "lang": "en",
+    "lemma": "friend",
+    "pos": "noun",
+    "cefr": "A1",
+    "sentence": "My best ___ gave me a red book.",
+    "answer": "friend",
+    "distractors": ["table", "lemon", "paper"],
+    "translation": { "uk": "Мій найкращий друг подарував мені червону книгу." },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ta68f83037a0fada2",
+    "lang": "en",
+    "lemma": "friend",
+    "pos": "noun",
+    "cefr": "A1",
+    "sentence": "My best ___ helps me with my homework every day.",
+    "answer": "friend",
+    "distractors": ["table", "market", "winter"],
+    "translation": { "uk": "Мій найкращий друг допомагає мені з домашнім завданням щодня." },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tcc2ca2c2d973ef51",
+    "lang": "en",
+    "lemma": "friend",
+    "pos": "noun",
+    "cefr": "A1",
+    "sentence": "Tom is a very kind ___ to me.",
+    "answer": "friend",
+    "distractors": ["pencil", "window", "summer"],
+    "translation": { "uk": "Том — дуже добрий друг для мене." },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t05173f9830088de3",
+    "lang": "en",
+    "lemma": "happy",
+    "pos": "adjective",
+    "cefr": "A1",
+    "sentence": "The students are ___ because tomorrow is Saturday.",
+    "answer": "happy",
+    "distractors": ["green", "heavy", "round"],
+    "translation": { "uk": "Учні щасливі, тому що завтра субота." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ta9d87def71a4ed6a",
+    "lang": "en",
+    "lemma": "happy",
+    "pos": "adjective",
+    "cefr": "A1",
+    "sentence": "The baby was ___ to get a yellow toy.",
+    "answer": "happy",
+    "distractors": ["heavy", "angry", "empty"],
+    "translation": { "uk": "Дитина була щаслива отримати жовту іграшку." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tdc1a2a47b36bd374",
+    "lang": "en",
+    "lemma": "happy",
+    "pos": "adjective",
+    "cefr": "A1",
+    "sentence": "The girl is very ___ with her new cat.",
+    "answer": "happy",
+    "distractors": ["heavy", "empty", "quiet"],
+    "translation": { "uk": "Дівчинка дуже щаслива зі своїм новим котиком." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t6acb6775e58c48d2",
+    "lang": "en",
+    "lemma": "house",
+    "pos": "noun",
+    "cefr": "A1",
+    "sentence": "Their yellow ___ has a small garden in front.",
+    "answer": "house",
+    "distractors": ["bench", "train", "board"],
+    "translation": { "uk": "Їхній жовтий будинок має маленький сад попереду." },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t876295bd69d59ea0",
+    "lang": "en",
+    "lemma": "house",
+    "pos": "noun",
+    "cefr": "A1",
+    "sentence": "We live in a nice white ___ near the park.",
+    "answer": "house",
+    "distractors": ["table", "water", "paper"],
+    "translation": { "uk": "Ми живемо в гарному білому будинку біля парку." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tb1a54d3f2bc68b44",
+    "lang": "en",
+    "lemma": "house",
+    "pos": "noun",
+    "cefr": "A1",
+    "sentence": "That old ___ has a blue roof.",
+    "answer": "house",
+    "distractors": ["water", "music", "paper"],
+    "translation": { "uk": "У того старого будинку синій дах." },
+    "scores": { "c5a": 0.833, "c6": 1, "c7": 1, "q": 0.933 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t3384c703d652a834",
+    "lang": "en",
+    "lemma": "morning",
+    "pos": "noun",
+    "cefr": "A1",
+    "sentence": "Birds start to sing early in the ___.",
+    "answer": "morning",
+    "distractors": ["corner", "window", "pocket"],
+    "translation": { "uk": "Птахи починають співати рано вранці." },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t81de255076ebb39f",
+    "lang": "en",
+    "lemma": "morning",
+    "pos": "noun",
+    "cefr": "A1",
+    "sentence": "We eat a nice breakfast together every ___.",
+    "answer": "morning",
+    "distractors": ["pencil", "window", "flower"],
+    "translation": { "uk": "Ми разом їмо смачний сніданок щоранку." },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "teb672a8af2bac0b7",
+    "lang": "en",
+    "lemma": "morning",
+    "pos": "noun",
+    "cefr": "A1",
+    "sentence": "We have a math test on Monday ___.",
+    "answer": "morning",
+    "distractors": ["pencil", "window", "corner"],
+    "translation": { "uk": "У нас тест з математики в понеділок вранці." },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tc06f46386616e19b",
+    "lang": "en",
+    "lemma": "read",
+    "pos": "verb",
+    "cefr": "A1",
+    "sentence": "Do you like to ___ a story?",
+    "answer": "read",
+    "distractors": ["jump", "cook", "sing"],
+    "translation": { "uk": "Тобі подобається читати історію?" },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tde7f6ddfb74512e2",
+    "lang": "en",
+    "lemma": "read",
+    "pos": "verb",
+    "cefr": "A1",
+    "sentence": "Please open your book and ___ page four.",
+    "answer": "read",
+    "distractors": ["jump", "sing", "cook"],
+    "translation": { "uk": "Будь ласка, відкрийте свою книгу і прочитайте сторінку чотири." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tf30fc9d897d1c2f3",
+    "lang": "en",
+    "lemma": "read",
+    "pos": "verb",
+    "cefr": "A1",
+    "sentence": "Students must ___ the instructions carefully before the exam.",
+    "answer": "read",
+    "distractors": ["write", "speak", "listen"],
+    "translation": { "uk": "Учні повинні уважно прочитати інструкцію перед іспитом." },
+    "scores": { "c5a": 0.714, "c6": 1, "c7": 1, "q": 0.886 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 3,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t5ae21bb81edc8223",
+    "lang": "en",
+    "lemma": "speak",
+    "pos": "verb",
+    "cefr": "A1",
+    "sentence": "Teacher asks us to ___ loudly in class.",
+    "answer": "speak",
+    "distractors": ["sleep", "laugh", "smile"],
+    "translation": { "uk": "Вчитель просить нас голосно розмовляти в класі." },
+    "scores": { "c5a": 0.857, "c6": 1, "c7": 1, "q": 0.943 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tbe52c44367f0c63e",
+    "lang": "en",
+    "lemma": "speak",
+    "pos": "verb",
+    "cefr": "A1",
+    "sentence": "Please ___ slowly so I can understand you.",
+    "answer": "speak",
+    "distractors": ["jump", "walk", "cook"],
+    "translation": { "uk": "Будь ласка, розмовляй повільно, щоб я міг тебе зрозуміти." },
+    "scores": { "c5a": 0.714, "c6": 1, "c7": 1, "q": 0.886 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tc7a8cfae8e63e357",
+    "lang": "en",
+    "lemma": "speak",
+    "pos": "verb",
+    "cefr": "A1",
+    "sentence": "My friend can ___ two languages.",
+    "answer": "speak",
+    "distractors": ["paint", "throw", "clean"],
+    "translation": { "uk": "Мій друг вміє розмовляти двома мовами." },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tb16f7068a38aa96b",
+    "lang": "en",
+    "lemma": "today",
+    "pos": "adverb",
+    "cefr": "A1",
+    "sentence": "We have no school ___ because it is Sunday.",
+    "answer": "today",
+    "distractors": ["always", "often", "never"],
+    "translation": { "uk": "Сьогодні у нас немає школи, бо неділя." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ted8a9d762b39979d",
+    "lang": "en",
+    "lemma": "today",
+    "pos": "adverb",
+    "cefr": "A1",
+    "sentence": "We are going to the zoo ___ .",
+    "answer": "today",
+    "distractors": ["outside", "upstairs", "everywhere"],
+    "translation": { "uk": "Ми збираємося до зоопарку сьогодні." },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t37924abac9c215a7",
+    "lang": "en",
+    "lemma": "water",
+    "pos": "noun",
+    "cefr": "A1",
+    "sentence": "Fish need clean ___ to live in rivers.",
+    "answer": "water",
+    "distractors": ["paper", "metal", "stone"],
+    "translation": { "uk": "Рибам потрібна чиста вода, щоб жити в річках." },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t6df51b8ea31308d3",
+    "lang": "en",
+    "lemma": "water",
+    "pos": "noun",
+    "cefr": "A1",
+    "sentence": "The thirsty dog drinks cold ___ from the bowl.",
+    "answer": "water",
+    "distractors": ["music", "paper", "money"],
+    "translation": { "uk": "Спраглий собака п'є холодну воду з миски." },
+    "scores": { "c5a": 0.857, "c6": 1, "c7": 1, "q": 0.943 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t89c6d918938220f9",
+    "lang": "en",
+    "lemma": "water",
+    "pos": "noun",
+    "cefr": "A1",
+    "sentence": "Plants need fresh ___ to grow.",
+    "answer": "water",
+    "distractors": ["paper", "music", "shadow"],
+    "translation": { "uk": "Рослинам потрібна свіжа вода, щоб рости." },
+    "scores": { "c5a": 0.6, "c6": 1, "c7": 1, "q": 0.84 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  }
+]

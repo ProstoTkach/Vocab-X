@@ -9,6 +9,7 @@ import {
   parseDuration,
   readJson,
   retryableStatus,
+  networkSafe,
 } from './types';
 
 interface ChatReply {
@@ -48,9 +49,10 @@ export function chatProvider(
   api: keyof typeof APIS,
   model: string,
   apiKey: string,
-  fetchFn: FetchLike = fetch,
+  rawFetch: FetchLike = fetch,
 ): Provider {
   const a: ChatApi = APIS[api];
+  const fetchFn = networkSafe(rawFetch);
   return {
     name: a.name,
     model,

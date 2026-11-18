@@ -1,0 +1,4681 @@
+[
+  {
+    "id": "t159b4a3b5be015a8",
+    "lang": "en",
+    "lemma": "abandon",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Drivers must ___ their cars on the highway if the snow gets too deep.",
+    "answer": "abandon",
+    "distractors": ["collect", "deliver", "borrow"],
+    "translation": {
+      "uk": "Водії повинні покидати свої машини на шоссе, якщо сніг стає занадто глибоким."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t7d4affaea6311117",
+    "lang": "en",
+    "lemma": "abandon",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "If the fire alarm rings, you must ___ the building immediately and go outside.",
+    "answer": "abandon",
+    "distractors": ["decorate", "postpone", "tolerate"],
+    "translation": {
+      "uk": "Якщо запрацює пожежна сигналізація, ви повинні негайно покинути будівлю та вийти на вулицю."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tdc28acf15b671a70",
+    "lang": "en",
+    "lemma": "abandon",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "The sailors had to ___ the sinking ship and swim to the shore.",
+    "answer": "abandon",
+    "distractors": ["inspect", "repair", "overlook"],
+    "translation": { "uk": "Морякам довелося покидати потопаючий корабель і плисти до берега." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t45bcb0453f13d440",
+    "lang": "en",
+    "lemma": "accurate",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "To pass the geography test, you need to draw an ___ map of the country.",
+    "answer": "accurate",
+    "distractors": ["abrupt", "rigid", "hollow"],
+    "translation": {
+      "uk": "Щоб скласти тест з географії, вам потрібно намалювати точну карту країни."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t4ae33fd51a1a77c0",
+    "lang": "en",
+    "lemma": "accurate",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Please use a clock to make sure your timing is ___ during the race.",
+    "answer": "accurate",
+    "distractors": ["rigid", "hollow", "fluent"],
+    "translation": {
+      "uk": "Будь ласка, використовуйте годинник, щоб переконатися, що ваш час є точним під час змагання."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t53e7a4df5cca8876",
+    "lang": "en",
+    "lemma": "accurate",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "You need an ___ map of the forest so you do not get lost.",
+    "answer": "accurate",
+    "distractors": ["ancient", "complex", "flexible"],
+    "translation": { "uk": "Тобі потрібна точна карта лісу, щоб не заблукати." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t0718fad867983885",
+    "lang": "en",
+    "lemma": "acknowledge",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "The teacher had to ___ that the difficult test question had two correct answers.",
+    "answer": "acknowledge",
+    "distractors": ["manufacture", "investigate", "blossom"],
+    "translation": {
+      "uk": "Учитель повинен був визнати, що складне тестове питання мало дві правильні відповіді."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t29b8703a25029be9",
+    "lang": "en",
+    "lemma": "acknowledge",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "The mayor decided to ___ the hard work of the local volunteers.",
+    "answer": "acknowledge",
+    "distractors": ["substitute", "transform", "prohibit"],
+    "translation": { "uk": "Мер вирішив визнати важку працю місцевих волонтерів." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ta45bb42a98322391",
+    "lang": "en",
+    "lemma": "acknowledge",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "She did not even ___ my greeting when I waved at her.",
+    "answer": "acknowledge",
+    "distractors": ["manufacture", "strengthen", "interrupt"],
+    "translation": { "uk": "Вона навіть не відповіла на моє привітання, коли я їй помахав." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t23b58f564b789399",
+    "lang": "en",
+    "lemma": "adequate",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "We need to collect ___ evidence before we can finish our school project.",
+    "answer": "adequate",
+    "distractors": ["rigid", "hollow", "abrupt"],
+    "translation": {
+      "uk": "Нам потрібно зібрати достатньо доказів, перш ніж ми зможемо завершити наш шкільний проєкт."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t95a52855f684916a",
+    "lang": "en",
+    "lemma": "adequate",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Make sure you wear ___ warm clothes for the mountain trip.",
+    "answer": "adequate",
+    "distractors": ["rigid", "hollow", "fluent"],
+    "translation": { "uk": "Переконайся, що ти одяг достатньо теплий одяг для поїздки в гори." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tdb7b2ea3b657f760",
+    "lang": "en",
+    "lemma": "adequate",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Five minutes is ___ time to present your project to the class.",
+    "answer": "adequate",
+    "distractors": ["rigid", "hollow", "steep"],
+    "translation": { "uk": "П'ять хвилин — це достатній час, щоб представити свій проєкт класу." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t5f094d5f70f4cf3e",
+    "lang": "en",
+    "lemma": "algorithm",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The computer scientist wrote a new ___ to sort the long list of names.",
+    "answer": "algorithm",
+    "distractors": ["telescope", "paragraph", "umbrella"],
+    "translation": {
+      "uk": "Комп'ютерний вчений написав новий алгоритм, щоб відсортувати довгий список імен."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tcc363174895a2fab",
+    "lang": "en",
+    "lemma": "algorithm",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The new search ___ helps students find books in the library faster.",
+    "answer": "algorithm",
+    "distractors": ["parameter", "chronicle", "sympathy"],
+    "translation": {
+      "uk": "Новий алгоритм пошуку допомагає учням швидше знаходити книги в бібліотеці."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tf64776ae0de65d79",
+    "lang": "en",
+    "lemma": "algorithm",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The social media ___ determines which videos appear on your feed.",
+    "answer": "algorithm",
+    "distractors": ["foundation", "signature", "hypothesis"],
+    "translation": {
+      "uk": "Алгоритм соціальних мереж визначає, які відео з'являються у вашій стрічці."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t1469a36f4aee13d2",
+    "lang": "en",
+    "lemma": "ambiguous",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "The contract terms were deliberately ___ , leading to a long legal dispute between the two companies.",
+    "answer": "ambiguous",
+    "distractors": ["furious", "lucid", "fragile"],
+    "translation": {
+      "uk": "Умови договору були навмисно неоднозначними, що призвело до тривалої судової суперечки між двома компаніями."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tbe735b9eb89e5a3f",
+    "lang": "en",
+    "lemma": "ambiguous",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "His reply was so ___ that nobody could understand what he actually meant to do.",
+    "answer": "ambiguous",
+    "distractors": ["furious", "delicate", "obsolete"],
+    "translation": {
+      "uk": "Його відповідь була такою неоднозначною, що ніхто не міг зрозуміти, що він насправді збирається робити."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tf68195ff07bffd1a",
+    "lang": "en",
+    "lemma": "ambiguous",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Her final text message was completely ___ , leaving him unsure if she was angry or just joking.",
+    "answer": "ambiguous",
+    "distractors": ["furious", "delicate", "splendid"],
+    "translation": {
+      "uk": "Її останнє текстове повідомлення було абсолютно неоднозначним, через що він не був певний, чи вона сердиться, чи просто жартує."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t14796bc91f1be120",
+    "lang": "en",
+    "lemma": "anticipate",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Travellers should ___ longer security queues at the airport during the holiday season.",
+    "answer": "anticipate",
+    "distractors": ["fabricate", "reprimand", "calculate"],
+    "translation": {
+      "uk": "Мандрівникам варто очікувати довшої черги на перевірку безпеки в аеропорту під час сезону відпусток."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t7bb9d7e5ae97f238",
+    "lang": "en",
+    "lemma": "anticipate",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Experts ___ a significant increase in ticket sales once the summer holidays begin next week.",
+    "answer": "anticipate",
+    "distractors": ["complain", "calculate", "participate"],
+    "translation": {
+      "uk": "Експерти прогнозують значне зростання продажів квитків, коли наступного тижня почнуться літні канікули."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tdfb831378642be1c",
+    "lang": "en",
+    "lemma": "anticipate",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "We did not ___ the heavy traffic on the way to the concert.",
+    "answer": "anticipate",
+    "distractors": ["prohibit", "resemble", "manufacture"],
+    "translation": {
+      "uk": "Ми не передбачали такого інтенсивного руху на дорозі по дорозі на концерт."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t0efd1aa9fc0db480",
+    "lang": "en",
+    "lemma": "approach",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Their creative ___ to teaching mathematics makes lessons much more fun for young students.",
+    "answer": "approach",
+    "distractors": ["reaction", "solution", "condition"],
+    "translation": {
+      "uk": "Їхній творчий підхід до викладання математики робить уроки набагато цікавішими для молодих учнів."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t75875f197abb25c0",
+    "lang": "en",
+    "lemma": "approach",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The scientist explained her innovative ___ to studying marine life in deep oceans.",
+    "answer": "approach",
+    "distractors": ["furniture", "remedy", "interval"],
+    "translation": {
+      "uk": "Вчена пояснила свій інноваційний підхід до вивчення морського життя в глибоких океанах."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tcb446e7348031862",
+    "lang": "en",
+    "lemma": "approach",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The teacher praised her creative ___ to solving the complex math puzzle.",
+    "answer": "approach",
+    "distractors": ["contract", "pension", "vessel"],
+    "translation": {
+      "uk": "Вчитель похвалив її творчий підхід до розв'язання складної математичної головоломки."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t66bc36a3902ffc94",
+    "lang": "en",
+    "lemma": "assume",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "It is unwise to ___ that the train will arrive on time without checking the schedule.",
+    "answer": "assume",
+    "distractors": ["prohibit", "tolerate", "hesitate"],
+    "translation": {
+      "uk": "Нерозумно припускати, що поїзд прибуде вчасно, не перевіривши розклад."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t71651ec1bb7fd21c",
+    "lang": "en",
+    "lemma": "assume",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Do not ___ that the test will be easy just because you studied last night.",
+    "answer": "assume",
+    "distractors": ["hesitate", "formulate", "collaborate"],
+    "translation": {
+      "uk": "Не припускайте, що тест буде легким лише тому, що ви вчилися вчора ввечері."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tfc1f171be9175aae",
+    "lang": "en",
+    "lemma": "assume",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Do not ___ that everyone knows the rules just because they have played this game before.",
+    "answer": "assume",
+    "distractors": ["pretend", "regret", "insist"],
+    "translation": {
+      "uk": "Не припускайте, що всі знають правила лише тому, що вони вже грали в цю гру раніше."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t1061d8bb5facf60a",
+    "lang": "en",
+    "lemma": "automation",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Factory managers hope that increased ___ will speed up production and reduce daily errors.",
+    "answer": "automation",
+    "distractors": ["reputation", "negotiation", "hesitation"],
+    "translation": {
+      "uk": "Керівники заводів сподіваються, що посилена автоматизація прискорить виробництво та зменшить щоденні помилки."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t8540c1579c6ab7c0",
+    "lang": "en",
+    "lemma": "automation",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The bakery introduced full ___ to bake bread overnight without human operators.",
+    "answer": "automation",
+    "distractors": ["foundation", "criticism", "signature"],
+    "translation": {
+      "uk": "Пекарня впровадила повну автоматизацію, щоб випікати хліб усю ніч без операторів-людей."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tf72d9651c5616390",
+    "lang": "en",
+    "lemma": "automation",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The library introduced modern ___ to help students borrow books much faster.",
+    "answer": "automation",
+    "distractors": ["legislation", "negotiation", "jurisdiction"],
+    "translation": {
+      "uk": "Бібліотека запровадила сучасну автоматизацію, щоб допомогти учням брати книги набагато швидше."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t0384d640dfb66c81",
+    "lang": "en",
+    "lemma": "bias",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The judge tried to avoid any ___ while listening to the arguments.",
+    "answer": "bias",
+    "distractors": ["realm", "draft", "chunk"],
+    "translation": {
+      "uk": "Суддя намагався уникати будь-якої упередженості під час прослуховування аргументів."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t608c203fbcc695e4",
+    "lang": "en",
+    "lemma": "bias",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The journalist tried to report the news without any personal ___.",
+    "answer": "bias",
+    "distractors": ["fraction", "revenue", "protocol"],
+    "translation": {
+      "uk": "Журналіст намагався висвітлювати новини без будь-якої особистої упередженості."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t945b864f6a9e4ddc",
+    "lang": "en",
+    "lemma": "bias",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The study failed because the researcher showed clear ___ towards the older group of people.",
+    "answer": "bias",
+    "distractors": ["ratio", "depth", "phase"],
+    "translation": {
+      "uk": "Дослідження провалилося, оскільки дослідник виявив явну упередженість до старшої групи людей."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t3da3028303f03b58",
+    "lang": "en",
+    "lemma": "breach",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Walking into a restricted military zone is a serious ___ of security rules.",
+    "answer": "breach",
+    "distractors": ["vibe", "glimpse", "motion"],
+    "translation": {
+      "uk": "Прохід до забороненої військової зони є серйозним порушенням правил безпеки."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t933e9f71a8441960",
+    "lang": "en",
+    "lemma": "breach",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Sharing the company password is a clear ___ of the new policy.",
+    "answer": "breach",
+    "distractors": ["tribute", "glimpse", "vogue"],
+    "translation": { "uk": "Поширення пароля компанії є явним порушенням нової політики." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tdcbdd2f86daacbcf",
+    "lang": "en",
+    "lemma": "breach",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Entering the laboratory without permission is considered a serious ___ of safety protocols.",
+    "answer": "breach",
+    "distractors": ["pledge", "margin", "custom"],
+    "translation": {
+      "uk": "Проникнення в лабораторію без дозволу вважається серйозним порушенням протоколів безпеки."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t22fa9625d93e12ee",
+    "lang": "en",
+    "lemma": "carbon",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Diamonds are made entirely of pure ___ under extreme heat and pressure.",
+    "answer": "carbon",
+    "distractors": ["marble", "timber", "granite"],
+    "translation": {
+      "uk": "Діаманти складаються повністю з чистого вуглецю за екстремального тепла та тиску."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t2be4875608ede755",
+    "lang": "en",
+    "lemma": "carbon",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Graphite and charcoal are different forms of the chemical element ___ .",
+    "answer": "carbon",
+    "distractors": ["oxygen", "sulfur", "copper"],
+    "translation": {
+      "uk": "Графіт і деревне вугілля є різними формами хімічного елемента вуглецю."
+    },
+    "scores": { "c5a": 0.889, "c6": 1, "c7": 1, "q": 0.956 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tc303098fe82ed05e",
+    "lang": "en",
+    "lemma": "carbon",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Burning fossil fuels releases large amounts of ___ into the sky.",
+    "answer": "carbon",
+    "distractors": ["copper", "granite", "helium"],
+    "translation": { "uk": "Спалювання викопного палива викидає в небо велику кількість вуглецю." },
+    "scores": { "c5a": 0.9, "c6": 1, "c7": 1, "q": 0.96 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t821950c31c64bbc4",
+    "lang": "en",
+    "lemma": "chatbot",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "When I visited the online shop at midnight, a helpful ___ answered my basic delivery questions.",
+    "answer": "chatbot",
+    "distractors": ["desktop", "network", "browser"],
+    "translation": {
+      "uk": "Коли я відвідав інтернет-магазин опівночі, корисний чат-бот відповів на мої базові запитання щодо доставки."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t8cb7b746f586472f",
+    "lang": "en",
+    "lemma": "chatbot",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "I asked the website's ___ for help when my payment failed.",
+    "answer": "chatbot",
+    "distractors": ["prologue", "desktop", "headset"],
+    "translation": {
+      "uk": "Я попросив чат-бота вебсайту про допомогу, коли мій платіж не пройшов."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ta89e689209598b2d",
+    "lang": "en",
+    "lemma": "chatbot",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The online store uses a smart ___ to help customers find products at any time of day.",
+    "answer": "chatbot",
+    "distractors": ["desktop", "network", "browser"],
+    "translation": {
+      "uk": "Інтернет-магазин використовує розумний чат-бот, щоб допомагати клієнтам знаходити товари в будь-який час доби."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t55b3bc38d73012cd",
+    "lang": "en",
+    "lemma": "citizen",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "To vote in the national elections, you must be a registered ___ of this country.",
+    "answer": "citizen",
+    "distractors": ["stranger", "visitor", "partner"],
+    "translation": {
+      "uk": "Щоб голосувати на національних виборах, ви повинні бути зареєстрованим громадянином цієї країни."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tbde267d78ee2ed68",
+    "lang": "en",
+    "lemma": "citizen",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Every adult ___ has the right to vote in local elections.",
+    "answer": "citizen",
+    "distractors": ["pioneer", "stranger", "captive"],
+    "translation": { "uk": "Кожен дорослий громадянин має право голосу на місцевих виборах." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "te5338c30e00c9801",
+    "lang": "en",
+    "lemma": "citizen",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "He received his passport yesterday and is now an official ___ of this country.",
+    "answer": "citizen",
+    "distractors": ["relative", "foreigner", "passenger"],
+    "translation": {
+      "uk": "Він отримав свій паспорт вчора і тепер є офіційним громадянином цієї країни."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t23bc3c46bb32ad4b",
+    "lang": "en",
+    "lemma": "cloud",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "A dark ___ appeared in the sky and it started to rain.",
+    "answer": "cloud",
+    "distractors": ["plant", "stone", "brush"],
+    "translation": { "uk": "Темна хмара з'явилася на небі, і почався дощ." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "td0a2c1d34ee3a3e6",
+    "lang": "en",
+    "lemma": "cloud",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The airplane flew right through a thick ___ and we could not see anything outside.",
+    "answer": "cloud",
+    "distractors": ["paint", "stone", "metal"],
+    "translation": { "uk": "Літак пролетів крізь густу хмару, і ми нічого не бачили ззовні." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tf668dd993a213d84",
+    "lang": "en",
+    "lemma": "cloud",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Looking up, I saw a strange animal shape formed by a single white ___ in the blue sky.",
+    "answer": "cloud",
+    "distractors": ["branch", "shadow", "flight"],
+    "translation": {
+      "uk": "Дивлячись вгору, я побачив дивну форму тварини, утворену однією білою хмарою в синьому небі."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t49d5b86f9dfb13de",
+    "lang": "en",
+    "lemma": "comprehensive",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "The students received a ___ training manual that covers every single aspect of the job.",
+    "answer": "comprehensive",
+    "distractors": ["fragmentary", "superficial", "temporary"],
+    "translation": {
+      "uk": "Студенти отримали вичерпний посібник з тренувань, який охоплює кожен аспект роботи."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t70a47e8ed78a4fd1",
+    "lang": "en",
+    "lemma": "comprehensive",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "The school library provides a ___ collection of books for advanced history students.",
+    "answer": "comprehensive",
+    "distractors": ["temporary", "vulnerable", "stubborn"],
+    "translation": {
+      "uk": "Шкільна бібліотека надає всебічну колекцію книг для учнів, які поглиблено вивчають історію."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "td2aa8e2c25623ea5",
+    "lang": "en",
+    "lemma": "comprehensive",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "The teacher gave us a ___ list of all the grammar rules for the exam.",
+    "answer": "comprehensive",
+    "distractors": ["furious", "ambiguous", "notorious"],
+    "translation": { "uk": "Вчитель дав нам вичерпний список усіх граматичних правил для іспиту." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t14a8965b2d0900b2",
+    "lang": "en",
+    "lemma": "consequence",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Missing the morning bus had one major ___: he arrived late for the important test.",
+    "answer": "consequence",
+    "distractors": ["pretext", "strategy", "hesitation"],
+    "translation": {
+      "uk": "Пропуск ранкового автобуса мав один головний наслідок: він запізнився на важливий тест."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t6f2463e47925f41d",
+    "lang": "en",
+    "lemma": "consequence",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Failing to submit the project on time will be a severe ___ for your final grade.",
+    "answer": "consequence",
+    "distractors": ["beginning", "rehearsal", "instrument"],
+    "translation": {
+      "uk": "Нездача проєкту вчасно стане суворим наслідком для вашої остаточної оцінки."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t7d069c60d3b82643",
+    "lang": "en",
+    "lemma": "consequence",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "He had to face a serious ___ after breaking the school rules.",
+    "answer": "consequence",
+    "distractors": ["ingredient", "bulletin", "metaphor"],
+    "translation": {
+      "uk": "Він змушений був зіткнутися з серйозним наслідком після порушення шкільних правил."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t5d3db481d82d77be",
+    "lang": "en",
+    "lemma": "conservation",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Our biology class focuses on energy ___ to help reduce electricity use at school.",
+    "answer": "conservation",
+    "distractors": ["translation", "description", "permission"],
+    "translation": {
+      "uk": "Наш урок біології присвячений збереженню енергії, щоб допомогти зменшити використання електрики в школі."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t6215c1a32c3cb9de",
+    "lang": "en",
+    "lemma": "conservation",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The local park is raising money for forest ___ to protect the trees and animals.",
+    "answer": "conservation",
+    "distractors": ["resignation", "superstition", "hesitation"],
+    "translation": {
+      "uk": "Місцевий парк збирає кошти на збереження лісу, щоб захистити дерева та тварин."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "td6205ac064c6d693",
+    "lang": "en",
+    "lemma": "conservation",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Water ___ is very important during the dry summer months.",
+    "answer": "conservation",
+    "distractors": ["substitution", "perspective", "transaction"],
+    "translation": { "uk": "Збереження води є дуже важливим протягом посушливих літніх місяців." },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t0417eecbf627c3f2",
+    "lang": "en",
+    "lemma": "controversial",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "The mayor's plan to close the central park caused a ___ debate among local residents.",
+    "answer": "controversial",
+    "distractors": ["harmonious", "beneficial", "predictable"],
+    "translation": {
+      "uk": "План мера закрити центральний парк викликав суперечливу дискусію серед місцевих мешканців."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t53253e9337e3452c",
+    "lang": "en",
+    "lemma": "controversial",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Building a new factory near the river was a ___ decision that upset many citizens.",
+    "answer": "controversial",
+    "distractors": ["monotonous", "spontaneous", "simultaneous"],
+    "translation": {
+      "uk": "Будівництво нового заводу біля річки було суперечливим рішенням, яке розлютило багатьох громадян."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t70967e06fe269a0d",
+    "lang": "en",
+    "lemma": "controversial",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "The decision to ban smartphones during lessons proved to be quite ___ among teenagers.",
+    "answer": "controversial",
+    "distractors": ["sympathetic", "mechanical", "spontaneous"],
+    "translation": {
+      "uk": "Рішення заборонити смартфони під час уроків виявилося досить суперечливим серед підлітків."
+    },
+    "scores": { "c5a": 0.917, "c6": 1, "c7": 1, "q": 0.967 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t657f7a38c36cf799",
+    "lang": "en",
+    "lemma": "corruption",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The police launched a secret investigation into the ___ among local officials.",
+    "answer": "corruption",
+    "distractors": ["furniture", "patience", "reputation"],
+    "translation": {
+      "uk": "Поліція розпочала таємне розслідування щодо корупції серед місцевих чиновників."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "td9588c9ba529bc2a",
+    "lang": "en",
+    "lemma": "corruption",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "An honest police force is essential to stop ___ within the city.",
+    "answer": "corruption",
+    "distractors": ["fraction", "notion", "insight"],
+    "translation": { "uk": "Чесна поліція є важливою для припинення корупції в місті." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tdca6b788adceb8c9",
+    "lang": "en",
+    "lemma": "corruption",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The new mayor promised to fight against ___ in the local government.",
+    "answer": "corruption",
+    "distractors": ["discipline", "heritage", "territory"],
+    "translation": { "uk": "Новий мер пообіцяв боротися з корупцією в місцевій владі." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t325860e13776f7a6",
+    "lang": "en",
+    "lemma": "crisis",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The sudden loss of funding led to a financial ___ for the museum.",
+    "answer": "crisis",
+    "distractors": ["chapter", "pension", "routine"],
+    "translation": { "uk": "Раптова втрата фінансування призвела до фінансової кризи для музею." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tae0c601173b95b30",
+    "lang": "en",
+    "lemma": "crisis",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The hospital faced a severe staffing ___ during the winter months.",
+    "answer": "crisis",
+    "distractors": ["furnace", "chapter", "blanket"],
+    "translation": { "uk": "Лікарня зіткнулася з гострою кадровою кризою в зимові місяці." },
+    "scores": { "c5a": 0.889, "c6": 1, "c7": 1, "q": 0.956 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "td69eaa8af63a4e23",
+    "lang": "en",
+    "lemma": "crisis",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The sudden failure of the water system caused a major public health ___ in the town.",
+    "answer": "crisis",
+    "distractors": ["curtain", "blanket", "package"],
+    "translation": {
+      "uk": "Раптова несправність системи водопостачання спричинила серйозну кризу громадського здоров'я в місті."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t619b9a9bb7324e54",
+    "lang": "en",
+    "lemma": "data",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Please back up all your important ___ to an external hard drive before updating the software.",
+    "answer": "data",
+    "distractors": ["carpet", "shadow", "ticket"],
+    "translation": {
+      "uk": "Будь ласка, збережіть усі свої важливі дані на зовнішній жорсткий диск перед оновленням програмного забезпечення."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t626791fef532083b",
+    "lang": "en",
+    "lemma": "data",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The scientist stored all her research ___ on a secure external hard drive.",
+    "answer": "data",
+    "distractors": ["fame", "dust", "harm"],
+    "translation": {
+      "uk": "Вчена зберегла всі свої дослідницькі дані на безпечному зовнішньому жорсткому диску."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ta9edd7f99c460606",
+    "lang": "en",
+    "lemma": "data",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Students must analyze the collected ___ before writing their science reports.",
+    "answer": "data",
+    "distractors": ["flocks", "grains", "rumors"],
+    "translation": {
+      "uk": "Студенти повинні проаналізувати зібрані дані перед написанням своїх наукових звітів."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t34f848daf5ccf9ed",
+    "lang": "en",
+    "lemma": "deforestation",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Environmental groups are protesting against the massive ___ happening near the mountains.",
+    "answer": "deforestation",
+    "distractors": ["formulation", "legislature", "substance"],
+    "translation": {
+      "uk": "Екологічні групи протестують проти масштабної вирубки лісів, що відбувається біля гір."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ta2834a8f240e924e",
+    "lang": "en",
+    "lemma": "deforestation",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Rapid ___ in the valley destroys the natural habitat of many rare birds.",
+    "answer": "deforestation",
+    "distractors": ["architecture", "constitution", "intervention"],
+    "translation": {
+      "uk": "Швидка вирубка лісів у долині руйнує природне середовище існування багатьох рідкісних птахів."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t0571296cc048aa6f",
+    "lang": "en",
+    "lemma": "deny",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "It is useless to ___ that you broke the window when everyone saw you.",
+    "answer": "deny",
+    "distractors": ["blესი", "gather", "wander"],
+    "translation": { "uk": "Марно заперечувати, що ти розбив вікно, коли всі тебе бачили." },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t66f5ef27736e0a00",
+    "lang": "en",
+    "lemma": "deny",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "The suspect continued to ___ all the charges against him.",
+    "answer": "deny",
+    "distractors": ["wander", "hesitate", "vanish"],
+    "translation": { "uk": "Підозрюваний продовжував заперечувати всі звинувачення проти себе." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tfafcf76d7e2b7cec",
+    "lang": "en",
+    "lemma": "deny",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "The witness refused to ___ the statement she gave to the police yesterday.",
+    "answer": "deny",
+    "distractors": ["borrow", "employ", "repair"],
+    "translation": { "uk": "Свідок відмовилася заперечувати заяву, яку вона дала поліції вчора." },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t07975a3f7ae93288",
+    "lang": "en",
+    "lemma": "disposable",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Please use ___ plates for the large outdoor party today.",
+    "answer": "disposable",
+    "distractors": ["fragile", "portable", "flexible"],
+    "translation": {
+      "uk": "Будь ласка, використовуйте одноразові тарілки для великої вечірки на свіжому повітрі сьогодні."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t3155d48d118458f4",
+    "lang": "en",
+    "lemma": "disposable",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Remember to pack ___ cameras for our school trip next week.",
+    "answer": "disposable",
+    "distractors": ["faulty", "fragile", "hostile"],
+    "translation": {
+      "uk": "Не забудьте взяти одноразові камери для нашої шкільної поїздки наступного тижня."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t3b4f2cc9d390c690",
+    "lang": "en",
+    "lemma": "disposable",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Many medical items in the hospital are ___ to prevent the spread of serious infections.",
+    "answer": "disposable",
+    "distractors": ["vulnerable", "formidable", "sustainable"],
+    "translation": {
+      "uk": "Багато медичних предметів у лікарні є одноразовими для запобігання поширенню серйозних інфекцій."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 3,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t2f02e03c52a8e6b7",
+    "lang": "en",
+    "lemma": "diverse",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "The art club attracts members with ___ talents, ranging from painting to digital design.",
+    "answer": "diverse",
+    "distractors": ["strict", "formal", "idle"],
+    "translation": {
+      "uk": "Мистецький клуб залучає учасників із різноманітними талантами, починаючи від живопису і закінчуючи цифровим дизайном."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tc0350ae1cef6da04",
+    "lang": "en",
+    "lemma": "diverse",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "The modern forest is home to a ___ group of animals and plants.",
+    "answer": "diverse",
+    "distractors": ["frozen", "gentle", "guilty"],
+    "translation": { "uk": "Сучасний ліс є домом для різноманітної групи тварин і рослин." },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "td5f078fa45eb80df",
+    "lang": "en",
+    "lemma": "diverse",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Our school library offers a ___ selection of books for teenagers.",
+    "answer": "diverse",
+    "distractors": ["specific", "frequent", "formal"],
+    "translation": { "uk": "Шкільна бібліотека пропонує різноманітний вибір книг для підлітків." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t61995f4ccaa08c99",
+    "lang": "en",
+    "lemma": "drought",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The long summer ___ dried up all the small rivers in our region.",
+    "answer": "drought",
+    "distractors": ["breeze", "frost", "storm"],
+    "translation": { "uk": "Довга літня посуха висушила всі малі річки в нашому регіоні." },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ta51b65c52321b5f4",
+    "lang": "en",
+    "lemma": "drought",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Farmers had to save water because a severe ___ ruined the planting season.",
+    "answer": "drought",
+    "distractors": ["prospect", "context", "concept"],
+    "translation": {
+      "uk": "Фермерам довелося економити воду, оскільки через сильну посуху сезон посівів був зіпсований."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "td9619951e68bac9a",
+    "lang": "en",
+    "lemma": "drought",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The recent ___ caused many local farms to lose all their wheat crops.",
+    "answer": "drought",
+    "distractors": ["fashion", "horizon", "mystery"],
+    "translation": {
+      "uk": "Нещодавня посуха призвела до того, що багато місцевих ферм втратили весь урожай пшениці."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t669b0929a955dcfe",
+    "lang": "en",
+    "lemma": "election",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Citizens can vote for their preferred candidate in the local ___ this autumn.",
+    "answer": "election",
+    "distractors": ["fraction", "horizon", "pension"],
+    "translation": {
+      "uk": "Громадяни можуть проголосувати за бажаного кандидата на місцевих виборах цієї осені."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t81d34e9a7a331c51",
+    "lang": "en",
+    "lemma": "election",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Citizens will cast their ballots in the upcoming ___ to choose a new mayor.",
+    "answer": "election",
+    "distractors": ["exhibition", "orchestra", "reception"],
+    "translation": {
+      "uk": "Громадяни опустять свої бюлетені на майбутніх виборах, щоб обрати нового мера."
+    },
+    "scores": { "c5a": 0.923, "c6": 1, "c7": 1, "q": 0.969 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tbd2d667709d53a9a",
+    "lang": "en",
+    "lemma": "election",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Citizens gathered in the local community hall to vote in the national ___.",
+    "answer": "election",
+    "distractors": ["fraction", "notion", "context"],
+    "translation": {
+      "uk": "Громадяни зібралися в місцевому громадському залі, щоб проголосувати на національних виборах."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t84640060c72865ed",
+    "lang": "en",
+    "lemma": "emission",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The government introduced a heavy tax on every harmful industrial ___ released into the air.",
+    "answer": "emission",
+    "distractors": ["pretext", "sympathy", "boundary"],
+    "translation": {
+      "uk": "Уряд запровадив високий податок на кожен шкідливий промисловий викид у повітря."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tab4ceb0c477b4e11",
+    "lang": "en",
+    "lemma": "emission",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The strict new law aims to reduce harmful gas ___ from large industrial plants.",
+    "answer": "emissions",
+    "distractors": ["conventions", "fractions", "resolutions"],
+    "translation": {
+      "uk": "Суворий новий закон має на меті зменшити шкідливі викиди газів з великих промислових підприємств."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t708178c91f91efba",
+    "lang": "en",
+    "lemma": "emphasize",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "In his final speech, the director chose to ___ the value of teamwork for our success.",
+    "answer": "emphasize",
+    "distractors": ["accumulate", "distinguish", "administer"],
+    "translation": {
+      "uk": "У своїй заключній промові директор вирішив наголосити на важливості командної роботи для нашого успіху."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ta694d72b0ed78ad6",
+    "lang": "en",
+    "lemma": "emphasize",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "The coach had to ___ the need for daily practice before the big match.",
+    "answer": "emphasize",
+    "distractors": ["postpone", "fascinate", "contemplate"],
+    "translation": {
+      "uk": "Тренеру довелося наголосити на необхідності щоденних тренувань перед важливим матчем."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t6c731b0f36e4587e",
+    "lang": "en",
+    "lemma": "encrypt",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "You should ___ your financial documents before sending them across the public network.",
+    "answer": "encrypt",
+    "distractors": ["postpone", "abandon", "remodel"],
+    "translation": {
+      "uk": "Ви повинні зашифрувати свої фінансові документи перед надсиланням їх через загальну мережу."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t4d6636758a8a0038",
+    "lang": "en",
+    "lemma": "enhance",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Adding some fresh herbs to the soup will greatly ___ its flavor.",
+    "answer": "enhance",
+    "distractors": ["hesitate", "construct", "interrupt"],
+    "translation": { "uk": "Додавання свіжої зелені до супу неабияк покращить його смак." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tec63866bd3d29efc",
+    "lang": "en",
+    "lemma": "enhance",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "She decided to wear silver earrings to ___ her lovely blue dress.",
+    "answer": "enhance",
+    "distractors": ["replace", "abandon", "propose"],
+    "translation": {
+      "uk": "Вона вирішила надіти срібні сережки, щоб підкреслити свою гарну синю сукню."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tf954f42e52442e59",
+    "lang": "en",
+    "lemma": "enhance",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Adding new software features will significantly ___ the user experience on our website.",
+    "answer": "enhance",
+    "distractors": ["withstand", "hesitate", "resemble"],
+    "translation": {
+      "uk": "Додавання нових функцій програмного забезпечення суттєво покращить досвід користувачів на нашому вебсайті."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t5d62a2e57d01cf0a",
+    "lang": "en",
+    "lemma": "evidence",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The police gathered enough physical ___ to prove that the suspect was guilty.",
+    "answer": "evidence",
+    "distractors": ["behavior", "frequency", "procedure"],
+    "translation": {
+      "uk": "Поліція зібрала достатньо фізичних доказів, щоб довести вину підозрюваного."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tf02ea5770711966a",
+    "lang": "en",
+    "lemma": "evidence",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The scientist found strong ___ to support her new theory about plant growth.",
+    "answer": "evidence",
+    "distractors": ["schedule", "audience", "patience"],
+    "translation": {
+      "uk": "Вчена знайшла вагомі докази на підтримку своєї нової теорії про ріст рослин."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tfbafa8cb0a40c47a",
+    "lang": "en",
+    "lemma": "evidence",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The police found clear physical ___ at the scene of the crime.",
+    "answer": "evidence",
+    "distractors": ["remedy", "horizon", "concept"],
+    "translation": { "uk": "Поліція знайшла чіткі фізичні докази на місці злочину." },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t575c14fc40585b2f",
+    "lang": "en",
+    "lemma": "extinction",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Forest destruction is leading many unique island species to sudden ___.",
+    "answer": "extinction",
+    "distractors": ["invention", "production", "attendance"],
+    "translation": {
+      "uk": "Знищення лісів веде багато унікальних острівних видів до раптового вимирання."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t9b8aa2db3b351574",
+    "lang": "en",
+    "lemma": "extinction",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Rapid climate change is driving several rare polar species toward total ___ .",
+    "answer": "extinction",
+    "distractors": ["furniture", "headline", "reception"],
+    "translation": {
+      "uk": "Швидка зміна клімату веде кілька рідкісних полярних видів до повного вимирання."
+    },
+    "scores": { "c5a": 0.909, "c6": 1, "c7": 1, "q": 0.964 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tdec70255c8fdf94e",
+    "lang": "en",
+    "lemma": "extinction",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Human actions are pushing many rare forest birds toward total ___ .",
+    "answer": "extinction",
+    "distractors": ["atmosphere", "reputation", "infrastructure"],
+    "translation": {
+      "uk": "Дії людини штовхають багатьох рідкісних лісових птахів до повного вимирання."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t23ac53271c192114",
+    "lang": "en",
+    "lemma": "flood",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Heavy spring rains caused a major ___ that forced people to leave the valley.",
+    "answer": "flood",
+    "distractors": ["storm", "frost", "drought"],
+    "translation": {
+      "uk": "Сильні весняні дощі спричинили сильну повінь, яка змусила людей покинути долину."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t67c79877f461a196",
+    "lang": "en",
+    "lemma": "flood",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Heavy autumn rains caused a sudden ___ that destroyed the bridge across the river.",
+    "answer": "flood",
+    "distractors": ["storm", "frost", "drought"],
+    "translation": {
+      "uk": "Сильні осінні дощі спричинили раптову повінь, яка зруйнувала міст через річку."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "taefdb67145fbfa32",
+    "lang": "en",
+    "lemma": "flood",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The sudden river ___ forced everyone in the village to move to higher ground.",
+    "answer": "flood",
+    "distractors": ["cliffs", "glance", "shadow"],
+    "translation": {
+      "uk": "Раптова повінь на річці змусила всіх у селі перебратися на вищу місцевість."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t62cec15db5bf2afe",
+    "lang": "en",
+    "lemma": "fluctuate",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Temperatures here can ___ wildly between day and night in the desert.",
+    "answer": "fluctuate",
+    "distractors": ["escalate", "stabilize", "deteriorate"],
+    "translation": { "uk": "Температура тут у пустелі може різко коливатися між днем і ніччю." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "taf1ead894eed3530",
+    "lang": "en",
+    "lemma": "fluctuate",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Ticket prices for flights to popular destinations tend to ___ depending on the booking date.",
+    "answer": "fluctuate",
+    "distractors": ["collaborate", "accumulate", "demonstrate"],
+    "translation": {
+      "uk": "Ціни на квитки на рейси до популярних напрямків мають тенденцію коливатися залежно від дати бронювання."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 3,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t597005d86f756f69",
+    "lang": "en",
+    "lemma": "footprint",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Buying local food helps people lower their carbon ___ significantly.",
+    "answer": "footprint",
+    "distractors": ["blueprint", "breakpoint", "counterpart"],
+    "translation": {
+      "uk": "Купівля місцевих продуктів допомагає людям значно зменшити свій вуглецевий слід."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tbf4472392f9f117c",
+    "lang": "en",
+    "lemma": "footprint",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Using public transport is a great way to reduce your carbon ___ every day.",
+    "answer": "footprint",
+    "distractors": ["workload", "network", "schedule"],
+    "translation": {
+      "uk": "Користування громадським транспортом — це чудовий спосіб щодня зменшувати свій вуглецевий слід."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tef9329214194aa1e",
+    "lang": "en",
+    "lemma": "footprint",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "We need to switch to solar energy to shrink our ecological ___.",
+    "answer": "footprint",
+    "distractors": ["blueprint", "breakthrough", "backbone"],
+    "translation": {
+      "uk": "Нам потрібно перейти на сонячну енергію, щоб зменшити наш екологічний слід."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t23d9d73f370691f0",
+    "lang": "en",
+    "lemma": "freedom",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Living away from her parents gave her the ___ to organize her daily schedule.",
+    "answer": "freedom",
+    "distractors": ["tension", "burden", "pressure"],
+    "translation": {
+      "uk": "Життя окремо від батьків дало їй свободу організовувати свій розпорядок дня."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t48939526510211a1",
+    "lang": "en",
+    "lemma": "freedom",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Moving to her own apartment gave her the ___ to decorate every room as she liked.",
+    "answer": "freedom",
+    "distractors": ["patience", "guidance", "resistance"],
+    "translation": {
+      "uk": "Переїзд до власної квартири дав їй свободу прикрасити кожну кімнату так, як їй подобається."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t8c649165ee6c0b30",
+    "lang": "en",
+    "lemma": "freedom",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Graduating from university gave him the ___ to choose his own career path.",
+    "answer": "freedom",
+    "distractors": ["boredom", "wisdom", "kingdom"],
+    "translation": {
+      "uk": "Закінчення університету дало йому свободу обрати власний кар'єрний шлях."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t2df8bef6bc5e0269",
+    "lang": "en",
+    "lemma": "generate",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "The new solar panels on the roof will ___ enough electricity for the whole house.",
+    "answer": "generate",
+    "distractors": ["consume", "transfer", "maintain"],
+    "translation": {
+      "uk": "Нові сонячні панелі на даху генеруватимуть достатньо електрики для всього будинку."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tb75c60468955865d",
+    "lang": "en",
+    "lemma": "generate",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "The new wind turbines will ___ enough electricity for the whole school.",
+    "answer": "generate",
+    "distractors": ["circulate", "cultivate", "terminate"],
+    "translation": {
+      "uk": "Нові вітрові турбіни вироблятимуть достатньо електроенергії для всієї школи."
+    },
+    "scores": { "c5a": 0.9, "c6": 1, "c7": 1, "q": 0.96 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tebae222d76c21f54",
+    "lang": "en",
+    "lemma": "generate",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Solar panels on the roof will ___ enough power for the entire office building.",
+    "answer": "generate",
+    "distractors": ["tolerate", "cooperate", "hesitate"],
+    "translation": {
+      "uk": "Сонячні панелі на даху генеруватимуть достатньо енергії для всього офісного будівлі."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t4f9f2f744dd8d829",
+    "lang": "en",
+    "lemma": "genuine",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "She was so ___ in her apology that everyone in the room believed she was sorry.",
+    "answer": "genuine",
+    "distractors": ["fragile", "hostile", "abrupt"],
+    "translation": {
+      "uk": "Вона була такою щирою у своєму вибаченні, що кожен у кімнаті повірив, ніби вона шкодує."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t900ab70bc785a806",
+    "lang": "en",
+    "lemma": "genuine",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "She was wearing a ___ leather jacket that she bought at the vintage shop.",
+    "answer": "genuine",
+    "distractors": ["fragile", "hostile", "abrupt"],
+    "translation": {
+      "uk": "Вона була вдягнена в справжню шкіряну куртку, яку купила у вінтажному магазині."
+    },
+    "scores": { "c5a": 0.917, "c6": 1, "c7": 1, "q": 0.967 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tc2912fd391dc2d8c",
+    "lang": "en",
+    "lemma": "genuine",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "He proved that his apology was ___ by helping us fix the broken fence.",
+    "answer": "genuine",
+    "distractors": ["rigid", "hollow", "verbal"],
+    "translation": {
+      "uk": "Він довів, що його вибачення було щирим, допомігши нам полагодити зламаний паркан."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t73f96bf78a3a1180",
+    "lang": "en",
+    "lemma": "government",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The local ___ announced a new plan to build more bike paths through the city.",
+    "answer": "government",
+    "distractors": ["architect", "reception", "threshold"],
+    "translation": {
+      "uk": "Місцевий уряд оголосив новий план будівництва додаткових велодоріжок у місті."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t87773754052e9e05",
+    "lang": "en",
+    "lemma": "government",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The regional ___ launched a new scholarship program for university students.",
+    "answer": "government",
+    "distractors": ["architect", "reception", "signature"],
+    "translation": {
+      "uk": "Регіональний уряд започаткував нову стипендіальну програму для студентів університетів."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tb1c67c1fc2850534",
+    "lang": "en",
+    "lemma": "government",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The national ___ approved a large budget for building new schools across the country.",
+    "answer": "government",
+    "distractors": ["instrument", "landscape", "reputation"],
+    "translation": {
+      "uk": "Національний уряд затвердив великий бюджет на будівництво нових шкіл по всій країні."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tad6d9955a8374f9c",
+    "lang": "en",
+    "lemma": "habitat",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Pollution in the river destroyed the natural ___ of many fish species.",
+    "answer": "habitat",
+    "distractors": ["territory", "landscape", "atmosphere"],
+    "translation": {
+      "uk": "Забруднення в річці знищило природне середовище існування багатьох видів риб."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "td51db4ae6072ee95",
+    "lang": "en",
+    "lemma": "habitat",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Cutting down these trees will destroy the natural ___ of many rare birds.",
+    "answer": "habitat",
+    "distractors": ["catalogue", "sympathy", "chronicle"],
+    "translation": {
+      "uk": "Вирубка цих дерев зруйнує природне середовище існування багатьох рідкісних птахів."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tfbdd4bf0c6461ecf",
+    "lang": "en",
+    "lemma": "habitat",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Polar bears depend on sea ice as an essential ___ for hunting and survival.",
+    "answer": "habitat",
+    "distractors": ["catalogue", "molecule", "pyramid"],
+    "translation": {
+      "uk": "Білі ведмеді залежать від морського льоду як від важливого середовища існування для полювання та виживання."
+    },
+    "scores": { "c5a": 0.923, "c6": 1, "c7": 1, "q": 0.969 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t240acbbd7fe90b86",
+    "lang": "en",
+    "lemma": "hacker",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "A skilled ___ broke into the school database and changed the test schedule.",
+    "answer": "hacker",
+    "distractors": ["janitor", "tenant", "plumber"],
+    "translation": { "uk": "Вмілий хакер зламав шкільну базу даних і змінив розклад тестування." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t8bd865f150c3ee9a",
+    "lang": "en",
+    "lemma": "hacker",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The cyber security team traced the attack back to a notorious ___ operating overseas.",
+    "answer": "hacker",
+    "distractors": ["pioneer", "gardener", "librarian"],
+    "translation": {
+      "uk": "Команда з кібербезпеки відстежила атаку до відомого хакера, який діє за кордоном."
+    },
+    "scores": { "c5a": 0.917, "c6": 0.667, "c7": 1, "q": 0.867 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ta68a62cf2669e7e8",
+    "lang": "en",
+    "lemma": "hacker",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "An unknown ___ managed to breach the security system of the school website.",
+    "answer": "hacker",
+    "distractors": ["baker", "janitor", "lawyer"],
+    "translation": { "uk": "Невідомий хакер зумів зламати систему безпеки шкільного веб-сайту." },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t16939f781f7bd007",
+    "lang": "en",
+    "lemma": "headline",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The bold ___ on the front page of the newspaper told a shocking story about sports.",
+    "answer": "headline",
+    "distractors": ["corridor", "blueprint", "sympathy"],
+    "translation": {
+      "uk": "Жирний заголовок на першій сторінці газети розповідав шокуючу історію про спорт."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t3f521a3fe222991e",
+    "lang": "en",
+    "lemma": "headline",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The shocking ___ on the front page of the newspaper surprised all the readers.",
+    "answer": "headline",
+    "distractors": ["paragraph", "schedule", "signature"],
+    "translation": { "uk": "Шокуючий заголовок на першій сторінці газети здивував усіх читачів." },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tde45b1cecec9bccb",
+    "lang": "en",
+    "lemma": "headline",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The main ___ on the front page of the morning newspaper caught everyone's attention.",
+    "answer": "headline",
+    "distractors": ["biscuit", "blanket", "curtain"],
+    "translation": {
+      "uk": "Головний заголовок на першій шпальті ранкової газети привернув увагу кожного."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t17435ff8fe2d1153",
+    "lang": "en",
+    "lemma": "heatwave",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "During the intense summer ___, local residents stayed indoors with their air conditioning on all day.",
+    "answer": "heatwave",
+    "distractors": ["hurricane", "blizzard", "drought"],
+    "translation": {
+      "uk": "Під час інтенсивної хвилі спеки місцеві жителі весь день залишалися в приміщеннях з увімкненими кондиціонерами."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t39d58c4ea8de44a3",
+    "lang": "en",
+    "lemma": "heatwave",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The sudden ___ caused many people to stay indoors and drink lots of water.",
+    "answer": "heatwave",
+    "distractors": ["downpour", "blizzard", "hurricane"],
+    "translation": {
+      "uk": "Раптова хвиля спеки змусила багатьох людей залишитися в приміщенні та пити багато води."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t8221b379e380bd2e",
+    "lang": "en",
+    "lemma": "heatwave",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The local zoo gave all the animals frozen blocks of fruit to help them survive the harsh summer ___ .",
+    "answer": "heatwave",
+    "distractors": ["landslide", "blizzard", "hurricane"],
+    "translation": {
+      "uk": "Місцевий зоопарк роздав усім тваринам заморожені шматочки фруктів, щоб допомогти їм пережити сувору літню хвилю спеки."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t19d4472f7695d266",
+    "lang": "en",
+    "lemma": "implement",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "The council plans to ___ new recycling rules across all districts starting next month.",
+    "answer": "implement",
+    "distractors": ["abandon", "postpone", "overlook"],
+    "translation": {
+      "uk": "Рада планує впровадити нові правила переробки у всіх районах починаючи з наступного місяця."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ta80c38e1324312c4",
+    "lang": "en",
+    "lemma": "implement",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Our club captain wants to ___ a new training routine before the next big football match.",
+    "answer": "implement",
+    "distractors": ["abandon", "postpone", "criticize"],
+    "translation": {
+      "uk": "Наш капітан команди хоче впровадити новий режим тренувань перед наступним великим футбольним матчем."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tf3db7529da90c27a",
+    "lang": "en",
+    "lemma": "implement",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "The school decided to ___ a new schedule for all students in September.",
+    "answer": "implement",
+    "distractors": ["abandon", "postpone", "overlook"],
+    "translation": { "uk": "Школа вирішила впровадити новий розклад для всіх учнів у вересні." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t39b9ce6fa18203be",
+    "lang": "en",
+    "lemma": "inequality",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Activists marched through the city to protest against growing income ___ between wealthy and poor areas.",
+    "answer": "inequality",
+    "distractors": ["similarity", "popularity", "efficiency"],
+    "translation": {
+      "uk": "Активісти пройшли маршем через місто на знак протесту проти зростаючої нерівності доходів між заможними та бідними районами."
+    },
+    "scores": { "c5a": 0.933, "c6": 1, "c7": 1, "q": 0.973 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t8927fd86b9bd13eb",
+    "lang": "en",
+    "lemma": "inequality",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Economic researchers often analyze wealth ___ across different regions of the country.",
+    "answer": "inequality",
+    "distractors": ["jurisdiction", "infrastructure", "terminology"],
+    "translation": {
+      "uk": "Економічні дослідниці часто аналізують нерівність багатства в різних регіонах країни."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tb9ed43ab7d383568",
+    "lang": "en",
+    "lemma": "inequality",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Social ___ in education creates many problems for teenagers from poor families.",
+    "answer": "inequality",
+    "distractors": ["creativity", "flexibility", "punctuation"],
+    "translation": {
+      "uk": "Соціальна нерівність в освіті створює багато проблем для підлітків із бідних сімей."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t09c37cd304880044",
+    "lang": "en",
+    "lemma": "inevitable",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "With the final exams only a week away, stress among the students feels completely ___.",
+    "answer": "inevitable",
+    "distractors": ["accidental", "beneficial", "fictional"],
+    "translation": {
+      "uk": "Оскільки фінальні іспити вже за тиждень, стрес серед учнів здається абсолютно неминучим."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t859f6b29a094a224",
+    "lang": "en",
+    "lemma": "inevitable",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "With proper planning, serious delays in the railway schedule are not ___.",
+    "answer": "inevitable",
+    "distractors": ["ambiguous", "superficial", "consequential"],
+    "translation": {
+      "uk": "За умови правильного планування серйозні затримки в розкладі залізниці не є неминучими."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "td83c2c486e3561cd",
+    "lang": "en",
+    "lemma": "inevitable",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Getting tired after a ten-mile run is completely ___.",
+    "answer": "inevitable",
+    "distractors": ["beneficial", "respectable", "formidable"],
+    "translation": { "uk": "Втомитися після десятимильної пробіжки — це абсолютно неминуче." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t5f1a2bd1c6ed5a6a",
+    "lang": "en",
+    "lemma": "innovation",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "This new smartphone app is a great technical ___ for blind users.",
+    "answer": "innovation",
+    "distractors": ["superstition", "conspiracy", "humiliation"],
+    "translation": {
+      "uk": "Цей новий додаток для смартфона є чудовою технічною інновацією для незрячих користувачів."
+    },
+    "scores": { "c5a": 0.818, "c6": 1, "c7": 1, "q": 0.927 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t8a951b949a0b26e5",
+    "lang": "en",
+    "lemma": "innovation",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The young engineer received an award for her brilliant ___ in renewable energy technology.",
+    "answer": "innovation",
+    "distractors": ["hesitation", "foundation", "translation"],
+    "translation": {
+      "uk": "Молода інженерка отримала нагороду за свою геніальну інновацію в технології відновлюваної енергії."
+    },
+    "scores": { "c5a": 0.923, "c6": 1, "c7": 1, "q": 0.969 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tfabcc4a162298e40",
+    "lang": "en",
+    "lemma": "innovation",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The students presented an exciting scientific ___ that turns food waste into eco-friendly packaging.",
+    "answer": "innovation",
+    "distractors": ["resignation", "superstition", "jurisdiction"],
+    "translation": {
+      "uk": "Студенти презентували захопливу наукову інновацію, яка перетворює харчові відходи на екологічне пакування."
+    },
+    "scores": { "c5a": 0.923, "c6": 1, "c7": 1, "q": 0.969 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t71dbeed538f799e6",
+    "lang": "en",
+    "lemma": "journalist",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The famous ___ wrote a front-page article about the local election.",
+    "answer": "journalist",
+    "distractors": ["navigator", "sculptor", "statistician"],
+    "translation": {
+      "uk": "Відомий журналіст написав статтю на першій шпальті про місцеві вибори."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ta6285011c78a97b0",
+    "lang": "en",
+    "lemma": "journalist",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The investigative ___ published a detailed report about the city transport budget.",
+    "answer": "journalist",
+    "distractors": ["pedestrian", "spectator", "beneficiary"],
+    "translation": {
+      "uk": "Журналіст-розслідувач опублікував детальний звіт про бюджет міського транспорту."
+    },
+    "scores": { "c5a": 0.9, "c6": 1, "c7": 1, "q": 0.96 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "td47009d0d5dff6ad",
+    "lang": "en",
+    "lemma": "journalist",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The ___ asked the famous actor a difficult question during the press conference.",
+    "answer": "journalist",
+    "distractors": ["architect", "conductor", "pharmacist"],
+    "translation": {
+      "uk": "Журналіст задав відомому актору складне питання під час пресконференції."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t27b8c8ef19a85fc6",
+    "lang": "en",
+    "lemma": "justify",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Can you ___ your absence from the meeting yesterday?",
+    "answer": "justify",
+    "distractors": ["administer", "anticipate", "contemplate"],
+    "translation": { "uk": "Чи можете ви виправдати свою відсутність на вчорашній зустрічі?" },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t28b93aa310bf1952",
+    "lang": "en",
+    "lemma": "justify",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "She tried to ___ her strange behavior by explaining that she was very tired.",
+    "answer": "justify",
+    "distractors": ["transform", "abandon", "collapse"],
+    "translation": {
+      "uk": "Вона намагалася виправдати свою дивну поведінку, пояснивши, що дуже втомилася."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "te56e514553575376",
+    "lang": "en",
+    "lemma": "justify",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "The scientist needed to ___ his unusual research methods to the committee before receiving the grant.",
+    "answer": "justify",
+    "distractors": ["cultivate", "anticipate", "formulate"],
+    "translation": {
+      "uk": "Вченому потрібно було обґрунтувати свої незвичайні методи дослідження комітету перед отриманням гранту."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t40d4e44ac2b5efd3",
+    "lang": "en",
+    "lemma": "law",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Everyone in the country must obey every single ___ passed by parliament.",
+    "answer": "law",
+    "distractors": ["gap", "tip", "cue"],
+    "translation": {
+      "uk": "Кожен у країні повинен дотримуватися кожного прийнятого парламентом закону."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t9daae1f8d3d948bb",
+    "lang": "en",
+    "lemma": "law",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Physics describes every fundamental ___ that governs the movement of objects in the universe.",
+    "answer": "law",
+    "distractors": ["trait", "phase", "clue"],
+    "translation": {
+      "uk": "Фізика описує кожен фундаментальний закон, який керує рухом об'єктів у всесвіті."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tf80ef4f1e0c51ac2",
+    "lang": "en",
+    "lemma": "law",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The government passed a strict ___ that bans the use of plastic bags in all supermarkets.",
+    "answer": "law",
+    "distractors": ["myth", "habit", "debt"],
+    "translation": {
+      "uk": "Уряд ухвалив суворий закон, який забороняє використання пластикових пакетів у всіх супермаркетах."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 3,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t058c8f32a8267493",
+    "lang": "en",
+    "lemma": "misinformation",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Social media sites often contain harmful ___ that confuses voters.",
+    "answer": "misinformation",
+    "distractors": ["malnutrition", "rehabilitation", "superstition"],
+    "translation": {
+      "uk": "Сайти соціальних мереж часто містять шкідливу дезінформацію, яка плутає виборців."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t41f6f8361ee20fcb",
+    "lang": "en",
+    "lemma": "misinformation",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Teachers spend a lot of time helping students to identify ___ on the internet.",
+    "answer": "misinformation",
+    "distractors": ["infrastructure", "jurisdiction", "superstition"],
+    "translation": {
+      "uk": "Вчителі витрачають багато часу, допомагаючи учням виявляти дезінформацію в інтернеті."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "te20ff8ed5ca3ff9e",
+    "lang": "en",
+    "lemma": "misinformation",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "We must check our sources carefully to avoid spreading dangerous ___.",
+    "answer": "misinformation",
+    "distractors": ["infrastructure", "architecture", "temperature"],
+    "translation": {
+      "uk": "Ми маємо ретельно перевіряти наші джерела, щоб уникнути поширення небезпечної дезінформації."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t3a4e7c23e39b4bbc",
+    "lang": "en",
+    "lemma": "negotiate",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Both companies met to ___ a new contract before the deadline.",
+    "answer": "negotiate",
+    "distractors": ["formulate", "orchestrate", "subsidize"],
+    "translation": {
+      "uk": "Обидві компанії зустрілися, щоб домовитися про новий контракт до кінцевого терміну."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t50cff8a932abd658",
+    "lang": "en",
+    "lemma": "negotiate",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "The two teams had to ___ the terms of the agreement before signing it.",
+    "answer": "negotiate",
+    "distractors": ["investigate", "demonstrate", "manufacture"],
+    "translation": {
+      "uk": "Двом командам довелося вести переговори щодо умов угоди перед її підписанням."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t75597abe06f5145d",
+    "lang": "en",
+    "lemma": "negotiate",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "The captain tried to ___ with the hostile group to ensure the safety of the crew.",
+    "answer": "negotiate",
+    "distractors": ["hesitate", "tolerate", "formulate"],
+    "translation": {
+      "uk": "Капітан намагався вести переговори з ворожою групою, щоб забезпечити безпеку екіпажу."
+    },
+    "scores": { "c5a": 0.909, "c6": 0.667, "c7": 1, "q": 0.864 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t03db69d41220ef25",
+    "lang": "en",
+    "lemma": "persuade",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Anna tried to ___ her brother to share his video games with her.",
+    "answer": "persuade",
+    "distractors": ["abandon", "estimate", "undertake"],
+    "translation": { "uk": "Анна намагалася переконати свого брата поділитися з нею відеоіграми." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t59cba5154e283140",
+    "lang": "en",
+    "lemma": "persuade",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Mark tried to ___ his teacher to give them extra time for the project.",
+    "answer": "persuade",
+    "distractors": ["abandon", "calculate", "distribute"],
+    "translation": {
+      "uk": "Марк намагався переконати свого вчителя дати їм додатковий час на проєкт."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tc31a8a2ead2bcc65",
+    "lang": "en",
+    "lemma": "persuade",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Tom tried to ___ his parents to buy him a new bike.",
+    "answer": "persuade",
+    "distractors": ["abandon", "hesitate", "calculate"],
+    "translation": { "uk": "Том намагався переконати своїх батьків купити йому новий велосипед." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t2a70978a15e21707",
+    "lang": "en",
+    "lemma": "policy",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The school has a strict ___ against using phones during class.",
+    "answer": "policy",
+    "distractors": ["chapter", "feather", "stadium"],
+    "translation": {
+      "uk": "У школі діє сувора політика щодо заборони користуватися телефонами під час уроку."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t60c397c7815779a6",
+    "lang": "en",
+    "lemma": "policy",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The museum has a strict ___ that forbids taking photos inside the gallery.",
+    "answer": "policy",
+    "distractors": ["journal", "cabinet", "tension"],
+    "translation": {
+      "uk": "У музеї діє сувора політика, яка забороняє робити фотографії всередині галереї."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t90fe78408c469631",
+    "lang": "en",
+    "lemma": "policy",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The library has a strict ___ regarding silence in the reading rooms.",
+    "answer": "policy",
+    "distractors": ["blanket", "fortune", "gravity"],
+    "translation": { "uk": "У бібліотеці діє сувора політика щодо тиші в читальних залах." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t18ae985a7fe22ac7",
+    "lang": "en",
+    "lemma": "pollution",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Water ___ in the local river makes swimming unsafe during the summer months.",
+    "answer": "pollution",
+    "distractors": ["evolution", "hesitation", "reputation"],
+    "translation": {
+      "uk": "Забруднення води в місцевій річці робить купання небезпечним у літні місяці."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ta69421de1b7c75d9",
+    "lang": "en",
+    "lemma": "pollution",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Factory smoke is the main cause of heavy ___ in this industrial town.",
+    "answer": "pollution",
+    "distractors": ["remedy", "currency", "fraction"],
+    "translation": {
+      "uk": "Заводський дим є основною причиною сильного забруднення в цьому промисловому місті."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "td84e089da9164472",
+    "lang": "en",
+    "lemma": "pollution",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Plastic ___ in the oceans harms many sea animals.",
+    "answer": "pollution",
+    "distractors": ["rebellion", "sympathy", "curtain"],
+    "translation": { "uk": "Забруднення океанів пластиком шкодить багатьом морським тваринам." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t2dd7a5df979f7c56",
+    "lang": "en",
+    "lemma": "priority",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Finishing your homework should be your main ___ today.",
+    "answer": "priority",
+    "distractors": ["frequency", "hesitation", "monument"],
+    "translation": {
+      "uk": "Виконання домашнього завдання має бути твоїм головним пріоритетом сьогодні."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tc2f33757ec3b252c",
+    "lang": "en",
+    "lemma": "priority",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Getting a good night of sleep before the big sports competition is my main ___.",
+    "answer": "priority",
+    "distractors": ["category", "mechanism", "resident"],
+    "translation": {
+      "uk": "Добре виспатися перед великими спортивними змаганнями — мій головний пріоритет."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "td004d44783289b44",
+    "lang": "en",
+    "lemma": "priority",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Passing the final exams is my absolute ___ this semester.",
+    "answer": "priority",
+    "distractors": ["boundary", "capacity", "dilemma"],
+    "translation": {
+      "uk": "Складання фінальних іспитів — мій абсолютний пріоритет цього семестру."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t0f6815fdbcc94f4c",
+    "lang": "en",
+    "lemma": "prompt",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The writing teacher gave the students a short ___ to start their creative story.",
+    "answer": "prompt",
+    "distractors": ["chapter", "context", "fraction"],
+    "translation": {
+      "uk": "Вчитель літератури дав учням коротку підказку, щоб розпочати їхню творчу історію."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t1446de6b0a73c0b6",
+    "lang": "en",
+    "lemma": "prompt",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The art generator gave a helpful ___ for drawing a castle.",
+    "answer": "prompt",
+    "distractors": ["channel", "merit", "horizon"],
+    "translation": { "uk": "Генератор зображень дав корисну підказку для малювання замку." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "te737e1740d1b3a59",
+    "lang": "en",
+    "lemma": "prompt",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Type a detailed ___ into the artificial intelligence tool to get a better image.",
+    "answer": "prompt",
+    "distractors": ["chancellor", "deduction", "friction"],
+    "translation": {
+      "uk": "Введіть детальний запит в інструмент штучного інтелекту, щоб отримати краще зображення."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t13c4fcc1e6a02d9a",
+    "lang": "en",
+    "lemma": "protest",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The citizens organized a silent ___ in the main square to demand better environmental policies.",
+    "answer": "protest",
+    "distractors": ["collapse", "scandal", "disaster"],
+    "translation": {
+      "uk": "Громадяни організували мовчазний протест на головній площі, щоб вимагати кращої екологічної політики."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t8782cc111052a398",
+    "lang": "en",
+    "lemma": "protest",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "A massive ___ was held in the city center against the new tax rules.",
+    "answer": "protest",
+    "distractors": ["curtain", "feather", "basket"],
+    "translation": {
+      "uk": "У центрі міста відбувся масовий протест проти нових податкових правил."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t8e94a5ef9a9c9280",
+    "lang": "en",
+    "lemma": "protest",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The students organized a peaceful ___ outside the main office to demand better meals.",
+    "answer": "protest",
+    "distractors": ["curtain", "factory", "cabinet"],
+    "translation": {
+      "uk": "Студенти організували мирний протест біля головного офісу з вимогою кращого харчування."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t5315e2bf69e03230",
+    "lang": "en",
+    "lemma": "recycle",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Our local community decided to ___ old metal cans into useful garden tools.",
+    "answer": "recycle",
+    "distractors": ["abandon", "borrow", "exchange"],
+    "translation": {
+      "uk": "Наша місцева громада вирішила переробити старі металеві банки на корисні садові інструменти."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t92097d7699d16b3d",
+    "lang": "en",
+    "lemma": "recycle",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Citizens are encouraged to ___ their household waste every single week.",
+    "answer": "recycle",
+    "distractors": ["hesitate", "translate", "calculate"],
+    "translation": { "uk": "Громадян закликають переробляти свої побутові відходи щотижня." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tc95b4420e9cf31cf",
+    "lang": "en",
+    "lemma": "recycle",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Local shops decided to ___ old plastic containers into new shopping bags.",
+    "answer": "recycle",
+    "distractors": ["abandon", "manufacture", "interrupt"],
+    "translation": {
+      "uk": "Місцеві магазини вирішили переробляти старі пластикові контейнери на нові сумки для покупок."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t4e997611d51f30e2",
+    "lang": "en",
+    "lemma": "refugee",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The young ___ started a new life after moving to another country.",
+    "answer": "refugee",
+    "distractors": ["detective", "volunteer", "passenger"],
+    "translation": { "uk": "Молодий біженець почав нове життя після переїзду в іншу країну." },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t9d809bc0e1d701bd",
+    "lang": "en",
+    "lemma": "refugee",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Every registered ___ received free language lessons and temporary housing.",
+    "answer": "refugee",
+    "distractors": ["mechanic", "gardener", "customer"],
+    "translation": {
+      "uk": "Кожен зареєстрований біженець отримав безплатні уроки мови та тимчасове житло."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tc2f1508adcfb1ea9",
+    "lang": "en",
+    "lemma": "refugee",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The young ___ learned the local language quickly to find a job.",
+    "answer": "refugee",
+    "distractors": ["merchant", "athlete", "novice"],
+    "translation": { "uk": "Молодий біженець швидко вивчив місцеву мову, щоб знайти роботу." },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t316acbf623afbea9",
+    "lang": "en",
+    "lemma": "relevant",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Please provide strictly ___ examples that directly support your main argument.",
+    "answer": "relevant",
+    "distractors": ["frequent", "modern", "costly"],
+    "translation": {
+      "uk": "Будь ласка, наведіть суто доречні приклади, які безпосередньо підтверджують ваш головний аргумент."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t9602610fc90e44cc",
+    "lang": "en",
+    "lemma": "relevant",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Make sure your presentation contains only facts that are ___ to the topic.",
+    "answer": "relevant",
+    "distractors": ["flexible", "brilliant", "furious"],
+    "translation": {
+      "uk": "Переконайтеся, що ваша презентація містить лише факти, які є актуальними для теми."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tcfd64cef361eb86a",
+    "lang": "en",
+    "lemma": "relevant",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "The teacher asked us to find facts that were strictly ___ to our history project.",
+    "answer": "relevant",
+    "distractors": ["flexible", "stubborn", "polite"],
+    "translation": {
+      "uk": "Вчитель попросив нас знайти факти, які були суворо доречними для нашого історичного проєкту."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t1ee1e577945c9294",
+    "lang": "en",
+    "lemma": "reluctant",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Anna was ___ to lend her favorite book because she feared it might get lost.",
+    "answer": "reluctant",
+    "distractors": ["furious", "anxious", "cautious"],
+    "translation": {
+      "uk": "Анна неохоче давала свою улюблену книгу, бо боялася, що її можуть загубити."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t2aa34c0afdbcb2ef",
+    "lang": "en",
+    "lemma": "reluctant",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Tom felt surprisingly ___ to leave his cozy room and walk out into the cold rain.",
+    "answer": "reluctant",
+    "distractors": ["anxious", "curious", "jealous"],
+    "translation": {
+      "uk": "Том почувався напрочуд неохоче залишати свою затишну кімнату та виходити під холодний дощ."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tee77f0b6d914dd97",
+    "lang": "en",
+    "lemma": "reluctant",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Mark was very ___ to speak in public because he felt quite nervous.",
+    "answer": "reluctant",
+    "distractors": ["furious", "brilliant", "flexible"],
+    "translation": {
+      "uk": "Марк дуже неохоче виступав на публіці, бо почувався досить знервованим."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t3482dcc7962c1052",
+    "lang": "en",
+    "lemma": "renewable",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Our town decided to use ___ energy from the wind and sun.",
+    "answer": "renewable",
+    "distractors": ["fossil", "nuclear", "thermal"],
+    "translation": {
+      "uk": "Наше містечко вирішило використовувати відновлювану енергію вітру та сонця."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t9197d10cb4cfa45f",
+    "lang": "en",
+    "lemma": "renewable",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Engineers designed the new building to rely entirely on ___ electricity sources.",
+    "answer": "renewable",
+    "distractors": ["supplementary", "beneficial", "subsequent"],
+    "translation": {
+      "uk": "Інженери спроєктували нову будівлю так, щоб вона повністю покладалася на джерела відновлюваної електроенергії."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tb5cc469252775fe5",
+    "lang": "en",
+    "lemma": "renewable",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Scientists are studying how we can capture more ___ energy from the ocean tides.",
+    "answer": "renewable",
+    "distractors": ["deliberate", "formidable", "negligible"],
+    "translation": {
+      "uk": "Вчені вивчають, як ми можемо отримувати більше відновлюваної енергії від океанських припливів."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tbc96a602918cabe5",
+    "lang": "en",
+    "lemma": "resolve",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "The team held a long meeting to ___ the technical issues before the launch.",
+    "answer": "resolve",
+    "distractors": ["abandon", "collapse", "hesitate"],
+    "translation": {
+      "uk": "Команда провела довгу зустріч, щоб розв’язати технічні проблеми перед запусків."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "te3310b9d0a88299c",
+    "lang": "en",
+    "lemma": "resolve",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "The students met with the teacher to ___ the misunderstanding about the project.",
+    "answer": "resolve",
+    "distractors": ["abandon", "postpone", "criticize"],
+    "translation": {
+      "uk": "Учні зустрілися з вчителем, щоб врегулювати непорозуміння щодо проєкту."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tee97c8de3fc8e93b",
+    "lang": "en",
+    "lemma": "resolve",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "The two friends met after class to ___ their disagreement about the school play.",
+    "answer": "resolve",
+    "distractors": ["accumulate", "anticipate", "abandon"],
+    "translation": {
+      "uk": "Двоє друзів зустрілися після уроків, щоб врегулювати свої розбіжності щодо шкільної вистави."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t709e761f6154df96",
+    "lang": "en",
+    "lemma": "significant",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "She made a ___ contribution to the school art exhibition.",
+    "answer": "significant",
+    "distractors": ["reluctant", "deliberate", "mysterious"],
+    "translation": { "uk": "Вона зробила значний внесок у шкільну художню виставку." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "te97183a17a52fdf0",
+    "lang": "en",
+    "lemma": "significant",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "The local museum experienced a ___ drop in visitors during the winter months.",
+    "answer": "significant",
+    "distractors": ["flexible", "primitive", "vulnerable"],
+    "translation": {
+      "uk": "Місцевий музей зазнав значного падіння кількості відвідувачів у зимові місяці."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tfc419f749b31c1a7",
+    "lang": "en",
+    "lemma": "significant",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "The library received a ___ donation of books from an anonymous local writer.",
+    "answer": "significant",
+    "distractors": ["fictional", "temporary", "stubborn"],
+    "translation": {
+      "uk": "Бібліотека отримала значну пожертву книг від анонімного місцевого письменника."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t22f2f5477d50932c",
+    "lang": "en",
+    "lemma": "species",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Scientists discovered a rare ___ of butterfly in the deep forest.",
+    "answer": "species",
+    "distractors": ["habitat", "predator", "instinct"],
+    "translation": { "uk": "Вчені відкрили рідкісний вид метелика в глибокому лісі." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t6805d96722b044a6",
+    "lang": "en",
+    "lemma": "species",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Each newly discovered ___ must be carefully studied by wildlife experts.",
+    "answer": "species",
+    "distractors": ["pension", "tension", "mansion"],
+    "translation": {
+      "uk": "Кожен нововідкритий вид має бути ретельно вивчений фахівцями з дикої природи."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tec31cf33ed8e8ddc",
+    "lang": "en",
+    "lemma": "species",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Biologists study this rare ___ of plant that grows only on high mountain peaks.",
+    "answer": "species",
+    "distractors": ["candidate", "instrument", "monument"],
+    "translation": {
+      "uk": "Біологи вивчають цей рідкісний вид рослини, яка росте лише на високих гірських вершинах."
+    },
+    "scores": { "c5a": 0.923, "c6": 0.667, "c7": 1, "q": 0.869 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t4f9e470860465135",
+    "lang": "en",
+    "lemma": "surveillance",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The guards used strict ___ to keep the airport terminal safe and secure.",
+    "answer": "surveillance",
+    "distractors": ["resemblance", "disturbance", "inheritance"],
+    "translation": {
+      "uk": "Охоронці використовували суворе стеження, щоб забезпечити безпеку термінала аеропорту."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tcac341a07bd3c417",
+    "lang": "en",
+    "lemma": "surveillance",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The store manager increased ___ in the aisles to prevent shoplifting.",
+    "answer": "surveillance",
+    "distractors": ["participation", "architecture", "metabolism"],
+    "translation": {
+      "uk": "Менеджер магазину посилив нагляд у проходах, щоб запобігти крадіжкам."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tdda1c3396849fd2c",
+    "lang": "en",
+    "lemma": "surveillance",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The museum installed new cameras for constant ___ of the valuable paintings.",
+    "answer": "surveillance",
+    "distractors": ["architecture", "decoration", "maintenance"],
+    "translation": {
+      "uk": "Музей встановив нові камери для постійного нагляду за цінними картинами."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t7b0ab7c8eb96730d",
+    "lang": "en",
+    "lemma": "sustainable",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Our local farm uses ___ farming methods to protect the soil for future years.",
+    "answer": "sustainable",
+    "distractors": ["furious", "puzzled", "doubtful"],
+    "translation": {
+      "uk": "Наша місцева ферма використовує екологічно збалансовані методи землеробства, щоб захистити ґрунт на наступні роки."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tb4000ff7aef4b652",
+    "lang": "en",
+    "lemma": "sustainable",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Our company uses ___ energy from the wind and sun to run the factory.",
+    "answer": "sustainable",
+    "distractors": ["furious", "doubtful", "clumsy"],
+    "translation": {
+      "uk": "Наша компанія використовує екологічно збалансовану енергію вітру та сонця для роботи заводу."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tc264b47c87f7ebb7",
+    "lang": "en",
+    "lemma": "sustainable",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "The brand creates ___ fashion using organic cotton and recycled materials.",
+    "answer": "sustainable",
+    "distractors": ["synthetic", "luxurious", "decorative"],
+    "translation": {
+      "uk": "Бренд створює екологічно збалансовану моду, використовуючи органічну бавовну та перероблені матеріали."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t45e46159a6ffb04c",
+    "lang": "en",
+    "lemma": "thorough",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "She made a ___ plan for the project to ensure no important details were missed.",
+    "answer": "thorough",
+    "distractors": ["furious", "doubtful", "anxious"],
+    "translation": {
+      "uk": "Вона склала ґрунтовний план проєкту, щоб переконатися, що жодних важливих деталей не пропущено."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tcf61236c0da8e5bd",
+    "lang": "en",
+    "lemma": "thorough",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "The mechanic did a ___ inspection of the car engine before our long trip.",
+    "answer": "thorough",
+    "distractors": ["casual", "hostile", "abrupt"],
+    "translation": {
+      "uk": "Механік зробив ретельний огляд двигуна автомобіля перед нашою тривалою поїздкою."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tf70880de506c405b",
+    "lang": "en",
+    "lemma": "thorough",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "The police officer did a ___ check of the entire building before leaving.",
+    "answer": "thorough",
+    "distractors": ["friendly", "sleepy", "weathery"],
+    "translation": {
+      "uk": "Поліцейський зробив ретельну перевірку всієї будівлі перед тим, як піти."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t1a08d36c3af905bb",
+    "lang": "en",
+    "lemma": "transparent",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "The window glass was so ___ that we could see the garden clearly through it.",
+    "answer": "transparent",
+    "distractors": ["stubborn", "frequent", "guilty"],
+    "translation": {
+      "uk": "Віконне скло було таким прозорим, що ми чітко бачили через нього сад."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t2724af38504297bb",
+    "lang": "en",
+    "lemma": "transparent",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "The water in this mountain stream is so ___ that you can easily see the small fish swimming.",
+    "answer": "transparent",
+    "distractors": ["stubborn", "ambiguous", "reluctant"],
+    "translation": {
+      "uk": "Вода в цьому гірському струмку така прозора, що можна легко побачити маленьку рибку, яка плаває."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t5f6b0159e3094a18",
+    "lang": "en",
+    "lemma": "transparent",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "The rules of the competition must be completely ___ so every player understands them.",
+    "answer": "transparent",
+    "distractors": ["ambitious", "poisonous", "monotonous"],
+    "translation": {
+      "uk": "Правила змагання мають бути повністю прозорими, щоб кожен гравець їх розумів."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t5ead685836c265d1",
+    "lang": "en",
+    "lemma": "virtual",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "We had our team meeting in a ___ office because everyone was working from home.",
+    "answer": "virtual",
+    "distractors": ["fluent", "stiff", "naive"],
+    "translation": {
+      "uk": "Ми провели нашу командну зустріч у віртуальному офісі, оскільки всі працювали з дому."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tca97900a0e855e03",
+    "lang": "en",
+    "lemma": "virtual",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Our art club held a ___ exhibition where students could show their digital drawings online.",
+    "answer": "virtual",
+    "distractors": ["furious", "jealous", "nervous"],
+    "translation": {
+      "uk": "Наш художній клуб провів віртуальну виставку, де учні могли показати свої цифрові малюнки в інтернеті."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "te35e9ff9b5bff840",
+    "lang": "en",
+    "lemma": "virtual",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Students can explore ancient Rome using a ___ reality headset in history class.",
+    "answer": "virtual",
+    "distractors": ["portable", "furious", "stubborn"],
+    "translation": {
+      "uk": "Учні можуть досліджувати стародавній Рим за допомогою гарнітури віртуальної реальності на уроці історії."
+    },
+    "scores": { "c5a": 0.909, "c6": 1, "c7": 1, "q": 0.964 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t24d2944c98bc1aef",
+    "lang": "en",
+    "lemma": "volunteer",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Each summer, a young ___ helps organize books at the community library.",
+    "answer": "volunteer",
+    "distractors": ["philosopher", "architect", "diplomat"],
+    "translation": {
+      "uk": "Щотриліта у громадській бібліотеці молодий волонтер допомагає сортувати книги."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t41c5dcbac8fc7a4f",
+    "lang": "en",
+    "lemma": "volunteer",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Each animal shelter relies on a dedicated ___ to help feed the rescued dogs.",
+    "answer": "volunteer",
+    "distractors": ["architect", "conductor", "journalist"],
+    "translation": {
+      "uk": "Кожний притулок для тварин покладається на відданого волонтера, який допомагає годувати врятованих собак."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tceb156bcd010e85f",
+    "lang": "en",
+    "lemma": "volunteer",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Each summer, a helpful ___ helps clean up the local park on weekends.",
+    "answer": "volunteer",
+    "distractors": ["mechanic", "carpenter", "librarian"],
+    "translation": {
+      "uk": "Щоліта корисний волонтер допомагає прибирати місцевий парк на вихідних."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t2a45b4bbfdae7114",
+    "lang": "en",
+    "lemma": "vote",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Citizens will ___ in the local election tomorrow.",
+    "answer": "vote",
+    "distractors": ["hide", "sing", "jump"],
+    "translation": { "uk": "Громадяни голосуватимуть на місцевих виборах завтра." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t4ed0b34bb746b28a",
+    "lang": "en",
+    "lemma": "vote",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Every registered adult in the city is expected to ___ for their preferred mayoral candidate on Sunday.",
+    "answer": "vote",
+    "distractors": ["compete", "sue", "collaborate"],
+    "translation": {
+      "uk": "Кожен зареєстрований дорослий у місті має проголосувати за свого улюбленого кандидата на посаду мера в неділю."
+    },
+    "scores": { "c5a": 0.938, "c6": 0.667, "c7": 1, "q": 0.875 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tcf28834a1f0d28d7",
+    "lang": "en",
+    "lemma": "vote",
+    "pos": "verb",
+    "cefr": "B2",
+    "sentence": "Members of the student council will ___ by secret ballot on the new school trip destination.",
+    "answer": "vote",
+    "distractors": ["compete", "object", "participate"],
+    "translation": {
+      "uk": "Члени учнівської ради голосуватимуть таємним голосуванням за нове місце для шкільної поїздки."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 3,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tc0223a2340829d5e",
+    "lang": "en",
+    "lemma": "waste",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "Factories must process toxic ___ before releasing water.",
+    "answer": "waste",
+    "distractors": ["cloud", "metal", "paint"],
+    "translation": { "uk": "Заводи повинні переробляти токсичні відходи перед скиданням води." },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "te786ecafa190d24a",
+    "lang": "en",
+    "lemma": "waste",
+    "pos": "noun",
+    "cefr": "B2",
+    "sentence": "The city council built a new plant to recycle plastic ___.",
+    "answer": "waste",
+    "distractors": ["metal", "glass", "cloth"],
+    "translation": {
+      "uk": "Міська рада побудувала новий завод для переробки пластикових відходів."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t03480583fe473b6c",
+    "lang": "en",
+    "lemma": "widespread",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Because of the ___ flu outbreak last winter, almost half the students in the school stayed home.",
+    "answer": "widespread",
+    "distractors": ["wooden", "silent", "bitter"],
+    "translation": {
+      "uk": "Через поширену епідемію грипу минулої зими майже половина учнів у школі залишилася вдома."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t6ad2f5e462c9c1bd",
+    "lang": "en",
+    "lemma": "widespread",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "There was ___ concern about the new school rules among parents.",
+    "answer": "widespread",
+    "distractors": ["frequent", "constant", "habitual"],
+    "translation": {
+      "uk": "Серед батьків існувало поширене занепокоєння щодо нових шкільних правил."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "te227d575d5dc33ee",
+    "lang": "en",
+    "lemma": "widespread",
+    "pos": "adjective",
+    "cefr": "B2",
+    "sentence": "Heavy rain and strong gales caused ___ damage across the entire region last night.",
+    "answer": "widespread",
+    "distractors": ["fragile", "stubborn", "hostile"],
+    "translation": {
+      "uk": "Сильний дощ та штормові вітри спричинили поширені руйнування по всьому регіону минулої ночі."
+    },
+    "scores": { "c5a": 0.923, "c6": 1, "c7": 1, "q": 0.969 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-120b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  }
+]

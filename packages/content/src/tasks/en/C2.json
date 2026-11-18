@@ -1,0 +1,1890 @@
+[
+  {
+    "id": "t23501dcf21856eec",
+    "lang": "en",
+    "lemma": "acquiesce",
+    "pos": "verb",
+    "cefr": "C2",
+    "sentence": "Although she strongly disagreed with the new company policy, she had to ___ to the decision of the board.",
+    "answer": "acquiesce",
+    "distractors": ["transcend", "fluctuate", "deteriorate"],
+    "translation": {
+      "uk": "Хоча вона рішуче була не згодна з новою політикою компанії, їй довелося підкоритися рішенню ради директорів."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t23a2245e4798aedf",
+    "lang": "en",
+    "lemma": "acquiesce",
+    "pos": "verb",
+    "cefr": "C2",
+    "sentence": "Even though he disliked the contract terms, he decided to ___ after consulting his lawyer.",
+    "answer": "acquiesce",
+    "distractors": ["proliferate", "stagnate", "fluctuate"],
+    "translation": {
+      "uk": "Хоча йому не подобалися умови контракту, він вирішив поступитися після консультації зі своїм адвокатом."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "te84461ede70aa2f6",
+    "lang": "en",
+    "lemma": "acquiesce",
+    "pos": "verb",
+    "cefr": "C2",
+    "sentence": "She decided to ___ to their request only after hours of intense persuasion.",
+    "answer": "acquiesce",
+    "distractors": ["contemplate", "fabricate", "fluctuate"],
+    "translation": {
+      "uk": "Вона вирішила поступитися їхньому проханню лише після годин натхненного переконування."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t0190c4f6b25b5487",
+    "lang": "en",
+    "lemma": "cacophony",
+    "pos": "noun",
+    "cefr": "C2",
+    "sentence": "The old factory emitted a deafening ___ of clanking iron and screeching machinery.",
+    "answer": "cacophony",
+    "distractors": ["hierarchy", "monotony", "symmetry"],
+    "translation": {
+      "uk": "Старий завод видавав оглушливу какофонію з ляскоту заліза та скреготу машин."
+    },
+    "scores": { "c5a": 0.917, "c6": 1, "c7": 1, "q": 0.967 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t3940da139c3fb5f2",
+    "lang": "en",
+    "lemma": "cacophony",
+    "pos": "noun",
+    "cefr": "C2",
+    "sentence": "The sudden ___ of barking dogs and shouting children woke everyone up.",
+    "answer": "cacophony",
+    "distractors": ["monotony", "symmetry", "hierarchy"],
+    "translation": { "uk": "Раптова какофонія з гавкоту собак та криків дітей розбудила всіх." },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tcb480aaac4fbe52d",
+    "lang": "en",
+    "lemma": "cacophony",
+    "pos": "noun",
+    "cefr": "C2",
+    "sentence": "The modern art installation produced a strange ___ of metallic sounds that startled the visitors.",
+    "answer": "cacophony",
+    "distractors": ["symmetry", "monotony", "paradox"],
+    "translation": {
+      "uk": "Сучасна арт-інсталяція видавала дивну какофонію металевих звуків, яка налякала відвідувачів."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t6754d5ae9fdc9655",
+    "lang": "en",
+    "lemma": "capricious",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The artist was known for her ___ moods, often changing the entire concept of a painting at the very last minute.",
+    "answer": "capricious",
+    "distractors": ["meticulous", "monotonous", "negligent"],
+    "translation": {
+      "uk": "Художниця була відома своїми примхливими настроями, часто змінюючи всю концепцію картини в останню хвилину."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t766b01430b598b88",
+    "lang": "en",
+    "lemma": "capricious",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Because of her ___ manager, the project deadlines shifted almost every single day.",
+    "answer": "capricious",
+    "distractors": ["methodical", "pragmatic", "meticulous"],
+    "translation": {
+      "uk": "Через її примхливого керівника терміни проекту змінювалися майже щодня."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tc919b2e21273180b",
+    "lang": "en",
+    "lemma": "capricious",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Due to the ___ nature of the local spring weather, we packed both heavy coats and shorts.",
+    "answer": "capricious",
+    "distractors": ["meticulous", "monotonous", "spacious"],
+    "translation": {
+      "uk": "Через примхливу притулок місцевої весняної погоди ми взяли з собою і теплі куртки, і шорти."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t06042475d1a13828",
+    "lang": "en",
+    "lemma": "circumspect",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Given the sensitive nature of the financial negotiations, the diplomat remained remarkably ___ in every public statement.",
+    "answer": "circumspect",
+    "distractors": ["superficial", "pessimistic", "detrimental"],
+    "translation": {
+      "uk": "З огляду на делікатний характер фінансових переговорів, дипломат залишався напрочуд обачним у кожній публічній заяві."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t7e91e41c3b37ece3",
+    "lang": "en",
+    "lemma": "circumspect",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "An experienced investor must remain ___ when dealing with volatile emerging markets.",
+    "answer": "circumspect",
+    "distractors": ["negligent", "audacious", "impulsive"],
+    "translation": {
+      "uk": "Досвідчений інвестор повинен залишатися обачним під час роботи з нестабільними ринками, що розвиваються."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tef81826d6b0c4f94",
+    "lang": "en",
+    "lemma": "circumspect",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "He was very ___ during the interview, carefully weighing every single word before speaking.",
+    "answer": "circumspect",
+    "distractors": ["enthusiastic", "ostentatious", "melancholic"],
+    "translation": {
+      "uk": "Він був дуже обачним під час інтерв'ю, ретельно зважуючи кожне слово перед тим, як заговорити."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t9211d9fed743ed7d",
+    "lang": "en",
+    "lemma": "conundrum",
+    "pos": "noun",
+    "cefr": "C2",
+    "sentence": "Solving this ecological ___ requires balancing industrial growth with environmental protection.",
+    "answer": "conundrum",
+    "distractors": ["corollary", "paradigm", "catalyst"],
+    "translation": {
+      "uk": "Вирішення цієї складної проблеми екології вимагає балансування промислового зростання та охорони довкілля."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ta7a07ad9349e88e0",
+    "lang": "en",
+    "lemma": "conundrum",
+    "pos": "noun",
+    "cefr": "C2",
+    "sentence": "The detective realized that solving this linguistic ___ would take days of careful archive research.",
+    "answer": "conundrum",
+    "distractors": ["caricature", "hemisphere", "manuscript"],
+    "translation": {
+      "uk": "Детектив зрозумів, що розв'язання цієї лінгвістичної головоломки займе дні ретельних архівних досліджень."
+    },
+    "scores": { "c5a": 0.929, "c6": 1, "c7": 1, "q": 0.971 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tc8688e1a00aa611b",
+    "lang": "en",
+    "lemma": "conundrum",
+    "pos": "noun",
+    "cefr": "C2",
+    "sentence": "The researchers faced a major ___ when their primary data failed to support the main hypothesis.",
+    "answer": "conundrum",
+    "distractors": ["catalyst", "sanctuary", "metaphor"],
+    "translation": {
+      "uk": "Дослідники зіткнулися зі складною проблемою, коли їхні первинні дані не підтвердили головну гіпотезу."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t1456a9bb52e06d30",
+    "lang": "en",
+    "lemma": "disparage",
+    "pos": "verb",
+    "cefr": "C2",
+    "sentence": "The coach warned the players not to ___ their opponents before the big match.",
+    "answer": "disparage",
+    "distractors": ["cultivate", "fluctuate", "articulate"],
+    "translation": {
+      "uk": "Тренер попередив гравців не принижувати своїх супротивників перед важливим матчем."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t9205ddacfa649d39",
+    "lang": "en",
+    "lemma": "disparage",
+    "pos": "verb",
+    "cefr": "C2",
+    "sentence": "It is unwise to ___ your opponents when you are trying to build trust.",
+    "answer": "disparage",
+    "distractors": ["accumulate", "formulate", "articulate"],
+    "translation": {
+      "uk": "Нерозумно принижувати своїх супротивників, коли ви намагаєтеся заслужити довіру."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ta95b1f924316eae7",
+    "lang": "en",
+    "lemma": "disparage",
+    "pos": "verb",
+    "cefr": "C2",
+    "sentence": "It is wrong to ___ your hard-working colleagues just because you want to look better in front of the boss.",
+    "answer": "disparage",
+    "distractors": ["accompany", "contemplate", "manufacture"],
+    "translation": {
+      "uk": "Неправильно принижувати своїх працьовитих колег лише тому, що ви хочете виглядати краще перед начальником."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t49c95b02d78fc62d",
+    "lang": "en",
+    "lemma": "eloquent",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The young activist was so ___ that the entire crowd listened in total silence.",
+    "answer": "eloquent",
+    "distractors": ["monotonous", "cumbersome", "spontaneous"],
+    "translation": {
+      "uk": "Молодий активіст був таким красномовним, що весь натовп слухав у повній тиші."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t73b97ba93604f916",
+    "lang": "en",
+    "lemma": "eloquent",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The writer was so ___ during the interview that all readers bought his new book.",
+    "answer": "eloquent",
+    "distractors": ["fraudulent", "negligent", "triumphant"],
+    "translation": {
+      "uk": "Письменник був таким красномовним під час інтерв'ю, що всі читачі купили його нову книгу."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tf52f49850b71818c",
+    "lang": "en",
+    "lemma": "eloquent",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The lawyer delivered an ___ argument that convinced every member of the jury.",
+    "answer": "eloquent",
+    "distractors": ["ambiguous", "redundant", "negligent"],
+    "translation": {
+      "uk": "Адвокат виголосив красномовну промову, яка переконала кожного члена присяжних."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t07d1a862a95e2b73",
+    "lang": "en",
+    "lemma": "ephemeral",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Many internet trends are completely ___ and are forgotten by next week.",
+    "answer": "ephemeral",
+    "distractors": ["perpetual", "meticulous", "formidable"],
+    "translation": {
+      "uk": "Багато інтернет-трендів є повністю швидкоплинними і забуваються вже наступного тижня."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t5e82a6bd50fdba52",
+    "lang": "en",
+    "lemma": "ephemeral",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Cherry blossoms are famously ___ because their petals fall off after just a few days of spring rain.",
+    "answer": "ephemeral",
+    "distractors": ["meticulous", "substantive", "detrimental"],
+    "translation": {
+      "uk": "Квіти сакури відомі своєю швидкоплинністю, оскільки їхні пелюстки опадають лише після кількох днів весняного дощу."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ta3f1c355535e56fa",
+    "lang": "en",
+    "lemma": "ephemeral",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Sunset colours are wonderfully beautiful, yet deeply ___ as night quickly falls.",
+    "answer": "ephemeral",
+    "distractors": ["formidable", "monotonous", "meticulous"],
+    "translation": {
+      "uk": "Кольори закату дивовижно красиві, але глибоко швидкоплинні, оскільки швидко настає ніч."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t058ed12d23793782",
+    "lang": "en",
+    "lemma": "equanimity",
+    "pos": "noun",
+    "cefr": "C2",
+    "sentence": "Despite the sudden chaos in the office, the manager maintained her usual ___.",
+    "answer": "equanimity",
+    "distractors": ["turbulent", "reluctance", "negligence"],
+    "translation": {
+      "uk": "Незважаючи на раптовий хаос в офісі, менеджерка зберегла свою звичну незворушність."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t60881232508afabd",
+    "lang": "en",
+    "lemma": "equanimity",
+    "pos": "noun",
+    "cefr": "C2",
+    "sentence": "She faced the sudden crisis with remarkable ___ and calm focus.",
+    "answer": "equanimity",
+    "distractors": ["ambiguity", "hostility", "melancholy"],
+    "translation": {
+      "uk": "Вона зустріла раптову кризу з дивовижною незворушністю та спокійною зосередженістю."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ta7faf0b5900020da",
+    "lang": "en",
+    "lemma": "equanimity",
+    "pos": "noun",
+    "cefr": "C2",
+    "sentence": "She handled the unexpected loss of her luggage with surprising ___ and calmly continued her trip.",
+    "answer": "equanimity",
+    "distractors": ["provocation", "jurisdiction", "apprehension"],
+    "translation": {
+      "uk": "Вона сприйняла несподівану втрату багажу з дивовижною незворушністю і спокійно продовжила поїздку."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ta0af231de1c4ea58",
+    "lang": "en",
+    "lemma": "esoteric",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The library basement contained ___ manuscripts that only a couple of historians were allowed to read.",
+    "answer": "esoteric",
+    "distractors": ["consequential", "detrimental", "homogeneous"],
+    "translation": {
+      "uk": "У підвалі бібліотеки зберігалися езотеричні рукописи, читати які дозволялося лише кільком історикам."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "te75d2a13b874d60c",
+    "lang": "en",
+    "lemma": "esoteric",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The professor's lecture on ancient mathematics was so ___ that only two students in the room could follow his arguments.",
+    "answer": "esoteric",
+    "distractors": ["transparent", "superficial", "mainstream"],
+    "translation": {
+      "uk": "Лекція професора з давньої математики була настільки езотеричною, що лише двоє студентів у кімнаті могли стежити за його аргументами."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tfdcd012d816cf83a",
+    "lang": "en",
+    "lemma": "esoteric",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Only a small group of scholars understood the ___ symbols carved on the ancient stone.",
+    "answer": "esoteric",
+    "distractors": ["transparent", "versatile", "reluctant"],
+    "translation": {
+      "uk": "Лише невелика група вчених зрозуміла езотеричні символи, висічені на давньому камені."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t273cb80fbc88ceee",
+    "lang": "en",
+    "lemma": "exacerbate",
+    "pos": "verb",
+    "cefr": "C2",
+    "sentence": "Harsh chemicals in the cleaning product can severely ___ the skin irritation if you do not wear rubber gloves.",
+    "answer": "exacerbate",
+    "distractors": ["accumulate", "extinguish", "anticipate"],
+    "translation": {
+      "uk": "Грубі хімічні речовини в засобі для чищення можуть серйозно загострити подразнення шкіри, якщо ви не одягнете гумові рукавички."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t860c3a20eaaf0e99",
+    "lang": "en",
+    "lemma": "exacerbate",
+    "pos": "verb",
+    "cefr": "C2",
+    "sentence": "Skipping your daily medication will only ___ your chronic cough during the cold winter months.",
+    "answer": "exacerbate",
+    "distractors": ["accumulate", "anticipate", "administer"],
+    "translation": {
+      "uk": "Пропуск щоденного прийому ліків лише загострить ваш хронічний кашель у холодні зимові місяці."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t8c34441c67864663",
+    "lang": "en",
+    "lemma": "exacerbate",
+    "pos": "verb",
+    "cefr": "C2",
+    "sentence": "Scratching your itchy mosquito bites will only ___ the red marks and make them bleed.",
+    "answer": "exacerbate",
+    "distractors": ["accumulate", "anticipate", "administer"],
+    "translation": {
+      "uk": "Розчухування сверблячих укусів комарів лише загострить червоні плідні плями та змусить їх кровоточити."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t38792d023494a3bd",
+    "lang": "en",
+    "lemma": "fastidious",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "She is so ___ about her artwork that she spends three hours just mixing the exact shade of blue.",
+    "answer": "fastidious",
+    "distractors": ["monotonous", "spontaneous", "prestigious"],
+    "translation": {
+      "uk": "Вона настільки прискіплива до своєї творчості, що витрачає три години лише на те, щоб змішати точний відтінок синього."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t5669093e1aff5037",
+    "lang": "en",
+    "lemma": "fastidious",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Because he is so ___ with his grammar, Mark spends an hour checking every single sentence in his essay.",
+    "answer": "fastidious",
+    "distractors": ["furious", "fictitious", "formidable"],
+    "translation": {
+      "uk": "Оскільки він такий прискіпливий до своєї граматики, Марк витрачає годину на перевірку кожного окремого речення у своєму есе."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tde1252d866656db3",
+    "lang": "en",
+    "lemma": "fastidious",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The chef is so ___ about vegetable cuts that every single carrot slice must be the exact same width.",
+    "answer": "fastidious",
+    "distractors": ["monotonous", "spontaneous", "conspicuous"],
+    "translation": {
+      "uk": "Шеф-кухар настільки прискіпливий до нарізки овочів, що кожен шматочок моркви повинен мати абсолютно однакову ширину."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t170848a39af9f08a",
+    "lang": "en",
+    "lemma": "gregarious",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Unlike her quiet brother, Maya is naturally ___ and loves starting conversations with strangers at every party.",
+    "answer": "gregarious",
+    "distractors": ["precarious", "mercenary", "stationary"],
+    "translation": {
+      "uk": "На відміну від свого тихого брата, Мая від природи товариська і любить заводити розмови з незнайомцями на кожній вечірці."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t2dc77d7ed388eccd",
+    "lang": "en",
+    "lemma": "gregarious",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "With her ___ personality, Anna easily becomes the centre of attention in any crowded room.",
+    "answer": "gregarious",
+    "distractors": ["glorious", "gargantuan", "gelatinous"],
+    "translation": {
+      "uk": "Завдяки своїй товариській натурі Анна легко стає центром уваги в будь-якій людній кімнаті."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tae9ba8e807689585",
+    "lang": "en",
+    "lemma": "gregarious",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "She has always been extremely ___ , throwing massive parties every weekend and joining dozens of clubs at school.",
+    "answer": "gregarious",
+    "distractors": ["meticulous", "parsimonious", "pusillanimous"],
+    "translation": {
+      "uk": "Вона завжди була надзвичайно товариською, влаштовуючи велелюдні вечірки щовихідних і вступаючи до десятків клубів у школі."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t0a9f7e9c7a8b0a47",
+    "lang": "en",
+    "lemma": "idiosyncrasy",
+    "pos": "noun",
+    "cefr": "C2",
+    "sentence": "A funny ___ of my teacher is that she always taps her desk twice before answering a question.",
+    "answer": "idiosyncrasy",
+    "distractors": ["jurisdiction", "philanthropy", "intermission"],
+    "translation": {
+      "uk": "Смішна особливість моєї вчительки полягає в тому, що вона завжди двічі постукує по парти перед тим, як відповісти на запитання."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t60286ea47660a43b",
+    "lang": "en",
+    "lemma": "idiosyncrasy",
+    "pos": "noun",
+    "cefr": "C2",
+    "sentence": "One major ___ of our old car is that the radio only turns on when you take a sharp left turn.",
+    "answer": "idiosyncrasy",
+    "distractors": ["jurisdiction", "hypothesis", "metaphor"],
+    "translation": {
+      "uk": "Одна головна особливість нашої старої машини полягає в тому, що радіо вмикається лише тоді, коли ви робите різкий лівий поворот."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t632639694718372e",
+    "lang": "en",
+    "lemma": "idiosyncrasy",
+    "pos": "noun",
+    "cefr": "C2",
+    "sentence": "A strange ___ of my uncle is that he always wears two different coloured socks.",
+    "answer": "idiosyncrasy",
+    "distractors": ["illumination", "interpolation", "imagination"],
+    "translation": {
+      "uk": "Дивною особливістю мого дядька є те, що він завжди носить шкарпетки двох різних кольорів."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t53e1fb229ebea6db",
+    "lang": "en",
+    "lemma": "inexorable",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The scientists watched the ___ approach of the massive storm, knowing they had to evacuate immediately.",
+    "answer": "inexorable",
+    "distractors": ["incredible", "intelligible", "invaluable"],
+    "translation": {
+      "uk": "Вчені спостерігали за невблаганним наближенням величезної бурі, знаючи, що повинні негайно евакуюватися."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t810265a9cf0e09f4",
+    "lang": "en",
+    "lemma": "inexorable",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The team tried to save the old castle from the ___ advance of the sea, but the water finally reached the walls.",
+    "answer": "inexorable",
+    "distractors": ["negligible", "formidable", "vulnerable"],
+    "translation": {
+      "uk": "Команда намагалася врятувати старий замок від невблаганного наступу моря, але вода врешті-решт досягла стін."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tf880977ac82cdfc9",
+    "lang": "en",
+    "lemma": "inexorable",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The ___ march of time waits for no one, reminding us to cherish every single moment.",
+    "answer": "inexorable",
+    "distractors": ["superficial", "beneficial", "detrimental"],
+    "translation": {
+      "uk": "Невблаганний хід часу ні на кого не чекає, нагадуючи нам цінувати кожну окрему мить."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t34eec00745689ef4",
+    "lang": "en",
+    "lemma": "insidious",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The scam was so ___ that even experienced bankers lost their savings before noticing the trap.",
+    "answer": "insidious",
+    "distractors": ["haughty", "feasible", "tenuous"],
+    "translation": {
+      "uk": "Афера була такою підступною, що навіть досвідчені банкіри втратили свої заощадження, перш ніж помітили пастку."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tf10af051c48d2b5a",
+    "lang": "en",
+    "lemma": "insidious",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The illness has an ___ progression, showing almost no symptoms until it is already quite advanced.",
+    "answer": "insidious",
+    "distractors": ["hasty", "docile", "abrupt"],
+    "translation": {
+      "uk": "Ця хвороба має підступний перебіг, майже не виявляючи симптомів, доки вона вже не стане доволі запущеною."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tfb465ac170d41ba0",
+    "lang": "en",
+    "lemma": "insidious",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The software contained an ___ virus that slowly stole personal data without triggering any security alerts.",
+    "answer": "insidious",
+    "distractors": ["haughty", "pompous", "gullible"],
+    "translation": {
+      "uk": "Програма містила підступний вірус, який повільно викрадав особисті дані, не викликаючи жодних сповіщень безпеки."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t39efe96633fd10f5",
+    "lang": "en",
+    "lemma": "juxtapose",
+    "pos": "verb",
+    "cefr": "C2",
+    "sentence": "The modern art museum decided to ___ bright neon lights with dark, gloomy abstract paintings.",
+    "answer": "juxtapose",
+    "distractors": ["intervene", "formulate", "consolidate"],
+    "translation": {
+      "uk": "Музей сучасного мистецтва вирішив зіставити яскраві неонові вогні з темними, похмурими абстрактними картинами."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t6aba96f44e63d655",
+    "lang": "en",
+    "lemma": "juxtapose",
+    "pos": "verb",
+    "cefr": "C2",
+    "sentence": "In her modern sculpture, she decided to ___ rusted scrap metal with smooth polished glass to create a striking contrast.",
+    "answer": "juxtapose",
+    "distractors": ["obliterate", "corroborate", "ameliorate"],
+    "translation": {
+      "uk": "У своїй сучасній скульптурі вона вирішила зіставити заіржавілий брухт із гладким полірованим склом, щоб створити разючий контраст."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t7ecebc97799c2184",
+    "lang": "en",
+    "lemma": "juxtapose",
+    "pos": "verb",
+    "cefr": "C2",
+    "sentence": "During the history lecture, the professor chose to ___ the two distinct political systems to highlight their differences.",
+    "answer": "juxtapose",
+    "distractors": ["collaborate", "fascinate", "orchestrate"],
+    "translation": {
+      "uk": "Під час лекції з історії професор вирішив зіставити дві різні політичні системи, щоб підкреслити їхні відмінності."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t5b9f005e3d77b585",
+    "lang": "en",
+    "lemma": "laconic",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Known for his quiet nature, the detective gave a ___ answer that left everyone wanting more details.",
+    "answer": "laconic",
+    "distractors": ["verbose", "fluent", "eloquent"],
+    "translation": {
+      "uk": "Відомий своєю мовчазною вдачею, детектив дав лаконічну відповідь, через яку всі хотіли почути більше деталей."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ta13346bf1bcd1524",
+    "lang": "en",
+    "lemma": "laconic",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Instead of a long speech, the coach offered a ___ remark that focused entirely on hard work.",
+    "answer": "laconic",
+    "distractors": ["pompous", "feasible", "tenuous"],
+    "translation": {
+      "uk": "Замість довгої промови тренер висловився лаконічно, зосередившись виключно на наполегливій праці."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tf32f680d97a81bc4",
+    "lang": "en",
+    "lemma": "laconic",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "When asked about the difficult exam, his ___ comment was simply that it was over.",
+    "answer": "laconic",
+    "distractors": ["verbose", "haughty", "spurious"],
+    "translation": {
+      "uk": "Коли його запитали про складний іспит, його лаконічним коментарем було лише те, що він закінчився."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t570bbd5bb25e7b62",
+    "lang": "en",
+    "lemma": "magnanimous",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Despite losing the championship by just one point, the captain remained ___ and praised the winning team.",
+    "answer": "magnanimous",
+    "distractors": ["treacherous", "reluctant", "spiteful"],
+    "translation": {
+      "uk": "Попри програш чемпіонату лише в одне очко, капітан залишився великодушним і похвалив команду-переможця."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t940110c2feccba3b",
+    "lang": "en",
+    "lemma": "magnanimous",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "It was truly ___ of the champion to share the prize money with the runner-up who broke her leg.",
+    "answer": "magnanimous",
+    "distractors": ["negligent", "haughty", "tedious"],
+    "translation": {
+      "uk": "Було дуже великодушно з боку чемпіонки розділити призові гроші з учасницею, яка посіла друге місце і зламала ногу."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "td792e06a516ba3a5",
+    "lang": "en",
+    "lemma": "magnanimous",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "It was very ___ of the tennis champion to praise her young opponent's talent after losing the final match.",
+    "answer": "magnanimous",
+    "distractors": ["spurious", "callous", "pompous"],
+    "translation": {
+      "uk": "Було дуже великодушно з боку чемпіонки з тенісу похвалити талант свого юного суперника після поразки у фінальному матчі."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t1ecccbba11b896ad",
+    "lang": "en",
+    "lemma": "meticulous",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Because of her ___ planning, the school science exhibition went off without a single flaw.",
+    "answer": "meticulous",
+    "distractors": ["negligent", "hasty", "erratic"],
+    "translation": {
+      "uk": "Завдяки її ретельному плануванню шкільна наукова виставка пройшла без жодної помилки."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t5fffd96342ad537e",
+    "lang": "en",
+    "lemma": "meticulous",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Thanks to her ___ preparation, every single item in the school science laboratory was properly labeled.",
+    "answer": "meticulous",
+    "distractors": ["erratic", "dubious", "pompous"],
+    "translation": {
+      "uk": "Завдяки її ретельній підготовці кожен предмет у шкільній науковій лабораторії був належним чином підписаний."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tc8f02f45dfa60d60",
+    "lang": "en",
+    "lemma": "meticulous",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The museum curator's ___ restoration of the ancient painting brought back every tiny detail of the original colors.",
+    "answer": "meticulous",
+    "distractors": ["pompous", "spurious", "haughty"],
+    "translation": {
+      "uk": "Ретельна реставрація стародавньої картини, здійснена куратором музею, повернула кожну крихітну деталь оригінальних кольорів."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t547ea6c3550243c0",
+    "lang": "en",
+    "lemma": "obfuscate",
+    "pos": "verb",
+    "cefr": "C2",
+    "sentence": "The politician tried to ___ the simple facts with complex legal terms during the heated debate.",
+    "answer": "obfuscate",
+    "distractors": ["illuminate", "demonstrate", "investigate"],
+    "translation": {
+      "uk": "Політик намагався заплутати прості факти складними юридичними термінами під час гострих дебатів."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tf8ab4b9c9a03cd91",
+    "lang": "en",
+    "lemma": "obfuscate",
+    "pos": "verb",
+    "cefr": "C2",
+    "sentence": "The author used overly complex academic terms to ___ the simple plot of the novel.",
+    "answer": "obfuscate",
+    "distractors": ["illustrate", "reiterate", "commemorate"],
+    "translation": {
+      "uk": "Автор використав надмірно складні академічні терміни, щоб заплутати простий сюжет роману."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tfc24d07670298abb",
+    "lang": "en",
+    "lemma": "obfuscate",
+    "pos": "verb",
+    "cefr": "C2",
+    "sentence": "The software engineer wrote intentionally messy code to ___ the inner workings of the security system.",
+    "answer": "obfuscate",
+    "distractors": ["illustrate", "facilitate", "investigate"],
+    "translation": {
+      "uk": "Програмний інженер написав навмисно заплутаний код, щоб затуманити внутрішню роботу системи безпеки."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t5ecbc06a4f7fe403",
+    "lang": "en",
+    "lemma": "perfunctory",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "She offered a ___ apology, staring at her phone the entire time without showing any genuine regret.",
+    "answer": "perfunctory",
+    "distractors": ["sympathetic", "enthusiastic", "melancholic"],
+    "translation": {
+      "uk": "Вона принесла формальні вибачення, весь час дивлячись у телефон і не виявляючи жодного щирого жалю."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t7145f66ae8be0133",
+    "lang": "en",
+    "lemma": "perfunctory",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "He gave the essay a ___ review before handing it in, missing several obvious spelling mistakes.",
+    "answer": "perfunctory",
+    "distractors": ["meticulous", "exhaustive", "rigorous"],
+    "translation": {
+      "uk": "Він зробив побіжний огляд есе перед тим, як здати його, пропустивши кілька очевидних орфографічних помилок."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tb9c6ae08c0c11b25",
+    "lang": "en",
+    "lemma": "perfunctory",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "She gave the dusty bookshelf a ___ wipe with a dry cloth and walked away.",
+    "answer": "perfunctory",
+    "distractors": ["meticulous", "spontaneous", "monotonous"],
+    "translation": {
+      "uk": "Вона побіжно протерла запилену книжкову полицю сухою ганчіркою і пішла геть."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t330316369d0d00f3",
+    "lang": "en",
+    "lemma": "pragmatic",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Given the strict deadline, the team chose a ___ path that focused only on essential features.",
+    "answer": "pragmatic",
+    "distractors": ["fanciful", "visionary", "utopian"],
+    "translation": {
+      "uk": "З огляду на суворий дедлайн, команда обрала прагматичний шлях, який зосереджувався лише на найважливіших функціях."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tc64831a7bba2cfbc",
+    "lang": "en",
+    "lemma": "pragmatic",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Facing severe financial limits, the team adopted a ___ strategy to finish the project on time.",
+    "answer": "pragmatic",
+    "distractors": ["fanatical", "eccentric", "nostalgic"],
+    "translation": {
+      "uk": "Зіткнувшись із жорсткими фінансовими обмеженнями, команда прийняла прагматичну стратегію, щоб завершити проєкт вчасно."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "td6de888a8d5c0c67",
+    "lang": "en",
+    "lemma": "pragmatic",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Instead of dreaming about impossible goals, the manager took a ___ approach to solve the budget crisis.",
+    "answer": "pragmatic",
+    "distractors": ["fanatical", "visionary", "eccentric"],
+    "translation": {
+      "uk": "Замість того щоб мріяти про неможливі цілі, менеджер застосував прагматичний підхід до вирішення бюджетної кризи."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t38344e2d860c3e72",
+    "lang": "en",
+    "lemma": "quintessential",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "With its narrow cobblestone streets and Gothic spires, the old town is a ___ example of medieval architecture.",
+    "answer": "quintessential",
+    "distractors": ["detrimental", "hypothetical", "transitory"],
+    "translation": {
+      "uk": "З його вузькими брукованими вуличками та готичними шпилями старе місто є найтиповішим прикладом середньовічної архітектури."
+    },
+    "scores": { "c5a": 0.938, "c6": 1, "c7": 1, "q": 0.975 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t5e338720ff3f0643",
+    "lang": "en",
+    "lemma": "quintessential",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "With its red telephone boxes and endless rain, London is often seen as the ___ British city.",
+    "answer": "quintessential",
+    "distractors": ["detrimental", "hypothetical", "monumental"],
+    "translation": {
+      "uk": "З червоними телефонними будками та нескінченним дощем Лондон часто вважають найтиповішим британським містом."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "teb6df4df15544ae6",
+    "lang": "en",
+    "lemma": "quintessential",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "With its rolling green hills and stone walls, the village is a ___ picture of rural life.",
+    "answer": "quintessential",
+    "distractors": ["detrimental", "provincial", "transitory"],
+    "translation": {
+      "uk": "З її пологими зеленими пагорбами та кам'яними стінами це село є найтиповішою картиною сільського життя."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t3d58914139fab8fc",
+    "lang": "en",
+    "lemma": "recalcitrant",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The ___ teenager refused to follow any of the household rules set by his parents.",
+    "answer": "recalcitrant",
+    "distractors": ["magnanimous", "susceptible", "pedantic"],
+    "translation": {
+      "uk": "Непокірний підліток відмовився дотримуватися будь-яких правил у будинку, встановлених його батьками."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t804951aad1bfa4a5",
+    "lang": "en",
+    "lemma": "recalcitrant",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The coach found it difficult to motivate the ___ player who constantly ignored team tactics.",
+    "answer": "recalcitrant",
+    "distractors": ["compliant", "amenable", "obedient"],
+    "translation": {
+      "uk": "Тренеру було важко мотивувати непокірного гравця, який постійно ігнорував командну тактику."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t89ab1cc4c06a9f77",
+    "lang": "en",
+    "lemma": "recalcitrant",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The zookeeper had a hard time moving the ___ donkey back into its enclosure.",
+    "answer": "recalcitrant",
+    "distractors": ["compassionate", "transparent", "magnificent"],
+    "translation": {
+      "uk": "Доглядачеві зоопарку було важко загнати норовливого віслюка назад у вольєр."
+    },
+    "scores": { "c5a": 0.917, "c6": 0.667, "c7": 1, "q": 0.867 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t255b1080d92a3247",
+    "lang": "en",
+    "lemma": "scrupulous",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The translation team was ___ in checking every single historical term to ensure absolute accuracy.",
+    "answer": "scrupulous",
+    "distractors": ["spacious", "audacious", "fallacious"],
+    "translation": {
+      "uk": "Команда перекладачів була сумлінною у перевірці кожного історичного терміна, щоб забезпечити абсолютну точність."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t6995dfb05e57ba1d",
+    "lang": "en",
+    "lemma": "scrupulous",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "She is extremely ___ when checking every single line of the financial report for tiny errors.",
+    "answer": "scrupulous",
+    "distractors": ["spacious", "spontaneous", "suspicious"],
+    "translation": {
+      "uk": "Вона надзвичайно сумлінна, коли перевіряє кожен рядок фінансового звіту на наявність крихітних помилок."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tca94a7eff7ed1084",
+    "lang": "en",
+    "lemma": "scrupulous",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The old watchmaker was completely ___ in his work, cleaning every tiny gear with extreme care.",
+    "answer": "scrupulous",
+    "distractors": ["monotonous", "spontaneous", "ambiguous"],
+    "translation": {
+      "uk": "Старий годинникар був абсолютно сумлінним у своїй роботі, очищаючи кожну крихітну шестерню з надзвичайною турботою."
+    },
+    "scores": { "c5a": 0.933, "c6": 1, "c7": 1, "q": 0.973 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t466110bca4bdff19",
+    "lang": "en",
+    "lemma": "serendipity",
+    "pos": "noun",
+    "cefr": "C2",
+    "sentence": "Finding the rare book on the dusty shelf after all these years felt like pure ___.",
+    "answer": "serendipity",
+    "distractors": ["stratagem", "sanctuary", "speculation"],
+    "translation": {
+      "uk": "Знайти рідкісну книгу на запиленій полиці після всіх цих років здавалося чистим щасливим збігом обставин."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t47f7ee24ff5fa0e9",
+    "lang": "en",
+    "lemma": "serendipity",
+    "pos": "noun",
+    "cefr": "C2",
+    "sentence": "By pure ___, they discovered the hidden manuscript while looking for old photo albums.",
+    "answer": "serendipity",
+    "distractors": ["solitude", "rectitude", "magnitude"],
+    "translation": {
+      "uk": "За щасливою випадковістю вони виявили прихований рукопис, шукаючи старі фотоальбоми."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t52b6b84b4539da0e",
+    "lang": "en",
+    "lemma": "serendipity",
+    "pos": "noun",
+    "cefr": "C2",
+    "sentence": "It was pure ___ that brought the two old school friends to the same quiet café after twenty years apart.",
+    "answer": "serendipity",
+    "distractors": ["melancholy", "jurisdiction", "fluctuation"],
+    "translation": {
+      "uk": "Це була чиста щаслива випадковість, яка звела двох старих шкільних друзів у тому ж тихому кафе через двадцять років розлуки."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t4065af74571d5aff",
+    "lang": "en",
+    "lemma": "sycophant",
+    "pos": "noun",
+    "cefr": "C2",
+    "sentence": "Everyone in the office knew him as a hopeless ___ who constantly flattered the director just to get promoted.",
+    "answer": "sycophant",
+    "distractors": ["beneficiary", "philanthropist", "malefactor"],
+    "translation": {
+      "uk": "Кожен в офісі знав його як безнадійного підлабузника, який постійно лестив директору лише заради підвищення."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t4506a2f27090d165",
+    "lang": "en",
+    "lemma": "sycophant",
+    "pos": "noun",
+    "cefr": "C2",
+    "sentence": "The ambitious young manager was known as a shameless ___ who always agreed with the boss.",
+    "answer": "sycophant",
+    "distractors": ["speculator", "saboteur", "statistician"],
+    "translation": {
+      "uk": "Амбітний молодий менеджер був відомий як безсоромний підлабузник, який завжди погоджувався з шефом."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t6f88e21e4dd55bad",
+    "lang": "en",
+    "lemma": "sycophant",
+    "pos": "noun",
+    "cefr": "C2",
+    "sentence": "He acts like a mere ___ whenever the senior director enters the meeting room.",
+    "answer": "sycophant",
+    "distractors": ["pendant", "occupant", "inhabitant"],
+    "translation": {
+      "uk": "Він поводиться як звичайний підлабузник щоразу, коли старший директор заходить до залу засідань."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t12fd527fb8c44640",
+    "lang": "en",
+    "lemma": "tenacious",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "The detective had a ___ approach to solving old crimes, refusing to give up even when all clues disappeared.",
+    "answer": "tenacious",
+    "distractors": ["spontaneous", "superficial", "hazardous"],
+    "translation": {
+      "uk": "Детектив мав наполегливий підхід до розслідування старих злочинів, відмовляючись здаватися навіть тоді, коли всі докази зникали."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t52d7b5a1ad9cd890",
+    "lang": "en",
+    "lemma": "tenacious",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Thanks to her ___ efforts, the school finally managed to open a new science laboratory.",
+    "answer": "tenacious",
+    "distractors": ["ambiguous", "superfluous", "conspicuous"],
+    "translation": {
+      "uk": "Завдяки її наполегливим зусиллям школі нарешті вдалося відкрити нову наукову лабораторію."
+    },
+    "scores": { "c5a": 1, "c6": 0.333, "c7": 1, "q": 0.8 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 2,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t9598d51f090bd506",
+    "lang": "en",
+    "lemma": "tenacious",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Despite facing many setbacks, the young researcher showed ___ determination to finish her thesis.",
+    "answer": "tenacious",
+    "distractors": ["tumultuous", "treacherous", "tangible"],
+    "translation": {
+      "uk": "Незважаючи на численні невдачі, молода дослідниця виявила наполегливу рішучість завершити свою дисертацію."
+    },
+    "scores": { "c5a": 1, "c6": 0.667, "c7": 1, "q": 0.9 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "t3ff66b02784c05eb",
+    "lang": "en",
+    "lemma": "ubiquitous",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Plastic bags have become ___ in modern cities, causing serious environmental problems everywhere.",
+    "answer": "ubiquitous",
+    "distractors": ["unanimous", "unilateral", "utilitarian"],
+    "translation": {
+      "uk": "Пластикові пакети стали повсюдними в сучасних містах, викликаючи серйозні екологічні проблеми скрізь."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "ta637df392a913d1a",
+    "lang": "en",
+    "lemma": "ubiquitous",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Digital screens have become ___ in modern classrooms, changing how students learn every day.",
+    "answer": "ubiquitous",
+    "distractors": ["superfluous", "conspicuous", "ambiguous"],
+    "translation": {
+      "uk": "Цифрові екрани стали повсюдними в сучасних класах, змінюючи те, як учні навчаються щодня."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  },
+  {
+    "id": "tb73d5fa334fa03e0",
+    "lang": "en",
+    "lemma": "ubiquitous",
+    "pos": "adjective",
+    "cefr": "C2",
+    "sentence": "Free Wi-Fi networks have become ___ in modern cities, so people can connect to the internet almost anywhere.",
+    "answer": "ubiquitous",
+    "distractors": ["ambiguous", "monotonous", "spontaneous"],
+    "translation": {
+      "uk": "Безплатні мережі Wi-Fi стали повсюдними в сучасних містах, тому люди можуть підключатися до інтернету майже скрізь."
+    },
+    "scores": { "c5a": 1, "c6": 1, "c7": 1, "q": 1 },
+    "meta": {
+      "generator": "gemini-3.5-flash-lite",
+      "solver": "openai/gpt-oss-20b",
+      "judge": "gemini-3.5-flash-lite",
+      "attempts": 1,
+      "date": "2026-11-18"
+    }
+  }
+]

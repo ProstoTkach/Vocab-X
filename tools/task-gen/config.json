@@ -3,10 +3,10 @@
   "roles": {
     "generator": {
       "provider": "gemini",
-      "model": "gemini-3.5-flash",
+      "model": "gemini-3.5-flash-lite",
       "temperature": 0.8,
       "maxTokens": 4096,
-      "extra": { "thinkingConfig": { "thinkingLevel": "low" } }
+      "extra": {}
     },
     "judge": {
       "provider": "gemini",
@@ -20,29 +20,63 @@
       "model": "openai/gpt-oss-120b",
       "temperature": 0,
       "maxTokens": 1024,
-      "extra": { "reasoning_effort": "low", "include_reasoning": false }
+      "extra": {
+        "reasoning_effort": "low",
+        "include_reasoning": false
+      }
     }
   },
   "limits": {
     "gemini:gemini-3.5-flash": {
       "rpm": 10,
-      "rpd": 1500,
-      "tpm": 1000000,
+      "rpd": 20,
+      "tpm": 250000,
       "resetTz": "America/Los_Angeles"
     },
     "gemini:gemini-3.5-flash-lite": {
-      "rpm": 15,
-      "rpd": 1500,
-      "tpm": 1000000,
+      "rpm": 12,
+      "rpd": 500,
+      "tpm": 250000,
       "resetTz": "America/Los_Angeles"
     },
-    "groq:openai/gpt-oss-120b": { "rpm": 30, "rpd": 1000, "tpm": 8000, "tpd": 200000 },
-    "groq:openai/gpt-oss-20b": { "rpm": 30, "rpd": 1000, "tpm": 8000, "tpd": 200000 },
-    "groq:qwen/qwen3.8-27b": { "rpm": 30, "rpd": 1000, "tpm": 8000, "tpd": 200000 },
-    "openrouter:*": { "rpm": 20, "rpd": 50 }
+    "groq:openai/gpt-oss-120b": {
+      "rpm": 30,
+      "rpd": 1000,
+      "tpm": 8000,
+      "tpd": 200000
+    },
+    "groq:openai/gpt-oss-20b": {
+      "rpm": 30,
+      "rpd": 1000,
+      "tpm": 8000,
+      "tpd": 200000
+    },
+    "groq:qwen/qwen3.8-27b": {
+      "rpm": 30,
+      "rpd": 1000,
+      "tpm": 8000,
+      "tpd": 200000
+    },
+    "openrouter:*": {
+      "rpm": 20,
+      "rpd": 50
+    },
+    "gemini:gemma-4-31b-it": {
+      "rpm": 30,
+      "rpd": 14400,
+      "tpm": 16000,
+      "resetTz": "America/Los_Angeles"
+    }
   },
-  "batch": { "generator": 5, "judge": 10, "solver": 10 },
+  "batch": {
+    "generator": 5,
+    "judge": 10,
+    "solver": 10
+  },
   "variants": 3,
   "solverRuns": 2,
-  "retry": { "max": 6, "baseDelayMs": 5000 }
+  "retry": {
+    "max": 6,
+    "baseDelayMs": 5000
+  }
 }

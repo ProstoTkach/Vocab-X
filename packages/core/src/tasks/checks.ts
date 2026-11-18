@@ -5,7 +5,7 @@ import { READING_LEVELS, READING_PARAMS } from '../config/params';
 import { TASK_PARAMS } from '../config/tasks';
 import { baseNormalize, type LanguageAdapter } from '../language';
 import type { Word } from '../model';
-import { bandOfCefr, type Lexicon } from '../reading/lexicon';
+import { bandOfCefr, bandOfLemma, OFF_LIST, type Lexicon } from '../reading/lexicon';
 import { type LemmaStat, profileText } from '../reading/profile';
 import { clozeOf } from '../sentence';
 import { fillGap, GAP, type GapTask } from './model';
@@ -152,6 +152,10 @@ export interface DistractorCheck {
   /** |ln(rank / answer's rank)|; Infinity when either is unranked. */
   logRatio: number;
   rankOk: boolean;
+  /** Band (1–6 for A1–C2, 7 off the list) of the distractor's lemma. */
+  band: number;
+  /** Not below the answer's band (minus `levelSlack`): same level or harder. */
+  levelOk: boolean;
   /** Shares a translation with the card's word in the decks. */
   synonym: boolean;
 }
@@ -160,6 +164,7 @@ export interface DistractorScore {
   /** C6 (the deterministic part) in [0, 1]: share of distractors with rankOk and not synonym. */
   score: number;
   answerRank: number;
+  answerBand: number;
   distractors: DistractorCheck[];
 }
 
@@ -190,9 +195,14 @@ export interface DistractorContext {
   /** From `translationIndex` over the built-in decks. */
   translations: ReadonlyMap<string, ReadonlySet<string>>;
   delta?: number;
+  /** Levels a distractor may be below the answer (default `TASK_PARAMS.levelSlack`). */
+  levelSlack?: number;
 }
 
-/** C6: distractors about as frequent as the answer and not its synonyms by translation. */
+/**
+ * C6: distractors about as frequent as the answer, of the same CEFR level or harder (owner,
+ * T3: "adequate" with "sweet, purple, fragile" is too easy), and not its synonyms by translation.
+ */
 export function distractorScore(
   task: Pick<GapTask, 'lemma' | 'distractors'>,
   ctx: DistractorContext,
@@ -202,6 +212,8 @@ export function distractorScore(
   const lemma = baseNormalize(task.lemma, lexicon.lang);
   const ranked = (r: number) => r > 0 && r <= READING_PARAMS.listSize;
   const answerRank = lexicon.rank(lemma);
+  const slack = ctx.levelSlack ?? TASK_PARAMS.levelSlack;
+  const answerBand = bandOfLemma(lexicon, lemma);
   const own = translations.get(lemma) ?? new Set<string>();
   const distractors = task.distractors.map((text): DistractorCheck => {
     const l = lemmaOfPhrase(text, adapter);
@@ -210,9 +222,17 @@ export function distractorScore(
       ranked(rank) && ranked(answerRank) ? Math.abs(Math.log(rank / answerRank)) : Infinity;
     const theirs = translations.get(l);
     const synonym = theirs !== undefined && [...theirs].some((t) => own.has(t));
-    // The epsilon keeps a ratio of exactly e^δ (300 vs 900 for δ = ln 3) inside.
-    return { text, rank, logRatio, rankOk: logRatio <= delta + 1e-9, synonym };
+    // The epsilon keeps a ratio of exactly e^δ (300 vs 900 for δ = ln 3) inside. An answer outside
+    // the list is rarer than any listed word, so its ratio cannot be measured: a distractor then
+    // counts when it is just as unlisted or from the rarer third of the list.
+    const rankOk = ranked(answerRank)
+      ? logRatio <= delta + 1e-9
+      : !ranked(rank) || rank >= READING_PARAMS.listSize / 3;
+    // An answer off the list has no band to compare: the rank rule above decides.
+    const band = bandOfLemma(lexicon, l);
+    const levelOk = answerBand === OFF_LIST || band >= answerBand - slack;
+    return { text, rank, logRatio, rankOk, band, levelOk, synonym };
   });
-  const good = distractors.filter((d) => d.rankOk && !d.synonym).length;
-  return { score: good / distractors.length, answerRank, distractors };
+  const good = distractors.filter((d) => d.rankOk && d.levelOk && !d.synonym).length;
+  return { score: good / distractors.length, answerRank, answerBand, distractors };
 }
