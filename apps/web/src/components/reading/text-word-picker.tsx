@@ -178,7 +178,7 @@ export function TextWordPicker({
       <header className="flex flex-col gap-2">
         <div className="flex items-center justify-between gap-3">
           <h1 className="font-display text-title font-semibold">{t('title')}</h1>
-          <Button variant="ghost" size="sm" onClick={() => onClose(added)}>
+          <Button variant="ghost" size="sm" onClick={() => setFinished(true)}>
             {t('done')}
           </Button>
         </div>

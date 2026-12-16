@@ -10,6 +10,7 @@ coverage/
 playwright-report/
 test-results/
 screenshots/
+/showcase/
 next-env.d.ts
 .claudeignore
 # Copied from /public by apps/web/scripts/sync-media.mjs
@@ -20,3 +21,7 @@ next-env.d.ts
 /tools/task-gen/log/
 /tools/task-gen/cache/
 /tools/task-gen/out/
+
+# local docs and context
+/docs/
+PROJECT_CONTEXT.md

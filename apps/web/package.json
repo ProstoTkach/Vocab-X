@@ -22,7 +22,9 @@
     "db:seed-test": "node scripts/db-seed-test-users.mjs",
     "test:db": "node scripts/test-db.mjs",
     "analytics:import": "jiti scripts/analytics-import.ts",
-    "analytics:report": "jiti scripts/analytics-report.ts"
+    "analytics:report": "jiti scripts/analytics-report.ts",
+    "tasks:stats": "jiti scripts/tasks-stats.ts",
+    "codec:size": "jiti scripts/codec-size.ts"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.2.0",
@@ -33,7 +35,7 @@
     "drizzle-orm": "^0.45.4",
     "lucide-react": "^1.56.0",
     "motion": "^14.2.0",
-    "next": "^16.4.3",
+    "next": "^16.4.6",
     "next-auth": "^4.24.15",
     "next-intl": "^4.14.9",
     "nodemailer": "^10.5.0",

@@ -253,3 +253,49 @@ test('a sentence being said can be skipped: "Next" is there at once, also after 
     .poll(() => page.evaluate(() => (window as unknown as { cancels: number }).cancels))
     .toBeGreaterThan(before);
 });
+
+/** What the answer events say, collected from /api/track (consent granted, then the page left). */
+async function answerParams(page: Page) {
+  const params: Record<string, unknown>[] = [];
+  await page.route('**/api/track', async (route) => {
+    const body = route.request().postData();
+    if (body)
+      for (const e of (JSON.parse(body) as { events: { type: string; params: never }[] }).events)
+        if (e.type === 'answer') params.push(e.params);
+    await route.fulfill({ status: 204 });
+  });
+  await page.addInitScript(() => localStorage.setItem('vocabx:analytics:consent', 'granted'));
+  await page.reload();
+  await expect(options(page)).toHaveCount(4);
+  await options(page).first().click();
+  await expect(card(page).getByText(/^(Правильно!|Неправильно)$/)).toBeVisible();
+  await goOn(page);
+  // Leaving the page sends what is waiting.
+  await page.goto('about:blank');
+  await expect.poll(() => params.length, { timeout: 10_000 }).toBeGreaterThan(0);
+  return params[0]!;
+}
+
+test('a generated task is shown when the word has one: four options, task_id and r_pred in the answer event', async ({
+  page,
+}) => {
+  test.slow();
+  const p = await answerParams(page);
+  expect(p).toMatchObject({ mode: 'sentences', task_src: 'llm', m: 4 });
+  expect(p.task_id).toMatch(/^t[0-9a-f]{16}$/);
+});
+
+test('with no task for the word the example sentence is used: task_src is card, no task_id', async ({
+  page,
+}) => {
+  test.slow();
+  // The chunks of the pool never arrive (as for a word nobody made a task for).
+  await page.route('**/_next/static/**', async (route) => {
+    const res = await route.fetch();
+    if ((await res.text()).includes('distractors')) return route.abort();
+    return route.fulfill({ response: res });
+  });
+  const p = await answerParams(page);
+  expect(p).toMatchObject({ mode: 'sentences', task_src: 'card', m: 4 });
+  expect(p).not.toHaveProperty('task_id');
+});

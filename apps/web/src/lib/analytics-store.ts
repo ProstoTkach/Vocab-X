@@ -14,6 +14,7 @@ import {
   type Params,
   type SessionSummary,
 } from './analytics/schema';
+import { addTaskSums, foldAnswers, withoutTaskProps } from './analytics-tasks';
 import type { AnonDb } from './db/anon-client';
 import { FEEDBACK_FIELDS } from './feedback';
 import {
@@ -70,20 +71,31 @@ const EVENT_RECORD = [
   ['params', 'jsonb'],
 ] as const;
 
-/** Stores events; one with a known `event_id` is skipped. Returns how many were new. */
-export async function insertEvents(db: AnonDb, events: readonly AnalyticsEvent[]): Promise<number> {
+/**
+ * Stores events; one with a known `event_id` is skipped. Returns the ids of the new ones (the
+ * nightly fold of task answers counts only those, so a re-read row is never counted twice).
+ */
+export async function insertNewEvents(
+  db: AnonDb,
+  events: readonly AnalyticsEvent[],
+): Promise<Set<string>> {
   const { names, types } = recordset(EVENT_RECORD);
-  let added = 0;
+  const added = new Set<string>();
   for (const part of chunks(events, WRITE_CHUNK)) {
     const json = JSON.stringify(part.map((e) => ({ ...e, ts: iso(e.ts) })));
     const res = await db.execute(sql`
       INSERT INTO events (${names})
       SELECT ${names} FROM json_to_recordset(${json}::json) AS x(${types})
       ON CONFLICT (event_id) DO NOTHING
-      RETURNING 1`);
-    added += res.rows.length;
+      RETURNING event_id`);
+    for (const row of res.rows as { event_id: string }[]) added.add(row.event_id);
   }
   return added;
+}
+
+/** Stores events; one with a known `event_id` is skipped. Returns how many were new. */
+export async function insertEvents(db: AnonDb, events: readonly AnalyticsEvent[]): Promise<number> {
+  return (await insertNewEvents(db, events)).size;
 }
 
 const SESSION_RECORD = [
@@ -420,6 +432,10 @@ export interface CopyResult {
   sessionsDeleted: number;
   /** Move mode: deleting stored rows failed; the next night stores them again (harmlessly). */
   deleteFailed: boolean;
+  /** Answers to generated tasks added to the tab "Завдання" (`CopyOptions.tasks`). */
+  taskAnswers: number;
+  /** Writing the tab "Завдання" failed: those answers are lost (never counted twice). */
+  tasksFailed: boolean;
   /** Browsers and days whose summaries were rebuilt. */
   devices: number;
   days: number;
@@ -458,6 +474,12 @@ export interface CopyOptions {
    * meanwhile are below and keep their place. Without it (the one-off import) sheets are only read.
    */
   move?: boolean;
+  /**
+   * Fold the answers to generated tasks of the newly stored events into the tab "Завдання"
+   * (the nightly transfer; `lib/analytics-tasks.ts`). `task_id` and `r_pred` are stripped
+   * before storing in every mode.
+   */
+  tasks?: boolean;
   /** Also copy the leftover reminder tab (the one-off import only; default true). */
   reminders?: boolean;
   now?: () => number;
@@ -471,7 +493,14 @@ export interface CopyOptions {
 export async function copySheetsToDb(
   sheets: SheetsConfig,
   db: AnonDb,
-  { budgetMs, since, move = false, reminders = true, now = Date.now }: CopyOptions = {},
+  {
+    budgetMs,
+    since,
+    move = false,
+    tasks = false,
+    reminders = true,
+    now = Date.now,
+  }: CopyOptions = {},
 ): Promise<CopyResult> {
   const started = now();
   const stop = () => budgetMs !== undefined && now() - started > budgetMs;
@@ -489,6 +518,8 @@ export async function copySheetsToDb(
     eventsDeleted: 0,
     sessionsDeleted: 0,
     deleteFailed: false,
+    taskAnswers: 0,
+    tasksFailed: false,
     devices: 0,
     days: 0,
     complete: true,
@@ -539,7 +570,17 @@ export async function copySheetsToDb(
         touched.anonIds.add(e.anon_id);
         touched.days.add(kyivDay(e.ts));
       }
-      result.eventsAdded += await insertEvents(db, events);
+      const added = await insertNewEvents(db, events.map(withoutTaskProps));
+      result.eventsAdded += added.size;
+      if (tasks)
+        try {
+          const sums = foldAnswers(events.filter((e) => added.has(e.event_id)));
+          result.taskAnswers += await addTaskSums(sheets, sums);
+        } catch (e) {
+          // At most once: the events are stored, so a re-read would not fold them again.
+          console.error('analytics: task sums', e instanceof Error ? e.message.slice(0, 200) : e);
+          result.tasksFailed = true;
+        }
     },
     'eventsDeleted',
   );

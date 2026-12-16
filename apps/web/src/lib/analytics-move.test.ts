@@ -13,6 +13,8 @@ const sheets = vi.hoisted(() => ({
   readRowsRange: vi.fn(),
   deleteTopRows: vi.fn(),
   hasTab: vi.fn(),
+  readRows: vi.fn(),
+  replaceSheet: vi.fn(),
 }));
 vi.mock('./google-sheets', async (importOriginal) => ({
   ...(await importOriginal<typeof realSheets>()),
@@ -98,6 +100,7 @@ function inbox(tabs: Record<string, unknown[][]>) {
 beforeEach(() => {
   vi.clearAllMocks();
   sheets.hasTab.mockResolvedValue(true);
+  sheets.readRows.mockResolvedValue([]);
 });
 
 describe('move mode', () => {
@@ -205,5 +208,97 @@ describe('the cohort tab', () => {
   test('the date is a whole Sheets serial', () => {
     expect(dayCell('2026-10-26')).toBe(46321);
     expect(cohortSheetRows([], '2026-11-13')).toEqual([]);
+  });
+});
+
+/** The JSON of the events an insert statement carries (the one parameter that is an array). */
+function insertedEvents(query: unknown): AnalyticsEvent[] {
+  const chunks = (query as { queryChunks: unknown[] }).queryChunks;
+  const json = chunks.find((c): c is string => typeof c === 'string' && c.startsWith('['));
+  const rows = json ? (JSON.parse(json) as Partial<AnalyticsEvent>[]) : [];
+  // Sessions go through the same `execute`: only rows with params are events.
+  return rows.filter((r): r is AnalyticsEvent => !!r.event_id && !!r.params);
+}
+
+/** A database that remembers event ids, as `ON CONFLICT (event_id) DO NOTHING` does. */
+function dedupDb() {
+  const seen = new Set<string>();
+  const stored: AnalyticsEvent[] = [];
+  const db = {
+    execute: vi.fn(async (query: unknown) => {
+      const fresh = insertedEvents(query).filter((e) => !seen.has(e.event_id));
+      for (const e of fresh) seen.add(e.event_id);
+      stored.push(...fresh);
+      return { rows: fresh.map((e) => ({ event_id: e.event_id })) };
+    }),
+  } as unknown as AnonDb;
+  return { db, stored };
+}
+
+describe('answers to generated tasks (LLM tasks T5)', () => {
+  const answer = (n: number, params: AnalyticsEvent['params']) =>
+    asStored(eventRow({ ...event(n), params: { mode: 'sentences', ...params } }));
+  const right = { task_src: 'llm', task_id: 't1', m: 4, r_pred: 0.8, correct: true };
+  const wrong = { task_src: 'llm', task_id: 't1', m: 4, r_pred: 0.4, correct: false };
+  const tasks = { ...move, tasks: true } as const;
+
+  test('folded into the tab and stripped of task_id and r_pred before the database', async () => {
+    inbox({ Події: [answer(1, right), answer(2, wrong), answer(3, { task_src: 'card' })] });
+    sheets.readRows.mockResolvedValue([
+      ['t1', 2, 1, 1.2, 0.8, 0.9],
+      ['t0', 5, 5, 4, 3.5, 4],
+    ]);
+    const { db, stored } = dedupDb();
+    const r = await copySheetsToDb(config, db, tasks);
+    expect(r).toMatchObject({ taskAnswers: 2, tasksFailed: false, eventsAdded: 3 });
+    const [, title, headers, rows] = sheets.replaceSheet.mock.calls[0] as [
+      unknown,
+      string,
+      string[],
+      (string | number)[][],
+    ];
+    expect(title).toBe('Завдання');
+    expect(headers).toEqual(['task_id', 'n', 'sx', 'sy', 'syy', 'sxy']);
+    expect(rows[0]).toEqual(['t0', 5, 5, 4, 3.5, 4]);
+    const [id, ...sums] = rows[1]!;
+    expect(id).toBe('t1');
+    [4, 2, 2.4, 1.6, 1.7].forEach((v, i) => expect(sums[i]).toBeCloseTo(v));
+    for (const e of stored) {
+      expect(e.params).not.toHaveProperty('task_id');
+      expect(e.params).not.toHaveProperty('r_pred');
+    }
+    expect(stored[0]!.params).toMatchObject({ task_src: 'llm', m: 4, correct: true });
+  });
+
+  test('rows read again (a failed delete) are not counted twice', async () => {
+    const tabs = { Події: [answer(1, right)] };
+    inbox(tabs);
+    sheets.deleteTopRows.mockRejectedValueOnce(new Error('sheets down'));
+    const { db } = dedupDb();
+    expect((await copySheetsToDb(config, db, tasks)).taskAnswers).toBe(1);
+    expect((await copySheetsToDb(config, db, tasks)).taskAnswers).toBe(0);
+    expect(sheets.replaceSheet).toHaveBeenCalledTimes(1);
+  });
+
+  test('a failed write of the tab is reported; the events are still stored and moved', async () => {
+    const tabs = { Події: [answer(1, right)] };
+    inbox(tabs);
+    sheets.replaceSheet.mockRejectedValueOnce(new Error('quota'));
+    const r = await copySheetsToDb(config, dedupDb().db, tasks);
+    expect(r).toMatchObject({
+      tasksFailed: true,
+      taskAnswers: 0,
+      eventsAdded: 1,
+      eventsDeleted: 1,
+    });
+  });
+
+  test('without the option the tab is not touched, but the props are still stripped', async () => {
+    inbox({ Події: [answer(1, right)] });
+    const { db, stored } = dedupDb();
+    await copySheetsToDb(config, db, move);
+    expect(sheets.readRows).not.toHaveBeenCalled();
+    expect(sheets.replaceSheet).not.toHaveBeenCalled();
+    expect(stored[0]!.params).not.toHaveProperty('task_id');
   });
 });

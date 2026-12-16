@@ -1,0 +1,902 @@
+[
+ {
+  "item": "S001",
+  "lemma": "renewable",
+  "level": "B2",
+  "tasks": [
+   "t9197d10cb4cfa45f",
+   "tb5cc469252775fe5",
+   "t3482dcc7962c1052"
+  ],
+  "sentences": [
+   "Engineers designed the new building to rely entirely on RENEWABLE electricity sources.",
+   "Scientists are studying how we can capture more RENEWABLE energy from the ocean tides.",
+   "Our town decided to use RENEWABLE energy from the wind and sun."
+  ]
+ },
+ {
+  "item": "S002",
+  "lemma": "delay",
+  "level": "A2",
+  "tasks": [
+   "t7e7281978f0b11b6",
+   "t017342cf1273515c",
+   "t92903df2c8603933"
+  ],
+  "sentences": [
+   "The bad weather caused a short DELAY in our school bus trip today.",
+   "The train had a long DELAY because of snow.",
+   "The heavy rain caused a thirty-minute DELAY for our afternoon train."
+  ]
+ },
+ {
+  "item": "S003",
+  "lemma": "flat",
+  "level": "A2",
+  "tasks": [
+   "t68cce76550d4bd08",
+   "t789803ec0654cdb5",
+   "t6129b08c2982fd91"
+  ],
+  "sentences": [
+   "My aunt lives in a nice FLAT on the second floor near the park.",
+   "They rented a bright FLAT on the top floor.",
+   "They bought a new FLAT on the third floor of this building."
+  ]
+ },
+ {
+  "item": "S004",
+  "lemma": "acknowledge",
+  "level": "B2",
+  "tasks": [
+   "t0718fad867983885",
+   "ta45bb42a98322391",
+   "t29b8703a25029be9"
+  ],
+  "sentences": [
+   "The teacher had to ACKNOWLEDGE that the difficult test question had two correct answers.",
+   "She did not even ACKNOWLEDGE my greeting when I waved at her.",
+   "The mayor decided to ACKNOWLEDGE the hard work of the local volunteers."
+  ]
+ },
+ {
+  "item": "S005",
+  "lemma": "flight",
+  "level": "A2",
+  "tasks": [
+   "t587297e7b454dfbc",
+   "tbe6746ef821fe78e",
+   "t51e75e980dc2a8bb"
+  ],
+  "sentences": [
+   "We had a long FLIGHT to New York and felt very tired upon arrival.",
+   "The afternoon FLIGHT to Rome was delayed by rain.",
+   "Passengers for the morning FLIGHT to Paris should go to gate four."
+  ]
+ },
+ {
+  "item": "S006",
+  "lemma": "diet",
+  "level": "B1",
+  "tasks": [
+   "tdee677fb8285f602",
+   "t63740968248c6b43",
+   "t22b4b6394323fa48"
+  ],
+  "sentences": [
+   "Eating more fresh vegetables is a good change for my daily DIET .",
+   "My doctor told me to include more fish in my daily DIET.",
+   "A healthy DIET should include plenty of fresh fruit and vegetables."
+  ]
+ },
+ {
+  "item": "S007",
+  "lemma": "approach",
+  "level": "B2",
+  "tasks": [
+   "t75875f197abb25c0",
+   "t0efd1aa9fc0db480",
+   "tcb446e7348031862"
+  ],
+  "sentences": [
+   "The scientist explained her innovative APPROACH to studying marine life in deep oceans.",
+   "Their creative APPROACH to teaching mathematics makes lessons much more fun for young students.",
+   "The teacher praised her creative APPROACH to solving the complex math puzzle."
+  ]
+ },
+ {
+  "item": "S008",
+  "lemma": "government",
+  "level": "B2",
+  "tasks": [
+   "t87773754052e9e05",
+   "t73f96bf78a3a1180",
+   "tb1c67c1fc2850534"
+  ],
+  "sentences": [
+   "The regional GOVERNMENT launched a new scholarship program for university students.",
+   "The local GOVERNMENT announced a new plan to build more bike paths through the city.",
+   "The national GOVERNMENT approved a large budget for building new schools across the country."
+  ]
+ },
+ {
+  "item": "S009",
+  "lemma": "dangerous",
+  "level": "A2",
+  "tasks": [
+   "t0663a08fda277a72",
+   "t22f6fd28ed66cecf",
+   "t37b3bfb5692d5a18"
+  ],
+  "sentences": [
+   "Running across the busy street without looking is very DANGEROUS.",
+   "Climbing up that steep rock without a rope is extremely DANGEROUS.",
+   "Touching that wild animal with sharp teeth is very DANGEROUS for you."
+  ]
+ },
+ {
+  "item": "S010",
+  "lemma": "block",
+  "level": "B1",
+  "tasks": [
+   "ta4e86cc306e14f26",
+   "t812d016e9bf34649",
+   "t9ea950125bf2ad25"
+  ],
+  "sentences": [
+   "Please do not BLOCK the main entrance with your bicycle.",
+   "Do not let tall trees BLOCK the sunlight from reaching your garden.",
+   "Heavy snow can BLOCK the road to the village."
+  ]
+ },
+ {
+  "item": "S011",
+  "lemma": "degree",
+  "level": "B1",
+  "tasks": [
+   "t9a2d3cd3cd8038a6",
+   "tbf9ae2a72b0a7866",
+   "t8c8aa1c05f0fae7f"
+  ],
+  "sentences": [
+   "She wants to get a university DEGREE in computer science next year.",
+   "She studied physics for three years to earn her university DEGREE in science.",
+   "She studied hard for four years to get her university DEGREE in maths."
+  ]
+ },
+ {
+  "item": "S012",
+  "lemma": "already",
+  "level": "A2",
+  "tasks": [
+   "t9e45728b2541b49a",
+   "t45e6849405fd81a7",
+   "t2dfed16dc0d6ea70"
+  ],
+  "sentences": [
+   "The train has ALREADY left the station, so we missed our trip.",
+   "Have you finished your homework ALREADY or do you need more time?",
+   "Are you leaving ALREADY or can we chat for a few more minutes?"
+  ]
+ },
+ {
+  "item": "S013",
+  "lemma": "cloud",
+  "level": "B2",
+  "tasks": [
+   "td0a2c1d34ee3a3e6",
+   "t23bc3c46bb32ad4b",
+   "tf668dd993a213d84"
+  ],
+  "sentences": [
+   "The airplane flew right through a thick CLOUD and we could not see anything outside.",
+   "A dark CLOUD appeared in the sky and it started to rain.",
+   "Looking up, I saw a strange animal shape formed by a single white CLOUD in the blue sky."
+  ]
+ },
+ {
+  "item": "S014",
+  "lemma": "stretch",
+  "level": "A2",
+  "tasks": [
+   "t1c19b1963de215a9",
+   "t1b1f759bdec302be",
+   "t770d0819b35dd702"
+  ],
+  "sentences": [
+   "Good rubber bands can STRETCH quite far without breaking.",
+   "You should gently STRETCH your muscles after a long bike ride.",
+   "Athletes always need to STRETCH their legs carefully before running fast."
+  ]
+ },
+ {
+  "item": "S015",
+  "lemma": "resolve",
+  "level": "B2",
+  "tasks": [
+   "tee97c8de3fc8e93b",
+   "te3310b9d0a88299c",
+   "tbc96a602918cabe5"
+  ],
+  "sentences": [
+   "The two friends met after class to RESOLVE their disagreement about the school play.",
+   "The students met with the teacher to RESOLVE the misunderstanding about the project.",
+   "The team held a long meeting to RESOLVE the technical issues before the launch."
+  ]
+ },
+ {
+  "item": "S016",
+  "lemma": "move",
+  "level": "A2",
+  "tasks": [
+   "t803d74dbb67c3e3c",
+   "t656359347a68af45",
+   "tf610c2a8a49560dd"
+  ],
+  "sentences": [
+   "Next month we will MOVE to a bigger house near the park.",
+   "They plan to MOVE to a different city before winter starts.",
+   "Next summer, our family will MOVE to a quiet house near the green forest."
+  ]
+ },
+ {
+  "item": "S017",
+  "lemma": "crisis",
+  "level": "B2",
+  "tasks": [
+   "t325860e13776f7a6",
+   "tae0c601173b95b30",
+   "td69eaa8af63a4e23"
+  ],
+  "sentences": [
+   "The sudden loss of funding led to a financial CRISIS for the museum.",
+   "The hospital faced a severe staffing CRISIS during the winter months.",
+   "The sudden failure of the water system caused a major public health CRISIS in the town."
+  ]
+ },
+ {
+  "item": "S018",
+  "lemma": "task",
+  "level": "B1",
+  "tasks": [
+   "td1ccc9744a26fd2f",
+   "t6dd96e58d3a53b91",
+   "t7b3a912e8a1cb04d"
+  ],
+  "sentences": [
+   "The teacher gave every student a different TASK to complete before Friday.",
+   "Our teacher gave us a special TASK to finish before Monday morning.",
+   "Cleaning the whole kitchen was a very difficult TASK for the kids."
+  ]
+ },
+ {
+  "item": "S019",
+  "lemma": "extinction",
+  "level": "B2",
+  "tasks": [
+   "t575c14fc40585b2f",
+   "t9b8aa2db3b351574",
+   "tdec70255c8fdf94e"
+  ],
+  "sentences": [
+   "Forest destruction is leading many unique island species to sudden EXTINCTION.",
+   "Rapid climate change is driving several rare polar species toward total EXTINCTION .",
+   "Human actions are pushing many rare forest birds toward total EXTINCTION ."
+  ]
+ },
+ {
+  "item": "S020",
+  "lemma": "achieve",
+  "level": "B1",
+  "tasks": [
+   "t6474a366848cf6b1",
+   "t26feb6f41931da89",
+   "tc042a5d4922a263f"
+  ],
+  "sentences": [
+   "If you practise every day, you will ACHIEVE success in playing the piano.",
+   "athletes train for many years to ACHIEVE victory at the Olympic Games.",
+   "If you study every evening, you will ACHIEVE high grades in your final exams."
+  ]
+ },
+ {
+  "item": "S021",
+  "lemma": "homework",
+  "level": "B1",
+  "tasks": [
+   "ted735e4e867b0fd3",
+   "t6d0c2b176e757186",
+   "t475e0b0749b44f66"
+  ],
+  "sentences": [
+   "Please put your completed HOMEWORK on the teacher's desk before the bell rings.",
+   "Students must submit their math HOMEWORK online before midnight every Friday.",
+   "Tom always completes his HOMEWORK before watching TV."
+  ]
+ },
+ {
+  "item": "S022",
+  "lemma": "headache",
+  "level": "B1",
+  "tasks": [
+   "teef2c2dac8e9eaa5",
+   "tc646d8cf5a2c9f66",
+   "t62a681896c1cd0fc"
+  ],
+  "sentences": [
+   "She went to bed early because she had a strong HEADACHE.",
+   "Drinking too little water during the hot day gave him a bad HEADACHE.",
+   "Looking at the bright computer screen for too long gives me a bad HEADACHE."
+  ]
+ },
+ {
+  "item": "S023",
+  "lemma": "exhausted",
+  "level": "B1",
+  "tasks": [
+   "t6bd65d67eca469ec",
+   "t79981f7e44796cfb",
+   "t8e09ee7cdcc3a435"
+  ],
+  "sentences": [
+   "After cleaning the whole house by herself, she sat down on the sofa, completely EXHAUSTED.",
+   "Mark was completely EXHAUSTED after running twenty kilometres across the hills.",
+   "The children were EXHAUSTED after swimming in the pool all day."
+  ]
+ },
+ {
+  "item": "S024",
+  "lemma": "exercise",
+  "level": "A2",
+  "tasks": [
+   "td0f7224e943d7613",
+   "t7bfd55e0607228fb",
+   "t34acc888f8893cb5"
+  ],
+  "sentences": [
+   "Swimming is a wonderful EXERCISE for building strong muscles.",
+   "Doing a grammar EXERCISE helps us learn new rules.",
+   "Cycling is a popular EXERCISE that helps keep your legs strong and healthy."
+  ]
+ },
+ {
+  "item": "S025",
+  "lemma": "comfortable",
+  "level": "A2",
+  "tasks": [
+   "tf99b73290229c71c",
+   "t2a177923297ed718",
+   "t07e05a553b0d1eda"
+  ],
+  "sentences": [
+   "These running shoes are so COMFORTABLE that I can walk all day.",
+   "She wore COMFORTABLE shoes for the long hike in the hills.",
+   "I like to read my books in a COMFORTABLE armchair by the window."
+  ]
+ },
+ {
+  "item": "S026",
+  "lemma": "fry",
+  "level": "A2",
+  "tasks": [
+   "t091bd493b0d40a90",
+   "t3e482c528ddc0359",
+   "t0c3dffc6837a7689"
+  ],
+  "sentences": [
+   "He wants to FRY some fish in a pan.",
+   "Please FRY the potatoes in the pan with some oil.",
+   "Dad uses oil to FRY chicken in a hot pan."
+  ]
+ },
+ {
+  "item": "S027",
+  "lemma": "menu",
+  "level": "A2",
+  "tasks": [
+   "t6a2270d3dc71d912",
+   "ta6822e2df7486918",
+   "t789c4603ba36a0fa"
+  ],
+  "sentences": [
+   "The waiter brought the MENU so we could choose our pizza.",
+   "The waiter handed the MENU to the hungry family at the table.",
+   "We looked at the MENU to decide what pizza and drinks to order for lunch."
+  ]
+ },
+ {
+  "item": "S028",
+  "lemma": "transparent",
+  "level": "B2",
+  "tasks": [
+   "t1a08d36c3af905bb",
+   "t2724af38504297bb",
+   "t5f6b0159e3094a18"
+  ],
+  "sentences": [
+   "The window glass was so TRANSPARENT that we could see the garden clearly through it.",
+   "The water in this mountain stream is so TRANSPARENT that you can easily see the small fish swimming.",
+   "The rules of the competition must be completely TRANSPARENT so every player understands them."
+  ]
+ },
+ {
+  "item": "S029",
+  "lemma": "thorough",
+  "level": "B2",
+  "tasks": [
+   "t45e46159a6ffb04c",
+   "tf70880de506c405b",
+   "tcf61236c0da8e5bd"
+  ],
+  "sentences": [
+   "She made a THOROUGH plan for the project to ensure no important details were missed.",
+   "The police officer did a THOROUGH check of the entire building before leaving.",
+   "The mechanic did a THOROUGH inspection of the car engine before our long trip."
+  ]
+ },
+ {
+  "item": "S030",
+  "lemma": "chatbot",
+  "level": "B2",
+  "tasks": [
+   "t821950c31c64bbc4",
+   "ta89e689209598b2d",
+   "t8cb7b746f586472f"
+  ],
+  "sentences": [
+   "When I visited the online shop at midnight, a helpful CHATBOT answered my basic delivery questions.",
+   "The online store uses a smart CHATBOT to help customers find products at any time of day.",
+   "I asked the website's CHATBOT for help when my payment failed."
+  ]
+ },
+ {
+  "item": "S031",
+  "lemma": "heatwave",
+  "level": "B2",
+  "tasks": [
+   "t17435ff8fe2d1153",
+   "t39d58c4ea8de44a3",
+   "t8221b379e380bd2e"
+  ],
+  "sentences": [
+   "During the intense summer HEATWAVE, local residents stayed indoors with their air conditioning on all day.",
+   "The sudden HEATWAVE caused many people to stay indoors and drink lots of water.",
+   "The local zoo gave all the animals frozen blocks of fruit to help them survive the harsh summer HEATWAVE ."
+  ]
+ },
+ {
+  "item": "S032",
+  "lemma": "quiet",
+  "level": "A2",
+  "tasks": [
+   "t53cb65f1629e3a10",
+   "t06e318ae9799cb2f",
+   "t73f0b7462ceb9ce3"
+  ],
+  "sentences": [
+   "Please be QUIET while the baby is sleeping.",
+   "The park was very QUIET at night.",
+   "We had to stay completely QUIET during the exam in the classroom."
+  ]
+ },
+ {
+  "item": "S033",
+  "lemma": "improve",
+  "level": "B1",
+  "tasks": [
+   "t4f37b36d6cd2b024",
+   "t02d0e9a4b8b052bd",
+   "t2b7089ddc7e1302c"
+  ],
+  "sentences": [
+   "You should practice speaking English every day to IMPROVE your skills.",
+   "If you eat more fruit, your health will IMPROVE over time.",
+   "She takes guitar lessons every weekend to IMPROVE her playing style."
+  ]
+ },
+ {
+  "item": "S034",
+  "lemma": "misinformation",
+  "level": "B2",
+  "tasks": [
+   "t058c8f32a8267493",
+   "te20ff8ed5ca3ff9e",
+   "t41f6f8361ee20fcb"
+  ],
+  "sentences": [
+   "Social media sites often contain harmful MISINFORMATION that confuses voters.",
+   "We must check our sources carefully to avoid spreading dangerous MISINFORMATION.",
+   "Teachers spend a lot of time helping students to identify MISINFORMATION on the internet."
+  ]
+ },
+ {
+  "item": "S035",
+  "lemma": "recover",
+  "level": "B1",
+  "tasks": [
+   "ta93c5bf2092c0e05",
+   "t50bf0d451d4ce20a",
+   "tdfbe3bb7a251f2c6"
+  ],
+  "sentences": [
+   "He spent two weeks in the hospital to RECOVER from his serious illness.",
+   "She needs to rest at home to RECOVER from her sudden fever before going back to school.",
+   "She stayed in bed all week to RECOVER from a bad cold."
+  ]
+ },
+ {
+  "item": "S036",
+  "lemma": "research",
+  "level": "B1",
+  "tasks": [
+   "td2e7a591231bd580",
+   "t1875f2894e94b912",
+   "tf8de133ab8aec263"
+  ],
+  "sentences": [
+   "His RESEARCH on ancient history took him to many museums.",
+   "The library has many books that can help you with your history RESEARCH.",
+   "She is doing scientific RESEARCH on renewable energy sources."
+  ]
+ },
+ {
+  "item": "S037",
+  "lemma": "innovation",
+  "level": "B2",
+  "tasks": [
+   "t5f1a2bd1c6ed5a6a",
+   "tfabcc4a162298e40",
+   "t8a951b949a0b26e5"
+  ],
+  "sentences": [
+   "This new smartphone app is a great technical INNOVATION for blind users.",
+   "The students presented an exciting scientific INNOVATION that turns food waste into eco-friendly packaging.",
+   "The young engineer received an award for her brilliant INNOVATION in renewable energy technology."
+  ]
+ },
+ {
+  "item": "S038",
+  "lemma": "promotion",
+  "level": "B1",
+  "tasks": [
+   "t771b0560be2873ed",
+   "t81361b5062380a47",
+   "t2c6add94a7faa6dd"
+  ],
+  "sentences": [
+   "After three years of hard work, he finally got a PROMOTION to manager.",
+   "Everyone in the office congratulated him on his recent PROMOTION to senior manager.",
+   "After five years of hard work, he was very happy to get a PROMOTION at his office."
+  ]
+ },
+ {
+  "item": "S039",
+  "lemma": "semester",
+  "level": "B1",
+  "tasks": [
+   "tb333b07e1f62af19",
+   "tcce2b74daa1d1fa4",
+   "t214e46f22c91ed6b"
+  ],
+  "sentences": [
+   "We have three big exams at the end of this SEMESTER.",
+   "We will read three long novels during the first SEMESTER of our literature class.",
+   "Our history teacher gave us a very difficult project to finish before this SEMESTER ends."
+  ]
+ },
+ {
+  "item": "S040",
+  "lemma": "vegetable",
+  "level": "A2",
+  "tasks": [
+   "te5174ef03fd93d65",
+   "t51198d31ad055582",
+   "t73659fba22d3b401"
+  ],
+  "sentences": [
+   "Tom does not like to eat any green VEGETABLE on his plate.",
+   "My favourite green VEGETABLE is broccoli.",
+   "Carrots are a healthy VEGETABLE that grows in the ground."
+  ]
+ },
+ {
+  "item": "S041",
+  "lemma": "consequence",
+  "level": "B2",
+  "tasks": [
+   "t6f2463e47925f41d",
+   "t14a8965b2d0900b2",
+   "t7d069c60d3b82643"
+  ],
+  "sentences": [
+   "Failing to submit the project on time will be a severe CONSEQUENCE for your final grade.",
+   "Missing the morning bus had one major CONSEQUENCE: he arrived late for the important test.",
+   "He had to face a serious CONSEQUENCE after breaking the school rules."
+  ]
+ },
+ {
+  "item": "S042",
+  "lemma": "vote",
+  "level": "B2",
+  "tasks": [
+   "tcf28834a1f0d28d7",
+   "t4ed0b34bb746b28a",
+   "t2a45b4bbfdae7114"
+  ],
+  "sentences": [
+   "Members of the student council will VOTE by secret ballot on the new school trip destination.",
+   "Every registered adult in the city is expected to VOTE for their preferred mayoral candidate on Sunday.",
+   "Citizens will VOTE in the local election tomorrow."
+  ]
+ },
+ {
+  "item": "S043",
+  "lemma": "healthy",
+  "level": "A2",
+  "tasks": [
+   "td09a9c121693bb97",
+   "tf323144ef2b863b3",
+   "t4559f624d0280729"
+  ],
+  "sentences": [
+   "Eating fresh vegetables every day helps you stay strong and HEALTHY .",
+   "Drinking plenty of water is a HEALTHY habit for everyone.",
+   "Walking to school every morning is a very HEALTHY choice."
+  ]
+ },
+ {
+  "item": "S044",
+  "lemma": "spend",
+  "level": "B1",
+  "tasks": [
+   "td2e9c6aad371d91b",
+   "tff24d1f12be304a0",
+   "tcd20dee98c800e4c"
+  ],
+  "sentences": [
+   "Grandma decided to SPEND her quiet Sunday afternoon reading a long adventure book in the garden.",
+   "Teenagers often SPEND their free time chatting with friends on social media.",
+   "Students often save money to SPEND it on a class trip."
+  ]
+ },
+ {
+  "item": "S045",
+  "lemma": "accurate",
+  "level": "B2",
+  "tasks": [
+   "t4ae33fd51a1a77c0",
+   "t45bcb0453f13d440",
+   "t53e7a4df5cca8876"
+  ],
+  "sentences": [
+   "Please use a clock to make sure your timing is ACCURATE during the race.",
+   "To pass the geography test, you need to draw an ACCURATE map of the country.",
+   "You need an ACCURATE map of the forest so you do not get lost."
+  ]
+ },
+ {
+  "item": "S046",
+  "lemma": "available",
+  "level": "B1",
+  "tasks": [
+   "tceaa857cbd331fcb",
+   "t417d54e6d4bb15cf",
+   "tf21e296c239122a1"
+  ],
+  "sentences": [
+   "This specific textbook is not AVAILABLE in the school library today.",
+   "Is the teacher AVAILABLE to help us with our math project after school?",
+   "Tickets for the pop concert are AVAILABLE online from this morning."
+  ]
+ },
+ {
+  "item": "S047",
+  "lemma": "curious",
+  "level": "B1",
+  "tasks": [
+   "tf2ee030457c35f1b",
+   "tfae0b8c6cb5a5d97",
+   "tf24e3b3a95d325e1"
+  ],
+  "sentences": [
+   "The CURIOUS students asked the science teacher many questions about space.",
+   "The CURIOUS boy opened the old wooden box in the attic to see what was hidden inside.",
+   "The CURIOUS cat spent an hour staring at the tiny beetle on the kitchen floor."
+  ]
+ },
+ {
+  "item": "S048",
+  "lemma": "boil",
+  "level": "A2",
+  "tasks": [
+   "t9dcb1568543fda25",
+   "t6eae4ab1c6500544",
+   "te83d874133d920c8"
+  ],
+  "sentences": [
+   "You need to BOIL the potatoes for twenty minutes until they are soft.",
+   "Please BOIL some fresh water in the kettle to make hot tea.",
+   "You should BOIL some water in the kettle to make green tea."
+  ]
+ },
+ {
+  "item": "S049",
+  "lemma": "account",
+  "level": "B1",
+  "tasks": [
+   "t99bea3b862e06319",
+   "t8193bf48d6eed671",
+   "t2790658606f57ca9"
+  ],
+  "sentences": [
+   "She forgot the password to her online banking ACCOUNT and could not check her balance.",
+   "Please enter your password to log into your email ACCOUNT.",
+   "You need a valid email address to create a new ACCOUNT on this website."
+  ]
+ },
+ {
+  "item": "S050",
+  "lemma": "graduate",
+  "level": "B1",
+  "tasks": [
+   "t1efc7fd2d7d1cd77",
+   "t83a21e0b8b901b36",
+   "tcc11a64ea64c7693"
+  ],
+  "sentences": [
+   "My brother will GRADUATE from university this summer.",
+   "She hopes to GRADUATE from college next June and start working.",
+   "My sister wants to GRADUATE from high school and then travel around Europe."
+  ]
+ },
+ {
+  "item": "S051",
+  "lemma": "negotiate",
+  "level": "B2",
+  "tasks": [
+   "t75597abe06f5145d",
+   "t3a4e7c23e39b4bbc",
+   "t50cff8a932abd658"
+  ],
+  "sentences": [
+   "The captain tried to NEGOTIATE with the hostile group to ensure the safety of the crew.",
+   "Both companies met to NEGOTIATE a new contract before the deadline.",
+   "The two teams had to NEGOTIATE the terms of the agreement before signing it."
+  ]
+ },
+ {
+  "item": "S052",
+  "lemma": "habitat",
+  "level": "B2",
+  "tasks": [
+   "tfbdd4bf0c6461ecf",
+   "td51db4ae6072ee95",
+   "tad6d9955a8374f9c"
+  ],
+  "sentences": [
+   "Polar bears depend on sea ice as an essential HABITAT for hunting and survival.",
+   "Cutting down these trees will destroy the natural HABITAT of many rare birds.",
+   "Pollution in the river destroyed the natural HABITAT of many fish species."
+  ]
+ },
+ {
+  "item": "S053",
+  "lemma": "knife",
+  "level": "A2",
+  "tasks": [
+   "t60a176799c2ccf1e",
+   "t160519d38340f06a",
+   "t63d39358bdddf6b3"
+  ],
+  "sentences": [
+   "Be careful with that sharp KNIFE when you slice the meat.",
+   "He sliced the big red apple with a small KNIFE .",
+   "Use a metal KNIFE to spread butter on your toast."
+  ]
+ },
+ {
+  "item": "S054",
+  "lemma": "settings",
+  "level": "B1",
+  "tasks": [
+   "t26f0044a878c1a6f",
+   "t20b43f48839ab4e9",
+   "t37c555a4fb341d9b"
+  ],
+  "sentences": [
+   "You should check the audio SETTINGS if you cannot hear the music in the game.",
+   "You should open the privacy SETTINGS to choose who can see your photos.",
+   "You can change the language of the game in the main menu SETTINGS."
+  ]
+ },
+ {
+  "item": "S055",
+  "lemma": "meal",
+  "level": "A2",
+  "tasks": [
+   "t2a39ade68cb1086d",
+   "t1d5b72841be0e26b",
+   "t4edc07b6412bd173"
+  ],
+  "sentences": [
+   "We cook a hot MEAL every evening for our family.",
+   "We shared a quiet MEAL together before the guests arrived.",
+   "She cooked a large MEAL for all her guests on Sunday."
+  ]
+ },
+ {
+  "item": "S056",
+  "lemma": "weather",
+  "level": "A2",
+  "tasks": [
+   "t65f77b71e980c6fe",
+   "tead32b9b9fc633c8",
+   "tff4f16f98ec3ef2c"
+  ],
+  "sentences": [
+   "Bad WEATHER stopped our football match today.",
+   "We cannot go hiking because the WEATHER is very stormy today.",
+   "The sunny WEATHER made our trip to the park very nice."
+  ]
+ },
+ {
+  "item": "S057",
+  "lemma": "likely",
+  "level": "B1",
+  "tasks": [
+   "td58ebe2192524b70",
+   "ta1c961e7340a3b2e",
+   "t827e30e01b757117"
+  ],
+  "sentences": [
+   "It is LIKELY that the match will be cancelled due to snow.",
+   "With dark clouds in the sky, a heavy storm is LIKELY this evening.",
+   "Our team is LIKELY to win the championship if they play as well as last week."
+  ]
+ },
+ {
+  "item": "S058",
+  "lemma": "holiday",
+  "level": "A2",
+  "tasks": [
+   "tda4e80e9359d09b6",
+   "t96cc1c0696f9f973",
+   "t464a6e0c3536e459"
+  ],
+  "sentences": [
+   "We are packing our bags for a long summer HOLIDAY in Spain.",
+   "Next month my family will go on a two-week HOLIDAY to Italy.",
+   "My family is planning a nice summer HOLIDAY near the lake."
+  ]
+ },
+ {
+  "item": "S059",
+  "lemma": "comprehensive",
+  "level": "B2",
+  "tasks": [
+   "td2aa8e2c25623ea5",
+   "t70a47e8ed78a4fd1",
+   "t49d5b86f9dfb13de"
+  ],
+  "sentences": [
+   "The teacher gave us a COMPREHENSIVE list of all the grammar rules for the exam.",
+   "The school library provides a COMPREHENSIVE collection of books for advanced history students.",
+   "The students received a COMPREHENSIVE training manual that covers every single aspect of the job."
+  ]
+ },
+ {
+  "item": "S060",
+  "lemma": "forget",
+  "level": "A2",
+  "tasks": [
+   "t151864bc69f912a3",
+   "t28faaca321a37fa8",
+   "tda3c3d799a46d9a8"
+  ],
+  "sentences": [
+   "Please do not FORGET to bring your umbrella when it rains outside.",
+   "Do not FORGET to turn off the lights before you leave.",
+   "Try not to FORGET your notebook at home tomorrow."
+  ]
+ }
+]

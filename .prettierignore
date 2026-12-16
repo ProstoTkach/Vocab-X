@@ -2,3 +2,12 @@ reference/
 pnpm-lock.yaml
 # Word data: one minified line, built by `pnpm lexicon:build`.
 packages/content/src/lexicon/*.json
+# Local load-test output (ignored by tools/load/.gitignore, which Prettier does not read).
+tools/load/results/
+# T6 experiment data written by `pnpm tasks:experiment` (results, ablation, experts' sheets and ratings).
+tools/task-gen/experiment/results.json
+tools/task-gen/experiment/logs-results.json
+tools/task-gen/experiment/recheck.json
+tools/task-gen/experiment/shadow.json
+tools/task-gen/experiment/experts/
+tools/task-gen/experiment/ratings/

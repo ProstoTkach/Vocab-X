@@ -61,6 +61,30 @@ describe('pickTask', () => {
     expect(ids).toEqual(['easy', 'easy', 'twin']);
   });
 
+  test('a variant whose distractors are far below the answer level is skipped', () => {
+    const tooEasy = task({ id: 'easy-d', distractors: ['go', 'home', 'dog'] });
+    const ok = task({ id: 'ok', sentence: 'The tenant ___ her goal.' });
+    const r = pickTask(
+      [tooEasy, ok],
+      () => undefined,
+      'A2',
+      0.8,
+      () => 0,
+      ctx,
+    );
+    expect(r?.task.id).toBe('ok');
+    expect(
+      pickTask(
+        [tooEasy],
+        () => 1,
+        'A2',
+        0.8,
+        () => 0,
+        ctx,
+      ),
+    ).toBeNull();
+  });
+
   test('no variants: null (the caller falls back to the card example)', () => {
     expect(
       pickTask(

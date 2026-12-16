@@ -26,6 +26,7 @@ import {
   taskId,
 } from '@vocabx/core';
 import type { RoleClient } from './client';
+import { ProviderError } from './providers/types';
 import type { Config, Role } from './config';
 import { dayIn } from './limiter';
 import type { Logger } from './log';
@@ -69,6 +70,12 @@ export interface PipelineContext {
   log: Logger;
   /** Called with the tasks accepted in a wave (the CLI writes the pool). */
   onAccepted: (tasks: GapTask[]) => void | Promise<void>;
+  /**
+   * T6 experiment: on these attempts every written task also gets the judge and the Ns solver
+   * runs it did not get on the normal path (logged as `probe`), so that each has a C4 verdict.
+   * The probe never decides: acceptance and feedback stay the normal path's.
+   */
+  probe?: { attempts: readonly number[] };
 }
 
 interface Slot {
@@ -98,6 +105,23 @@ interface Work {
   models: Partial<Record<Role, string>>;
   /** Q could not reach Q_min whatever the judge said: the models were not asked. */
   early?: boolean;
+  /** T6: the verdicts the normal path did not ask for. */
+  probe?: {
+    /** Null: the judge was asked and gave no readable verdict. */
+    judge?: { letters: Record<Letter, string>; verdict: JudgeVerdict } | null;
+    solver: SolverRun[];
+    tokens: Partial<Record<Role, Tokens>>;
+  };
+}
+
+type SolverRun = { letters: Record<Letter, string>; chose: SolverLetter | null };
+
+/** Calls of the experiment, kept apart from the pipeline's own. */
+export interface ExtraCalls {
+  live: number;
+  cached: number;
+  tokensIn: number;
+  tokensOut: number;
 }
 
 export interface RunSummary {
@@ -112,9 +136,11 @@ export interface RunSummary {
   /** How often each criterion failed, over all attempts. */
   failures: Record<string, number>;
   calls: Record<Role, { live: number; cached: number; tokensIn: number; tokensOut: number }>;
+  /** T6 only: the probe's judge and solver calls. */
+  extra?: { judge: ExtraCalls; solver: ExtraCalls };
 }
 
-const shuffle = <T>(list: readonly T[], rng: Rng): T[] => {
+export const shuffle = <T>(list: readonly T[], rng: Rng): T[] => {
   const a = [...list];
   for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(rng() * (i + 1));
@@ -123,7 +149,7 @@ const shuffle = <T>(list: readonly T[], rng: Rng): T[] => {
   return a;
 };
 
-const chunks = <T>(list: readonly T[], size: number): T[][] => {
+export const chunks = <T>(list: readonly T[], size: number): T[][] => {
   const out: T[][] = [];
   for (let i = 0; i < list.length; i += size) out.push(list.slice(i, i + size));
   return out;
@@ -132,7 +158,10 @@ const chunks = <T>(list: readonly T[], size: number): T[][] => {
 const round3 = (x: number) => Math.round(x * 1000) / 1000;
 
 /** The four options of a task in a seeded order, as letters A–D. */
-function lettered(task: GeneratedTask, seed: string): Record<Letter, string> {
+export function lettered(
+  task: Pick<GeneratedTask, 'answer' | 'distractors'>,
+  seed: string,
+): Record<Letter, string> {
   const order = shuffle([task.answer, ...task.distractors], seededRng(seed));
   return Object.fromEntries(LETTERS.map((l, i) => [l, order[i]!])) as Record<Letter, string>;
 }
@@ -206,6 +235,40 @@ export async function runPipeline(
       return r.value;
     } catch (e) {
       if (e instanceof ParseError) return null;
+      throw e;
+    }
+  }
+
+  /**
+   * A T6 probe call (one question), counted apart from the pipeline's own. A provider error
+   * reads as no reply rather than stopping the run; a daily quota (thrown by the client as
+   * QuotaExhausted) still stops it.
+   */
+  async function probeCall<T>(
+    role: 'judge' | 'solver',
+    prompt: { system: string; user: string },
+    parse: (text: string) => T,
+    w: Work,
+    input: unknown,
+  ): Promise<T | null> {
+    summary.extra ??= {
+      judge: { live: 0, cached: 0, tokensIn: 0, tokensOut: 0 },
+      solver: { live: 0, cached: 0, tokensIn: 0, tokensOut: 0 },
+    };
+    const books = summary.extra[role];
+    try {
+      const r = await ctx.clients[role].call(prompt, parse, { items: 1, input });
+      if (r.cached) books.cached++;
+      else books.live++;
+      books.tokensIn += r.usage.in;
+      books.tokensOut += r.usage.out;
+      const p = (w.probe ??= { solver: [], tokens: {} });
+      const t = p.tokens[role] ?? { in: 0, out: 0 };
+      p.tokens[role] = { in: t.in + r.usage.in, out: t.out + r.usage.out };
+      w.models[role] ??= r.model;
+      return r.value;
+    } catch (e) {
+      if (e instanceof ParseError || e instanceof ProviderError) return null;
       throw e;
     }
   }
@@ -369,6 +432,31 @@ export async function runPipeline(
     }
   }
 
+  /**
+   * T6: the judge for the tasks the normal path did not judge and the solver runs it did not
+   * make. The seeds are the normal path's, so a probe question equal to a normal one comes from
+   * the cache, and the option orders are the ones a second solver can be asked later.
+   */
+  async function probe(works: readonly Work[]) {
+    for (const w of works) w.probe ??= { solver: [], tokens: {} };
+    for (const w of works.filter((x) => !x.judge)) {
+      const letters = lettered(w.task!, `${w.seed}|judge`);
+      const items = [question(w, 1, letters)];
+      const prompt = judgePrompt(ctx.templates.judge, items);
+      const reply = await probeCall('judge', prompt, parseJudgeReply, w, items);
+      w.probe!.judge = reply?.[1] ? { letters, verdict: reply[1] } : null;
+    }
+    for (let run = 1; run <= ctx.solverRuns; run++)
+      for (const w of works) {
+        if (w.solver.length + w.probe!.solver.length >= run) continue;
+        const letters = lettered(w.task!, `${w.seed}|solver|${run}`);
+        const items = [question(w, 1, letters)];
+        const prompt = solverPrompt(ctx.templates.solver, items);
+        const reply = await probeCall('solver', prompt, parseSolverReply, w, items);
+        w.probe!.solver.push({ letters, chose: reply?.[1] ?? null });
+      }
+  }
+
   function finish(w: Work): {
     accepted: GapTask | null;
     failed: string[];
@@ -445,6 +533,15 @@ export async function runPipeline(
       ...(w.early ? { early: true } : {}),
       ...(w.judge ? { judge: w.judge } : {}),
       ...(w.solver.length ? { solver: w.solver } : {}),
+      ...(w.probe
+        ? {
+            probe: {
+              ...(w.probe.judge !== undefined ? { judge: w.probe.judge } : {}),
+              solver: w.probe.solver,
+              tokens: Object.fromEntries(Object.entries(w.probe.tokens).map(([k, t]) => [k, r(t)])),
+            },
+          }
+        : {}),
       tokens: Object.fromEntries(Object.entries(w.tokens).map(([k, t]) => [k, r(t)])),
       latencyMs: Object.fromEntries(
         Object.entries(w.latencyMs).map(([k, ms]) => [k, Math.round(ms)]),
@@ -480,6 +577,7 @@ export async function runPipeline(
         ),
         waveSeed,
       );
+      if (ctx.probe?.attempts.includes(attempt)) await probe(works.filter((w) => w.task));
       const next: Slot[] = [];
       const accepted: GapTask[] = [];
       for (const w of works) {

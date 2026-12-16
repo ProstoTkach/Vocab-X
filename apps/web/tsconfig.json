@@ -14,6 +14,9 @@
     "e2e",
     "*.ts",
     "scripts/analytics-*.ts",
+    "scripts/tasks-stats.ts",
+    "scripts/codec-size.ts",
+    "scripts/fsrs-curves.ts",
     ".next/types/**/*.ts"
   ],
   "exclude": ["node_modules"]

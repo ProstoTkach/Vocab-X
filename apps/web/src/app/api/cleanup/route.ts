@@ -66,6 +66,8 @@ async function run(): Promise<Response> {
           move: true,
           // The old reminder tab is no longer a source (it would bring back deleted addresses).
           reminders: false,
+          // Answers to generated tasks: five sums per task in the tab "Завдання" (LLM tasks T5).
+          tasks: true,
           // Rows past their term would be purged at once: not stored, but still leave the inbox.
           since: {
             events: daysAgo(now, RETENTION.analyticsEventDays).getTime(),
@@ -73,6 +75,7 @@ async function run(): Promise<Response> {
           },
         });
         if (copy.deleteFailed) Sentry.captureMessage('cleanup: inbox rows could not be deleted');
+        if (copy.tasksFailed) Sentry.captureMessage('cleanup: task sums could not be written');
       }
     } catch (e) {
       console.error('cleanup: analytics copy', e instanceof Error ? e.message.slice(0, 200) : e);

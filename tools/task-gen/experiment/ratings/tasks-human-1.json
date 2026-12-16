@@ -1,0 +1,633 @@
+[
+ {
+  "item": "T001",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T002",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "A also fits"
+ },
+ {
+  "item": "T003",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T004",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "C also fits"
+ },
+ {
+  "item": "T005",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T006",
+  "verdict": "wrong",
+  "levelOk": true,
+  "grammarOk": false,
+  "comment": "'progress' is uncountable; remove 'a'"
+ },
+ {
+  "item": "T007",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T008",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T009",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T010",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T011",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "C also fits"
+ },
+ {
+  "item": "T012",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T013",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T014",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T015",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "C also fits"
+ },
+ {
+  "item": "T016",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "C also fits"
+ },
+ {
+  "item": "T017",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "C also fits"
+ },
+ {
+  "item": "T018",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T019",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T020",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T021",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T022",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "D also fits"
+ },
+ {
+  "item": "T023",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T024",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "C also fits"
+ },
+ {
+  "item": "T025",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T026",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "B and D also fit"
+ },
+ {
+  "item": "T027",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T028",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T029",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T030",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T031",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T032",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "A also fits"
+ },
+ {
+  "item": "T033",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T034",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T035",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T036",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T037",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "A also fits"
+ },
+ {
+  "item": "T038",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "A, C, and D also fit"
+ },
+ {
+  "item": "T039",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T040",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T041",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T042",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T043",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T044",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T045",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T046",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T047",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T048",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T049",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T050",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "B also fits"
+ },
+ {
+  "item": "T051",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "A also fits"
+ },
+ {
+  "item": "T052",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T053",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T054",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T055",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T056",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T057",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T058",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T059",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "A and D also fit"
+ },
+ {
+  "item": "T060",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T061",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T062",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "C also fits"
+ },
+ {
+  "item": "T063",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T064",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T065",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "A and D also fit"
+ },
+ {
+  "item": "T066",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T067",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T068",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "A and C also fit"
+ },
+ {
+  "item": "T069",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T070",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T071",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T072",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "A, B, and C also fit"
+ },
+ {
+  "item": "T073",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "A also fits"
+ },
+ {
+  "item": "T074",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T075",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "B also fits"
+ },
+ {
+  "item": "T076",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T077",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "A also fits"
+ },
+ {
+  "item": "T078",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T079",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T080",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T081",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T082",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T083",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "A also fits"
+ },
+ {
+  "item": "T084",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T085",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T086",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "B, C, and D also fit"
+ },
+ {
+  "item": "T087",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T088",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "B also fits"
+ },
+ {
+  "item": "T089",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "A, C, and D also fit"
+ },
+ {
+  "item": "T090",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T091",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T092",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "C also fits"
+ },
+ {
+  "item": "T093",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T094",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "D also fits"
+ },
+ {
+  "item": "T095",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "B also fits"
+ },
+ {
+  "item": "T096",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T097",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T098",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T099",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "A also fits"
+ },
+ {
+  "item": "T100",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ }
+]

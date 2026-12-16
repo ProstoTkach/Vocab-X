@@ -4,7 +4,7 @@ import type { Cefr } from '../model';
 import { bandOfCefr } from '../reading/lexicon';
 import type { LemmaStat } from '../reading/profile';
 import type { Rng } from '../rng';
-import { contextLemmas, type TaskTextContext } from './checks';
+import { contextLemmas, distractorsFit, type TaskTextContext } from './checks';
 import type { GapTask } from './model';
 
 /** The learner's recall probability R of a lemma now, undefined when they have no card of it. */
@@ -33,9 +33,12 @@ export interface PickedTask<T> {
 
 /**
  * The variant with the highest C5b; among equal ones a random one by `rng` (called only on a
- * tie). Null when there are no variants: the caller falls back to the card's own example.
+ * tie). Variants whose distractors are too easy for the answer (`distractorsFit`) are left out.
+ * Null when there are no usable variants: the caller falls back to the card's own example.
  */
-export function pickTask<T extends Pick<GapTask, 'lemma' | 'sentence' | 'answer'>>(
+export function pickTask<
+  T extends Pick<GapTask, 'lemma' | 'sentence' | 'answer'> & Partial<Pick<GapTask, 'distractors'>>,
+>(
   variants: readonly T[],
   recallOf: RecallOf,
   learnerCefr: Cefr | null,
@@ -45,6 +48,12 @@ export function pickTask<T extends Pick<GapTask, 'lemma' | 'sentence' | 'answer'
 ): PickedTask<T> | null {
   let best: PickedTask<T>[] = [];
   for (const task of variants) {
+    // T4: a variant with a distractor far below the answer's level is skipped.
+    if (
+      task.distractors &&
+      !distractorsFit({ lemma: task.lemma, distractors: task.distractors }, ctx.lexicon)
+    )
+      continue;
     const lemmas = contextLemmas(task, ctx).lemmas;
     const c5b = personalAccessibility(lemmas, recallOf, learnerCefr, theta);
     const top = best[0]?.c5b ?? -1;

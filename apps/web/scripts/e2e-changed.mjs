@@ -154,7 +154,10 @@ const files = [
 ]
   .filter(
     (f) =>
-      existsSync(join(web, 'e2e', f)) && f !== 'screenshots.spec.ts' && f !== 'metrics.spec.ts',
+      existsSync(join(web, 'e2e', f)) &&
+      f !== 'screenshots.spec.ts' &&
+      f !== 'showcase.spec.ts' &&
+      f !== 'metrics.spec.ts',
   )
   .sort();
 

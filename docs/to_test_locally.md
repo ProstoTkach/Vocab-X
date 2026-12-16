@@ -238,3 +238,56 @@
 
 - [ ] Прочитать по 10 случайных заданий из `packages/content/src/tasks/en/B2.json` и `C1.json` → не более 1–2 неуклюжих на 10; особенно смотреть дистракторы (не должны быть заметно проще слова-ответа).
 - [ ] C1 и C2 сгенерированы более слабым решателем (`gpt-oss-20b`) → решить, перегенерировать ли их на 120b после сброса квоты Groq.
+
+## Сессия T4 — задания от LLM в режиме предложений (2026-11-18, коммит —)
+
+Перед проверкой: `pnpm dev` в `apps/web`; в настройках включён режим «Речення» (или «Змішаний»), согласие на аналитику дано; DevTools → Network.
+
+- [ ] Открыть повторение в режиме предложений → в Network появляется один-два файла-чанка с заданиями (JSON внутри js) только после входа в режим, при открытии главной их нет.
+- [ ] Ответить на несколько карточек из встроенной колоды → предложение с пропуском и четыре варианта; дистракторы не заметно проще слова-ответа (не вроде adequate: sweet / purple / fragile).
+- [ ] Ответить неверно → слово возвращается с другим предложением (если у слова больше одного задания).
+- [ ] Своё слово без задания → показывается пример из карточки, как раньше, четыре варианта из своих слов.
+- [ ] Ответить, уйти со страницы → в запросе `/api/track` у события `answer` есть `task_src`, у задания от LLM ещё `task_id`, `m: 4`, `r_pred` (кратно 0.05; у новой карточки его нет).
+- [ ] Выключить интернет после первой загрузки режима → повторение продолжается (чанки в кэше или откат на примеры), без ошибок в консоли.
+      Не проверить локально: размер первого бандла на Vercel — `pnpm build` в `apps/web`, сравнить «First Load JS» с прежним (должен не вырасти).
+
+## Сессия T5 — задания от LLM: свёртка ответов и `pnpm tasks:stats` (2026-11-18, коммит —)
+
+Перед проверкой: `GOOGLE_*` и `GOOGLE_SPREADSHEET_ANALYTICS_ID` в `apps/web/.env`.
+
+- [ ] `pnpm tasks:stats --dry-run` → строка `tasks:stats: 0 tasks with answers … pool 1185; retired 0 (+0)`, файлы не меняются.
+- [ ] `pnpm tasks:stats` → `retired.json` остаётся `[]`, появился `docs/TASKS_STATS.md` с таблицей по уровням (A1–C2, числа «Pool» в сумме 1185).
+
+Не проверить локально: после деплоя ответить в режиме предложений на несколько сгенерированных заданий (не `internal`-устройство), утром — в таблице аналитики появился лист «Завдання» с этими `task_id` и `n`; в ответе `/api/cleanup` в логе Vercel `taskAnswers` > 0 и `tasksFailed: false`; в базе (`events.params` у `answer`) нет `task_id` и `r_pred`.
+
+## Сессия T6 — задания от LLM: эксперимент `pnpm tasks:experiment` (2026-11-18, коммит —)
+
+Перед проверкой: ключи в `tools/task-gen/.env.local`.
+
+- [ ] `pnpm tasks:experiment run --dry-run` → строка `400 of 400 combinations (A1 68, A2 68, B1 68, B2 68, C1 68, C2 60; 147 at the card's level)` и остаток квот на сегодня.
+- [ ] `pnpm tasks:experiment run --provider mock --limit 20`, затем `csv --provider mock --force` и `report --provider mock` → в `tools/task-gen/out/experiment/` есть `results.json`, `experts/tasks.csv` (открывается в Excel с украинскими буквами), `TASKS_EXPERIMENT.md` с таблицами.
+- [ ] Полный прогон (по дню, пока не напишет `finished`): `pnpm tasks:experiment run`; код выхода 3 — квота, запустить то же завтра. Потом `pnpm tasks:experiment shadow` (повторять, пока не останется `0 combinations without all runs`).
+- [ ] `pnpm tasks:experiment csv` → отдать `tools/task-gen/experiment/experts/tasks.csv`, `c5b.csv` и `INSTRUCTIONS.uk.md` двум экспертам; каждый заполняет свою копию.
+- [ ] Импорт: `pnpm tasks:experiment import --sheet tasks --expert e1 --file <путь>` (и `e2`, и то же с `--sheet c5b`); ошибка в листе → список строк, ничего не записано.
+- [ ] `pnpm tasks:experiment report` → `docs/TASKS_EXPERIMENT.md`: таблицы κ, C4 против экспертов и C5b заполнены, нет пометки «the run is not finished».
+
+## Сессия T6b — задания от LLM: отчёт по логам, лист экспертов, перепроверка 120b (2026-11-18, коммит —)
+
+Перед проверкой: ключ Groq в `tools/task-gen/.env.local`; перепроверка ждёт новой дневной квоты (после 00:00 UTC).
+
+- [ ] `pnpm tasks:experiment from-logs` → список из 25 взятых логов, строка `1185 of 1185 pool tasks found`, файл `tools/task-gen/experiment/logs-results.json` и отчёт `docs/TASKS_EXPERIMENT.md` (в Setup написано «the generation logs of the pool», нет раздела про второго решателя, есть фраза про перспективы).
+- [ ] `pnpm tasks:experiment csv --from-logs --size 100` → `100 tasks`, уровни поровну, `50 accepted, 50 rejected`; `experts/tasks.csv` открывается в Excel с украинскими буквами, в нём нет вердиктов конвейера.
+- [ ] Отдать экспертам `tasks.csv`, `c5b.csv`, `INSTRUCTIONS.uk.md`; потом `import --sheet tasks --expert e1 --file <путь>` (и `e2`, и то же с `--sheet c5b`), затем `pnpm tasks:experiment report --from-logs` → в отчёте таблицы κ и C4 против экспертов, под ними сказано, что выборка подобрана.
+- [ ] После 00:00 UTC `pnpm tasks:experiment recheck` → «passed X of 119» по уровням; код выхода 3 — квота ещё не обновилась, запустить позже. Числа показать, решить, применять ли.
+- [ ] Если решили применять: `pnpm tasks:experiment recheck --apply`, затем `pnpm exec prettier --write packages/content/src/tasks/en/*.json`, `pnpm test`, `pnpm e2e:changed` (спек `e2e/sentences.spec.ts`); прошедшим в JSON стоит `"solver": "openai/gpt-oss-120b"`, непрошедших в пуле нет.
+- [ ] `pnpm tasks:experiment report --from-logs` после перепроверки → в отчёте раздел «Recheck of the tasks the 120b solver did not see: passed X of Y».
+      Не проверить локально: —.
+
+## Сессия T6c — задания от LLM: результаты эксперимента (2026-11-18, коммит —)
+
+- [ ] `pnpm tasks:experiment import --sheet tasks --expert human-1 --file tools/task-gen/experiment/experts/filled/t-1.json` → `100 tasks ratings imported, 0 blank`; то же для `t-2.json` (`human-2`) и `c5b-1.json` / `c5b-2.json` (`--sheet c5b`, `60 c5b ratings`).
+- [ ] Сломать копию JSON (дубль item, `"verdict": "maybe"`, пустой `level_ok`) → ошибка со списком строк и без записи файла.
+- [ ] `pnpm tasks:experiment report --from-logs` → в `docs/TASKS_EXPERIMENT.md` таблицы κ (0,58), C4 против экспертов (58,8% / 95,2%), C5b (0,62).
+- [ ] Прочитать `docs/TASKS_THESIS_RESULTS.md` и §7 `docs/TASKS_EXPERIMENT_NOTES.md`; сверить с текстом диплома «Висновки та перспективи», добавить, кто оценщики.
+- [ ] Цены токенов сверить с ai.google.dev и groq.com/pricing перед тем, как цитировать стоимость.
+      Не проверить локально: —.

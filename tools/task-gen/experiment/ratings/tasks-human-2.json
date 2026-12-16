@@ -1,0 +1,631 @@
+[
+ {
+  "item": "T001",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T002",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T003",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T004",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T005",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "Carpet, curtain, and window also fit."
+ },
+ {
+  "item": "T006",
+  "verdict": "wrong",
+  "levelOk": true,
+  "grammarOk": false,
+  "comment": "Progress is uncountable; remove 'a' before 'substantial'."
+ },
+ {
+  "item": "T007",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T008",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T009",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T010",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T011",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T012",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T013",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T014",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T015",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "'Predictable' also fits the context."
+ },
+ {
+  "item": "T016",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T017",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "Annoyed, exhausted, and frightened also fit."
+ },
+ {
+  "item": "T018",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T019",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T020",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T021",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T022",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "'Hollow smile' is also natural."
+ },
+ {
+  "item": "T023",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T024",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "'Anxious' also fits the context."
+ },
+ {
+  "item": "T025",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T026",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "'Mostly' and 'barely' also fit."
+ },
+ {
+  "item": "T027",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T028",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T029",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T030",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T031",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "Sleepy, thirsty, and hungry also fit."
+ },
+ {
+  "item": "T032",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T033",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T034",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T035",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T036",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "Never, hardly, and seldom are also grammatical."
+ },
+ {
+  "item": "T037",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "'Freeze' also naturally describes this behaviour."
+ },
+ {
+  "item": "T038",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T039",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T040",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T041",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T042",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T043",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T044",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T045",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T046",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T047",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T048",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T049",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "'Silent' can also describe a remote village."
+ },
+ {
+  "item": "T050",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T051",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "Sneeze, yawn, and whisper also fit."
+ },
+ {
+  "item": "T052",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "'Blanket' also fits a backpack context."
+ },
+ {
+  "item": "T053",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T054",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T055",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T056",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T057",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T058",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T059",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T060",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "'Document' can also be opened about exam results."
+ },
+ {
+  "item": "T061",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T062",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T063",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T064",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T065",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "'Wide' and 'deep' also describe suitable boxes."
+ },
+ {
+  "item": "T066",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T067",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T068",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "Foundation, parliament, and committee also fit."
+ },
+ {
+  "item": "T069",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T070",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T071",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T072",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T073",
+  "verdict": "ambiguous",
+  "levelOk": false,
+  "grammarOk": true,
+  "comment": "'Agriculture' also fits; 'indigenous' may exceed B2."
+ },
+ {
+  "item": "T074",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T075",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "'Credible' also naturally describes a story."
+ },
+ {
+  "item": "T076",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T077",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "'Voucher' also fits after a cancelled tour."
+ },
+ {
+  "item": "T078",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T079",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T080",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T081",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T082",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T083",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "'Hollow smile' is also natural."
+ },
+ {
+  "item": "T084",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T085",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T086",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "Tired, bored, and frightened also fit."
+ },
+ {
+  "item": "T087",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T088",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "'Shopping' and 'swimming' also fit."
+ },
+ {
+  "item": "T089",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "Never, seldom, and rarely are also grammatical."
+ },
+ {
+  "item": "T090",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T091",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T092",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "'Anxious' and 'furious' also fit."
+ },
+ {
+  "item": "T093",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T094",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "'Carpenter' can also naturally fix a window."
+ },
+ {
+  "item": "T095",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "'Grant' also fits naturally."
+ },
+ {
+  "item": "T096",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "'Empty' can also describe an organized schoolbag."
+ },
+ {
+  "item": "T097",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T098",
+  "verdict": "fits",
+  "levelOk": true,
+  "grammarOk": true
+ },
+ {
+  "item": "T099",
+  "verdict": "ambiguous",
+  "levelOk": true,
+  "grammarOk": true,
+  "comment": "'Serious' and 'nervous' also fit."
+ },
+ {
+  "item": "T100",
+  "verdict": "wrong",
+  "levelOk": true,
+  "grammarOk": false,
+  "comment": "'Carbon dioxide' is required; 'carbon into the sky' is unnatural."
+ }
+]

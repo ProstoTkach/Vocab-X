@@ -12,15 +12,9 @@ allowBuilds:
   sharp: true
   unrs-resolver: true
 
-minimumReleaseAgeExclude:
-  - '@next/env@16.4.3'
-  - '@next/swc-darwin-arm64@16.4.3'
-  - '@next/swc-darwin-x64@16.4.3'
-  - '@next/swc-linux-arm64-gnu@16.4.3'
-  - '@next/swc-linux-arm64-musl@16.4.3'
-  - '@next/swc-linux-x64-gnu@16.4.3'
-  - '@next/swc-linux-x64-musl@16.4.3'
-  - '@next/swc-win32-arm64-msvc@16.4.3'
-  - '@next/swc-win32-x64-msvc@16.4.3'
-  - next@16.4.3
-  - '@next/eslint-plugin-next@16.4.3'
+# next-auth 4 declares nodemailer ^7 for its own e-mail provider, which VocabX does not use
+# (sign-in is Google + credentials; letters go through src/lib/email.ts). Keeping nodemailer 10:
+# 7.x has 20 audit advisories (AUDIT A9).
+peerDependencyRules:
+  allowedVersions:
+    next-auth>nodemailer: '10'

@@ -382,6 +382,15 @@ describe('/api/track body and sheet rows', () => {
     expect(header(EVENT_COLUMNS[0]!)).toBe('Час (ts)');
   });
 
+  test('an answer to a generated task keeps task_id, task_src, m and r_pred in params_json', () => {
+    const params = { task_src: 'llm', task_id: 't2790658606f57ca9', m: 4, r_pred: 0.85 };
+    const body = parseTrackBody({ events: [event({ params: { ...params, grade: 3 } })] }, NOW);
+    const row = eventRow(body!.events[0]!);
+    const cell = (key: string) => row[EVENT_COLUMNS.findIndex((c) => c.key === key)];
+    expect(JSON.parse(cell('params_json') as string)).toEqual(params);
+    expect(cell('grade')).toBe(3);
+  });
+
   test('a session row with accuracy and the share of right answers on schedule', () => {
     const summary = {
       session_id: '6f1c2a9e-0000-4000-8000-000000000002',

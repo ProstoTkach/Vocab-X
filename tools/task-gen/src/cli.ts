@@ -19,16 +19,15 @@ import {
   translationIndex,
 } from '@vocabx/core';
 import { type Cache, fileCache, noCache } from './cache';
-import { type RoleClient, estimateTokens, roleClient } from './client';
-import { ROLES, type Role, limitsFor, loadConfig, mockConfig } from './config';
+import { type RoleClient, estimateTokens } from './client';
+import { ROLES, type Role, loadConfig, mockConfig } from './config';
 import { loadEnv } from './env';
-import { QuotaExhausted, RateLimiter, dayIn, fileUsageStore, memoryUsageStore } from './limiter';
+import { QuotaExhausted, dayIn, fileUsageStore, memoryUsageStore } from './limiter';
 import { fileLogger } from './log';
 import { runPipeline } from './pipeline';
 import { type GeneratorItem, generatorPrompt, loadFeedback, loadTemplates } from './prompts';
-import { createProvider, mockProvider } from './providers/index';
-import type { Provider } from './providers/types';
 import { mergePool, readPool, wordsToDo, writePool } from './pool';
+import { clientFactory, limiterPool } from './runtime';
 
 const { values } = parseArgs({
   options: {
@@ -87,18 +86,7 @@ console.log(
   `tasks: ${level}, ${todo.length} lemmas, ${slots} slots (V = ${variants}, K = ${TASK_PARAMS.maxAttempts}) → ${poolFile}`,
 );
 
-const limiters = new Map<string, RateLimiter>();
-const limiterOf = (role: Role) => {
-  const r = config.roles[role];
-  const key = `${r.provider}:${r.model}`;
-  let l = limiters.get(key);
-  if (!l)
-    limiters.set(
-      key,
-      (l = new RateLimiter(key, limitsFor(config, r.provider, r.model), { clock, sleep, store })),
-    );
-  return l;
-};
+const limiterOf = limiterPool(config, { clock, sleep, store });
 
 if (values['dry-run']) {
   // The first wave's generator prompts, without calling anything.
@@ -124,7 +112,7 @@ if (values['dry-run']) {
     `dry run: first wave ${calls} generator calls, ≈ ${tokens} prompt tokens (estimate: characters / 4)`,
   );
   for (const role of ROLES) {
-    const l = limiterOf(role);
+    const l = limiterOf(config.roles[role]);
     const left = l.left();
     console.log(
       `dry run: ${role} ${l.key}: today ${left.requests} requests, ${left.tokens} tokens left`,
@@ -134,8 +122,6 @@ if (values['dry-run']) {
 }
 
 const env = mock ? {} : loadEnv(join(home, '.env.local'));
-let mockInstance: Provider | undefined;
-const providers = new Map<string, Provider>();
 const cache: Cache = mock || values['no-cache'] ? noCache : fileCache(join(home, 'cache/requests'));
 const runId = new Date(clock.now()).toISOString().slice(11, 19).replace(/:/g, '');
 const logFile = join(
@@ -145,31 +131,24 @@ const logFile = join(
 );
 const log = fileLogger(logFile, clock);
 
+const makeClient = clientFactory({
+  config,
+  limiterOf,
+  env,
+  mockData: { words, lexicon },
+  cache,
+  clock,
+  sleep,
+  store,
+  log,
+});
 const clients = {} as Record<Role, RoleClient>;
 for (const role of ROLES) {
-  const r = config.roles[role];
-  const key = `${r.provider}:${r.model}`;
-  let provider = providers.get(key);
-  if (!provider) {
-    try {
-      provider = createProvider(r.provider, r.model, {
-        env,
-        mock: () => (mockInstance ??= mockProvider({ words, lexicon })),
-      });
-    } catch (e) {
-      fail((e as Error).message);
-    }
-    providers.set(key, provider!);
+  try {
+    clients[role] = makeClient(role, config.roles[role]);
+  } catch (e) {
+    fail((e as Error).message);
   }
-  clients[role] = roleClient(role, r, {
-    provider: provider!,
-    limiter: limiterOf(role),
-    cache,
-    clock,
-    sleep,
-    log,
-    retry: config.retry,
-  });
 }
 
 const sha = (s: string) => createHash('sha256').update(s).digest('hex').slice(0, 8);

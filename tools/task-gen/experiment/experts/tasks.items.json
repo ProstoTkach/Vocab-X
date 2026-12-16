@@ -1,0 +1,1402 @@
+[
+ {
+  "item": "T001",
+  "combo": "C2|esoteric|3",
+  "attempt": 1,
+  "level": "C2",
+  "sentence": "The library basement contained ___ manuscripts that only a couple of historians were allowed to read.",
+  "options": {
+   "A": "detrimental",
+   "B": "homogeneous",
+   "C": "consequential",
+   "D": "esoteric"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T002",
+  "combo": "B2|fluctuate|3",
+  "attempt": 1,
+  "level": "B2",
+  "sentence": "Gasoline prices tend to ___ throughout the year depending on global oil supplies.",
+  "options": {
+   "A": "increase",
+   "B": "stabilize",
+   "C": "fluctuate",
+   "D": "differentiate"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T003",
+  "combo": "C1|endorse|1",
+  "attempt": 1,
+  "level": "C1",
+  "sentence": "The committee decided to ___ the new safety guidelines for all students.",
+  "options": {
+   "A": "renovate",
+   "B": "endorse",
+   "C": "hesitate",
+   "D": "prosecute"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T004",
+  "combo": "A2|borrow|2",
+  "attempt": 1,
+  "level": "A2",
+  "sentence": "Anna wants to ___ a book from the school library.",
+  "options": {
+   "A": "destroy",
+   "B": "forget",
+   "C": "return",
+   "D": "borrow"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T005",
+  "combo": "A2|furniture|3",
+  "attempt": 1,
+  "level": "A2",
+  "sentence": "They bought new ___ for their living room.",
+  "options": {
+   "A": "carpet",
+   "B": "curtain",
+   "C": "window",
+   "D": "furniture"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T006",
+  "combo": "C1|substantial|1",
+  "attempt": 1,
+  "level": "C1",
+  "sentence": "The team made a ___ progress in solving the complex puzzle.",
+  "options": {
+   "A": "perceptible",
+   "B": "preliminary",
+   "C": "redundant",
+   "D": "substantial"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T007",
+  "combo": "C2|scrupulous|1",
+  "attempt": 1,
+  "level": "C2",
+  "sentence": "She is extremely ___ when checking every single line of the financial report for tiny errors.",
+  "options": {
+   "A": "scrupulous",
+   "B": "spontaneous",
+   "C": "suspicious",
+   "D": "spacious"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T008",
+  "combo": "A1|family|2",
+  "attempt": 1,
+  "level": "A1",
+  "sentence": "My ___ has a brown dog and a cat.",
+  "options": {
+   "A": "pencil",
+   "B": "family",
+   "C": "school",
+   "D": "window"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T009",
+  "combo": "B2|widespread|1",
+  "attempt": 1,
+  "level": "B2",
+  "sentence": "There was ___ concern among parents after the sudden change in school rules.",
+  "options": {
+   "A": "rigorous",
+   "B": "hollow",
+   "C": "faint",
+   "D": "widespread"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T010",
+  "combo": "B2|conservation|2",
+  "attempt": 1,
+  "level": "B2",
+  "sentence": "Energy ___ is essential during the winter months to reduce heating costs.",
+  "options": {
+   "A": "production",
+   "B": "destruction",
+   "C": "consumption",
+   "D": "conservation"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T011",
+  "combo": "A2|flight|1",
+  "attempt": 1,
+  "level": "A2",
+  "sentence": "Our ___ to Rome was delayed by two hours.",
+  "options": {
+   "A": "flight",
+   "B": "letter",
+   "C": "train",
+   "D": "hotel"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T012",
+  "combo": "B1|viral|3",
+  "attempt": 3,
+  "level": "B1",
+  "sentence": "That short comedy sketch became ___ on social media overnight after millions of teens watched it.",
+  "options": {
+   "A": "viral",
+   "B": "rural",
+   "C": "formal",
+   "D": "brutal"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T013",
+  "combo": "A1|speak|3",
+  "attempt": 1,
+  "level": "A1",
+  "sentence": "My friend can ___ two languages.",
+  "options": {
+   "A": "clean",
+   "B": "throw",
+   "C": "speak",
+   "D": "paint"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T014",
+  "combo": "A1|drink|1",
+  "attempt": 2,
+  "level": "A1",
+  "sentence": "Children need to ___ milk every day.",
+  "options": {
+   "A": "breathe",
+   "B": "drink",
+   "C": "chew",
+   "D": "wear"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T015",
+  "combo": "B2|inevitable|2",
+  "attempt": 1,
+  "level": "B2",
+  "sentence": "Missing a few shots during your first basketball practice is completely ___ for a beginner.",
+  "options": {
+   "A": "inevitable",
+   "B": "beneficial",
+   "C": "predictable",
+   "D": "respectable"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T016",
+  "combo": "B2|vote|3",
+  "attempt": 2,
+  "level": "B2",
+  "sentence": "Citizens gathered at the town hall to ___ on the new park rules.",
+  "options": {
+   "A": "cheer",
+   "B": "vote",
+   "C": "complain",
+   "D": "compete"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T017",
+  "combo": "A2|relaxed|1",
+  "attempt": 1,
+  "level": "A2",
+  "sentence": "After a long swim in the pool, she felt completely ___.",
+  "options": {
+   "A": "relaxed",
+   "B": "annoyed",
+   "C": "exhausted",
+   "D": "frightened"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T018",
+  "combo": "C1|comprise|2",
+  "attempt": 1,
+  "level": "C1",
+  "sentence": "The advanced science course will ___ ten weekly lectures and two laboratory sessions.",
+  "options": {
+   "A": "precede",
+   "B": "postpone",
+   "C": "comprise",
+   "D": "withhold"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T019",
+  "combo": "A2|weather|3",
+  "attempt": 1,
+  "level": "A2",
+  "sentence": "The sunny ___ made our trip to the park very nice.",
+  "options": {
+   "A": "weather",
+   "B": "subject",
+   "C": "blanket",
+   "D": "kitchen"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T020",
+  "combo": "C1|alleviate|1",
+  "attempt": 1,
+  "level": "C1",
+  "sentence": "New charity programs were launched to ___ poverty in the region.",
+  "options": {
+   "A": "contaminate",
+   "B": "accumulate",
+   "C": "alleviate",
+   "D": "investigate"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T021",
+  "combo": "A1|big|3#2",
+  "attempt": 1,
+  "level": "A1",
+  "sentence": "We bought a ___ house with four bedrooms.",
+  "options": {
+   "A": "cold",
+   "B": "big",
+   "C": "soft",
+   "D": "dark"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T022",
+  "combo": "C1|tentative|3",
+  "attempt": 1,
+  "level": "C1",
+  "sentence": "The teacher gave a ___ smile before announcing the difficult exam results to the class.",
+  "options": {
+   "A": "lucid",
+   "B": "rigid",
+   "C": "tentative",
+   "D": "hollow"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T023",
+  "combo": "C1|viable|2",
+  "attempt": 1,
+  "level": "C1",
+  "sentence": "We spent hours discussing how to make our school club financially ___ before asking the principal for support.",
+  "options": {
+   "A": "abrupt",
+   "B": "rigid",
+   "C": "hollow",
+   "D": "viable"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T024",
+  "combo": "B2|reluctant|3",
+  "attempt": 1,
+  "level": "B2",
+  "sentence": "Tom felt surprisingly ___ to leave his cozy room and walk out into the cold rain.",
+  "options": {
+   "A": "jealous",
+   "B": "reluctant",
+   "C": "anxious",
+   "D": "curious"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T025",
+  "combo": "A2|decide|2",
+  "attempt": 1,
+  "level": "A2",
+  "sentence": "You need to ___ which color you want for your bedroom wall.",
+  "options": {
+   "A": "complain",
+   "B": "inspect",
+   "C": "pretend",
+   "D": "decide"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T026",
+  "combo": "A2|nearly|3",
+  "attempt": 1,
+  "level": "A2",
+  "sentence": "I have ___ finished my homework for today.",
+  "options": {
+   "A": "nearly",
+   "B": "mostly",
+   "C": "seldom",
+   "D": "barely"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T027",
+  "combo": "B2|enhance|2",
+  "attempt": 1,
+  "level": "B2",
+  "sentence": "Reading books every day will help to ___ your vocabulary and writing skills.",
+  "options": {
+   "A": "enhance",
+   "B": "transform",
+   "C": "participate",
+   "D": "abandon"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T028",
+  "combo": "B2|abandon|3",
+  "attempt": 1,
+  "level": "B2",
+  "sentence": "If the fire alarm rings, you must ___ the building immediately and go outside.",
+  "options": {
+   "A": "decorate",
+   "B": "tolerate",
+   "C": "abandon",
+   "D": "postpone"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T029",
+  "combo": "C2|exacerbate|1",
+  "attempt": 1,
+  "level": "C2",
+  "sentence": "Harsh chemicals in the cleaning product can severely ___ the skin irritation if you do not wear rubber gloves.",
+  "options": {
+   "A": "exacerbate",
+   "B": "anticipate",
+   "C": "accumulate",
+   "D": "extinguish"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T030",
+  "combo": "A1|happy|1",
+  "attempt": 1,
+  "level": "A1",
+  "sentence": "The girl is very ___ with her new cat.",
+  "options": {
+   "A": "happy",
+   "B": "quiet",
+   "C": "empty",
+   "D": "heavy"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T031",
+  "combo": "A2|angry|2",
+  "attempt": 1,
+  "level": "A2",
+  "sentence": "The little boy became very ___ when someone took his red toy.",
+  "options": {
+   "A": "sleepy",
+   "B": "angry",
+   "C": "thirsty",
+   "D": "hungry"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T032",
+  "combo": "A1|read|2",
+  "attempt": 2,
+  "level": "A1",
+  "sentence": "Can you ___ this secret note for me?",
+  "options": {
+   "A": "hide",
+   "B": "lose",
+   "C": "drop",
+   "D": "read"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T033",
+  "combo": "B2|recycle|2",
+  "attempt": 1,
+  "level": "B2",
+  "sentence": "Citizens are encouraged to ___ their household waste every single week.",
+  "options": {
+   "A": "translate",
+   "B": "calculate",
+   "C": "hesitate",
+   "D": "recycle"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T034",
+  "combo": "A1|big|2#2",
+  "attempt": 1,
+  "level": "A1",
+  "sentence": "We bought a ___ house with four bedrooms.",
+  "options": {
+   "A": "cold",
+   "B": "dark",
+   "C": "big",
+   "D": "soft"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T035",
+  "combo": "C2|idiosyncrasy|3",
+  "attempt": 1,
+  "level": "C2",
+  "sentence": "A strange ___ of my uncle is that he always wears two different coloured socks.",
+  "options": {
+   "A": "illumination",
+   "B": "idiosyncrasy",
+   "C": "imagination",
+   "D": "interpolation"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T036",
+  "combo": "A1|always|2#2",
+  "attempt": 1,
+  "level": "A1",
+  "sentence": "She ___ drinks tea for breakfast every morning.",
+  "options": {
+   "A": "always",
+   "B": "never",
+   "C": "hardly",
+   "D": "seldom"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T037",
+  "combo": "B1|crash|1",
+  "attempt": 1,
+  "level": "B1",
+  "sentence": "My computer always likes to ___ when I play heavy games.",
+  "options": {
+   "A": "freeze",
+   "B": "crash",
+   "C": "block",
+   "D": "pause"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T038",
+  "combo": "B2|law|2",
+  "attempt": 1,
+  "level": "B2",
+  "sentence": "Studying ___ at university takes many years of hard work and reading.",
+  "options": {
+   "A": "geography",
+   "B": "law",
+   "C": "chemistry",
+   "D": "art"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T039",
+  "combo": "B1|spend|1",
+  "attempt": 2,
+  "level": "B1",
+  "sentence": "How much do you plan to ___ on new clothes this month?",
+  "options": {
+   "A": "spend",
+   "B": "borrow",
+   "C": "withhold",
+   "D": "invest"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T040",
+  "combo": "C1|scrutiny|1",
+  "attempt": 1,
+  "level": "C1",
+  "sentence": "Financial records of the club are open to public ___ before every meeting.",
+  "options": {
+   "A": "scrutiny",
+   "B": "sympathy",
+   "C": "solitude",
+   "D": "vulnerability"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T041",
+  "combo": "B1|bargain|2",
+  "attempt": 1,
+  "level": "B1",
+  "sentence": "Finding a brand-new laptop for only fifty dollars is a huge ___.",
+  "options": {
+   "A": "chapter",
+   "B": "receipt",
+   "C": "bargain",
+   "D": "blanket"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T042",
+  "combo": "C2|disparage|2",
+  "attempt": 1,
+  "level": "C2",
+  "sentence": "It is wrong to ___ your hard-working colleagues just because you want to look better in front of the boss.",
+  "options": {
+   "A": "contemplate",
+   "B": "accompany",
+   "C": "manufacture",
+   "D": "disparage"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T043",
+  "combo": "C2|cacophony|2",
+  "attempt": 1,
+  "level": "C2",
+  "sentence": "The old factory emitted a deafening ___ of clanking iron and screeching machinery.",
+  "options": {
+   "A": "cacophony",
+   "B": "hierarchy",
+   "C": "monotony",
+   "D": "symmetry"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T044",
+  "combo": "A2|bill|1",
+  "attempt": 1,
+  "level": "A2",
+  "sentence": "Father looked closely at the electricity ___ before paying it online.",
+  "options": {
+   "A": "brush",
+   "B": "plate",
+   "C": "bill",
+   "D": "clock"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T045",
+  "combo": "C1|prevalent|1",
+  "attempt": 1,
+  "level": "C1",
+  "sentence": "Mistakes of this kind are particularly ___ in written exams.",
+  "options": {
+   "A": "subsequent",
+   "B": "prevalent",
+   "C": "reluctant",
+   "D": "dominant"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T046",
+  "combo": "C2|juxtapose|1",
+  "attempt": 1,
+  "level": "C2",
+  "sentence": "During the history lecture, the professor chose to ___ the two distinct political systems to highlight their differences.",
+  "options": {
+   "A": "collaborate",
+   "B": "juxtapose",
+   "C": "orchestrate",
+   "D": "fascinate"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T047",
+  "combo": "A1|morning|2",
+  "attempt": 2,
+  "level": "A1",
+  "sentence": "We have a math test on Monday ___.",
+  "options": {
+   "A": "corner",
+   "B": "morning",
+   "C": "pencil",
+   "D": "window"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T048",
+  "combo": "A1|water|2",
+  "attempt": 1,
+  "level": "A1",
+  "sentence": "The thirsty dog drinks cold ___ from the bowl.",
+  "options": {
+   "A": "money",
+   "B": "paper",
+   "C": "water",
+   "D": "music"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T049",
+  "combo": "B1|remote|1",
+  "attempt": 1,
+  "level": "B1",
+  "sentence": "We stayed in a ___ mountain village with no internet or shops.",
+  "options": {
+   "A": "sudden",
+   "B": "remote",
+   "C": "formal",
+   "D": "silent"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T050",
+  "combo": "A1|house|2",
+  "attempt": 2,
+  "level": "A1",
+  "sentence": "That yellow ___ on the corner has a green roof.",
+  "options": {
+   "A": "river",
+   "B": "store",
+   "C": "house",
+   "D": "train"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T051",
+  "combo": "B1|cough|1",
+  "attempt": 1,
+  "level": "B1",
+  "sentence": "His loud ___ interrupted the teacher during the history lesson.",
+  "options": {
+   "A": "sneeze",
+   "B": "yawn",
+   "C": "cough",
+   "D": "whisper"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T052",
+  "combo": "B1|laptop|1",
+  "attempt": 1,
+  "level": "B1",
+  "sentence": "He put his heavy ___ into his backpack before leaving for school.",
+  "options": {
+   "A": "blanket",
+   "B": "laptop",
+   "C": "cabinet",
+   "D": "kitchen"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T053",
+  "combo": "A2|gift|2",
+  "attempt": 1,
+  "level": "A2",
+  "sentence": "She gave me a wonderful ___ on my birthday.",
+  "options": {
+   "A": "gift",
+   "B": "ticket",
+   "C": "letter",
+   "D": "photo"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T054",
+  "combo": "A1|today|3#2",
+  "attempt": 1,
+  "level": "A1",
+  "sentence": "We have an English test ___ in class.",
+  "options": {
+   "A": "indoors",
+   "B": "abroad",
+   "C": "today",
+   "D": "outside"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T055",
+  "combo": "C2|gregarious|1",
+  "attempt": 1,
+  "level": "C2",
+  "sentence": "Despite his ___ nature, Mark decided to spend the entire weekend alone in his mountain cabin.",
+  "options": {
+   "A": "prestigious",
+   "B": "gregarious",
+   "C": "surreptitious",
+   "D": "meticulous"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T056",
+  "combo": "C1|inherent|3",
+  "attempt": 1,
+  "level": "C1",
+  "sentence": "We must accept the ___ difficulties of exploring deep space without proper life support systems.",
+  "options": {
+   "A": "surface",
+   "B": "fluent",
+   "C": "hostile",
+   "D": "inherent"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T057",
+  "combo": "A1|cheap|1#2",
+  "attempt": 2,
+  "level": "A1",
+  "sentence": "We bought these books because they were very ___.",
+  "options": {
+   "A": "cheap",
+   "B": "loud",
+   "C": "heavy",
+   "D": "dark"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T058",
+  "combo": "C2|laconic|1",
+  "attempt": 1,
+  "level": "C2",
+  "sentence": "Known for his quiet nature, the detective gave a ___ answer that left everyone wanting more details.",
+  "options": {
+   "A": "fluent",
+   "B": "eloquent",
+   "C": "verbose",
+   "D": "laconic"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T059",
+  "combo": "A1|eat|1#2",
+  "attempt": 1,
+  "level": "A1",
+  "sentence": "I like to ___ an apple in the morning.",
+  "options": {
+   "A": "buy",
+   "B": "hide",
+   "C": "eat",
+   "D": "wash"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T060",
+  "combo": "B1|notification|1#2",
+  "attempt": 2,
+  "level": "B1",
+  "sentence": "She tapped the screen to open the ___ about her exam results.",
+  "options": {
+   "A": "notification",
+   "B": "document",
+   "C": "sympathy",
+   "D": "blueprint"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T061",
+  "combo": "B2|surveillance|1",
+  "attempt": 1,
+  "level": "B2",
+  "sentence": "The museum installed new cameras for constant ___ of the valuable paintings.",
+  "options": {
+   "A": "surveillance",
+   "B": "architecture",
+   "C": "decoration",
+   "D": "maintenance"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T062",
+  "combo": "B2|corruption|1",
+  "attempt": 1,
+  "level": "B2",
+  "sentence": "The new mayor promised to fight ___ in the local government.",
+  "options": {
+   "A": "corruption",
+   "B": "friction",
+   "C": "poverty",
+   "D": "patience"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T063",
+  "combo": "C2|sycophant|2",
+  "attempt": 1,
+  "level": "C2",
+  "sentence": "Everyone in the office knew him as a hopeless ___ who constantly flattered the director just to get promoted.",
+  "options": {
+   "A": "beneficiary",
+   "B": "malefactor",
+   "C": "philanthropist",
+   "D": "sycophant"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T064",
+  "combo": "B2|evidence|1",
+  "attempt": 1,
+  "level": "B2",
+  "sentence": "The police found clear physical ___ at the scene of the crime.",
+  "options": {
+   "A": "horizon",
+   "B": "remedy",
+   "C": "evidence",
+   "D": "concept"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T065",
+  "combo": "A1|big|1",
+  "attempt": 2,
+  "level": "A1",
+  "sentence": "We need a ___ box to keep all our old winter coats.",
+  "options": {
+   "A": "wide",
+   "B": "big",
+   "C": "flat",
+   "D": "deep"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T066",
+  "combo": "C2|ubiquitous|3",
+  "attempt": 1,
+  "level": "C2",
+  "sentence": "Digital screens have become ___ in modern classrooms, changing how students learn every day.",
+  "options": {
+   "A": "superfluous",
+   "B": "conspicuous",
+   "C": "ubiquitous",
+   "D": "ambiguous"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T067",
+  "combo": "C2|quintessential|3",
+  "attempt": 1,
+  "level": "C2",
+  "sentence": "With its rolling green hills and stone walls, the village is a ___ picture of rural life.",
+  "options": {
+   "A": "transitory",
+   "B": "provincial",
+   "C": "quintessential",
+   "D": "detrimental"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T068",
+  "combo": "B2|government|3",
+  "attempt": 1,
+  "level": "B2",
+  "sentence": "The local ___ decided to invest more money in public parks.",
+  "options": {
+   "A": "foundation",
+   "B": "parliament",
+   "C": "committee",
+   "D": "government"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T069",
+  "combo": "C2|equanimity|1",
+  "attempt": 1,
+  "level": "C2",
+  "sentence": "She faced the sudden crisis with remarkable ___ and calm focus.",
+  "options": {
+   "A": "hostility",
+   "B": "melancholy",
+   "C": "ambiguity",
+   "D": "equanimity"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T070",
+  "combo": "B1|backup|3",
+  "attempt": 1,
+  "level": "B1",
+  "sentence": "Always save a ___ of your school presentation on a USB flash drive.",
+  "options": {
+   "A": "channel",
+   "B": "backup",
+   "C": "tension",
+   "D": "chapter"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T071",
+  "combo": "C1|advocate|2",
+  "attempt": 1,
+  "level": "C1",
+  "sentence": "Many urban planners ___ building more bicycle lanes to reduce heavy traffic in the city center.",
+  "options": {
+   "A": "administer",
+   "B": "accumulate",
+   "C": "advocate",
+   "D": "anticipate"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T072",
+  "combo": "A2|neighbour|1",
+  "attempt": 2,
+  "level": "A2",
+  "sentence": "Our elderly ___ invited us over for tea and cake on Sunday.",
+  "options": {
+   "A": "manager",
+   "B": "teacher",
+   "C": "student",
+   "D": "neighbour"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T073",
+  "combo": "B2|deforestation|3",
+  "attempt": 3,
+  "level": "B2",
+  "sentence": "Unregulated ___ across the tropical region threatens the survival of many indigenous species.",
+  "options": {
+   "A": "agriculture",
+   "B": "infrastructure",
+   "C": "deforestation",
+   "D": "architecture"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T074",
+  "combo": "B1|keyboard|1",
+  "attempt": 1,
+  "level": "B1",
+  "sentence": "One letter key on my computer ___ stopped working yesterday.",
+  "options": {
+   "A": "pavement",
+   "B": "umbrella",
+   "C": "telescope",
+   "D": "keyboard"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T075",
+  "combo": "C1|coherent|1",
+  "attempt": 1,
+  "level": "C1",
+  "sentence": "Despite the panic, the witness managed to tell a ___ story to the police.",
+  "options": {
+   "A": "cautious",
+   "B": "credible",
+   "C": "coherent",
+   "D": "cordial"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T076",
+  "combo": "A1|cold|1",
+  "attempt": 2,
+  "level": "A1",
+  "sentence": "Put on your winter coat because the wind is ___.",
+  "options": {
+   "A": "rough",
+   "B": "stiff",
+   "C": "bitter",
+   "D": "cold"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T077",
+  "combo": "B1|refund|2",
+  "attempt": 2,
+  "level": "B1",
+  "sentence": "The manager agreed to give us a ___ after the museum tour was cancelled.",
+  "options": {
+   "A": "voucher",
+   "B": "monopoly",
+   "C": "dispute",
+   "D": "refund"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T078",
+  "combo": "B2|anticipate|2",
+  "attempt": 1,
+  "level": "B2",
+  "sentence": "We did not ___ any trouble during our school trip to the museum.",
+  "options": {
+   "A": "investigate",
+   "B": "accumulate",
+   "C": "anticipate",
+   "D": "resemble"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T079",
+  "combo": "C2|acquiesce|1",
+  "attempt": 1,
+  "level": "C2",
+  "sentence": "Although she strongly disagreed with the new company policy, she had to ___ to the decision of the board.",
+  "options": {
+   "A": "transcend",
+   "B": "deteriorate",
+   "C": "acquiesce",
+   "D": "fluctuate"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T080",
+  "combo": "C1|notion|2",
+  "attempt": 1,
+  "level": "C1",
+  "sentence": "He had a strange ___ that the earth was flat.",
+  "options": {
+   "A": "notion",
+   "B": "device",
+   "C": "method",
+   "D": "habit"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T081",
+  "combo": "B1|strength|2",
+  "attempt": 1,
+  "level": "B1",
+  "sentence": "Public speaking is not my main ___ , so I feel nervous before every presentation.",
+  "options": {
+   "A": "strength",
+   "B": "curtain",
+   "C": "pension",
+   "D": "vessel"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T082",
+  "combo": "A2|flat|3",
+  "attempt": 1,
+  "level": "A2",
+  "sentence": "They rented a bright ___ on the top floor.",
+  "options": {
+   "A": "desk",
+   "B": "lamp",
+   "C": "tent",
+   "D": "flat"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T083",
+  "combo": "C1|tentative|2",
+  "attempt": 1,
+  "level": "C1",
+  "sentence": "The coach gave a ___ smile before announcing the difficult lineup for the final match.",
+  "options": {
+   "A": "hollow",
+   "B": "tentative",
+   "C": "rigid",
+   "D": "abrupt"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T084",
+  "combo": "B1|experience|3",
+  "attempt": 1,
+  "level": "B1",
+  "sentence": "Learning to cook traditional meals from my grandmother was a wonderful ___.",
+  "options": {
+   "A": "furniture",
+   "B": "building",
+   "C": "umbrella",
+   "D": "experience"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T085",
+  "combo": "A2|key|1",
+  "attempt": 1,
+  "level": "A2",
+  "sentence": "Put the ___ in the lock to open the front door.",
+  "options": {
+   "A": "wall",
+   "B": "key",
+   "C": "desk",
+   "D": "lamp"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T086",
+  "combo": "A2|excited|3",
+  "attempt": 1,
+  "level": "A2",
+  "sentence": "The little boy felt very ___ before the magic show started.",
+  "options": {
+   "A": "excited",
+   "B": "tired",
+   "C": "bored",
+   "D": "frightened"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T087",
+  "combo": "B1|exhausted|1",
+  "attempt": 1,
+  "level": "B1",
+  "sentence": "Mark was completely ___ after running twenty kilometres across the hills.",
+  "options": {
+   "A": "curious",
+   "B": "exhausted",
+   "C": "polite",
+   "D": "delighted"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T088",
+  "combo": "A2|sightseeing|2#2",
+  "attempt": 1,
+  "level": "A2",
+  "sentence": "They spent the whole afternoon doing ___ in the old town.",
+  "options": {
+   "A": "sightseeing",
+   "B": "shopping",
+   "C": "gardening",
+   "D": "swimming"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T089",
+  "combo": "A1|always|1",
+  "attempt": 2,
+  "level": "A1",
+  "sentence": "She ___ finishes her homework before dinner.",
+  "options": {
+   "A": "never",
+   "B": "always",
+   "C": "seldom",
+   "D": "rarely"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T090",
+  "combo": "C2|perfunctory|1",
+  "attempt": 1,
+  "level": "C2",
+  "sentence": "She offered a ___ apology, staring at her phone the entire time without showing any genuine regret.",
+  "options": {
+   "A": "perfunctory",
+   "B": "enthusiastic",
+   "C": "melancholic",
+   "D": "sympathetic"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T091",
+  "combo": "C1|unprecedented|3",
+  "attempt": 1,
+  "level": "C1",
+  "sentence": "The young scientist achieved an ___ success with her groundbreaking research on clean energy.",
+  "options": {
+   "A": "monotonous",
+   "B": "reluctant",
+   "C": "ambiguous",
+   "D": "unprecedented"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T092",
+  "combo": "B1|confident|2",
+  "attempt": 1,
+  "level": "B1",
+  "sentence": "She was totally ___ before her first piano performance on stage.",
+  "options": {
+   "A": "furious",
+   "B": "confident",
+   "C": "anxious",
+   "D": "obedient"
+  },
+  "key": "B"
+ },
+ {
+  "item": "T093",
+  "combo": "C1|contemplate|3",
+  "attempt": 1,
+  "level": "C1",
+  "sentence": "While walking alone in the quiet park, Mark began to ___ whether he should apply for the leadership role.",
+  "options": {
+   "A": "confiscate",
+   "B": "compensate",
+   "C": "concentrate",
+   "D": "contemplate"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T094",
+  "combo": "A2|landlord|2",
+  "attempt": 2,
+  "level": "A2",
+  "sentence": "The friendly ___ fixed the broken kitchen window on Tuesday.",
+  "options": {
+   "A": "landlord",
+   "B": "mechanic",
+   "C": "gardener",
+   "D": "carpenter"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T095",
+  "combo": "B1|loan|1",
+  "attempt": 2,
+  "level": "B1",
+  "sentence": "He applied for a small ___ to start his small business.",
+  "options": {
+   "A": "fund",
+   "B": "grant",
+   "C": "debt",
+   "D": "loan"
+  },
+  "key": "D"
+ },
+ {
+  "item": "T096",
+  "combo": "A2|tidy|3",
+  "attempt": 1,
+  "level": "A2",
+  "sentence": "She likes to keep her schoolbag ___ and organized.",
+  "options": {
+   "A": "broken",
+   "B": "heavy",
+   "C": "tidy",
+   "D": "empty"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T097",
+  "combo": "C2|eloquent|1",
+  "attempt": 1,
+  "level": "C2",
+  "sentence": "The lawyer delivered an ___ argument that convinced every member of the jury.",
+  "options": {
+   "A": "eloquent",
+   "B": "negligent",
+   "C": "redundant",
+   "D": "ambiguous"
+  },
+  "key": "A"
+ },
+ {
+  "item": "T098",
+  "combo": "C1|mitigate|1",
+  "attempt": 1,
+  "level": "C1",
+  "sentence": "To ___ the damage from the storm, volunteers quickly placed sandbags around the houses.",
+  "options": {
+   "A": "formulate",
+   "B": "fabricate",
+   "C": "mitigate",
+   "D": "cultivate"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T099",
+  "combo": "B1|curious|1",
+  "attempt": 1,
+  "level": "B1",
+  "sentence": "The ___ student asked the teacher many questions about how stars are formed.",
+  "options": {
+   "A": "serious",
+   "B": "jealous",
+   "C": "curious",
+   "D": "nervous"
+  },
+  "key": "C"
+ },
+ {
+  "item": "T100",
+  "combo": "B2|carbon|2",
+  "attempt": 1,
+  "level": "B2",
+  "sentence": "Burning fossil fuels releases large amounts of ___ into the sky.",
+  "options": {
+   "A": "granite",
+   "B": "copper",
+   "C": "carbon",
+   "D": "helium"
+  },
+  "key": "C"
+ }
+]

@@ -151,7 +151,13 @@ test('search and filters narrow the library; the shelves come back when cleared'
 
   await page.getByRole('searchbox', { name: 'Пошук за назвою або словом' }).fill('bus');
   const results = page.getByTestId('reading-results');
-  await expect(results.getByRole('link').first()).toContainText('Bus');
+  // Ties keep the manifest order, so the hit is looked for, not expected first.
+  await expect(
+    results
+      .getByRole('link')
+      .filter({ hasText: /bus|автобус/i })
+      .first(),
+  ).toBeVisible();
   await expect(list).toHaveCount(0);
 
   await page.getByRole('searchbox').fill('zzzxqv');

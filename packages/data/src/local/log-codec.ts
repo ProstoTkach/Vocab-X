@@ -1,5 +1,5 @@
 // Review events are the bulk of stored data, so they are kept as positional tuples:
-// roughly 3× smaller than objects with repeated property names.
+// about 2× smaller than objects with repeated property names (measured, docs/METRICS.md).
 import { ALL_FORMATS, isGrade, type ReviewEvent } from '@vocabx/core';
 
 const FORMATS = ALL_FORMATS;

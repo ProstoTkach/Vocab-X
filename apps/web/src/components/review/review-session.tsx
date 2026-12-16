@@ -11,6 +11,12 @@ import {
   loadStudyStack,
   nextReturnAt,
   clozeForReview,
+  clozeOfTask,
+  pickTask,
+  retrievability,
+  roundRecall,
+  taskOptions,
+  TASK_PARAMS,
   formatForLevel,
   isSentenceFormat,
   isTypingFormat,
@@ -51,6 +57,7 @@ import { useGamification } from '@/lib/gamification';
 import { newId } from '@/lib/ids';
 import { useExampleTopUp } from '@/lib/lexicon/example-top-up';
 import { useRepos } from '@/lib/repos';
+import { useTaskPool } from '@/lib/tasks/use-task-pool';
 import { useSpeech } from '@/lib/speech';
 import { createStopwatch } from '@/lib/stopwatch';
 import { Celebration } from './celebration';
@@ -339,9 +346,51 @@ export function ReviewSession({ lab = false }: { lab?: boolean } = {}) {
   // another one). A word with no example holding it is asked as a choice of four instead.
   // The lab has no saved answers: there the examples take turns with every answer.
   const turn = lab ? (session?.reviewed ?? 0) : (card?.progress?.card.reps ?? 0);
+  // The generated tasks (a separate chunk per level, loaded in the sentence modes only).
+  const taskPool = useTaskPool(setup?.words ?? null, studyMode === 'sentences' || mixed);
+  /** R of the words of the stack now, by lemma: what the learner recalls (C5b). */
+  const recallByLemma = useMemo(() => {
+    const m = new Map<string, number>();
+    if (!taskPool || !session) return m;
+    const now = clock.now();
+    for (const c of session.queue) {
+      const p = c.progress?.card;
+      if (!p) continue;
+      const r = retrievability(
+        Math.max(0, (now - p.lastReviewAt) / DAY_MS),
+        p.stability,
+        DEFAULT_SCHEDULER_PARAMS.w,
+      );
+      m.set(c.word.lemma.toLowerCase(), r);
+    }
+    return m;
+  }, [taskPool, session, clock]);
+  /** The task shown for the card, none when the word has no task (the example is used). */
+  const [lastTask, setLastTask] = useState<ReadonlyMap<string, string>>(new Map());
+  const picked = useMemo(() => {
+    if (!sentences || !card || !taskPool) return null;
+    const last = lastTask.get(card.word.id);
+    const all = taskPool.tasksOf(card.word);
+    // A wrong answer comes back with another task when the word has one.
+    const variants = all.length > 1 ? all.filter((t) => t.id !== last) : all;
+    if (!variants.length) return null;
+    return pickTask(
+      variants,
+      (lemma) => recallByLemma.get(lemma),
+      taskPool.cefrOf(card.word),
+      TASK_PARAMS.theta,
+      seededRng(`task:${cardKey}`),
+      taskPool.ctx,
+    );
+  }, [sentences, card, taskPool, recallByLemma, cardKey, lastTask]);
   const cloze = useMemo(
-    () => (sentences && card ? clozeForReview(card.word, turn) : null),
-    [sentences, card, turn],
+    () =>
+      picked
+        ? clozeOfTask(picked.task)
+        : sentences && card
+          ? clozeForReview(card.word, turn)
+          : null,
+    [picked, sentences, card, turn],
   );
   useExampleTopUp(setup?.words ?? null, sentences || mixed);
   const levelFormat: QuizFormat | SentenceFormat | null = !card
@@ -359,6 +408,8 @@ export function ReviewSession({ lab = false }: { lab?: boolean } = {}) {
   // The test and the sentences: the options of the current card, the same on every render.
   const quizOptions = useMemo(() => {
     if (!card || !setup || !offersChoice) return [];
+    if (picked && levelFormat === 'SENT_PICK')
+      return taskOptions(picked.task, card.word.id, seededRng(`task-options:${cardKey}`));
     const options = quizChoices({
       word: card.word,
       pool: setup.pool,
@@ -367,6 +418,8 @@ export function ReviewSession({ lab = false }: { lab?: boolean } = {}) {
       rng: seededRng(`quiz:${cardKey}`),
     });
     if (!cloze) return options;
+    if (picked && levelFormat === 'SENT_PICK')
+      return taskOptions(picked.task, card.word.id, seededRng(`task-options:${cardKey}`));
     // The word as the sentence has it ("achieved"), in lower case like the others unless the
     // word itself is written with a capital.
     const term = card.word.term;
@@ -375,7 +428,7 @@ export function ReviewSession({ lab = false }: { lab?: boolean } = {}) {
         ? cloze.answer.toLocaleLowerCase(card.word.lang)
         : cloze.answer;
     return options.map((o) => (o.correct ? { ...o, text: shown } : o));
-  }, [card, setup, offersChoice, levelFormat, nativeLang, cardKey, cloze]);
+  }, [card, setup, offersChoice, levelFormat, nativeLang, cardKey, cloze, picked]);
   // Too few other words to choose from: the word is typed in instead.
   const quizFormat: QuizFormat | SentenceFormat | null =
     offersChoice && quizOptions.length < 2
@@ -601,6 +654,13 @@ export function ReviewSession({ lab = false }: { lab?: boolean } = {}) {
     };
     if (quizAnswer) quizAnswers.current.set(outcome.event.id, quizAnswer);
     const p = card.progress;
+    const predicted = roundRecall(outcome.result.predicted);
+    const taskStats = {
+      task_src: picked ? 'llm' : 'card',
+      ...(picked ? { task_id: picked.task.id } : {}),
+      ...(sentenceFormat === 'SENT_PICK' ? { m: quizOptions.length } : {}),
+      ...(predicted !== null ? { r_pred: predicted } : {}),
+    };
     log('answer', {
       mode: answerMode,
       card_level: p?.card.level ?? 1,
@@ -616,7 +676,11 @@ export function ReviewSession({ lab = false }: { lab?: boolean } = {}) {
       // The interval the card was due after (from its last answer to its due time), days.
       interval_days: p ? Math.round(((p.dueAt - p.card.lastReviewAt) / DAY_MS) * 100) / 100 : null,
       xp: outcome.event.xp,
+      // The generated tasks (docs/LLM_TASKS_PLAN.md): which one, where it came from, the number
+      // of options and R before the answer, for the item statistics.
+      ...(answerMode === 'sentences' ? taskStats : {}),
     });
+    if (picked) setLastTask((m) => new Map(m).set(card.word.id, picked.task.id));
     // Past the daily number of reviews XP starts to shrink.
     if (reviewStats.current.reviewsBefore + session.reviewed + 1 === DEFAULT_XP_PARAMS.dailyDecayN0)
       log('xp_decay_reached', { count: DEFAULT_XP_PARAMS.dailyDecayN0 });

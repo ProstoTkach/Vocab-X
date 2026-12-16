@@ -30,7 +30,7 @@ export default defineConfig({
     },
     {
       name: 'desktop',
-      testIgnore: /(screenshots|metrics)\.spec\.ts/,
+      testIgnore: /(screenshots|showcase|metrics)\.spec\.ts/,
       use: { ...devices['Desktop Chrome'], viewport: { width: 1280, height: 800 } },
     },
     // Other engines (plan 6.11): only the quick look at every page and the shell, where Safari and
@@ -61,6 +61,14 @@ export default defineConfig({
       testMatch: /metrics\.spec\.ts/,
       workers: 1,
       use: { ...devices['Pixel 7'], viewport: { width: 390, height: 844 } },
+    },
+    {
+      // Run explicitly: pnpm showcase (one test at a time: the last one writes the list)
+      name: 'showcase',
+      testMatch: /showcase\.spec\.ts/,
+      fullyParallel: false,
+      workers: 1,
+      use: { ...devices['Desktop Chrome'] },
     },
     {
       // Run explicitly: pnpm e2e --project screenshots

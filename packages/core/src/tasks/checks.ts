@@ -236,3 +236,25 @@ export function distractorScore(
   const good = distractors.filter((d) => d.rankOk && d.levelOk && !d.synonym).length;
   return { score: good / distractors.length, answerRank, answerBand, distractors };
 }
+
+/**
+ * Whether no distractor of the task is easier than its answer by more than `levelSlack` bands
+ * (T4: the pool was generated before this rule; "adequate" with "sweet, purple, fragile" is out).
+ * An answer off the list has no band, so such a task fits. Phrases count by their hardest word.
+ */
+export function distractorsFit(
+  task: Pick<GapTask, 'lemma' | 'distractors'>,
+  lexicon: Lexicon,
+  levelSlack = TASK_PARAMS.levelSlack,
+): boolean {
+  const band = (text: string) => {
+    const words = text
+      .toLowerCase()
+      .split(/[^\p{L}'-]+/u)
+      .filter(Boolean);
+    return Math.max(1, ...words.map((w) => bandOfLemma(lexicon, lexicon.lemma(w))));
+  };
+  const answerBand = bandOfLemma(lexicon, baseNormalize(task.lemma, lexicon.lang));
+  if (answerBand === OFF_LIST) return true;
+  return task.distractors.every((d) => band(d) >= answerBand - levelSlack);
+}
