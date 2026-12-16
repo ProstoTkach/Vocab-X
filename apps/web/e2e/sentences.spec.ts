@@ -254,27 +254,46 @@ test('a sentence being said can be skipped: "Next" is there at once, also after 
     .toBeGreaterThan(before);
 });
 
-/** What the answer events say, collected from /api/track (consent granted, then the page left). */
+/**
+ * What the answer events say: consent granted, one answer, the page left. A beacon of a page
+ * going away is not seen by the test runner, so its body is copied into storage and read when
+ * the site is opened again.
+ */
 async function answerParams(page: Page) {
-  const params: Record<string, unknown>[] = [];
-  await page.route('**/api/track', async (route) => {
-    const body = route.request().postData();
-    if (body)
-      for (const e of (JSON.parse(body) as { events: { type: string; params: never }[] }).events)
-        if (e.type === 'answer') params.push(e.params);
-    await route.fulfill({ status: 204 });
+  await page.route('**/api/track', (route) => route.fulfill({ status: 204 }));
+  await page.addInitScript(() => {
+    localStorage.setItem('vocabx:analytics:consent', 'granted');
+    const Original = window.Blob;
+    window.Blob = class extends Original {
+      constructor(parts?: BlobPart[], options?: BlobPropertyBag) {
+        super(parts, options);
+        if (options?.type === 'application/json' && typeof parts?.[0] === 'string')
+          localStorage.setItem(`test:beacon:${performance.now()}`, parts[0]);
+      }
+    };
   });
-  await page.addInitScript(() => localStorage.setItem('vocabx:analytics:consent', 'granted'));
   await page.reload();
   await expect(options(page)).toHaveCount(4);
+  // The example sentence is shown until the chunks of the pool are in; the answer waits for them.
+  await page.waitForLoadState('networkidle');
   await options(page).first().click();
   await expect(card(page).getByText(/^(Правильно!|Неправильно)$/)).toBeVisible();
   await goOn(page);
   // Leaving the page sends what is waiting.
   await page.goto('about:blank');
-  await expect.poll(() => params.length, { timeout: 10_000 }).toBeGreaterThan(0);
+  await page.goto('/uk/settings');
+  const params = await page.evaluate(() =>
+    Object.keys(localStorage)
+      .filter((k) => k.startsWith('test:beacon:'))
+      .flatMap((k) => (JSON.parse(localStorage.getItem(k)!) as { events: BeaconEvent[] }).events)
+      .filter((e) => e.type === 'answer')
+      .map((e) => e.params),
+  );
+  expect(params.length).toBeGreaterThan(0);
   return params[0]!;
 }
+
+type BeaconEvent = { type: string; params: Record<string, unknown> };
 
 test('a generated task is shown when the word has one: four options, task_id and r_pred in the answer event', async ({
   page,
@@ -292,7 +311,8 @@ test('with no task for the word the example sentence is used: task_src is card, 
   // The chunks of the pool never arrive (as for a word nobody made a task for).
   await page.route('**/_next/static/**', async (route) => {
     const res = await route.fetch();
-    if ((await res.text()).includes('distractors')) return route.abort();
+    // (only the pool has task ids; the code of the page also names "distractors")
+    if (/\bt[0-9a-f]{16}\b/.test(await res.text())) return route.abort();
     return route.fulfill({ response: res });
   });
   const p = await answerParams(page);
